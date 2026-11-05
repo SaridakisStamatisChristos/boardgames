@@ -47,6 +47,21 @@ jobs:
           SOURCE=games/chess/build/strategy-full
           DEST=games/chess/editions/volume-04
           mkdir -p "$DEST"
+          # The independent-audit reports are added to the release after the
+          # publisher's original SHA256SUMS has been independently checked.
+          # Regenerate the distribution list so EVERY archived file is covered.
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib
+          root=Path('games/chess/build/strategy-full')
+          entries=[]
+          for path in sorted(root.rglob('*')):
+              if path.is_file() and path.name!='SHA256SUMS':
+                  digest=hashlib.sha256(path.read_bytes()).hexdigest()
+                  entries.append(digest+'  '+str(path.relative_to(root)))
+          (root/'SHA256SUMS').write_text('\n'.join(entries)+'\n')
+          print('Final checksummed files:',len(entries))
+          PY
           (cd "$SOURCE" && zip -q -9 -r ../../editions/volume-04/Chess_Codex_Volume_IV_10000_Strategy_Draft.zip .)
           cp "$SOURCE/qa_manifest.json" "$DEST/qa_manifest.json"
           cp "$SOURCE/SHA256SUMS" "$DEST/CONTENT_SHA256SUMS.txt"

@@ -17,7 +17,7 @@ on:
         required: true
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   unit-and-print:
@@ -69,3 +69,28 @@ jobs:
           name: chess-codex-10000-draft
           path: games/chess/build/full/
           retention-days: 90
+
+      - name: Preserve full draft in boardgames repository
+        if: >-
+          (github.event_name == 'workflow_dispatch' && inputs.edition == 'full')
+          || contains(github.event.head_commit.message, '[codex-full]')
+        run: |
+          set -euo pipefail
+          mkdir -p games/chess/editions/volume-01
+          (
+            cd games/chess/build/full
+            zip -q -9 -r ../../editions/volume-01/Chess_Codex_Volume_I_10000_Legal_Draft.zip .
+            cp qa_manifest.json ../../editions/volume-01/qa_manifest.json
+            cp SHA256SUMS ../../editions/volume-01/CONTENT_SHA256SUMS.txt
+          )
+          sha256sum games/chess/editions/volume-01/Chess_Codex_Volume_I_10000_Legal_Draft.zip \
+            > games/chess/editions/volume-01/Chess_Codex_Volume_I_10000_Legal_Draft.zip.sha256
+          git config user.name "chess-codex-actions"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f games/chess/editions/volume-01/
+          if git diff --cached --quiet; then
+            echo "The published archive is already identical."
+          else
+            git commit -m "Archive 10,000 legal Chess Codex Volume I draft puzzles, PDFs and evidence"
+            git push origin HEAD:main
+          fi

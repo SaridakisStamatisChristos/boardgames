@@ -9,7 +9,7 @@ An unofficial independent challenge archive for the 4×4 **ThinkFun Solitaire Ch
 | Capture Lab | 240 | [Puzzle manuscript and answer key](data/capture-lab-240/) |
 | Capture Atlas v2 | 2,800 | [Complete CSV catalog, solution key, legacy card crosswalk](data/capture-atlas-2800/) |
 | Capture Atlas v3 | 28,000 | [Full seven-part CSV catalog](data/capture-atlas-28000/) |
-| Four-piece census | 380,390 winning positions | Original compressed research archive inventoried separately; binary pending GitHub transfer |
+| Four-piece census | 380,390 winning positions | [Complete compressed census (Release asset)](https://github.com/SaridakisStamatisChristos/boardgames/releases/download/capture-atlas-28000-v3/all_380390_solvable_four_piece_positions.csv.gz) — regenerated and published |
 
 The 28,000-card catalog includes the preceding 2,800 layouts and **25,200 additional puzzles**. The seven source shards each contain 4,000 records. Merge them in numeric order, retaining only the first CSV header. Puzzles preserve their original IDs, `CA-0001` through `CA-28000`, and their winning capture sequences.
 
@@ -30,7 +30,7 @@ Board: 4×4. Inventory: king ×1, queen ×1, rook ×2, bishop ×2, knight ×2, p
 
 ## Download the GitHub edition
 
-**[Capture Atlas v3 — 20 downloadable release assets](https://github.com/SaridakisStamatisChristos/boardgames/releases/tag/capture-atlas-28000-v3)**. The release contains the complete 28,000-card deck, puzzle book, answer key, all seven individual 4–10-piece decks and solutions, the full puzzle CSV, and the exhaustive 380,390-position four-piece archive.
+**[Capture Atlas v3 — 20 downloadable release assets](https://github.com/SaridakisStamatisChristos/boardgames/releases/tag/capture-atlas-28000-v3)**. The release contains the complete 28,000-card deck, puzzle book, answer key, all seven individual 4–10-piece decks and solutions, the full puzzle CSV, and the exhaustive 380,390-position four-piece archive. The census asset is a freshly regenerated compressed file (SHA-256 `40431a803c4fd10aae8a4568a36b533a7891c44b8301b03c443b86a59e98c75b`, 3,659,074 bytes), **not** a byte-for-byte copy of the original conversation's archive.
 
 A [successful verification-and-build workflow](https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42032236673) independently replayed every capture sequence and re-enumerated the four-piece universe. The full catalog is **byte-for-byte identical** to the original catalog (SHA-256 verified). These GitHub PDF files were freshly rendered from the archived positions; they are **not bitwise copies** of the original ChatGPT PDFs. Original large PDF/ZIP binary checksums and untransferred originals are documented in [DISTRIBUTION.md](DISTRIBUTION.md).
 

@@ -21,7 +21,8 @@ from urllib.error import HTTPError, URLError
 
 MIRRORS = (
  "https://tablebase.lichess.ovh/tables/standard/3-4-5/",
- "https://tablebases.sesse.net/syzygy/3-4-5/",
+ "https://tablebase.sesse.net/syzygy/3-4-5/",
+ "http://tablebase.sesse.net/syzygy/3-4-5/",
 )
 
 class Links(HTMLParser):
@@ -38,7 +39,7 @@ class Links(HTMLParser):
 
 
 def fetch_index():
-    error=None
+    diagnostics=[]
     for base in MIRRORS:
         try:
             with urlopen(Request(base,headers={"User-Agent":"ChessCodex/2.0"}),timeout=30) as raw:
@@ -48,10 +49,10 @@ def fetch_index():
             names=sorted(set(p.names))
             if len(names)>=250:
                 return names,base
-            error="Index lists "+str(len(names))+" table files, not the complete 3-4-5 set"
+            diagnostics.append(base+" -> "+str(len(names))+" matching files")
         except (HTTPError,URLError,TimeoutError,UnicodeError) as exc:
-            error=str(exc)
-    raise RuntimeError("Cannot retrieve full public tablebase listing: "+str(error))
+            diagnostics.append(base+" -> "+str(exc))
+    raise RuntimeError("Cannot retrieve full public tablebase listing: "+"; ".join(diagnostics))
 
 
 def copy_stream(name, dest, mirror):

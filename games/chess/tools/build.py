@@ -30,9 +30,9 @@ BOOKS = (
  ("clearance", "Clearance, Intermezzo and Quiet Moves", {"clearance", "intermezzo", "quietMove"}),
  ("mating-nets", "Mating Nets and King Attacks", {"mate", "mateIn1", "mateIn2", "mateIn3", "kingsideAttack"}),
  ("pawn-tactics", "Pawn Tactics and Promotion", {"promotion", "underPromotion", "advancedPawn"}),
- ("sacrifices", "Sacrifices and Material Imbalances", {"sacrifice", "crushing", "advantage"}),
- ("defense", "Defensive Tactics and Counterplay", {"defensiveMove", "equality", "hangingPiece"}),
- ("calculation", "Compound Combinations and Calculation", {"long", "veryLong", "middlegame", "endgame"}),
+ ("sacrifices", "Sacrifices and Material Imbalances", {"sacrifice"}),
+ ("defense", "Defensive Tactics and Counterplay", {"defensiveMove", "equality"}),
+ ("calculation", "Compound Combinations and Calculation", {"long", "veryLong"}),
 )
 PIECE = {chess.PAWN:"pawn",chess.KNIGHT:"knight",chess.BISHOP:"bishop",
          chess.ROOK:"rook",chess.QUEEN:"queen",chess.KING:"king"}

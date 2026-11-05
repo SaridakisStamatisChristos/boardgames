@@ -330,12 +330,13 @@ def write_jsonl(path,items):
         for item in items:
             f.write(json.dumps(item,ensure_ascii=False,sort_keys=True)+"\n")
 
-def format_san(history):
+def format_san(history,start_ply=0):
     if not history: return "(initial position)"
-    # For a PGN fragment the canonical SAN sequence is lossless as an array;
-    # the human readable move numbers are an editorial guide.
+    # Number moves according to the complete original route, even in
+    # partial continuation displays. UCI arrays remain canonical data.
     return " ".join(
-        (str(i//2+1)+("." if i%2==0 else "...")+san)
+        (str((start_ply+i)//2+1)+
+         ("." if (start_ply+i)%2==0 else "...")+san)
         for i,san in enumerate(history)
     )
 
@@ -345,7 +346,7 @@ def explain(p):
       "This is a **source-recorded continuation**, not a proved unique or best move. "
       +"The "+t["piece"]+" moves from "+t["from"]+" to "+t["to"]+". "
     )
-    if t["is_capture"]: desc+="It captures a unit on the destination square. "
+    if t["is_capture"]: desc+="It is a capture. "
     if t["is_castle"]: desc+="The move castles the king and rook. "
     if t["is_promotion"]: desc+="It promotes a pawn. "
     if t["gives_check"]: desc+="It gives check in the resulting position. "
@@ -412,7 +413,7 @@ def publish(records,nodes,edges,selected,qa,source_dir,out):
                 a.write(pre+"**Catalogue continuation (SAN/UCI):** "+
                     p["catalogued_next_san"]+" / "+p["catalogued_next_uci"]+
                     "\n\nContinuation toward target: "+
-                    format_san(p["remaining_san"])+
+                    format_san(p["remaining_san"],p["ply"]-1)+
                     "\n\n**Computed observation:** "+explain(p)+
                     "\n\n**Verification:** source-line legal=yes; engine="+
                     p["verification"]["engine"]+

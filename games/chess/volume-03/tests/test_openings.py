@@ -88,7 +88,7 @@ class OpeningContracts(unittest.TestCase):
         self.assertEqual({z["source_record_id"] for z in got[0]},{"aa","bb"})
         mod.attach_context(got,nodes,edges)
         self.assertEqual(got[0][0]["verification"]["engine"],"not_run")
-        self.assertIn("source-defined route",mod.explain(got[0][0]))
+        self.assertIn("source-recorded continuation",mod.explain(got[0][0]))
 
     def test_pdf_card_and_graph_jsonl_export(self):
         a=row("aa","A00","Amar Opening","1. Nh3 d5 2. g3")

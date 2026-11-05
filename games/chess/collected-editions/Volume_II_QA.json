@@ -1,8 +1,8 @@
 {
   "book_type": "ten source-book exercises and answers plus original theory",
   "cards_pdfs_intentionally_excluded": 10,
-  "collected_md_sha256": "e27261975ac0f79abea63bb214deb43d69e6f8c6d12e644d51a2d8fea039a484",
-  "collected_pdf_sha256": "6b9feb7a67eec3d115eac6a1be0194474543f731dd86b05b45edf65564192248",
+  "collected_md_sha256": "8728cdacb769712ceb9451813368c884c6e85e9047a954a98843d1463e979d28",
+  "collected_pdf_sha256": "08fe3915125a45eff666dd5bd7a8d35562ab4090007403f7488d33191fd8fc7a",
   "expected_pages": 5173,
   "original_pdf_files_included": 21,
   "original_problem_pdfs": 10,
@@ -21,121 +21,161 @@
       "category": "problems",
       "page_count": 334,
       "start_page": 18,
-      "title": "Problems · Book 01 — Queen Versus King"
+      "title": "Problems · Book 01 — Queen Versus King",
+      "first_study_number": 1,
+      "last_study_number": 1000
     },
     {
       "category": "problems",
       "page_count": 334,
       "start_page": 352,
-      "title": "Problems · Book 02 — Rook Versus King"
+      "title": "Problems · Book 02 — Rook Versus King",
+      "first_study_number": 1001,
+      "last_study_number": 2000
     },
     {
       "category": "problems",
       "page_count": 334,
       "start_page": 686,
-      "title": "Problems · Book 03 — Bishop Knight Mate"
+      "title": "Problems · Book 03 — Bishop Knight Mate",
+      "first_study_number": 2001,
+      "last_study_number": 3000
     },
     {
       "category": "problems",
       "page_count": 334,
       "start_page": 1020,
-      "title": "Problems · Book 04 — Two Bishop Mate"
+      "title": "Problems · Book 04 — Two Bishop Mate",
+      "first_study_number": 3001,
+      "last_study_number": 4000
     },
     {
       "category": "problems",
       "page_count": 334,
       "start_page": 1354,
-      "title": "Problems · Book 05 — Single Pawn"
+      "title": "Problems · Book 05 — Single Pawn",
+      "first_study_number": 4001,
+      "last_study_number": 5000
     },
     {
       "category": "problems",
       "page_count": 334,
       "start_page": 1688,
-      "title": "Problems · Book 06 — Pawn Race"
+      "title": "Problems · Book 06 — Pawn Race",
+      "first_study_number": 5001,
+      "last_study_number": 6000
     },
     {
       "category": "problems",
       "page_count": 334,
       "start_page": 2022,
-      "title": "Problems · Book 07 — Rook And Pawn"
+      "title": "Problems · Book 07 — Rook And Pawn",
+      "first_study_number": 6001,
+      "last_study_number": 7000
     },
     {
       "category": "problems",
       "page_count": 334,
       "start_page": 2356,
-      "title": "Problems · Book 08 — Bishop And Pawn"
+      "title": "Problems · Book 08 — Bishop And Pawn",
+      "first_study_number": 7001,
+      "last_study_number": 8000
     },
     {
       "category": "problems",
       "page_count": 334,
       "start_page": 2690,
-      "title": "Problems · Book 09 — Queen And Pawn"
+      "title": "Problems · Book 09 — Queen And Pawn",
+      "first_study_number": 8001,
+      "last_study_number": 9000
     },
     {
       "category": "problems",
       "page_count": 334,
       "start_page": 3024,
-      "title": "Problems · Book 10 — Bishop Versus Rook"
+      "title": "Problems · Book 10 — Bishop Versus Rook",
+      "first_study_number": 9001,
+      "last_study_number": 10000
     },
     {
       "category": "solutions",
       "page_count": 201,
       "start_page": 3358,
-      "title": "Solutions · Book 01 — Queen Versus King"
+      "title": "Solutions · Book 01 — Queen Versus King",
+      "first_study_number": 1,
+      "last_study_number": 1000
     },
     {
       "category": "solutions",
       "page_count": 201,
       "start_page": 3559,
-      "title": "Solutions · Book 02 — Rook Versus King"
+      "title": "Solutions · Book 02 — Rook Versus King",
+      "first_study_number": 1001,
+      "last_study_number": 2000
     },
     {
       "category": "solutions",
       "page_count": 199,
       "start_page": 3760,
-      "title": "Solutions · Book 03 — Bishop Knight Mate"
+      "title": "Solutions · Book 03 — Bishop Knight Mate",
+      "first_study_number": 2001,
+      "last_study_number": 3000
     },
     {
       "category": "solutions",
       "page_count": 200,
       "start_page": 3959,
-      "title": "Solutions · Book 04 — Two Bishop Mate"
+      "title": "Solutions · Book 04 — Two Bishop Mate",
+      "first_study_number": 3001,
+      "last_study_number": 4000
     },
     {
       "category": "solutions",
       "page_count": 168,
       "start_page": 4159,
-      "title": "Solutions · Book 05 — Single Pawn"
+      "title": "Solutions · Book 05 — Single Pawn",
+      "first_study_number": 4001,
+      "last_study_number": 5000
     },
     {
       "category": "solutions",
       "page_count": 168,
       "start_page": 4327,
-      "title": "Solutions · Book 06 — Pawn Race"
+      "title": "Solutions · Book 06 — Pawn Race",
+      "first_study_number": 5001,
+      "last_study_number": 6000
     },
     {
       "category": "solutions",
       "page_count": 172,
       "start_page": 4495,
-      "title": "Solutions · Book 07 — Rook And Pawn"
+      "title": "Solutions · Book 07 — Rook And Pawn",
+      "first_study_number": 6001,
+      "last_study_number": 7000
     },
     {
       "category": "solutions",
       "page_count": 168,
       "start_page": 4667,
-      "title": "Solutions · Book 08 — Bishop And Pawn"
+      "title": "Solutions · Book 08 — Bishop And Pawn",
+      "first_study_number": 7001,
+      "last_study_number": 8000
     },
     {
       "category": "solutions",
       "page_count": 164,
       "start_page": 4835,
-      "title": "Solutions · Book 09 — Queen And Pawn"
+      "title": "Solutions · Book 09 — Queen And Pawn",
+      "first_study_number": 8001,
+      "last_study_number": 9000
     },
     {
       "category": "solutions",
       "page_count": 175,
       "start_page": 4999,
-      "title": "Solutions · Book 10 — Bishop Versus Rook"
+      "title": "Solutions · Book 10 — Bishop Versus Rook",
+      "first_study_number": 9001,
+      "last_study_number": 10000
     }
   ],
   "publication_ready": false,
@@ -185,5 +225,11 @@
   "study_record_count": 10000,
   "title": "The Encyclopedia of Chess Endgames",
   "total_pages": 5173,
-  "volume": 2
+  "volume": 2,
+  "pre_renumbering_collected_pdf_sha256": "6b9feb7a67eec3d115eac6a1be0194474543f731dd86b05b45edf65564192248",
+  "pre_renumbering_collected_md_sha256": "e27261975ac0f79abea63bb214deb43d69e6f8c6d12e644d51a2d8fea039a484",
+  "global_numbering": "00001 through 10000, both problems and solutions",
+  "numbered_problem_records": 10000,
+  "numbered_answer_records": 10000,
+  "numbering_verified_full_pdf_and_markdown": true
 }

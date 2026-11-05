@@ -1,14 +1,15 @@
 {
-  "all_books_academically_publication_ready": false,
-  "edition": "Chess Codex six complete collected draft volumes",
-  "original_source_material_modified": false,
-  "status": "one PDF book and one source-inclusive Markdown manuscript per volume",
+  "edition": "Chess Codex six-volume collected draft edition v2",
+  "global_numbering": "5-digit 00001–10000 for exercises and solutions of volumes I–IV",
+  "original_chess_content_preserved": true,
+  "original_archives_unchanged": true,
+  "publication_ready": false,
   "volumes": [
     {
       "book_type": "ten source-book exercises and answers plus original theory",
       "cards_pdfs_intentionally_excluded": 10,
-      "collected_md_sha256": "320f5c5fc71cbacf1d6cbfc5793de36c0c1e85957021f3aa042eb111ec41ebb5",
-      "collected_pdf_sha256": "ac3b94d6ce4424fdd8a5e08df732ff0261d4718a391eadedcbcfac0c200571d0",
+      "collected_md_sha256": "454c142d13a89c66c16f7ac68ef18ea1e6ae3cbb79becc91cab475c2028cd80f",
+      "collected_pdf_sha256": "853e736e0670cded9d9bf46485c19f01679cab8c4bd40f78b9cd2b202396d61b",
       "expected_pages": 5183,
       "original_pdf_files_included": 21,
       "original_problem_pdfs": 10,
@@ -27,121 +28,161 @@
           "category": "problems",
           "page_count": 334,
           "start_page": 14,
-          "title": "Problems · Book 01 — Forks Pins Skewers"
+          "title": "Problems · Book 01 — Forks Pins Skewers",
+          "first_study_number": 1,
+          "last_study_number": 1000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 348,
-          "title": "Problems · Book 02 — Discovered Attacks"
+          "title": "Problems · Book 02 — Discovered Attacks",
+          "first_study_number": 1001,
+          "last_study_number": 2000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 682,
-          "title": "Problems · Book 03 — Deflections Decoys"
+          "title": "Problems · Book 03 — Deflections Decoys",
+          "first_study_number": 2001,
+          "last_study_number": 3000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 1016,
-          "title": "Problems · Book 04 — Interference"
+          "title": "Problems · Book 04 — Interference",
+          "first_study_number": 3001,
+          "last_study_number": 4000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 1350,
-          "title": "Problems · Book 05 — Clearance"
+          "title": "Problems · Book 05 — Clearance",
+          "first_study_number": 4001,
+          "last_study_number": 5000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 1684,
-          "title": "Problems · Book 06 — Mating Nets"
+          "title": "Problems · Book 06 — Mating Nets",
+          "first_study_number": 5001,
+          "last_study_number": 6000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 2018,
-          "title": "Problems · Book 07 — Pawn Tactics"
+          "title": "Problems · Book 07 — Pawn Tactics",
+          "first_study_number": 6001,
+          "last_study_number": 7000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 2352,
-          "title": "Problems · Book 08 — Sacrifices"
+          "title": "Problems · Book 08 — Sacrifices",
+          "first_study_number": 7001,
+          "last_study_number": 8000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 2686,
-          "title": "Problems · Book 09 — Defense"
+          "title": "Problems · Book 09 — Defense",
+          "first_study_number": 8001,
+          "last_study_number": 9000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 3020,
-          "title": "Problems · Book 10 — Calculation"
+          "title": "Problems · Book 10 — Calculation",
+          "first_study_number": 9001,
+          "last_study_number": 10000
         },
         {
           "category": "solutions",
           "page_count": 176,
           "start_page": 3354,
-          "title": "Solutions · Book 01 — Forks Pins Skewers"
+          "title": "Solutions · Book 01 — Forks Pins Skewers",
+          "first_study_number": 1,
+          "last_study_number": 1000
         },
         {
           "category": "solutions",
           "page_count": 184,
           "start_page": 3530,
-          "title": "Solutions · Book 02 — Discovered Attacks"
+          "title": "Solutions · Book 02 — Discovered Attacks",
+          "first_study_number": 1001,
+          "last_study_number": 2000
         },
         {
           "category": "solutions",
           "page_count": 189,
           "start_page": 3714,
-          "title": "Solutions · Book 03 — Deflections Decoys"
+          "title": "Solutions · Book 03 — Deflections Decoys",
+          "first_study_number": 2001,
+          "last_study_number": 3000
         },
         {
           "category": "solutions",
           "page_count": 178,
           "start_page": 3903,
-          "title": "Solutions · Book 04 — Interference"
+          "title": "Solutions · Book 04 — Interference",
+          "first_study_number": 3001,
+          "last_study_number": 4000
         },
         {
           "category": "solutions",
           "page_count": 180,
           "start_page": 4081,
-          "title": "Solutions · Book 05 — Clearance"
+          "title": "Solutions · Book 05 — Clearance",
+          "first_study_number": 4001,
+          "last_study_number": 5000
         },
         {
           "category": "solutions",
           "page_count": 175,
           "start_page": 4261,
-          "title": "Solutions · Book 06 — Mating Nets"
+          "title": "Solutions · Book 06 — Mating Nets",
+          "first_study_number": 5001,
+          "last_study_number": 6000
         },
         {
           "category": "solutions",
           "page_count": 188,
           "start_page": 4436,
-          "title": "Solutions · Book 07 — Pawn Tactics"
+          "title": "Solutions · Book 07 — Pawn Tactics",
+          "first_study_number": 6001,
+          "last_study_number": 7000
         },
         {
           "category": "solutions",
           "page_count": 192,
           "start_page": 4624,
-          "title": "Solutions · Book 08 — Sacrifices"
+          "title": "Solutions · Book 08 — Sacrifices",
+          "first_study_number": 7001,
+          "last_study_number": 8000
         },
         {
           "category": "solutions",
           "page_count": 173,
           "start_page": 4816,
-          "title": "Solutions · Book 09 — Defense"
+          "title": "Solutions · Book 09 — Defense",
+          "first_study_number": 8001,
+          "last_study_number": 9000
         },
         {
           "category": "solutions",
           "page_count": 195,
           "start_page": 4989,
-          "title": "Solutions · Book 10 — Calculation"
+          "title": "Solutions · Book 10 — Calculation",
+          "first_study_number": 9001,
+          "last_study_number": 10000
         }
       ],
       "publication_ready": false,
@@ -191,13 +232,19 @@
       "study_record_count": 10000,
       "title": "The Encyclopedia of Chess Tactics",
       "total_pages": 5183,
-      "volume": 1
+      "volume": 1,
+      "pre_renumbering_collected_pdf_sha256": "ac3b94d6ce4424fdd8a5e08df732ff0261d4718a391eadedcbcfac0c200571d0",
+      "pre_renumbering_collected_md_sha256": "320f5c5fc71cbacf1d6cbfc5793de36c0c1e85957021f3aa042eb111ec41ebb5",
+      "global_numbering": "00001 through 10000, both problems and solutions",
+      "numbered_problem_records": 10000,
+      "numbered_answer_records": 10000,
+      "numbering_verified_full_pdf_and_markdown": true
     },
     {
       "book_type": "ten source-book exercises and answers plus original theory",
       "cards_pdfs_intentionally_excluded": 10,
-      "collected_md_sha256": "e27261975ac0f79abea63bb214deb43d69e6f8c6d12e644d51a2d8fea039a484",
-      "collected_pdf_sha256": "6b9feb7a67eec3d115eac6a1be0194474543f731dd86b05b45edf65564192248",
+      "collected_md_sha256": "8728cdacb769712ceb9451813368c884c6e85e9047a954a98843d1463e979d28",
+      "collected_pdf_sha256": "08fe3915125a45eff666dd5bd7a8d35562ab4090007403f7488d33191fd8fc7a",
       "expected_pages": 5173,
       "original_pdf_files_included": 21,
       "original_problem_pdfs": 10,
@@ -216,121 +263,161 @@
           "category": "problems",
           "page_count": 334,
           "start_page": 18,
-          "title": "Problems · Book 01 — Queen Versus King"
+          "title": "Problems · Book 01 — Queen Versus King",
+          "first_study_number": 1,
+          "last_study_number": 1000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 352,
-          "title": "Problems · Book 02 — Rook Versus King"
+          "title": "Problems · Book 02 — Rook Versus King",
+          "first_study_number": 1001,
+          "last_study_number": 2000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 686,
-          "title": "Problems · Book 03 — Bishop Knight Mate"
+          "title": "Problems · Book 03 — Bishop Knight Mate",
+          "first_study_number": 2001,
+          "last_study_number": 3000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 1020,
-          "title": "Problems · Book 04 — Two Bishop Mate"
+          "title": "Problems · Book 04 — Two Bishop Mate",
+          "first_study_number": 3001,
+          "last_study_number": 4000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 1354,
-          "title": "Problems · Book 05 — Single Pawn"
+          "title": "Problems · Book 05 — Single Pawn",
+          "first_study_number": 4001,
+          "last_study_number": 5000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 1688,
-          "title": "Problems · Book 06 — Pawn Race"
+          "title": "Problems · Book 06 — Pawn Race",
+          "first_study_number": 5001,
+          "last_study_number": 6000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 2022,
-          "title": "Problems · Book 07 — Rook And Pawn"
+          "title": "Problems · Book 07 — Rook And Pawn",
+          "first_study_number": 6001,
+          "last_study_number": 7000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 2356,
-          "title": "Problems · Book 08 — Bishop And Pawn"
+          "title": "Problems · Book 08 — Bishop And Pawn",
+          "first_study_number": 7001,
+          "last_study_number": 8000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 2690,
-          "title": "Problems · Book 09 — Queen And Pawn"
+          "title": "Problems · Book 09 — Queen And Pawn",
+          "first_study_number": 8001,
+          "last_study_number": 9000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 3024,
-          "title": "Problems · Book 10 — Bishop Versus Rook"
+          "title": "Problems · Book 10 — Bishop Versus Rook",
+          "first_study_number": 9001,
+          "last_study_number": 10000
         },
         {
           "category": "solutions",
           "page_count": 201,
           "start_page": 3358,
-          "title": "Solutions · Book 01 — Queen Versus King"
+          "title": "Solutions · Book 01 — Queen Versus King",
+          "first_study_number": 1,
+          "last_study_number": 1000
         },
         {
           "category": "solutions",
           "page_count": 201,
           "start_page": 3559,
-          "title": "Solutions · Book 02 — Rook Versus King"
+          "title": "Solutions · Book 02 — Rook Versus King",
+          "first_study_number": 1001,
+          "last_study_number": 2000
         },
         {
           "category": "solutions",
           "page_count": 199,
           "start_page": 3760,
-          "title": "Solutions · Book 03 — Bishop Knight Mate"
+          "title": "Solutions · Book 03 — Bishop Knight Mate",
+          "first_study_number": 2001,
+          "last_study_number": 3000
         },
         {
           "category": "solutions",
           "page_count": 200,
           "start_page": 3959,
-          "title": "Solutions · Book 04 — Two Bishop Mate"
+          "title": "Solutions · Book 04 — Two Bishop Mate",
+          "first_study_number": 3001,
+          "last_study_number": 4000
         },
         {
           "category": "solutions",
           "page_count": 168,
           "start_page": 4159,
-          "title": "Solutions · Book 05 — Single Pawn"
+          "title": "Solutions · Book 05 — Single Pawn",
+          "first_study_number": 4001,
+          "last_study_number": 5000
         },
         {
           "category": "solutions",
           "page_count": 168,
           "start_page": 4327,
-          "title": "Solutions · Book 06 — Pawn Race"
+          "title": "Solutions · Book 06 — Pawn Race",
+          "first_study_number": 5001,
+          "last_study_number": 6000
         },
         {
           "category": "solutions",
           "page_count": 172,
           "start_page": 4495,
-          "title": "Solutions · Book 07 — Rook And Pawn"
+          "title": "Solutions · Book 07 — Rook And Pawn",
+          "first_study_number": 6001,
+          "last_study_number": 7000
         },
         {
           "category": "solutions",
           "page_count": 168,
           "start_page": 4667,
-          "title": "Solutions · Book 08 — Bishop And Pawn"
+          "title": "Solutions · Book 08 — Bishop And Pawn",
+          "first_study_number": 7001,
+          "last_study_number": 8000
         },
         {
           "category": "solutions",
           "page_count": 164,
           "start_page": 4835,
-          "title": "Solutions · Book 09 — Queen And Pawn"
+          "title": "Solutions · Book 09 — Queen And Pawn",
+          "first_study_number": 8001,
+          "last_study_number": 9000
         },
         {
           "category": "solutions",
           "page_count": 175,
           "start_page": 4999,
-          "title": "Solutions · Book 10 — Bishop Versus Rook"
+          "title": "Solutions · Book 10 — Bishop Versus Rook",
+          "first_study_number": 9001,
+          "last_study_number": 10000
         }
       ],
       "publication_ready": false,
@@ -380,13 +467,19 @@
       "study_record_count": 10000,
       "title": "The Encyclopedia of Chess Endgames",
       "total_pages": 5173,
-      "volume": 2
+      "volume": 2,
+      "pre_renumbering_collected_pdf_sha256": "6b9feb7a67eec3d115eac6a1be0194474543f731dd86b05b45edf65564192248",
+      "pre_renumbering_collected_md_sha256": "e27261975ac0f79abea63bb214deb43d69e6f8c6d12e644d51a2d8fea039a484",
+      "global_numbering": "00001 through 10000, both problems and solutions",
+      "numbered_problem_records": 10000,
+      "numbered_answer_records": 10000,
+      "numbering_verified_full_pdf_and_markdown": true
     },
     {
       "book_type": "ten source-book exercises and answers plus original theory",
       "cards_pdfs_intentionally_excluded": 10,
-      "collected_md_sha256": "00b4412b6840fed00825f120f20c985be2a1de3f053220441cde95925d2006fb",
-      "collected_pdf_sha256": "0438f45cf608ab55f876ee7ba3e534d548972db59926bcf0d428e50118e8f940",
+      "collected_md_sha256": "7980ae2a5699b26c503b584c7cacdc0587c135fee9617a9e952c3aaf10b824f5",
+      "collected_pdf_sha256": "b6b31d7a916c606991bf06fceaf7098b7fbaa902cc4b8f94be7a9c691453a25e",
       "expected_pages": 5030,
       "original_pdf_files_included": 21,
       "original_problem_pdfs": 10,
@@ -405,121 +498,161 @@
           "category": "problems",
           "page_count": 335,
           "start_page": 19,
-          "title": "Problems · Book 01 — A00 A49"
+          "title": "Problems · Book 01 — A00 A49",
+          "first_study_number": 1,
+          "last_study_number": 1000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 354,
-          "title": "Problems · Book 02 — A50 A99"
+          "title": "Problems · Book 02 — A50 A99",
+          "first_study_number": 1001,
+          "last_study_number": 2000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 688,
-          "title": "Problems · Book 03 — B00 B49"
+          "title": "Problems · Book 03 — B00 B49",
+          "first_study_number": 2001,
+          "last_study_number": 3000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 1022,
-          "title": "Problems · Book 04 — B50 B99"
+          "title": "Problems · Book 04 — B50 B99",
+          "first_study_number": 3001,
+          "last_study_number": 4000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 1356,
-          "title": "Problems · Book 05 — C00 C49"
+          "title": "Problems · Book 05 — C00 C49",
+          "first_study_number": 4001,
+          "last_study_number": 5000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 1690,
-          "title": "Problems · Book 06 — C50 C99"
+          "title": "Problems · Book 06 — C50 C99",
+          "first_study_number": 5001,
+          "last_study_number": 6000
         },
         {
           "category": "problems",
           "page_count": 335,
           "start_page": 2024,
-          "title": "Problems · Book 07 — D00 D49"
+          "title": "Problems · Book 07 — D00 D49",
+          "first_study_number": 6001,
+          "last_study_number": 7000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 2359,
-          "title": "Problems · Book 08 — D50 D99"
+          "title": "Problems · Book 08 — D50 D99",
+          "first_study_number": 7001,
+          "last_study_number": 8000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 2693,
-          "title": "Problems · Book 09 — E00 E49"
+          "title": "Problems · Book 09 — E00 E49",
+          "first_study_number": 8001,
+          "last_study_number": 9000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 3027,
-          "title": "Problems · Book 10 — E50 E99"
+          "title": "Problems · Book 10 — E50 E99",
+          "first_study_number": 9001,
+          "last_study_number": 10000
         },
         {
           "category": "solutions",
           "page_count": 167,
           "start_page": 3361,
-          "title": "Solutions · Book 01 — A00 A49"
+          "title": "Solutions · Book 01 — A00 A49",
+          "first_study_number": 1,
+          "last_study_number": 1000
         },
         {
           "category": "solutions",
           "page_count": 167,
           "start_page": 3528,
-          "title": "Solutions · Book 02 — A50 A99"
+          "title": "Solutions · Book 02 — A50 A99",
+          "first_study_number": 1001,
+          "last_study_number": 2000
         },
         {
           "category": "solutions",
           "page_count": 167,
           "start_page": 3695,
-          "title": "Solutions · Book 03 — B00 B49"
+          "title": "Solutions · Book 03 — B00 B49",
+          "first_study_number": 2001,
+          "last_study_number": 3000
         },
         {
           "category": "solutions",
           "page_count": 167,
           "start_page": 3862,
-          "title": "Solutions · Book 04 — B50 B99"
+          "title": "Solutions · Book 04 — B50 B99",
+          "first_study_number": 3001,
+          "last_study_number": 4000
         },
         {
           "category": "solutions",
           "page_count": 167,
           "start_page": 4029,
-          "title": "Solutions · Book 05 — C00 C49"
+          "title": "Solutions · Book 05 — C00 C49",
+          "first_study_number": 4001,
+          "last_study_number": 5000
         },
         {
           "category": "solutions",
           "page_count": 167,
           "start_page": 4196,
-          "title": "Solutions · Book 06 — C50 C99"
+          "title": "Solutions · Book 06 — C50 C99",
+          "first_study_number": 5001,
+          "last_study_number": 6000
         },
         {
           "category": "solutions",
           "page_count": 167,
           "start_page": 4363,
-          "title": "Solutions · Book 07 — D00 D49"
+          "title": "Solutions · Book 07 — D00 D49",
+          "first_study_number": 6001,
+          "last_study_number": 7000
         },
         {
           "category": "solutions",
           "page_count": 167,
           "start_page": 4530,
-          "title": "Solutions · Book 08 — D50 D99"
+          "title": "Solutions · Book 08 — D50 D99",
+          "first_study_number": 7001,
+          "last_study_number": 8000
         },
         {
           "category": "solutions",
           "page_count": 167,
           "start_page": 4697,
-          "title": "Solutions · Book 09 — E00 E49"
+          "title": "Solutions · Book 09 — E00 E49",
+          "first_study_number": 8001,
+          "last_study_number": 9000
         },
         {
           "category": "solutions",
           "page_count": 167,
           "start_page": 4864,
-          "title": "Solutions · Book 10 — E50 E99"
+          "title": "Solutions · Book 10 — E50 E99",
+          "first_study_number": 9001,
+          "last_study_number": 10000
         }
       ],
       "publication_ready": false,
@@ -569,13 +702,19 @@
       "study_record_count": 10000,
       "title": "The Encyclopedia of Chess Openings",
       "total_pages": 5030,
-      "volume": 3
+      "volume": 3,
+      "pre_renumbering_collected_pdf_sha256": "0438f45cf608ab55f876ee7ba3e534d548972db59926bcf0d428e50118e8f940",
+      "pre_renumbering_collected_md_sha256": "00b4412b6840fed00825f120f20c985be2a1de3f053220441cde95925d2006fb",
+      "global_numbering": "00001 through 10000, both problems and solutions",
+      "numbered_problem_records": 10000,
+      "numbered_answer_records": 10000,
+      "numbering_verified_full_pdf_and_markdown": true
     },
     {
       "book_type": "ten source-book exercises and answers plus original theory",
       "cards_pdfs_intentionally_excluded": 10,
-      "collected_md_sha256": "be2be01d6d64bed1d496b3dbfb95fb264a70f9d131007e9aac05bdb02fda238b",
-      "collected_pdf_sha256": "485ff3b62a9f8fa6d3814e82619d80a74aec13b0109d6cc0f53f9202adf6ae14",
+      "collected_md_sha256": "b89b65e2599e4586b44089fa58d31ebee3d060b6b2710f995bbc7e149f78e00e",
+      "collected_pdf_sha256": "0ad4fcbe0d4e19788405af487ce13f086e49349a3a028e67f56d36e45bf0e958",
       "expected_pages": 4548,
       "original_pdf_files_included": 21,
       "original_problem_pdfs": 10,
@@ -594,121 +733,161 @@
           "category": "problems",
           "page_count": 334,
           "start_page": 20,
-          "title": "Problems · Book 01 — Isolated Pawns"
+          "title": "Problems · Book 01 — Isolated Pawns",
+          "first_study_number": 1,
+          "last_study_number": 1000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 354,
-          "title": "Problems · Book 02 — Doubled Pawns"
+          "title": "Problems · Book 02 — Doubled Pawns",
+          "first_study_number": 1001,
+          "last_study_number": 2000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 688,
-          "title": "Problems · Book 03 — Passed Pawns"
+          "title": "Problems · Book 03 — Passed Pawns",
+          "first_study_number": 2001,
+          "last_study_number": 3000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 1022,
-          "title": "Problems · Book 04 — Wing Majorities"
+          "title": "Problems · Book 04 — Wing Majorities",
+          "first_study_number": 3001,
+          "last_study_number": 4000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 1356,
-          "title": "Problems · Book 05 — Rook Files"
+          "title": "Problems · Book 05 — Rook Files",
+          "first_study_number": 4001,
+          "last_study_number": 5000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 1690,
-          "title": "Problems · Book 06 — Knight Outposts"
+          "title": "Problems · Book 06 — Knight Outposts",
+          "first_study_number": 5001,
+          "last_study_number": 6000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 2024,
-          "title": "Problems · Book 07 — Bishop Pair"
+          "title": "Problems · Book 07 — Bishop Pair",
+          "first_study_number": 6001,
+          "last_study_number": 7000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 2358,
-          "title": "Problems · Book 08 — King Shelter"
+          "title": "Problems · Book 08 — King Shelter",
+          "first_study_number": 7001,
+          "last_study_number": 8000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 2692,
-          "title": "Problems · Book 09 — Central Tension"
+          "title": "Problems · Book 09 — Central Tension",
+          "first_study_number": 8001,
+          "last_study_number": 9000
         },
         {
           "category": "problems",
           "page_count": 334,
           "start_page": 3026,
-          "title": "Problems · Book 10 — Pawn Islands"
+          "title": "Problems · Book 10 — Pawn Islands",
+          "first_study_number": 9001,
+          "last_study_number": 10000
         },
         {
           "category": "solutions",
           "page_count": 125,
           "start_page": 3360,
-          "title": "Solutions · Book 01 — Isolated Pawns"
+          "title": "Solutions · Book 01 — Isolated Pawns",
+          "first_study_number": 1,
+          "last_study_number": 1000
         },
         {
           "category": "solutions",
           "page_count": 113,
           "start_page": 3485,
-          "title": "Solutions · Book 02 — Doubled Pawns"
+          "title": "Solutions · Book 02 — Doubled Pawns",
+          "first_study_number": 1001,
+          "last_study_number": 2000
         },
         {
           "category": "solutions",
           "page_count": 116,
           "start_page": 3598,
-          "title": "Solutions · Book 03 — Passed Pawns"
+          "title": "Solutions · Book 03 — Passed Pawns",
+          "first_study_number": 2001,
+          "last_study_number": 3000
         },
         {
           "category": "solutions",
           "page_count": 113,
           "start_page": 3714,
-          "title": "Solutions · Book 04 — Wing Majorities"
+          "title": "Solutions · Book 04 — Wing Majorities",
+          "first_study_number": 3001,
+          "last_study_number": 4000
         },
         {
           "category": "solutions",
           "page_count": 116,
           "start_page": 3827,
-          "title": "Solutions · Book 05 — Rook Files"
+          "title": "Solutions · Book 05 — Rook Files",
+          "first_study_number": 4001,
+          "last_study_number": 5000
         },
         {
           "category": "solutions",
           "page_count": 127,
           "start_page": 3943,
-          "title": "Solutions · Book 06 — Knight Outposts"
+          "title": "Solutions · Book 06 — Knight Outposts",
+          "first_study_number": 5001,
+          "last_study_number": 6000
         },
         {
           "category": "solutions",
           "page_count": 112,
           "start_page": 4070,
-          "title": "Solutions · Book 07 — Bishop Pair"
+          "title": "Solutions · Book 07 — Bishop Pair",
+          "first_study_number": 6001,
+          "last_study_number": 7000
         },
         {
           "category": "solutions",
           "page_count": 142,
           "start_page": 4182,
-          "title": "Solutions · Book 08 — King Shelter"
+          "title": "Solutions · Book 08 — King Shelter",
+          "first_study_number": 7001,
+          "last_study_number": 8000
         },
         {
           "category": "solutions",
           "page_count": 113,
           "start_page": 4324,
-          "title": "Solutions · Book 09 — Central Tension"
+          "title": "Solutions · Book 09 — Central Tension",
+          "first_study_number": 8001,
+          "last_study_number": 9000
         },
         {
           "category": "solutions",
           "page_count": 112,
           "start_page": 4437,
-          "title": "Solutions · Book 10 — Pawn Islands"
+          "title": "Solutions · Book 10 — Pawn Islands",
+          "first_study_number": 9001,
+          "last_study_number": 10000
         }
       ],
       "publication_ready": false,
@@ -758,7 +937,13 @@
       "study_record_count": 10000,
       "title": "The Encyclopedia of Chess Strategy",
       "total_pages": 4548,
-      "volume": 4
+      "volume": 4,
+      "pre_renumbering_collected_pdf_sha256": "485ff3b62a9f8fa6d3814e82619d80a74aec13b0109d6cc0f53f9202adf6ae14",
+      "pre_renumbering_collected_md_sha256": "be2be01d6d64bed1d496b3dbfb95fb264a70f9d131007e9aac05bdb02fda238b",
+      "global_numbering": "00001 through 10000, both problems and solutions",
+      "numbered_problem_records": 10000,
+      "numbered_answer_records": 10000,
+      "numbering_verified_full_pdf_and_markdown": true
     },
     {
       "book_type": "already compiled original ten-book intellectual monograph",

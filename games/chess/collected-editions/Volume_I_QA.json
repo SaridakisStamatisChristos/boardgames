@@ -1,8 +1,8 @@
 {
   "book_type": "ten source-book exercises and answers plus original theory",
   "cards_pdfs_intentionally_excluded": 10,
-  "collected_md_sha256": "320f5c5fc71cbacf1d6cbfc5793de36c0c1e85957021f3aa042eb111ec41ebb5",
-  "collected_pdf_sha256": "ac3b94d6ce4424fdd8a5e08df732ff0261d4718a391eadedcbcfac0c200571d0",
+  "collected_md_sha256": "454c142d13a89c66c16f7ac68ef18ea1e6ae3cbb79becc91cab475c2028cd80f",
+  "collected_pdf_sha256": "853e736e0670cded9d9bf46485c19f01679cab8c4bd40f78b9cd2b202396d61b",
   "expected_pages": 5183,
   "original_pdf_files_included": 21,
   "original_problem_pdfs": 10,
@@ -21,121 +21,161 @@
       "category": "problems",
       "page_count": 334,
       "start_page": 14,
-      "title": "Problems · Book 01 — Forks Pins Skewers"
+      "title": "Problems · Book 01 — Forks Pins Skewers",
+      "first_study_number": 1,
+      "last_study_number": 1000
     },
     {
       "category": "problems",
       "page_count": 334,
       "start_page": 348,
-      "title": "Problems · Book 02 — Discovered Attacks"
+      "title": "Problems · Book 02 — Discovered Attacks",
+      "first_study_number": 1001,
+      "last_study_number": 2000
     },
     {
       "category": "problems",
       "page_count": 334,
       "start_page": 682,
-      "title": "Problems · Book 03 — Deflections Decoys"
+      "title": "Problems · Book 03 — Deflections Decoys",
+      "first_study_number": 2001,
+      "last_study_number": 3000
     },
     {
       "category": "problems",
       "page_count": 334,
       "start_page": 1016,
-      "title": "Problems · Book 04 — Interference"
+      "title": "Problems · Book 04 — Interference",
+      "first_study_number": 3001,
+      "last_study_number": 4000
     },
     {
       "category": "problems",
       "page_count": 334,
       "start_page": 1350,
-      "title": "Problems · Book 05 — Clearance"
+      "title": "Problems · Book 05 — Clearance",
+      "first_study_number": 4001,
+      "last_study_number": 5000
     },
     {
       "category": "problems",
       "page_count": 334,
       "start_page": 1684,
-      "title": "Problems · Book 06 — Mating Nets"
+      "title": "Problems · Book 06 — Mating Nets",
+      "first_study_number": 5001,
+      "last_study_number": 6000
     },
     {
       "category": "problems",
       "page_count": 334,
       "start_page": 2018,
-      "title": "Problems · Book 07 — Pawn Tactics"
+      "title": "Problems · Book 07 — Pawn Tactics",
+      "first_study_number": 6001,
+      "last_study_number": 7000
     },
     {
       "category": "problems",
       "page_count": 334,
       "start_page": 2352,
-      "title": "Problems · Book 08 — Sacrifices"
+      "title": "Problems · Book 08 — Sacrifices",
+      "first_study_number": 7001,
+      "last_study_number": 8000
     },
     {
       "category": "problems",
       "page_count": 334,
       "start_page": 2686,
-      "title": "Problems · Book 09 — Defense"
+      "title": "Problems · Book 09 — Defense",
+      "first_study_number": 8001,
+      "last_study_number": 9000
     },
     {
       "category": "problems",
       "page_count": 334,
       "start_page": 3020,
-      "title": "Problems · Book 10 — Calculation"
+      "title": "Problems · Book 10 — Calculation",
+      "first_study_number": 9001,
+      "last_study_number": 10000
     },
     {
       "category": "solutions",
       "page_count": 176,
       "start_page": 3354,
-      "title": "Solutions · Book 01 — Forks Pins Skewers"
+      "title": "Solutions · Book 01 — Forks Pins Skewers",
+      "first_study_number": 1,
+      "last_study_number": 1000
     },
     {
       "category": "solutions",
       "page_count": 184,
       "start_page": 3530,
-      "title": "Solutions · Book 02 — Discovered Attacks"
+      "title": "Solutions · Book 02 — Discovered Attacks",
+      "first_study_number": 1001,
+      "last_study_number": 2000
     },
     {
       "category": "solutions",
       "page_count": 189,
       "start_page": 3714,
-      "title": "Solutions · Book 03 — Deflections Decoys"
+      "title": "Solutions · Book 03 — Deflections Decoys",
+      "first_study_number": 2001,
+      "last_study_number": 3000
     },
     {
       "category": "solutions",
       "page_count": 178,
       "start_page": 3903,
-      "title": "Solutions · Book 04 — Interference"
+      "title": "Solutions · Book 04 — Interference",
+      "first_study_number": 3001,
+      "last_study_number": 4000
     },
     {
       "category": "solutions",
       "page_count": 180,
       "start_page": 4081,
-      "title": "Solutions · Book 05 — Clearance"
+      "title": "Solutions · Book 05 — Clearance",
+      "first_study_number": 4001,
+      "last_study_number": 5000
     },
     {
       "category": "solutions",
       "page_count": 175,
       "start_page": 4261,
-      "title": "Solutions · Book 06 — Mating Nets"
+      "title": "Solutions · Book 06 — Mating Nets",
+      "first_study_number": 5001,
+      "last_study_number": 6000
     },
     {
       "category": "solutions",
       "page_count": 188,
       "start_page": 4436,
-      "title": "Solutions · Book 07 — Pawn Tactics"
+      "title": "Solutions · Book 07 — Pawn Tactics",
+      "first_study_number": 6001,
+      "last_study_number": 7000
     },
     {
       "category": "solutions",
       "page_count": 192,
       "start_page": 4624,
-      "title": "Solutions · Book 08 — Sacrifices"
+      "title": "Solutions · Book 08 — Sacrifices",
+      "first_study_number": 7001,
+      "last_study_number": 8000
     },
     {
       "category": "solutions",
       "page_count": 173,
       "start_page": 4816,
-      "title": "Solutions · Book 09 — Defense"
+      "title": "Solutions · Book 09 — Defense",
+      "first_study_number": 8001,
+      "last_study_number": 9000
     },
     {
       "category": "solutions",
       "page_count": 195,
       "start_page": 4989,
-      "title": "Solutions · Book 10 — Calculation"
+      "title": "Solutions · Book 10 — Calculation",
+      "first_study_number": 9001,
+      "last_study_number": 10000
     }
   ],
   "publication_ready": false,
@@ -185,5 +225,11 @@
   "study_record_count": 10000,
   "title": "The Encyclopedia of Chess Tactics",
   "total_pages": 5183,
-  "volume": 1
+  "volume": 1,
+  "pre_renumbering_collected_pdf_sha256": "ac3b94d6ce4424fdd8a5e08df732ff0261d4718a391eadedcbcfac0c200571d0",
+  "pre_renumbering_collected_md_sha256": "320f5c5fc71cbacf1d6cbfc5793de36c0c1e85957021f3aa042eb111ec41ebb5",
+  "global_numbering": "00001 through 10000, both problems and solutions",
+  "numbered_problem_records": 10000,
+  "numbered_answer_records": 10000,
+  "numbering_verified_full_pdf_and_markdown": true
 }

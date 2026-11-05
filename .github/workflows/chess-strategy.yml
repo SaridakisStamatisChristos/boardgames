@@ -1,0 +1,152 @@
+name: Chess Codex IV - CC0 strategy corpus and books
+
+on:
+  push:
+    paths:
+      - 'games/chess/volume-04/tools/**'
+      - 'games/chess/volume-04/tests/**'
+      - 'games/chess/volume-04/editorial/**'
+      - 'games/chess/volume-04/README.md'
+      - '.github/workflows/chess-strategy.yml'
+  workflow_dispatch:
+    inputs:
+      edition:
+        description: Edition to build
+        type: choice
+        required: true
+        default: sample
+        options: [sample, full]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: chess-codex-strategy-main
+  cancel-in-progress: false
+
+jobs:
+  verify-and-render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: games/chess/requirements.txt
+      - name: Install chess and print dependencies
+        run: |
+          python -m pip install -r games/chess/requirements.txt
+          python -m pip install pypdf==6.4.0
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq stockfish fonts-dejavu-core
+      - name: Compile all source modules and exercise strict offline tests
+        run: |
+          python -m py_compile games/chess/volume-04/tools/*.py
+          python -m unittest discover -s games/chess/volume-04/tests -v
+      - name: Restore pinned 2013 CC0 PGN snapshot
+        uses: actions/cache@v4
+        with:
+          path: games/chess/build/strategy-source
+          key: chess-codex-strategy-lichess-2013-01-v1
+      - name: Build 20 real-game strategic proof exercises, with 2-PV sample analysis
+        run: |
+          python games/chess/volume-04/tools/build_strategy.py \
+            --target-per-book 2 \
+            --engine /usr/games/stockfish \
+            --engine-per-book 1 --depth 8 \
+            --source-dir games/chess/build/strategy-source \
+            --out games/chess/build/strategy-sample
+      - name: Verify sample JSONL and sample PDF readability
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from pypdf import PdfReader
+          out=Path('games/chess/build/strategy-sample')
+          qa=json.loads((out/'qa_manifest.json').read_text())
+          assert qa['target_complete'] and qa['selected_counts']==[2]*10
+          assert qa['selected_unique_canonical_positions']==20
+          assert qa['selected_unique_real_game_ids']==20
+          assert qa['engine_reviewed']==10
+          for f in out.rglob('*.pdf'):
+              assert len(PdfReader(str(f)).pages)>0,f
+          assert len(list(out.rglob('*.pdf')))==30
+          print('Verified sample 20 records, ten engine comparisons, 30 PDFs.')
+          PY
+      - name: Upload proof sample
+        uses: actions/upload-artifact@v4
+        with:
+          name: chess-strategy-20-proof-sample
+          path: games/chess/build/strategy-sample/
+          retention-days: 30
+      - name: Generate full 10,000 strategic position edition
+        if: >-
+          (github.event_name == 'workflow_dispatch' && inputs.edition == 'full')
+          || contains(github.event.head_commit.message, '[strategy-full]')
+        run: |
+          python games/chess/volume-04/tools/build_strategy.py \
+            --target-per-book 1000 \
+            --engine /usr/games/stockfish \
+            --engine-per-book 100 --depth 12 \
+            --source-dir games/chess/build/strategy-source \
+            --out games/chess/build/strategy-full
+      - name: Check full edition counts, PGN presence and PDF integrity
+        if: >-
+          (github.event_name == 'workflow_dispatch' && inputs.edition == 'full')
+          || contains(github.event.head_commit.message, '[strategy-full]')
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from pypdf import PdfReader
+          out=Path('games/chess/build/strategy-full')
+          qa=json.loads((out/'qa_manifest.json').read_text())
+          assert qa['target_complete'] and qa['selected_counts']==[1000]*10
+          assert qa['selected_unique_canonical_positions']==10000
+          assert qa['selected_unique_real_game_ids']==10000
+          assert qa['engine_reviewed']==1000
+          files=list(out.rglob('positions.jsonl'))
+          assert len(files)==10
+          assert sum(sum(1 for line in f.open()) for f in files)==10000
+          assert len(list(out.rglob('positions.pgn')))==10
+          pdf=list(out.rglob('*.pdf'))
+          assert len(pdf)==30
+          for f in pdf:
+              doc=PdfReader(str(f))
+              assert len(doc.pages)>0,f
+          print('Complete verified position and PDF counts:',qa['selected_counts'])
+          PY
+      - name: Upload complete full-size draft
+        if: >-
+          (github.event_name == 'workflow_dispatch' && inputs.edition == 'full')
+          || contains(github.event.head_commit.message, '[strategy-full]')
+        uses: actions/upload-artifact@v4
+        with:
+          name: chess-codex-iv-10000-structural-studies-draft
+          path: games/chess/build/strategy-full/
+          retention-days: 90
+      - name: Permanently preserve full distribution and QA on main
+        if: >-
+          (github.event_name == 'workflow_dispatch' && inputs.edition == 'full')
+          || contains(github.event.head_commit.message, '[strategy-full]')
+        run: |
+          set -euo pipefail
+          DEST=games/chess/editions/volume-04
+          SOURCE=games/chess/build/strategy-full
+          mkdir -p "$DEST"
+          (cd "$SOURCE" && zip -q -9 -r ../../editions/volume-04/Chess_Codex_Volume_IV_10000_Strategy_Draft.zip .)
+          cp "$SOURCE/qa_manifest.json" "$DEST/qa_manifest.json"
+          cp "$SOURCE/SHA256SUMS" "$DEST/CONTENT_SHA256SUMS.txt"
+          sha256sum "$DEST/Chess_Codex_Volume_IV_10000_Strategy_Draft.zip" \
+            > "$DEST/ARCHIVE_SHA256SUMS.txt"
+          git config user.name "chess-codex-actions"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$DEST"
+          if git diff --cached --quiet; then
+            echo "No release changes"
+          else
+            git commit -m "Archive Chess Codex IV CC0 strategy source and reproducible study books"
+            git push origin HEAD:main
+          fi

@@ -24,3 +24,21 @@ The CI evidence and generated manifests supersede this baseline only when an act
 4. Human-check problems and explanations; add individual editorial status fields.
 5. Inspect at least first/middle/last pages of each PDF and duplex card alignment; sign the final preflight.
 6. Commit final selected records and manuscripts or release them as versioned, reproducible artifacts, never as unspecific “complete” files.
+
+## Audited production milestone — 2026-11-05
+
+The table above is the preserved **pre-build historical baseline**, not the present result. The evidence below supersedes its zero-build counts without modifying that original record.
+
+- **Successful final workflow:** https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42056140847
+- **Main branch distribution:** [Volume I archive](editions/volume-01/README.md); permanent committed ZIP, QA manifest, internal file checksums and outer ZIP checksum.
+- **Source snapshot:** official Lichess CC0 puzzle CSV, 6,193,530 scanned records; SHA-256 7b0d235fa40cfd7fdb7df1fec56a96b3b6ee1496b32ed2eb05be90d0ebf94253.
+- **Selected and legally replayed:** exactly 10,000 puzzles, globally unique PuzzleIds, 1,000 per book; each book has 333 foundational, 334 intermediate and 333 advanced candidates.
+- **Limited engine review:** Stockfish 16 (as reported by CI), depth 12, MultiPV 2, Threads 1, Hash 64MB; 100 reviewed first moves across the ten books, **100 agreements, 0 disagreements**. Engine binary SHA-256 00628bd9c9855c1b7ff93d7f8d51b413586cdc6336fe637f9a14a61531a05aca. **Remaining 9,900 have not been independently engine-reviewed by this pipeline.**
+- **Machine-readable books:** all 10 books include Markdown exercise and answer volumes, FEN/UCI/PGN/JSONL, A4 problem and answer PDFs, and print-card PDFs. Actual CI archive includes post-build SHA256SUMS.
+- **Edition bundle SHA-256:** 84c00f993e4c7254d76bb62e88db4908f974d41752f63990162f57a1f17a2af0.
+- **Layout:** the small CI sample's problem-page first sheet was rasterized and inspected, confirming the 8×8 white-bottom board, file/rank coordinates, readable glyphs and pagination. This sample inspection does NOT constitute final 30-PDF or duplex physical-print sign-off.
+- **Publication status:** DRAFT. Expert per-position tactical annotation, best-defense adjudication, full engine review, and print preflight outstanding; no publication-ready claim is made.
+
+The original full build at https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42054655438 was also independently inspected: 10,000 distinct JSONL IDs, exactly 1,000 PGN games per book, 1,000 textual problem entries and solutions per book, and 2,000 cut-card ID appearances per book. That earlier run preceded strict theme-filter improvements and coordinates in PDFs; the final distribution above is the authoritative revised build.
+
+Further release work is tracked in [GitHub issue #1](https://github.com/SaridakisStamatisChristos/boardgames/issues/1).

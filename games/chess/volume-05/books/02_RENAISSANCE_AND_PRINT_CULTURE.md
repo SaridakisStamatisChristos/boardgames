@@ -19,6 +19,8 @@ The title itself foregrounds the game as a cultivated art and an object suitable
 
 A critical scholar should begin by establishing how the 1561 text divides instruction: rules, practical method, problems, analyzed games or refutations. Then compare this structure with earlier and later printed treatises. The present dossier confirms the bibliographical existence of the book but intentionally postpones chapter- and leaf-specific interpretive claims until an original-language reading is completed.
 
+The evolution of chess publication becomes visible when this 1561 imprint [H04] is compared with a later, independently catalogued source such as the expanded Philidor edition held by the Library of Congress, dated 1777 [H05]. The comparison demonstrates that printed witnesses were separated by centuries; it does not establish that they contained identical analyses.
+
 ### 3. Translation changes an argument
 
 Chess terminology has been translated many times. A term used for a piece, a check, a drawn position or an evaluation does not carry a guaranteed one-to-one correspondence across centuries. A modern explanatory passage about "control of the center" may render an old author's thought intelligible but also import concepts the author never named.

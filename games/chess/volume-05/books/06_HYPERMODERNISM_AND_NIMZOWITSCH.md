@@ -11,6 +11,8 @@ A player can permit the opponent to establish an apparently large pawn center wh
 
 The historical question is distinct: which author articulated the argument, in which text, using which example, and how did rival commentators react? To call a historical school revolutionary is a thesis that requires documents and context. A modern game whose opening looks "hypermodern" cannot prove the original theorist invented the general idea.
 
+FIDE's retrospective championship timeline identifies Steinitz as the first recognized champion in 1886 [H09]. That historical point supplies context for the label 'classical', but it does not establish that all competitive players of his period adopted a uniform doctrine. Hypermodernism must be studied against the actual writings and competing interpretations rather than an invented homogeneous predecessor.
+
 ### 2. An ambiguity at the center of the center
 
 An important conceptual distinction is **occupying** the center versus **influencing** it. Pawns that stand on central squares can control neighboring squares and restrict pieces, but they may also become targets of undermining pawn moves. A bishop on a long diagonal or a knight on a flexible square may attack the center without fixing its own pawns.

@@ -51,6 +51,8 @@ The practical need is for a documentary record: national federation corresponden
 
 Equally important are the experiences of players outside the official canon, including women, players from other socialist countries and challengers excluded by political or professional conditions. Without their records, a "school" risks becoming the intellectual portrait of its most publicly celebrated male champions.
 
+The later Karpov–Kasparov world-championship era also provides a documented bridge from Soviet institutional success to intense public rivalry: FIDE's museum records the interrupted 1984–85 contest [H15]. The fact of that event is independently separable from any contested causal narrative about the players' training or politics.
+
 ### 7. From the classroom to the laboratory
 
 One defensible way to describe Soviet chess thought is as a model in which expertise was treated as something to train, analyze, reproduce and compare, not merely a mysterious gift. This is an analytical description of a pedagogical possibility; it requires documentary support before it can be attributed comprehensively to a nation or period.

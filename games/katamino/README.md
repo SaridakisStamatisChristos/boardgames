@@ -35,7 +35,21 @@ The publisher-independent project reports the following enumeration of piece sel
 | 12 | 1 | 1 |
 | **Total** | **746** | **4,017** |
 
-These results are reported by the recovered book. The source project's original enumeration code has not yet been recovered, so the census has **not** been independently rerun as part of this GitHub preservation pass.
+The **original C++17 solver has now been recovered and rerun**. It tested all 4,017 subsets and independently reproduced 746 solvable and 3,271 unsolvable piece combinations. All 746 free-play witness tilings were checked against the original 3,000-challenge JSON. See [SOURCE_RECOVERY.md](SOURCE_RECOVERY.md) for execution details and SHA-256 checksums.
+
+## Recovered solver and source data
+
+The original `Katamino_Expansion_COMPLETE.zip` supplied later contains the previously missing generator and solver. Its exact source bytes are now archived:
+
+- [Native exhaustive solver](source/solver.cpp) — C++17 and 64-bit occupancy masks.
+- [Challenge validator and book generator](source/build.py) and [independent shape checker](source/check_shapes.py).
+- [Original README](source/ORIGINAL_README.md).
+- [Complete 3,000-challenge JSON](data/original-json/Katamino_3000_Challenges_and_Solutions.json.gz) and [500-challenge starter JSON](data/original-json/Katamino_Starter_500.json.gz), preserved byte-for-byte after decompression.
+- [Recomputed enumeration TSV](data/original-json/all_subsets.tsv.gz).
+
+**[Solver recovery, checksums, and reproduction instructions](SOURCE_RECOVERY.md)**.
+
+The source files and data are included without changing the original four PDF books. Compressed JSON files can be restored with `gzip -dc <file>.json.gz > <file>.json`.
 
 ## Rules modeled
 
@@ -50,7 +64,8 @@ These results are reported by the recovered book. The source project's original 
 - [`original-pdfs/`](original-pdfs/) — **all four byte-exact original illustrated PDF books**.
 - `README.md` — project and scientific provenance.
 - `data/...` — page-ordered plaintext preservation of the recovered books (text only, not original PDFs).
-- `source/` — local tools for verifying PDF checksums and extracting machine-readable puzzle records when the original PDFs are available.
+- [`source/`](source/) — original C++ solver, Python validation/build code, and archival verification tools.
+- [`data/original-json/`](data/original-json/) — exact original JSON data (gzip-compressed) plus rerun census TSV.
 
 ## Integrity
 

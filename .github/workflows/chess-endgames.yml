@@ -41,9 +41,19 @@ jobs:
         run: |
           python -m py_compile games/chess/volume-02/tools/*.py
           python -m unittest discover -s games/chess/volume-02/tests -v
-      - name: Generate exact tablebase sample from live source
+      - name: Restore audited Syzygy tablebase cache
+        uses: actions/cache@v4
+        with:
+          path: games/chess/build/syzygy
+          key: chess-codex-syzygy-345-2026-v1
+      - name: Obtain local 3-4-5-piece Syzygy tables
         run: |
-          python games/chess/volume-02/tools/build_endgames.py \
+          python games/chess/volume-02/tools/download_syzygy.py \
+            --out games/chess/build/syzygy
+      - name: Generate exact tablebase sample locally
+        run: |
+          python games/chess/volume-02/tools/build_syzygy.py \
+            --syzygy-dir games/chess/build/syzygy \
             --target-per-book 2 --mainlines-per-book 1 \
             --out games/chess/build/endgames-sample
       - name: Upload sample books, cards and proof
@@ -57,7 +67,8 @@ jobs:
           (github.event_name == 'workflow_dispatch' && inputs.edition == 'full')
           || contains(github.event.head_commit.message, '[endgames-full]')
         run: |
-          python games/chess/volume-02/tools/build_endgames.py \
+          python games/chess/volume-02/tools/build_syzygy.py \
+            --syzygy-dir games/chess/build/syzygy \
             --target-per-book 100 --mainlines-per-book 10 \
             --out games/chess/build/endgames-full
       - name: Upload complete distribution and report

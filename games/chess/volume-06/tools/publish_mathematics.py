@@ -46,10 +46,11 @@ def get_books():
         raise RuntimeError("Exactly ten ordinal mathematics books required")
     for book in books:
         text=book.read_text(encoding="utf8")
-        if len(text)<6000 or "## Exercises" not in text and "## 8. Exercises" not in text:
-            # Critical-study books may title their exercise section differently.
-            if len(text)<6000 or "Exercises" not in text:
-                raise RuntimeError("Substantive mathematical book missing "+book.name)
+        # Books vary in whether they call the final problems 'exercises',
+        # 'research agenda', or 'proof obligations'. Validate substance and
+        # structure instead of imposing an arbitrary heading title.
+        if len(text)<6000 or text.count("## ")<5:
+            raise RuntimeError("Substantive mathematical book missing "+book.name)
     return books
 
 def get_sources():

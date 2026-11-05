@@ -1,0 +1,93 @@
+name: Chess Codex II - tablebase and endgame books
+
+on:
+  push:
+    paths:
+      - 'games/chess/volume-02/tools/**'
+      - 'games/chess/volume-02/tests/**'
+      - 'games/chess/volume-02/editorial/**'
+      - 'games/chess/volume-02/README.md'
+      - '.github/workflows/chess-endgames.yml'
+  workflow_dispatch:
+    inputs:
+      edition:
+        type: choice
+        default: sample
+        required: true
+        options: [sample, full]
+permissions:
+  contents: write
+concurrency:
+  group: chess-endgames-main
+  cancel-in-progress: false
+
+jobs:
+  verify-and-render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: games/chess/requirements.txt
+      - name: Install libraries and fonts
+        run: |
+          python -m pip install -r games/chess/requirements.txt
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-dejavu-core
+      - name: Compile and run offline tests
+        run: |
+          python -m py_compile games/chess/volume-02/tools/*.py
+          python -m unittest discover -s games/chess/volume-02/tests -v
+      - name: Generate exact tablebase sample from live source
+        run: |
+          python games/chess/volume-02/tools/build_endgames.py \
+            --target-per-book 2 --mainlines-per-book 1 \
+            --out games/chess/build/endgames-sample
+      - name: Upload sample books, cards and proof
+        uses: actions/upload-artifact@v4
+        with:
+          name: chess-endgames-sample
+          path: games/chess/build/endgames-sample/
+          retention-days: 30
+      - name: Generate full ten-book endgame atlas
+        if: >-
+          (github.event_name == 'workflow_dispatch' && inputs.edition == 'full')
+          || contains(github.event.head_commit.message, '[endgames-full]')
+        run: |
+          python games/chess/volume-02/tools/build_endgames.py \
+            --target-per-book 100 --mainlines-per-book 10 \
+            --out games/chess/build/endgames-full
+      - name: Upload complete distribution and report
+        if: >-
+          (github.event_name == 'workflow_dispatch' && inputs.edition == 'full')
+          || contains(github.event.head_commit.message, '[endgames-full]')
+        uses: actions/upload-artifact@v4
+        with:
+          name: chess-endgames-1000-tablebase-draft
+          path: games/chess/build/endgames-full/
+          retention-days: 90
+      - name: Preserve endgame edition in boardgames
+        if: >-
+          (github.event_name == 'workflow_dispatch' && inputs.edition == 'full')
+          || contains(github.event.head_commit.message, '[endgames-full]')
+        run: |
+          set -euo pipefail
+          DEST=games/chess/editions/volume-02
+          SOURCE=games/chess/build/endgames-full
+          mkdir -p "$DEST"
+          (cd "$SOURCE" && zip -q -9 -r ../../editions/volume-02/Chess_Codex_Volume_II_Endgames_Tablebase_Draft.zip .)
+          cp "$SOURCE/qa_manifest.json" "$DEST/qa_manifest.json"
+          cp "$SOURCE/SHA256SUMS" "$DEST/CONTENT_SHA256SUMS.txt"
+          sha256sum "$DEST/Chess_Codex_Volume_II_Endgames_Tablebase_Draft.zip" > "$DEST/ARCHIVE_SHA256SUMS.txt"
+          git config user.name "chess-codex-actions"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$DEST"
+          if git diff --cached --quiet; then
+            echo "Identical archive already committed"
+          else
+            git commit -m "Preserve Chess Codex II verified endgame books and evidence"
+            git push origin HEAD:main
+          fi

@@ -241,12 +241,23 @@ def select(source, n, partial=False, engine_path=None, depth=12, engine_limit=0)
             if "Threads" in engine.options: settings["Threads"]=1
             if "Hash" in engine.options: settings["Hash"]=64
             if settings: engine.configure(settings)
+            digest = hashlib.sha256()
+            with open(engine_path,"rb") as binary:
+                for block in iter(lambda: binary.read(1024*1024),b""):
+                    digest.update(block)
             qa["engine"] = {"id":engine.id,"depth":depth,
                              "threads":1,"hash_mb":64,"multipv":2,
-                             "path":engine_path}
-            for group in chosen:
-                for p in group:
-                    if engine_limit and qa["engine_checked"]>=engine_limit: break
+                             "path":engine_path,"binary_sha256":digest.hexdigest(),
+                             "review_scope":"round-robin selection across ten books"}
+            # Round-robin coverage across every book, not just Book 1.
+            maximum = max((len(group) for group in chosen), default=0)
+            limit = qa["legal_verified"] if engine_limit==0 else min(
+                engine_limit, qa["legal_verified"])
+            for position in range(maximum):
+                for group in chosen:
+                    if position >= len(group): continue
+                    if qa["engine_checked"] >= limit: break
+                    p = group[position]
                     evidence = review_engine(engine,p,depth)
                     p["engine_evidence"] = evidence
                     p["verification"]["engine"] = evidence["status"]
@@ -256,7 +267,7 @@ def select(source, n, partial=False, engine_path=None, depth=12, engine_limit=0)
                     else:
                         qa["engine_disagreements"].append(
                           {"book":p["book"],"id":p["id"],"evidence":evidence})
-                if engine_limit and qa["engine_checked"]>=engine_limit: break
+                if qa["engine_checked"] >= limit: break
     qa["editorially_verified"]=0
     qa["publication_ready"]=False
     return chosen, qa
@@ -334,6 +345,17 @@ def main():
     manifest=emit(groups,qa,args.out)
     from print_editions import print_editions
     print_editions(groups,args.out)
+    # Output checksum file is produced AFTER PDF generation.
+    output = Path(args.out)
+    file_lines = []
+    for file in sorted(output.rglob("*")):
+        if file.is_file() and file.name != "SHA256SUMS":
+            digest = hashlib.sha256()
+            with file.open("rb") as binary:
+                for block in iter(lambda: binary.read(1024*1024),b""):
+                    digest.update(block)
+            file_lines.append(digest.hexdigest()+"  "+str(file.relative_to(output)))
+    (output/"SHA256SUMS").write_text("\n".join(file_lines)+"\n",encoding="utf8")
     print(json.dumps({"manifest":str(manifest),"counts":qa["counts"],
       "legal_verified":qa["legal_verified"],"engine_checked":qa["engine_checked"],
       "publication_ready":qa["publication_ready"]},indent=2))

@@ -39,3 +39,10 @@ Build outputs: ten A4 problem books, ten answer books, ten four-up duplex cut-ca
 The full pipeline requires a network connection to fetch the source snapshot, or an existing explicitly supplied local .pgn.zst path. A failed download or incomplete corpus fails the build; it is not replaced silently by synthetic examples.
 
 **Release category:** computational draft until independently specialist-reviewed strategic explanations and comprehensive print proofing are completed.
+
+
+## Verified proof-build milestone (2026-11-05)
+
+The first real-world Github Actions sample run succeeded: https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42073254666 . It obtained the actual CC0 monthly chess-game archive, found **two eligible strategic positions per book (20 total)** from **20 distinct games and 20 distinct canonical positions**, sampled **ten** two-PV Stockfish comparisons at depth eight, and rendered **30 PDF files** successfully. This proves the end-to-end small sample, not publication readiness.
+
+The subsequent commit bearing the full-build trigger executes the **1,000-per-book** target and asks Stockfish for **100 depth-12 two-PV comparisons per book**, distinct from the remaining records that only have source-move and geometric evidence. The authoritative completed counts will be written to the QA ledger only after that production run finishes.

@@ -58,3 +58,12 @@ The *Encyclopedia of Chess Openings* joined Volumes I–II as the third full ten
 Full build: https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42069394380 . Monograph: https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42070481219 . Archive and precise audit: [Volume III](editions/volume-03/README.md) / [Evidence ledger](volume-03/PUBLICATION_LEDGER.md).
 
 **Series total:** 30,000 computationally checked exercise records across Volumes I, II and III under intentionally DIFFERENT evidence contracts: Volume I legal tactical replay with 100 sampled engine checks; Volume II 10,000 exact Syzygy WDL classifications; Volume III 10,000 legal source-route contexts with 100 sampled engine comparisons. A source next move need not be an objectively best move. All three volumes remain editorial drafts; Volumes IV–VI are planned, not claimed complete.
+
+
+## Volume IV — strategy computational edition (2026-11-05)
+
+[Volume IV](editions/volume-04/README.md), The Encyclopedia of Chess Strategy, is now preserved with ten 1,000-position books. These are **10,000 distinct real-game-derived FENs from 10,000 different Lichess CC0 games**, selected by ten independently reproducible structural-feature predicates. The independent audit passed replays of all 10,000 route prefixes, all 10,000 geometric witnesses and all 10,000 PGN exports; 30 printed PDF books parse. Stockfish depth 12, MultiPV 2 was used on **1,000** positions to compare two bounded candidates and their recorded defensive replies; the other 9,000 are mechanical structural studies only. Original theory manuscript: 17-page separate PDF, plus Markdown.
+
+Full generation: https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42073409919 (production passes, final main push conflicted). Final independent audit and successful archive commit: https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42074887437 . More detail in [Volume IV evidence ledger](volume-04/PUBLICATION_LEDGER.md).
+
+**Series update:** 40,000 source-backed computational exercise RECORDS across Volumes I–IV, under four different evidence contracts. This is not 40,000 uniquely solved chess positions nor 40,000 expert-edited explanations. Editorial finalization remains open; Volumes V and VI have plans but no completed manuscript or production evidence yet.

@@ -1,0 +1,93 @@
+{
+  "book_word_counts": {
+    "01_ORIGINS_AND_RULE_TRANSFORMATION.md": 1302,
+    "02_RENAISSANCE_AND_PRINT_CULTURE.md": 1353,
+    "03_PHILIDOR_AND_THE_PAWN.md": 1213,
+    "04_ROMANTIC_CHESS_AND_PUBLIC_CULTURE.md": 1511,
+    "05_STEINITZ_AND_CLASSICAL_REASON.md": 1438,
+    "06_HYPERMODERNISM_AND_NIMZOWITSCH.md": 1495,
+    "07_SOVIET_SCHOOL_AND_INSTITUTIONS.md": 1409,
+    "08_GLOBAL_CHESS_AND_EXCLUSION.md": 1433,
+    "09_SHANNON_TO_DEEP_BLUE.md": 1360,
+    "10_NEURAL_ERA_AND_EPISTEMIC_LIMITS.md": 1554
+  },
+  "books": 10,
+  "claim_pinpoints_verified": 0,
+  "claims": 32,
+  "complete_markdown_words": 18205,
+  "copyrighted_archival_images_reproduced": 0,
+  "pdf_files": [
+    {
+      "bytes": 88122,
+      "name": "Chess_Codex_V_Book_01.pdf",
+      "pages": 12,
+      "sha256": "53d2b728befd1a8549e56dd564f9546767f63cce0c94b495c0aa0d846034138a"
+    },
+    {
+      "bytes": 88353,
+      "name": "Chess_Codex_V_Book_02.pdf",
+      "pages": 12,
+      "sha256": "51acd4b5028cb7bbc5753864c54352cc2b2d5c4e043d147484467b740d6fdf8c"
+    },
+    {
+      "bytes": 88129,
+      "name": "Chess_Codex_V_Book_03.pdf",
+      "pages": 12,
+      "sha256": "28d41d7f9e17e4546e7c8c9e09602349f5f2f515fb1029d16f7198b60bc40b83"
+    },
+    {
+      "bytes": 90182,
+      "name": "Chess_Codex_V_Book_04.pdf",
+      "pages": 13,
+      "sha256": "79519124804f86c017b75d1fcf739566e1999ca6f6bd08a8f16c828c5e6d8a72"
+    },
+    {
+      "bytes": 89654,
+      "name": "Chess_Codex_V_Book_05.pdf",
+      "pages": 13,
+      "sha256": "506f8716404f4eb90c99ff3e9ed24593502e01cb0bb03043535660757d1e5783"
+    },
+    {
+      "bytes": 89960,
+      "name": "Chess_Codex_V_Book_06.pdf",
+      "pages": 13,
+      "sha256": "d9cd22918e0d286223b85c722c76f64937518709c994e4de7d91986589427bc0"
+    },
+    {
+      "bytes": 89829,
+      "name": "Chess_Codex_V_Book_07.pdf",
+      "pages": 13,
+      "sha256": "8a6e777ecc4b260584576e1e1b2a7425f8d951d285dce6eecb601889365eced2"
+    },
+    {
+      "bytes": 90147,
+      "name": "Chess_Codex_V_Book_08.pdf",
+      "pages": 13,
+      "sha256": "b4dd2b6dcd82256b4e695c9d87799d7dfcdf0c713fa29445dc6b566ef9d42f60"
+    },
+    {
+      "bytes": 88715,
+      "name": "Chess_Codex_V_Book_09.pdf",
+      "pages": 12,
+      "sha256": "3791cb3bb957ea05555479bf870f8df7589a6746c244466f7770f80d952dabb4"
+    },
+    {
+      "bytes": 90625,
+      "name": "Chess_Codex_V_Book_10.pdf",
+      "pages": 13,
+      "sha256": "3a74538afec9a98acf60da742cfd7680296e109f1954f095c8e5b4936cee83df"
+    },
+    {
+      "bytes": 214307,
+      "name": "Chess_Codex_Volume_V_The_Evolution_of_Chess_Thought_Draft.pdf",
+      "pages": 62,
+      "sha256": "74ffb26437ab42a7beff8c570c63fac5ab2355dcbbe5bce29bc8cb7832ce2651"
+    }
+  ],
+  "publication_ready": false,
+  "release_type": "source-critical historical research draft",
+  "scholarly_page_level_audit_complete": false,
+  "source_records": 25,
+  "unresolved_conflicts": 1,
+  "verified_historical_game_scores": 0
+}

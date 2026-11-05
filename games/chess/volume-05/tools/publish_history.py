@@ -130,10 +130,9 @@ class Document(BaseDocTemplate):
         canv.restoreState()
     def afterFlowable(self,p):
         if isinstance(p,Paragraph) and hasattr(p,"toc_level"):
-            self.seq_no+=1
-            key="toc"+str(self.seq_no)
-            self.canv.bookmarkPage(key)
-            self.notify("TOCEntry",(p.toc_level,p.getPlainText(),self.page,key))
+            # Stable TOC identity across ReportLab's multipass layout.
+            # A pass-accumulating bookmark counter would prevent convergence.
+            self.notify("TOCEntry",(p.toc_level,p.getPlainText(),self.page))
 
 def parse_md(text,S,toc=False):
     out=[]

@@ -1,0 +1,111 @@
+name: Chess Codex III - named openings and transposition atlas
+
+on:
+  push:
+    paths:
+      - 'games/chess/volume-03/tools/**'
+      - 'games/chess/volume-03/tests/**'
+      - 'games/chess/volume-03/editorial/**'
+      - 'games/chess/volume-03/README.md'
+      - '.github/workflows/chess-openings.yml'
+  workflow_dispatch:
+    inputs:
+      edition:
+        type: choice
+        required: true
+        default: sample
+        options:
+          - sample
+          - full
+
+permissions:
+  contents: write
+
+concurrency:
+  group: chess-codex-openings-main
+  cancel-in-progress: false
+
+jobs:
+  verify-and-publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: games/chess/requirements.txt
+      - name: Install libraries and chess analysis tool
+        run: |
+          python -m pip install -r games/chess/requirements.txt
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq stockfish fonts-dejavu-core
+      - name: Compile and run offline move-order tests
+        run: |
+          python -m py_compile games/chess/volume-03/tools/*.py
+          python -m unittest discover -s games/chess/volume-03/tests -v
+      - name: Fetch and hash pinned CC0 opening names
+        run: |
+          python games/chess/volume-03/tools/fetch_openings.py \
+            --out games/chess/build/opening-source
+      - name: Build 20 source-faithful proof exercises and sample engine comparisons
+        run: |
+          python games/chess/volume-03/tools/build_openings.py \
+            --source-dir games/chess/build/opening-source \
+            --target-per-book 2 \
+            --engine /usr/games/stockfish \
+            --engine-per-book 1 --depth 8 \
+            --out games/chess/build/openings-sample
+      - name: Upload reproducibility proof and sample PDFs
+        uses: actions/upload-artifact@v4
+        with:
+          name: chess-openings-sample
+          path: games/chess/build/openings-sample/
+          retention-days: 30
+      - name: Produce 10,000 named-route exercises and the entire graph
+        if: >-
+          (github.event_name == 'workflow_dispatch' && inputs.edition == 'full')
+          || contains(github.event.head_commit.message, '[openings-full]')
+        run: |
+          python games/chess/volume-03/tools/build_openings.py \
+            --source-dir games/chess/build/opening-source \
+            --target-per-book 1000 \
+            --engine /usr/games/stockfish \
+            --engine-per-book 10 --depth 12 \
+            --out games/chess/build/openings-full
+      - name: Archive ten volume III source books, cards, graph and data
+        if: >-
+          (github.event_name == 'workflow_dispatch' && inputs.edition == 'full')
+          || contains(github.event.head_commit.message, '[openings-full]')
+        uses: actions/upload-artifact@v4
+        with:
+          name: chess-openings-10000-route-draft
+          path: games/chess/build/openings-full/
+          retention-days: 90
+      - name: Preserve Volume III draft permanently in boardgames
+        if: >-
+          (github.event_name == 'workflow_dispatch' && inputs.edition == 'full')
+          || contains(github.event.head_commit.message, '[openings-full]')
+        run: |
+          set -euo pipefail
+          DEST=games/chess/editions/volume-03
+          SOURCE=games/chess/build/openings-full
+          mkdir -p "$DEST"
+          (
+            cd "$SOURCE"
+            zip -q -9 -r ../../editions/volume-03/Chess_Codex_Volume_III_10000_Named_Routes_Draft.zip .
+          )
+          cp "$SOURCE/qa_manifest.json" "$DEST/qa_manifest.json"
+          cp "$SOURCE/SHA256SUMS" "$DEST/CONTENT_SHA256SUMS.txt"
+          sha256sum "$DEST/Chess_Codex_Volume_III_10000_Named_Routes_Draft.zip" \
+            > "$DEST/ARCHIVE_SHA256SUMS.txt"
+          git config user.name "chess-codex-actions"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$DEST"
+          if git diff --cached --quiet; then
+            echo "Unchanged archive"
+          else
+            git commit -m "Preserve Chess Codex III legal named-line books, graph and evidence"
+            git push origin HEAD:main
+          fi

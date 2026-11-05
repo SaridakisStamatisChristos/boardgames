@@ -1,0 +1,162 @@
+{
+  "title": "Volume VI source register",
+  "version": 1,
+  "date": "2026-11-05",
+  "note": "Each reference is a source to inspect and cite; journal landing/abstract checking does not mean exact original-page content has been audited.",
+  "sources": [
+    {
+      "id": "M01",
+      "title": "FIDE Laws of Chess taking effect 1 January 2023",
+      "author": "FIDE",
+      "url": "https://handbook.fide.com/chapter/e012023",
+      "class_name": "normative_rules",
+      "scope": "Article 9 draw claims vs automatic draws and Article 3 move legality",
+      "status": "institutional full text online checked",
+      "source_fully_read": false,
+      "original_page_verified": false
+    },
+    {
+      "id": "M02",
+      "title": "Core documentation, python-chess 1.11.2",
+      "author": "python-chess",
+      "url": "https://python-chess.readthedocs.io/en/stable/core.html",
+      "class_name": "implementation_manual",
+      "scope": "legal moves, repetition versus claim, outcome interfaces",
+      "status": "online API reference checked; exact local runtime must be checked",
+      "source_fully_read": false,
+      "original_page_verified": false
+    },
+    {
+      "id": "M03",
+      "title": "Programming a Computer for Playing Chess (1950)",
+      "author": "C. E. Shannon",
+      "url": "https://doi.org/10.1080/14786445008521796",
+      "class_name": "published_original_research",
+      "scope": "Philosophical Magazine 41(314), 256-275, March 1950",
+      "status": "bibliographic and abstract metadata checked; source body not independently fully audited",
+      "source_fully_read": false,
+      "original_page_verified": false
+    },
+    {
+      "id": "M04",
+      "title": "An analysis of alpha-beta pruning (1975)",
+      "author": "D. E. Knuth and R. W. Moore",
+      "url": "https://doi.org/10.1016/0004-3702(75)90019-3",
+      "class_name": "published_original_research",
+      "scope": "Artificial Intelligence 6(4) 293-326; correctness and complexity analysis",
+      "status": "journal abstract and bibliographic metadata checked, no complete paper audit",
+      "source_fully_read": false,
+      "original_page_verified": false
+    },
+    {
+      "id": "M05",
+      "title": "Computing a perfect strategy for n x n chess requires time exponential in n (1981)",
+      "author": "A. S. Fraenkel and D. Lichtenstein",
+      "url": "https://doi.org/10.1016/0097-3165(81)90016-9",
+      "class_name": "published_original_research",
+      "scope": "Generalized n by n chess EXPTIME completeness under paper's specified rules",
+      "status": "journal abstract checked; do not transfer claim automatically to fixed 8x8 chess",
+      "source_fully_read": false,
+      "original_page_verified": false
+    },
+    {
+      "id": "M06",
+      "title": "A New Hashing Method with Application for Game Playing (1970)",
+      "author": "Albert L. Zobrist",
+      "url": "https://research.cs.wisc.edu/techreports/TR88.pdf",
+      "class_name": "original_technical_report",
+      "scope": "Technical report TR#88 April 1970; later 1990 journal reprint",
+      "status": "report title and reprint metadata checked, not a full audited proof",
+      "source_fully_read": false,
+      "original_page_verified": false
+    },
+    {
+      "id": "M07",
+      "title": "Syzygy tablebase probing documentation",
+      "author": "python-chess project",
+      "url": "https://github.com/niklasf/python-chess/blob/master/docs/syzygy.rst",
+      "class_name": "software_manual",
+      "scope": "WDL 50 move and DTZ zeroing, exceptions, no castling rights",
+      "status": "online developer reference checked",
+      "source_fully_read": false,
+      "original_page_verified": false
+    },
+    {
+      "id": "M08",
+      "title": "Stockfish Advanced Topics benchmark guidance",
+      "author": "Stockfish developers",
+      "url": "https://official-stockfish.github.io/docs/stockfish-wiki/Advanced-topics.html",
+      "class_name": "software_benchmark_methodology",
+      "scope": "nodes per second version dependence, repeated bench and noise",
+      "status": "official live documentation checked",
+      "source_fully_read": false,
+      "original_page_verified": false
+    },
+    {
+      "id": "M09",
+      "title": "Bandit Based Monte-Carlo Planning (2006)",
+      "author": "L. Kocsis and Cs. Szepesvari",
+      "url": "https://doi.org/10.1007/11871842_29",
+      "class_name": "published_original_research",
+      "scope": "UCT via bandit algorithm, conditional finite-horizon/discounted MDP convergence",
+      "status": "peer reviewed published metadata/abstract checked; no blanket finite-sample guarantee for chess",
+      "source_fully_read": false,
+      "original_page_verified": false
+    },
+    {
+      "id": "M10",
+      "title": "A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play (2018)",
+      "author": "D. Silver and collaborators",
+      "url": "https://doi.org/10.1126/science.aar6404",
+      "class_name": "published_original_research",
+      "scope": "Science 362(6419) 1140-1144, learning and search",
+      "status": "abstract and bibliography checked; experimental settings require primary supplementary audit",
+      "source_fully_read": false,
+      "original_page_verified": false
+    },
+    {
+      "id": "M11",
+      "title": "Stockfish NNUE evaluation introduction (2020)",
+      "author": "Stockfish developers",
+      "url": "https://stockfishchess.org/blog/2020/introducing-nnue-evaluation/",
+      "class_name": "primary_developer_record",
+      "scope": "hybrid alpha-beta search and learned evaluation",
+      "status": "developer announcement historically checked",
+      "source_fully_read": false,
+      "original_page_verified": false
+    },
+    {
+      "id": "M12",
+      "title": "Stockfish current FAQs on NNUE speed",
+      "author": "Stockfish developers",
+      "url": "https://official-stockfish.github.io/docs/stockfish-wiki/Stockfish-FAQ.html",
+      "class_name": "software_performance_note",
+      "scope": "nps differs with NNUE and engine version",
+      "status": "official live documentation checked",
+      "source_fully_read": false,
+      "original_page_verified": false
+    },
+    {
+      "id": "M13",
+      "title": "Fraenkel Lichtenstein 1981 conference version",
+      "author": "Weizmann Institute of Science",
+      "url": "https://weizmann.elsevierpure.com/en/publications/computing-a-perfect-strategy-for-nn-chess-requires-time-exponenti/",
+      "class_name": "bibliographic_institution_record",
+      "scope": "1981 ICALP version pp 278-293 distinct from journal pp 199-214",
+      "status": "institutional metadata checked",
+      "source_fully_read": false,
+      "original_page_verified": false
+    },
+    {
+      "id": "M14",
+      "title": "Official chess computer chess Shannon archival record",
+      "author": "Computer History Museum",
+      "url": "https://www.computerhistory.org/chess/doc-431614f453dde/",
+      "class_name": "historical_archive_catalogue",
+      "scope": "Original 1950 Shannon publication provenance",
+      "status": "catalogue checked; do not assume free reproduction rights",
+      "source_fully_read": false,
+      "original_page_verified": false
+    }
+  ]
+}

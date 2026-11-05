@@ -31,6 +31,6 @@
 - [Source-critical claim audit](research/CLAIM_LEDGER.md): what the cited evidence does or does not establish.
 - [Book manuscripts](books/): 10 separate original history essays.
 - [Research methods](SOURCES_AND_METHOD.md), [critical timeline](research/TIMELINE.md), [publication ledger](PUBLICATION_LEDGER.md).
-- [Complete anthology](../editions/volume-05/README.md): combined Markdown and independently checked PDF when the build passes.
+- [Complete anthology](../editions/volume-05/README.md): verified ten-book archive, 62-page combined PDF, editable anthology, and exact claim/sources manifest.
 
-**Status:** original research draft, not peer-reviewed; exact release evidence tracked in the ledger.
+**Verified first full build:** ten individual 12–13-page PDFs; a 62-page complete anthology and editable 18,205-word Markdown; 25 source records, 32 claim-level checks, zero claimed page-verified primary passages. Successful production https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42085733502 . [Permanent edition](../editions/volume-05/README.md) and [research audit](PUBLICATION_LEDGER.md). This remains a scholarly **research draft**, not a peer-reviewed, page-certified final edition.

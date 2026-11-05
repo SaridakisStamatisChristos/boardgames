@@ -2,7 +2,7 @@
 
 A six-volume, evidence-first library of chess instruction, positions, algorithms, and the intellectual history of the game.
 
-**Status (2026-11-05):** Volumes I, II, III and IV now have ten-book computational draft editions (40,000 exercise records in total), all preserved with distinct verification contracts. Human editorial approval remains pending; Volumes V–VI remain planned. See [Publication ledger](PUBLICATION_LEDGER.md).
+**Status (2026-11-05):** Volumes I–IV preserve 40,000 distinct *exercise records* under different computational standards. Volume V now adds a ten-book original 18,205-word historical research draft with a 25-source/32-claim audit. All five editions are drafts awaiting specialist editorial review; Volume VI remains planned. See [Publication ledger](PUBLICATION_LEDGER.md).
 
 ## Volumes
 

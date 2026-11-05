@@ -67,3 +67,12 @@ Full build: https://github.com/SaridakisStamatisChristos/boardgames/actions/runs
 Full generation: https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42073409919 (production passes, final main push conflicted). Final independent audit and successful archive commit: https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42074887437 . More detail in [Volume IV evidence ledger](volume-04/PUBLICATION_LEDGER.md).
 
 **Series update:** 40,000 source-backed computational exercise RECORDS across Volumes I–IV, under four different evidence contracts. This is not 40,000 uniquely solved chess positions nor 40,000 expert-edited explanations. Editorial finalization remains open; Volumes V and VI have plans but no completed manuscript or production evidence yet.
+
+
+## Volume V — original ten-book historical research edition (2026-11-05)
+
+Volume V, *The Evolution of Chess Thought*, is now a complete **ten-book original manuscript research draft** covering changing chess ideas from premodern traditions through computer and neural evaluation. Its edition includes ten 12–13-page standalone PDFs and one **62-page** anthology containing **18,205 words** (including its research appendices), preserved as an editable Markdown manuscript. The critically labelled source registry contains **25 identified historical, bibliographic and primary developer records**, with **32 evidence/claim records** and one deliberately preserved historical source contradiction. Zero original first-edition passage page pinpoints have been claimed verified.
+
+Published and source/QA-checked in GitHub Actions https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42085733502 . Full evidence [Volume V ledger](volume-05/PUBLICATION_LEDGER.md); [permanent distribution](editions/volume-05/README.md).
+
+**Series count:** Volumes I–IV still represent 40,000 computational exercise RECORDS under four distinct verification contracts. Volume V is a *historical research manuscript*, **not** another 10,000 machine-generated chess puzzle corpus. No increase to the 40,000 exercise total should be claimed. Volumes I–V now have original archived draft editions, with substantial editorial gates still open; Volume VI is planned.

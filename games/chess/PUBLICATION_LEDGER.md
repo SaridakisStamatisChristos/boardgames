@@ -42,3 +42,10 @@ The table above is the preserved **pre-build historical baseline**, not the pres
 The original full build at https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42054655438 was also independently inspected: 10,000 distinct JSONL IDs, exactly 1,000 PGN games per book, 1,000 textual problem entries and solutions per book, and 2,000 cut-card ID appearances per book. That earlier run preceded strict theme-filter improvements and coordinates in PDFs; the final distribution above is the authoritative revised build.
 
 Further release work is tracked in [GitHub issue #1](https://github.com/SaridakisStamatisChristos/boardgames/issues/1).
+
+
+## Volume II completed computational draft — 2026-11-05
+
+Volume II, The Encyclopedia of Chess Endgames, now has **10,000 unique Syzygy-classified exercise records** in ten complete 1,000-exercise book sets, with source notes, the original endgame teaching manuscript, 30 printable PDFs, PGN/JSONL and move-level evidence. The final GitHub run at https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42063893767 succeeded. Permanent [Volume II archive](editions/volume-02/README.md) and detailed [Volume II evidence ledger](volume-02/PUBLICATION_LEDGER.md).
+
+This is separate from Volume I's 10,000 legally reconstructed tactical records. **Chess Codex now preserves 20,000 machine-audited exercise records in Volumes I and II**, under DIFFERENT verification methods: Volume I legal replay plus 100 sampled engine checks; Volume II exact local Syzygy WDL for all 10,000. The second volume is not peer-reviewed or final print-proofed, and Volumes III–VI remain plans.

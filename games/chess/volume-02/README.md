@@ -2,7 +2,7 @@
 
 **Chess Codex, Volume II. Scholarly monograph and a reproducible, tablebase-evidence-based exercise atlas.**
 
-**Editorial status:** work in progress. The original teaching manuscript is [THEORY_OF_ENDGAMES.md](editorial/THEORY_OF_ENDGAMES.md). The evidence-oriented production pipeline is [tools/build_endgames.py](tools/build_endgames.py). **No exercise count is claimed until a successful build artifact and its QA manifest are inspected.**
+**Editorial status:** the full 10,000-position computational draft (1,000 per book) passed the local-Syzygy WDL production build and is archived in [Volume II editions](../editions/volume-02/README.md). It is NOT human-reviewed or physically print-proofed. Original teaching manuscript: [THEORY_OF_ENDGAMES.md](editorial/THEORY_OF_ENDGAMES.md); certified generator: [tools/build_syzygy.py](tools/build_syzygy.py); full [evidence ledger](PUBLICATION_LEDGER.md).
 
 ## Book plan
 

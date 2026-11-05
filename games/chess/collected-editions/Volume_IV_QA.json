@@ -1,0 +1,189 @@
+{
+  "book_type": "ten source-book exercises and answers plus original theory",
+  "cards_pdfs_intentionally_excluded": 10,
+  "collected_md_sha256": "be2be01d6d64bed1d496b3dbfb95fb264a70f9d131007e9aac05bdb02fda238b",
+  "collected_pdf_sha256": "485ff3b62a9f8fa6d3814e82619d80a74aec13b0109d6cc0f53f9202adf6ae14",
+  "expected_pages": 4548,
+  "original_pdf_files_included": 21,
+  "original_problem_pdfs": 10,
+  "original_solution_pdfs": 10,
+  "original_source_archive": "Chess_Codex_Volume_IV_10000_Strategy_Draft.zip",
+  "original_source_archive_sha256": "61d3e4cf104243d9a9d121ea9c131d7bf98888972c3c7b28a93d601cbd23d9c2",
+  "original_source_manifest_members_checked": 77,
+  "parts": [
+    {
+      "category": "theory",
+      "page_count": 17,
+      "start_page": 3,
+      "title": "Original theory and source notes"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 20,
+      "title": "Problems · Book 01 — Isolated Pawns"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 354,
+      "title": "Problems · Book 02 — Doubled Pawns"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 688,
+      "title": "Problems · Book 03 — Passed Pawns"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 1022,
+      "title": "Problems · Book 04 — Wing Majorities"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 1356,
+      "title": "Problems · Book 05 — Rook Files"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 1690,
+      "title": "Problems · Book 06 — Knight Outposts"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 2024,
+      "title": "Problems · Book 07 — Bishop Pair"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 2358,
+      "title": "Problems · Book 08 — King Shelter"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 2692,
+      "title": "Problems · Book 09 — Central Tension"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 3026,
+      "title": "Problems · Book 10 — Pawn Islands"
+    },
+    {
+      "category": "solutions",
+      "page_count": 125,
+      "start_page": 3360,
+      "title": "Solutions · Book 01 — Isolated Pawns"
+    },
+    {
+      "category": "solutions",
+      "page_count": 113,
+      "start_page": 3485,
+      "title": "Solutions · Book 02 — Doubled Pawns"
+    },
+    {
+      "category": "solutions",
+      "page_count": 116,
+      "start_page": 3598,
+      "title": "Solutions · Book 03 — Passed Pawns"
+    },
+    {
+      "category": "solutions",
+      "page_count": 113,
+      "start_page": 3714,
+      "title": "Solutions · Book 04 — Wing Majorities"
+    },
+    {
+      "category": "solutions",
+      "page_count": 116,
+      "start_page": 3827,
+      "title": "Solutions · Book 05 — Rook Files"
+    },
+    {
+      "category": "solutions",
+      "page_count": 127,
+      "start_page": 3943,
+      "title": "Solutions · Book 06 — Knight Outposts"
+    },
+    {
+      "category": "solutions",
+      "page_count": 112,
+      "start_page": 4070,
+      "title": "Solutions · Book 07 — Bishop Pair"
+    },
+    {
+      "category": "solutions",
+      "page_count": 142,
+      "start_page": 4182,
+      "title": "Solutions · Book 08 — King Shelter"
+    },
+    {
+      "category": "solutions",
+      "page_count": 113,
+      "start_page": 4324,
+      "title": "Solutions · Book 09 — Central Tension"
+    },
+    {
+      "category": "solutions",
+      "page_count": 112,
+      "start_page": 4437,
+      "title": "Solutions · Book 10 — Pawn Islands"
+    }
+  ],
+  "publication_ready": false,
+  "qa_original_publication_ready": false,
+  "source_records_per_book": [
+    {
+      "count": 1000,
+      "source": "book-01-isolated-pawns/positions.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-02-doubled-pawns/positions.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-03-passed-pawns/positions.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-04-wing-majorities/positions.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-05-rook-files/positions.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-06-knight-outposts/positions.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-07-bishop-pair/positions.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-08-king-shelter/positions.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-09-central-tension/positions.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-10-pawn-islands/positions.jsonl"
+    }
+  ],
+  "study_record_count": 10000,
+  "title": "The Encyclopedia of Chess Strategy",
+  "total_pages": 4548,
+  "volume": 4
+}

@@ -1,0 +1,189 @@
+{
+  "book_type": "ten source-book exercises and answers plus original theory",
+  "cards_pdfs_intentionally_excluded": 10,
+  "collected_md_sha256": "320f5c5fc71cbacf1d6cbfc5793de36c0c1e85957021f3aa042eb111ec41ebb5",
+  "collected_pdf_sha256": "ac3b94d6ce4424fdd8a5e08df732ff0261d4718a391eadedcbcfac0c200571d0",
+  "expected_pages": 5183,
+  "original_pdf_files_included": 21,
+  "original_problem_pdfs": 10,
+  "original_solution_pdfs": 10,
+  "original_source_archive": "Chess_Codex_Volume_I_10000_Legal_Draft.zip",
+  "original_source_archive_sha256": "84c00f993e4c7254d76bb62e88db4908f974d41752f63990162f57a1f17a2af0",
+  "original_source_manifest_members_checked": 71,
+  "parts": [
+    {
+      "category": "theory",
+      "page_count": 11,
+      "start_page": 3,
+      "title": "Original theory and source notes"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 14,
+      "title": "Problems · Book 01 — Forks Pins Skewers"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 348,
+      "title": "Problems · Book 02 — Discovered Attacks"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 682,
+      "title": "Problems · Book 03 — Deflections Decoys"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 1016,
+      "title": "Problems · Book 04 — Interference"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 1350,
+      "title": "Problems · Book 05 — Clearance"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 1684,
+      "title": "Problems · Book 06 — Mating Nets"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 2018,
+      "title": "Problems · Book 07 — Pawn Tactics"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 2352,
+      "title": "Problems · Book 08 — Sacrifices"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 2686,
+      "title": "Problems · Book 09 — Defense"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 3020,
+      "title": "Problems · Book 10 — Calculation"
+    },
+    {
+      "category": "solutions",
+      "page_count": 176,
+      "start_page": 3354,
+      "title": "Solutions · Book 01 — Forks Pins Skewers"
+    },
+    {
+      "category": "solutions",
+      "page_count": 184,
+      "start_page": 3530,
+      "title": "Solutions · Book 02 — Discovered Attacks"
+    },
+    {
+      "category": "solutions",
+      "page_count": 189,
+      "start_page": 3714,
+      "title": "Solutions · Book 03 — Deflections Decoys"
+    },
+    {
+      "category": "solutions",
+      "page_count": 178,
+      "start_page": 3903,
+      "title": "Solutions · Book 04 — Interference"
+    },
+    {
+      "category": "solutions",
+      "page_count": 180,
+      "start_page": 4081,
+      "title": "Solutions · Book 05 — Clearance"
+    },
+    {
+      "category": "solutions",
+      "page_count": 175,
+      "start_page": 4261,
+      "title": "Solutions · Book 06 — Mating Nets"
+    },
+    {
+      "category": "solutions",
+      "page_count": 188,
+      "start_page": 4436,
+      "title": "Solutions · Book 07 — Pawn Tactics"
+    },
+    {
+      "category": "solutions",
+      "page_count": 192,
+      "start_page": 4624,
+      "title": "Solutions · Book 08 — Sacrifices"
+    },
+    {
+      "category": "solutions",
+      "page_count": 173,
+      "start_page": 4816,
+      "title": "Solutions · Book 09 — Defense"
+    },
+    {
+      "category": "solutions",
+      "page_count": 195,
+      "start_page": 4989,
+      "title": "Solutions · Book 10 — Calculation"
+    }
+  ],
+  "publication_ready": false,
+  "qa_original_publication_ready": false,
+  "source_records_per_book": [
+    {
+      "count": 1000,
+      "source": "book-01-forks-pins-skewers/puzzles.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-02-discovered-attacks/puzzles.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-03-deflections-decoys/puzzles.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-04-interference/puzzles.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-05-clearance/puzzles.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-06-mating-nets/puzzles.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-07-pawn-tactics/puzzles.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-08-sacrifices/puzzles.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-09-defense/puzzles.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-10-calculation/puzzles.jsonl"
+    }
+  ],
+  "study_record_count": 10000,
+  "title": "The Encyclopedia of Chess Tactics",
+  "total_pages": 5183,
+  "volume": 1
+}

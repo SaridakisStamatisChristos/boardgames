@@ -1,0 +1,16 @@
+{
+  "book_type": "already compiled original ten-book intellectual monograph",
+  "cards_pdfs_intentionally_excluded": 0,
+  "collected_md_sha256": "72d7b36ae3e3b20e4a7a93ef8bd2dfce50c8b560a72ad6ae8e373c380e04c8f1",
+  "collected_pdf_sha256": "74ffb26437ab42a7beff8c570c63fac5ab2355dcbbe5bce29bc8cb7832ce2651",
+  "original_source_markdown_sha256": "72d7b36ae3e3b20e4a7a93ef8bd2dfce50c8b560a72ad6ae8e373c380e04c8f1",
+  "original_source_omnibus": "Chess_Codex_Volume_V_The_Evolution_of_Chess_Thought_Draft.pdf",
+  "original_source_omnibus_sha256": "74ffb26437ab42a7beff8c570c63fac5ab2355dcbbe5bce29bc8cb7832ce2651",
+  "original_source_ten_books": 10,
+  "publication_ready": false,
+  "study_record_count": 0,
+  "title": "The Evolution of Chess Thought",
+  "total_pages": 62,
+  "verbatim_existing_omnibus_reused": true,
+  "volume": 5
+}

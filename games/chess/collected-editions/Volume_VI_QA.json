@@ -1,0 +1,16 @@
+{
+  "book_type": "already compiled original ten-book intellectual monograph",
+  "cards_pdfs_intentionally_excluded": 0,
+  "collected_md_sha256": "7ebcd608543da9c105ed995b9712f33afd79500183fac08c98b1881331d56086",
+  "collected_pdf_sha256": "d9d0d0f7fc1f3549acdff9615a9620f6279a02561ae798c8ce9e92b0755f1d8b",
+  "original_source_markdown_sha256": "7ebcd608543da9c105ed995b9712f33afd79500183fac08c98b1881331d56086",
+  "original_source_omnibus": "Chess_Codex_Volume_VI_Mathematics_and_Algorithms_Draft.pdf",
+  "original_source_omnibus_sha256": "d9d0d0f7fc1f3549acdff9615a9620f6279a02561ae798c8ce9e92b0755f1d8b",
+  "original_source_ten_books": 10,
+  "publication_ready": false,
+  "study_record_count": 0,
+  "title": "The Mathematics and Algorithms of Chess",
+  "total_pages": 44,
+  "verbatim_existing_omnibus_reused": true,
+  "volume": 6
+}

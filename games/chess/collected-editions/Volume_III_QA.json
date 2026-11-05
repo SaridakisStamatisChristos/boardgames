@@ -1,0 +1,189 @@
+{
+  "book_type": "ten source-book exercises and answers plus original theory",
+  "cards_pdfs_intentionally_excluded": 10,
+  "collected_md_sha256": "00b4412b6840fed00825f120f20c985be2a1de3f053220441cde95925d2006fb",
+  "collected_pdf_sha256": "0438f45cf608ab55f876ee7ba3e534d548972db59926bcf0d428e50118e8f940",
+  "expected_pages": 5030,
+  "original_pdf_files_included": 21,
+  "original_problem_pdfs": 10,
+  "original_solution_pdfs": 10,
+  "original_source_archive": "Chess_Codex_Volume_III_10000_Named_Routes_Draft.zip",
+  "original_source_archive_sha256": "2afd4a937d6290ed9aeb95ac29514d368a540157c8a95fede55c5f153b083074",
+  "original_source_manifest_members_checked": 86,
+  "parts": [
+    {
+      "category": "theory",
+      "page_count": 16,
+      "start_page": 3,
+      "title": "Original theory and source notes"
+    },
+    {
+      "category": "problems",
+      "page_count": 335,
+      "start_page": 19,
+      "title": "Problems · Book 01 — A00 A49"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 354,
+      "title": "Problems · Book 02 — A50 A99"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 688,
+      "title": "Problems · Book 03 — B00 B49"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 1022,
+      "title": "Problems · Book 04 — B50 B99"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 1356,
+      "title": "Problems · Book 05 — C00 C49"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 1690,
+      "title": "Problems · Book 06 — C50 C99"
+    },
+    {
+      "category": "problems",
+      "page_count": 335,
+      "start_page": 2024,
+      "title": "Problems · Book 07 — D00 D49"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 2359,
+      "title": "Problems · Book 08 — D50 D99"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 2693,
+      "title": "Problems · Book 09 — E00 E49"
+    },
+    {
+      "category": "problems",
+      "page_count": 334,
+      "start_page": 3027,
+      "title": "Problems · Book 10 — E50 E99"
+    },
+    {
+      "category": "solutions",
+      "page_count": 167,
+      "start_page": 3361,
+      "title": "Solutions · Book 01 — A00 A49"
+    },
+    {
+      "category": "solutions",
+      "page_count": 167,
+      "start_page": 3528,
+      "title": "Solutions · Book 02 — A50 A99"
+    },
+    {
+      "category": "solutions",
+      "page_count": 167,
+      "start_page": 3695,
+      "title": "Solutions · Book 03 — B00 B49"
+    },
+    {
+      "category": "solutions",
+      "page_count": 167,
+      "start_page": 3862,
+      "title": "Solutions · Book 04 — B50 B99"
+    },
+    {
+      "category": "solutions",
+      "page_count": 167,
+      "start_page": 4029,
+      "title": "Solutions · Book 05 — C00 C49"
+    },
+    {
+      "category": "solutions",
+      "page_count": 167,
+      "start_page": 4196,
+      "title": "Solutions · Book 06 — C50 C99"
+    },
+    {
+      "category": "solutions",
+      "page_count": 167,
+      "start_page": 4363,
+      "title": "Solutions · Book 07 — D00 D49"
+    },
+    {
+      "category": "solutions",
+      "page_count": 167,
+      "start_page": 4530,
+      "title": "Solutions · Book 08 — D50 D99"
+    },
+    {
+      "category": "solutions",
+      "page_count": 167,
+      "start_page": 4697,
+      "title": "Solutions · Book 09 — E00 E49"
+    },
+    {
+      "category": "solutions",
+      "page_count": 167,
+      "start_page": 4864,
+      "title": "Solutions · Book 10 — E50 E99"
+    }
+  ],
+  "publication_ready": false,
+  "qa_original_publication_ready": false,
+  "source_records_per_book": [
+    {
+      "count": 1000,
+      "source": "book-01-a00-a49/route_moments.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-02-a50-a99/route_moments.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-03-b00-b49/route_moments.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-04-b50-b99/route_moments.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-05-c00-c49/route_moments.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-06-c50-c99/route_moments.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-07-d00-d49/route_moments.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-08-d50-d99/route_moments.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-09-e00-e49/route_moments.jsonl"
+    },
+    {
+      "count": 1000,
+      "source": "book-10-e50-e99/route_moments.jsonl"
+    }
+  ],
+  "study_record_count": 10000,
+  "title": "The Encyclopedia of Chess Openings",
+  "total_pages": 5030,
+  "volume": 3
+}

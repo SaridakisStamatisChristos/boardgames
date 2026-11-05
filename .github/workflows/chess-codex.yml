@@ -3,7 +3,10 @@ name: Chess Codex - audit and publish draft books
 on:
   push:
     paths:
-      - 'games/chess/**'
+      - 'games/chess/tools/**'
+      - 'games/chess/tests/**'
+      - 'games/chess/volume-01/**'
+      - 'games/chess/requirements.txt'
       - '.github/workflows/chess-codex.yml'
   workflow_dispatch:
     inputs:

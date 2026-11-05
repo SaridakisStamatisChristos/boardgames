@@ -13,9 +13,9 @@
 | 05 | Clearance, intermediate and quiet moves | clearance, intermezzo, quietMove |
 | 06 | Mating nets and king attacks | mate, mateIn1, mateIn2, mateIn3, kingsideAttack |
 | 07 | Pawn tactics, breakthroughs, promotion | promotion, underPromotion, advancedPawn |
-| 08 | Sacrifices and material imbalances | sacrifice, crushing, advantage |
-| 09 | Defense, counterattack, tactical drawing resources | defensiveMove, equality, hangingPiece |
-| 10 | Compound tactics and deep calculation | long, veryLong, middlegame, endgame |
+| 08 | Sacrifices and material imbalances | sacrifice |
+| 09 | Defense, counterattack, tactical drawing resources | defensiveMove, equality |
+| 10 | Compound tactics and deep calculation | long, veryLong |
 
 Within every book, place exercises in three broad rating bands. Include a non-spoiling index, complete SAN/UCI solutions, printable board diagrams, and a lesson on *why* candidate moves and defenses matter.
 

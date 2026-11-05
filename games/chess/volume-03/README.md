@@ -1,0 +1,3 @@
+# Volume III — The Encyclopedia of Chess Openings
+
+**Planned.** Organization: opening families; principled developmental issues; pawn structures; canonical transpositions; critical move orders; thematic tactical motifs; model-game selections with legal provenance. A chess opening name alone does not establish soundness. Publish repertoire-neutral canonical FEN/UCI graphs and engine settings; distinguish historical theory from contemporary engine preferences.

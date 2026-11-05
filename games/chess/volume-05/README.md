@@ -1,0 +1,3 @@
+# Volume V — The Evolution of Chess Thought
+
+**Planned.** A critical, dated intellectual history spanning premodern chess, modern European schools, classical, hypermodern and Soviet theoretical traditions, computer-chess revolutions, engine-assisted practice, and neural approaches. Cite primary material and edition-specific secondary literature; separate historiographical interpretation from verifiable tournament/game evidence.

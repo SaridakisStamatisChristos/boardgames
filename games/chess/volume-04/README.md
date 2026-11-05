@@ -1,0 +1,3 @@
+# Volume IV — The Encyclopedia of Chess Strategy
+
+**Planned.** Positional features: structures, open files, pawn majorities, weak squares, space, outposts, imbalances, exchanges, prophylaxis, dynamic compensation, transformation into an ending. Every annotated plan must include at least one serious competing plan and a defensive resource; engine scores should not be represented as strategic explanations.

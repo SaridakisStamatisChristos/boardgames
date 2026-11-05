@@ -1,0 +1,3 @@
+# Volume II — The Encyclopedia of Chess Endgames
+
+**Planned, not yet a finished manuscript.** Coverage: checkmates and conversion; king and pawn; minor-piece endings; rook endings; queen endings; fortresses; study-like positions; practical endgame decision-making; tablebases and their limits. For positions within available Syzygy scope, record WDL and DTZ separately, legal move and 50-move-rule qualifications. For larger material positions use bounded engine analysis rather than falsely claiming tablebase certainty. Source rights and study attributions must be audited.

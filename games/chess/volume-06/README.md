@@ -1,0 +1,3 @@
+# Volume VI — The Mathematics and Algorithms of Chess
+
+**Planned.** Formal studies of state spaces, move generation and game rules, minimax/alpha-beta, transposition tables, iterative deepening, quiescence search, evaluation and uncertainty, Monte Carlo / learned search, opening-book graphs, retrograde analysis and tablebases, testing and reproducibility. Includes precise propositions, counterexamples, pseudocode, executable tests and benchmarks with recorded hardware and software versions.

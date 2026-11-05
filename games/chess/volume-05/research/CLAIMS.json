@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "created": "2026-11-05",
+  "claims": [
+    {
+      "id": "C001",
+      "claim": "The Met describes chess origin in India around the sixth century and westward transmission via Persia and Islamic societies.",
+      "source_ids": [
+        "H01"
+      ],
+      "verification_status": "institutional_summary_checked",
+      "page_or_span": null,
+      "limitation": "Origin timeframe remains a historiographical interpretation, not a contemporary invention document.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C002",
+      "claim": "The Met catalogues a possible sixth–seventh-century Sasanian elephant chess piece.",
+      "source_ids": [
+        "H02"
+      ],
+      "verification_status": "museum_object_metadata_checked",
+      "page_or_span": null,
+      "limitation": "Object identification is explicitly uncertain.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C003",
+      "claim": "Persian courtly narratives describe chess as an Indian challenge interpreted at a Persian court.",
+      "source_ids": [
+        "H03",
+        "H25"
+      ],
+      "verification_status": "curatorial_account_checked",
+      "page_or_span": null,
+      "limitation": "Myth/literary tradition not treated as eyewitness origin record.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C004",
+      "claim": "Ruy López de Segura's chess book was printed in Alcalá in 1561 by Andrés de Angulo.",
+      "source_ids": [
+        "H04"
+      ],
+      "verification_status": "primary_edition_catalogue_checked",
+      "page_or_span": null,
+      "limitation": "A claim about the 1561 book's specific contents requires leaf-level verification.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C005",
+      "claim": "The 1777 expanded edition of Philidor's Analyse du jeu des échecs is held and digitized by the Library of Congress.",
+      "source_ids": [
+        "H05"
+      ],
+      "verification_status": "primary_edition_catalogue_checked",
+      "page_or_span": null,
+      "limitation": "302-page book, not automatically verbatim identical to 1749.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C006",
+      "claim": "FIDE's museum associates Philidor's first Analyse edition with 1749.",
+      "source_ids": [
+        "H06"
+      ],
+      "verification_status": "museum_account_checked",
+      "page_or_span": null,
+      "limitation": "The exact first printing and textual revisions require direct imprint/edition collation.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C007",
+      "claim": "Howard Staunton's The chess-player's text book is catalogued with imprint London, 1849.",
+      "source_ids": [
+        "H07"
+      ],
+      "verification_status": "primary_edition_catalogue_checked",
+      "page_or_span": null,
+      "limitation": "Distinct from other Staunton books and editions.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C008",
+      "claim": "The recognized 1886 world championship between Steinitz and Zukertort comprised twenty games across New York, St. Louis and New Orleans.",
+      "source_ids": [
+        "H08"
+      ],
+      "verification_status": "institutional_historical_account_checked",
+      "page_or_span": null,
+      "limitation": "Not itself the primary match bulletin or scoresheet.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C009",
+      "claim": "FIDE's retrospective champion timeline identifies Steinitz 1886–1894 and Lasker 1894–1921.",
+      "source_ids": [
+        "H09"
+      ],
+      "verification_status": "institutional_historical_account_checked",
+      "page_or_span": null,
+      "limitation": "Retrospective recognized champion succession, not contemporaneous federation oversight in 1886.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C010",
+      "claim": "Nimzowitsch's Mein System appeared in installments beginning 1925 and in a bound 1927 edition.",
+      "source_ids": [
+        "H10"
+      ],
+      "verification_status": "historian_secondary_bibliographic_checked",
+      "page_or_span": null,
+      "limitation": "Exact original pages/covers reported by Winter; not re-audited physically.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C011",
+      "claim": "FIDE currently commemorates its Paris foundation on 20 July 1924.",
+      "source_ids": [
+        "H11"
+      ],
+      "verification_status": "institutional_account_checked",
+      "page_or_span": null,
+      "limitation": "A museum chronology gives a conflicting day/month; retain dispute.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C012",
+      "claim": "FIDE Museum's timeline instead labels its foundation as 20 June 1924.",
+      "source_ids": [
+        "H12"
+      ],
+      "verification_status": "CONFLICT_OPEN",
+      "page_or_span": null,
+      "limitation": "Direct founding act requires examination; do not silently harmonize with H11.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C013",
+      "claim": "FIDE's institutional record places the first official Chess Olympiad and first Women's World Championship in 1927.",
+      "source_ids": [
+        "H12",
+        "H13"
+      ],
+      "verification_status": "institutional_account_checked",
+      "page_or_span": null,
+      "limitation": "Does not describe every prior international team competition or woman player's participation.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C014",
+      "claim": "FIDE's account gives Menchik 10.5/11 in the 1927 women's competition.",
+      "source_ids": [
+        "H13"
+      ],
+      "verification_status": "institutional_account_checked",
+      "page_or_span": null,
+      "limitation": "Contemporaneous cross-table remains an independent check.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C015",
+      "claim": "FIDE records USSR accession to FIDE in 1947 and Botvinnik's first FIDE-organized world championship in 1948.",
+      "source_ids": [
+        "H12"
+      ],
+      "verification_status": "institutional_account_checked",
+      "page_or_span": null,
+      "limitation": "Organizational chronology, not proof of specific Soviet training doctrines.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C016",
+      "claim": "FIDE's timeline dates the first International Grandmaster titles to 1950.",
+      "source_ids": [
+        "H12"
+      ],
+      "verification_status": "institutional_account_checked",
+      "page_or_span": null,
+      "limitation": "Recipient list and award paperwork are further primary checks.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C017",
+      "claim": "FIDE's record gives the Fischer–Spassky championship match in Reykjavík to 1972.",
+      "source_ids": [
+        "H16"
+      ],
+      "verification_status": "institutional_account_checked",
+      "page_or_span": null,
+      "limitation": "Individual game scores and pre-match correspondence not checked.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C018",
+      "claim": "The first Karpov–Kasparov match was abandoned in February 1985 after 48 games, Karpov ahead 5–3 with 40 draws.",
+      "source_ids": [
+        "H15"
+      ],
+      "verification_status": "museum_account_checked",
+      "page_or_span": null,
+      "limitation": "Historical causes and decision process remain contested and need original statements.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C019",
+      "claim": "FIDE's retrospective record dates the title split beginning in 1993 and reunification in 2006.",
+      "source_ids": [
+        "H16"
+      ],
+      "verification_status": "institutional_account_checked",
+      "page_or_span": null,
+      "limitation": "Multiple concurrent title authorities require explicit naming.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C020",
+      "claim": "FIDE reports Judit Polgár's grandmaster title in 1991 and peak Elo 2735 in 2005.",
+      "source_ids": [
+        "H14"
+      ],
+      "verification_status": "institutional_biography_checked",
+      "page_or_span": null,
+      "limitation": "FIDE rating list/certificate to be separately checked in critical edition.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C021",
+      "claim": "Claude Shannon's Programming a Computer for Playing Chess appeared in Philosophical Magazine 41(314), March 1950, pp. 256–275.",
+      "source_ids": [
+        "H17"
+      ],
+      "verification_status": "primary_research_bibliographic_metadata_checked",
+      "page_or_span": "256–275",
+      "limitation": "Journal bibliographic page span, not a claim about a particular quoted passage.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C022",
+      "claim": "Shannon also published A Chess-Playing Machine in Scientific American in February 1950.",
+      "source_ids": [
+        "H18"
+      ],
+      "verification_status": "reproduction_cover_checked",
+      "page_or_span": null,
+      "limitation": "Separate work from the March 1950 technical paper.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C023",
+      "claim": "IBM reports Deep Blue beat Garry Kasparov in a six-game 1997 match, 3.5–2.5.",
+      "source_ids": [
+        "H19"
+      ],
+      "verification_status": "corporate_primary_history_checked",
+      "page_or_span": null,
+      "limitation": "Independent match scores and contemporary reporting still desirable.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C024",
+      "claim": "IBM's Deep Blue technical account cites specialized search chips, parallel search, evaluation and grandmaster-game data.",
+      "source_ids": [
+        "H20"
+      ],
+      "verification_status": "published_technical_abstract_checked",
+      "page_or_span": null,
+      "limitation": "Full technical paper not read end-to-end.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C025",
+      "claim": "DeepMind's December 2018 AlphaZero public report describes neural self-play learning and MCTS in chess, shogi and Go.",
+      "source_ids": [
+        "H21"
+      ],
+      "verification_status": "primary_developer_report_checked",
+      "page_or_span": null,
+      "limitation": "Claims about relative playing strength must carry published conditions.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C026",
+      "claim": "Stockfish reported merging NNUE evaluation in August 2020, while retaining alpha-beta/PVS search.",
+      "source_ids": [
+        "H22"
+      ],
+      "verification_status": "primary_developer_announcement_checked",
+      "page_or_span": null,
+      "limitation": "Historical implementation claim, not engine-wide statement for all later versions.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C027",
+      "claim": "DeepMind published an account of MuZero in December 2020, describing planning with learned dynamics.",
+      "source_ids": [
+        "H23"
+      ],
+      "verification_status": "primary_research_report_checked",
+      "page_or_span": null,
+      "limitation": "Does not imply that the system operates without environmental interactions.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C028",
+      "claim": "No source currently supplies a verified page-level textual claim for Botvinnik's purported training doctrine.",
+      "source_ids": [
+        "H12"
+      ],
+      "verification_status": "RESEARCH_GAP",
+      "page_or_span": null,
+      "limitation": "Retrieve Soviet primary training documents and audit exact original editions.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C029",
+      "claim": "No source currently supplies a verified page-level theory passage from Réti's original publications.",
+      "source_ids": [
+        "H10"
+      ],
+      "verification_status": "RESEARCH_GAP",
+      "page_or_span": null,
+      "limitation": "Retrieve Réti first editions independently rather than inferring from a named opening.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C030",
+      "claim": "The proposition that all Romantic-era chess lacked positional thought is unsupported.",
+      "source_ids": [
+        "H07",
+        "H08"
+      ],
+      "verification_status": "INTERPRETIVE_CAUTION",
+      "page_or_span": null,
+      "limitation": "Retrospective school label must be tested across broader game and publication samples.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C031",
+      "claim": "A champion's sporting result does not by itself prove intellectual priority for a general principle.",
+      "source_ids": [
+        "H08",
+        "H09"
+      ],
+      "verification_status": "INTERPRETIVE_CAUTION",
+      "page_or_span": null,
+      "limitation": "Need contemporaneous primary arguments and documented precedence.",
+      "pinpoint_verified": false
+    },
+    {
+      "id": "C032",
+      "claim": "Neural evaluation and adversarial search can coexist in a single engine, so they are not mutually exclusive epochs.",
+      "source_ids": [
+        "H21",
+        "H22"
+      ],
+      "verification_status": "PRIMARY_TECHNICAL_COMPARISON",
+      "page_or_span": null,
+      "limitation": "Compare exact dated engine/system revisions.",
+      "pinpoint_verified": false
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Capture Atlas — Distribution and Integrity Ledger
 
-**Status:** source catalogs and verification scripts are committed to this Git repository. A single GitHub Actions workflow generates a **separate, reproducibly rendered** release. The original ChatGPT binary files below have *not* been copied byte-for-byte into this repository or its releases.
+**Status (2026-11-05):** GitHub Actions **completed successfully** and published 20 reproducibly generated release assets. The combined 28,000-row CSV matches the original checksum **exactly** (SHA-256: `3ec49f8e53dbefd60bb3d8090546c42c05f06ee30f7715f83bbd165bcd585a85`). The original ChatGPT PDF/ZIP binary files below have *not* been copied byte-for-byte into this repository or its releases.
 
 ## Checkpoint of original files produced on 2026-11-05
 
@@ -36,7 +36,7 @@ The automated publication at [Capture Atlas v3 Releases](https://github.com/Sari
 - Seven separate 4–10-piece cut-out card decks and solution books
 - SHA256SUMS.txt for the newly built release artifacts
 
-The archive cannot be considered successfully published until the associated GitHub Actions job succeeds and the release assets are visible. Regenerated PDFs have distinct hashes and typographic layouts from the original ChatGPT files.
+**Verified publication:** [Successful GitHub Actions run #42032236673](https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42032236673) produced [20 visible release assets](https://github.com/SaridakisStamatisChristos/boardgames/releases/tag/capture-atlas-28000-v3). All build steps passed. Regenerated PDFs have distinct hashes and typographic layouts from the original ChatGPT files. The regenerated four-piece CSV.gz contains the same 380,390 enumerated winning positions but is **not byte-identical** to the original compressed archive.
 
 ## Preservation notes
 

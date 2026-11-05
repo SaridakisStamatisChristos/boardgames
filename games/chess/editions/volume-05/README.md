@@ -26,3 +26,8 @@ This is **not** a manufactured set of 10,000 quiz facts. Its 25-source catalogue
 No protected institutional image, scanned facsimile, copyrighted contemporary chess commentary or unattributed historical PGN is copied. The FIDE June/July 1924 founding chronology discrepancy and Nimzowitsch's serial/volume publication dates remain visible rather than silently harmonized.
 
 Ten documents and 11 final PDFs are built; human specialist historical peer review, original-page verification, broad primary chess-game scores, editing and complete publisher print proof are NOT complete. **Edition label: archival scholarly research draft only.**
+
+
+## One-book collected reading edition
+
+Volume V is now also available as **one complete 62-page PDF** and one editable Markdown manuscript. See [Volume V complete collected PDF](../../collected-editions/Chess_Codex_Volume_V_Collected_Draft.pdf), [combined editable Markdown](../../collected-editions/Chess_Codex_Volume_V_Collected_Draft.md), and the [six-volume catalogue](../../collected-editions/README.md). This is an unchanged source-preserving consolidation of the archived draft, not a human editorial approval or a final physical print proof.

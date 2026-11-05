@@ -22,3 +22,8 @@ Verified: all source PGNs legally replay, route FEN and next move agree, canonic
 Not verified: modern optimality of named source moves, all strategic interpretations, edition-specific historical attributions, complete critical review of each individual exercise, or a physical duplex printer proof. The limited engine sample agreed with the catalogued move 42/100 times; this is exactly why the source should not be called an engine-best-move dataset.
 
 **Release status: computational draft complete, publication-critical scholarly editing outstanding.** [Follow-up issue](https://github.com/SaridakisStamatisChristos/boardgames/issues/3).
+
+
+## One-book collected reading edition
+
+Volume III is now also available as **one complete 5,030-page PDF** and one editable Markdown manuscript. See [Volume III complete collected PDF](../../collected-editions/Chess_Codex_Volume_III_Collected_Draft.pdf), [combined editable Markdown](../../collected-editions/Chess_Codex_Volume_III_Collected_Draft.md), and the [six-volume catalogue](../../collected-editions/README.md). This is an unchanged source-preserving consolidation of the archived draft, not a human editorial approval or a final physical print proof.

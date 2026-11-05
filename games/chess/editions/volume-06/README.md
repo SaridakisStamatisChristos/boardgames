@@ -27,3 +27,8 @@ For orthodox starting position, depth 3, identical Python 3.12.16 + python-chess
 The text provides direct elementary mathematical arguments and reproducible tested code, but no automated formal theorem checker accepted these claims. Quiescence, a history-safe production TT, neural evaluation and full chess MCTS are analyzed conceptually, not fabricated as implemented engines. Original research-paper pages have not been independently audited end-to-end, hardware comparison evidence is not independently replicated, and specialist mathematical/chess peer review and complete physical print approval remain open.
 
 See the [Volume VI publication ledger](../../volume-06/PUBLICATION_LEDGER.md) and [open specialist verification issue](https://github.com/SaridakisStamatisChristos/boardgames/issues/6). Other five volumes remain separately categorized and linked from [the complete Chess Codex series](../../README.md).
+
+
+## One-book collected reading edition
+
+Volume VI is now also available as **one complete 44-page PDF** and one editable Markdown manuscript. See [Volume VI complete collected PDF](../../collected-editions/Chess_Codex_Volume_VI_Collected_Draft.pdf), [combined editable Markdown](../../collected-editions/Chess_Codex_Volume_VI_Collected_Draft.md), and the [six-volume catalogue](../../collected-editions/README.md). This is an unchanged source-preserving consolidation of the archived draft, not a human editorial approval or a final physical print proof.

@@ -24,3 +24,8 @@ Official Lichess CC0 January 2013 standard games: https://database.lichess.org/s
 - [Research/evidence ledger](../../volume-04/PUBLICATION_LEDGER.md) and [open specialist publication gates](https://github.com/SaridakisStamatisChristos/boardgames/issues/4).
 
 **Not peer-reviewed or final print-proofed.** Expert commentary for each example, stronger engine and model-game validation, physical duplex proof and explicit distribution licence are separate future gates.
+
+
+## One-book collected reading edition
+
+Volume IV is now also available as **one complete 4,548-page PDF** and one editable Markdown manuscript. See [Volume IV complete collected PDF](../../collected-editions/Chess_Codex_Volume_IV_Collected_Draft.pdf), [combined editable Markdown](../../collected-editions/Chess_Codex_Volume_IV_Collected_Draft.md), and the [six-volume catalogue](../../collected-editions/README.md). This is an unchanged source-preserving consolidation of the archived draft, not a human editorial approval or a final physical print proof.

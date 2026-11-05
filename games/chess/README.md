@@ -40,3 +40,20 @@ Run the GitHub Actions Chess Codex workflow to produce PDFs, data, QA reports, a
 - \`PUBLICATION_LEDGER.md\`: actual verified state and outstanding release work.
 
 Existing Solitaire Chess and Katamino projects in this repository remain separate and unchanged.
+
+## Collected single-book editions — 5 November 2026
+
+The original ten internal books in each volume have been brought together into **one complete searchable PDF and one editable Markdown manuscript per volume**. The four exercise volumes retain all **40,000** original study records and their ten complete answer books each, following their theory sections. No exercise PDFs, original positions, or solutions were selectively omitted; the printable cut cards remain in the original source archives.
+
+| Volume | Book | PDF pages | One-book editions |
+|---|---|---:|---|
+| I | The Encyclopedia of Chess Tactics | 5,183 | [PDF](collected-editions/Chess_Codex_Volume_I_Collected_Draft.pdf) · [Markdown](collected-editions/Chess_Codex_Volume_I_Collected_Draft.md) |
+| II | The Encyclopedia of Chess Endgames | 5,173 | [PDF](collected-editions/Chess_Codex_Volume_II_Collected_Draft.pdf) · [Markdown](collected-editions/Chess_Codex_Volume_II_Collected_Draft.md) |
+| III | The Encyclopedia of Chess Openings | 5,030 | [PDF](collected-editions/Chess_Codex_Volume_III_Collected_Draft.pdf) · [Markdown](collected-editions/Chess_Codex_Volume_III_Collected_Draft.md) |
+| IV | The Encyclopedia of Chess Strategy | 4,548 | [PDF](collected-editions/Chess_Codex_Volume_IV_Collected_Draft.pdf) · [Markdown](collected-editions/Chess_Codex_Volume_IV_Collected_Draft.md) |
+| V | The Evolution of Chess Thought | 62 | [PDF](collected-editions/Chess_Codex_Volume_V_Collected_Draft.pdf) · [Markdown](collected-editions/Chess_Codex_Volume_V_Collected_Draft.md) |
+| VI | The Mathematics and Algorithms of Chess | 44 | [PDF](collected-editions/Chess_Codex_Volume_VI_Collected_Draft.pdf) · [Markdown](collected-editions/Chess_Codex_Volume_VI_Collected_Draft.md) |
+
+The single-volume digital books are very large for I–IV (4,548–5,183 pages each); a physical binding would require separate print-volume engineering and is **not** represented as print approved. The published [independent publisher CI](https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42102478133) checked every original source archive hash, each SHA256-listed source member (309 in total), the ten 1,000-study datasets per volume, every original PDF page, exact output page conservation, and all 20 final-file checksums. Volume V and VI retain their already coherent original single-book PDFs and editable manuscripts **bit for bit**.
+
+[Browse the six collected editions and audit metadata](collected-editions/README.md). All six remain *drafts*, not final specialist peer-reviewed or physically print-proofed books.

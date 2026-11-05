@@ -11,3 +11,8 @@ The exact local Syzygy backend contains 290 file-level hashes, and all 10,000 ac
 [Production workflow](https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42063893767) | [Original source, manuscript and ledger](../../volume-02/README.md) | [Unresolved editorial tasks](https://github.com/SaridakisStamatisChristos/boardgames/issues/2)
 
 Release status: **Computational draft; verified exercise production, incomplete specialist review**.
+
+
+## One-book collected reading edition
+
+Volume II is now also available as **one complete 5,173-page PDF** and one editable Markdown manuscript. See [Volume II complete collected PDF](../../collected-editions/Chess_Codex_Volume_II_Collected_Draft.pdf), [combined editable Markdown](../../collected-editions/Chess_Codex_Volume_II_Collected_Draft.md), and the [six-volume catalogue](../../collected-editions/README.md). This is an unchanged source-preserving consolidation of the archived draft, not a human editorial approval or a final physical print proof.

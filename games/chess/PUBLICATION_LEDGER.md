@@ -85,3 +85,17 @@ The sixth planned volume has now produced a complete **ten-book original draft**
 CI: https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42090501954 . Permanent archive, exact SHA-256 hashes and evidence: [Volume VI](editions/volume-06/README.md) and [Volume VI ledger](volume-06/PUBLICATION_LEDGER.md).
 
 **Series reconciliation:** all SIX planned Chess Codex volumes now have source-backed **DRAFT** editions archived in GitHub. Volumes I–IV preserve **40,000 computationally audited study/exercise records** under distinct evidence conditions. Volume V adds a separate original **18,205-word history** (its 25-source, 32-claim dossier is not page-verified scholarship). Volume VI is a separate **16,603-word technical textbook**, not additional solved chess positions. The combined record count remains 40,000; the six editions are **NOT** peer-reviewed final critical publications. Specialist review, exact historical and mathematical citations, and physical publication preflight remain open.
+
+
+## Six one-book-per-volume editions — independent collation evidence, 2026-11-05
+
+Completed and committed source-preserving digital collation into one PDF plus one Markdown manuscript for each of Volumes I–VI. [The full publishing and QA workflow passed](https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42102478133); the six-volume [manifest](collected-editions/COLLECTED_EDITION_MANIFEST.json) records precise archived input SHA-256, individual component PDF page counts, source-study counts and output SHA-256.
+
+- Volume I: **5,183 pages**, 10,000 exercises and original full solutions; source 71 digest-verified archived members.
+- Volume II: **5,173 pages**, 10,000 tablebase-certified exercise records and complete solution books; 75 archived source members checked.
+- Volume III: **5,030 pages**, 10,000 opening route-context study records and complete companion solutions; 86 source members checked.
+- Volume IV: **4,548 pages**, 10,000 real-game strategy feature studies and complete original companion solutions; 77 source members checked.
+- Volume V: **62 pages**, the preexisting complete original historical anthology reused byte-for-byte; no manufactured extra exercises.
+- Volume VI: **44 pages**, the preexisting complete original mathematical textbook reused byte-for-byte; no manufactured extra exercises.
+
+**Total:** six unified digital books, **20,040 PDF pages**, **40,000 source-backed exercise records** across the first four. Checks included **all 309 original source archive checksum entries**, source ZIP hashes, source route counts, all 20 problem/solution PDFs per exercise volume, PDF page conservation, source/editorial monographs, and a 20-file final SHA-256 manifest. The reading editions exclude only cut-card duplicates and other original machine-readable datasets, which remain accessible in the immutable original source ZIP archives. **Not** a scholarly final publication claim or a proof that every strategic/opening recommendation is best.

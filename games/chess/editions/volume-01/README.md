@@ -12,3 +12,8 @@ The 2026-11-05 production campaign processed 6,193,530 source records and first 
 **Do not advertise the 100 sampled engine checks as 10,000 engine-validated puzzles.** Remaining engine passes, alternative-defense adjudication, per-position scholarly commentary, proofing and sign-off are explicit release gates. The original pedagogical manuscript is in [THEORY_OF_TACTICS](../../editorial/THEORY_OF_TACTICS.md).
 
 Source: https://database.lichess.org/ ; license of database exports CC0. This distribution excludes the Stockfish binary. All publication metadata reflects the CI-generated build; no hypothetical claims should be substituted for the generated report.
+
+
+## One-book collected reading edition
+
+Volume I is now also available as **one complete 5,183-page PDF** and one editable Markdown manuscript. See [Volume I complete collected PDF](../../collected-editions/Chess_Codex_Volume_I_Collected_Draft.pdf), [combined editable Markdown](../../collected-editions/Chess_Codex_Volume_I_Collected_Draft.md), and the [six-volume catalogue](../../collected-editions/README.md). This is an unchanged source-preserving consolidation of the archived draft, not a human editorial approval or a final physical print proof.

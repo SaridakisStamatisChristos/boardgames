@@ -356,8 +356,8 @@ def explanation(p):
     if tb.get("dtm") is not None:
         s+=" Reported DTM: "+str(tb["dtm"])+"."
     if p.get("mainline"):
-        s+=" Verified tablebase continuation (first up to 16 plies): "+
-           ", ".join(z["san"] for z in p["mainline"])+"."
+        s+=(" Verified tablebase continuation (first up to 16 plies): "+
+            ", ".join(z["san"] for z in p["mainline"])+".")
     return s+" Teaching focus: "+p["teaching_note"]+" Detailed causal annotation awaits editorial review."
 
 

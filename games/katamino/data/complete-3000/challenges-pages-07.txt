@@ -1,0 +1,1582 @@
+# Katamino_All_3000_Challenges.pdf — extracted text, part 7
+
+Page-order text export, NOT original PDF graphics or binary. Page markers preserved.
+
+<PARSED TEXT FOR PAGE: 237 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 10
+
+
+
+
+  A10-013-F                          PENTA 10        A10-013-I                      PENTA 10   A10-013-L                           PENTA 10
+
+  Pieces: F I L N P T V W X Z                        Pieces: F I L N P T V W X Z               Pieces: F I L N P T V W X Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+                                                           I
+                                                           I                                           L
+                                 F                         I                                           L
+                             F   F                         I                                           L
+                                 F   F                     I                                           L   L
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                          GUIDED / LEVEL 4
+
+
+
+
+  A10-014-F                          PENTA 10        A10-014-I                      PENTA 10   A10-014-L                           PENTA 10
+
+  Pieces: F I L P T U V W X Z                        Pieces: F I L P T U V W X Z               Pieces: F I L P T U V W X Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+                             F   F                         I
+                         F   F                             I
+                             F                             I
+                                                           I                                                       L
+                                                           I                                           L   L   L   L
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                          GUIDED / LEVEL 4
+
+
+
+
+  A10-015-F                          PENTA 10        A10-015-L                      PENTA 10   A10-015-N                           PENTA 10
+
+  Pieces: F L N P T U V W X Z                        Pieces: F L N P T U V W X Z               Pieces: F L N P T U V W X Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+
+
+                                     F
+                                 F   F   F                             L                                               N   N
+                                         F                 L   L   L   L                                                   N   N   N
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                          GUIDED / LEVEL 4
+
+
+
+
+  A10-016-I                          PENTA 10        A10-016-L                      PENTA 10   A10-016-N                           PENTA 10
+
+  Pieces: I L N P T U V W X Z                        Pieces: I L N P T U V W X Z               Pieces: I L N P T U V W X Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+        I                                                                   L   L   L   L
+        I                                                                               L                  N
+        I                                                                                                  N
+        I                                                                                             N    N
+        I                                                                                             N
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                          GUIDED / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                 CHALLENGES • 237
+<PARSED TEXT FOR PAGE: 238 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 10
+
+
+
+
+  A10-017-F                         PENTA 10         A10-017-I                      PENTA 10   A10-017-L                        PENTA 10
+
+  Pieces: F I L N P T U V Y Z                        Pieces: F I L N P T U V Y Z               Pieces: F I L N P T U V Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+                                F                          I
+                                F   F                      I                                           L
+                            F   F                          I                                           L
+                                                           I                                           L
+                                                           I                                           L   L
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                          GUIDED / LEVEL 4
+
+
+
+
+  A10-018-F                         PENTA 10         A10-018-I                      PENTA 10   A10-018-L                        PENTA 10
+
+  Pieces: F I L N P T U W Y Z                        Pieces: F I L N P T U W Y Z               Pieces: F I L N P T U W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+                            F   F                          I
+                                F   F                      I                                           L
+                                F                          I                                           L
+                                                           I                                           L
+                                                           I                                           L   L
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                          GUIDED / LEVEL 4
+
+
+
+
+  A10-019-F                         PENTA 10         A10-019-I                      PENTA 10   A10-019-L                        PENTA 10
+
+  Pieces: F I L N P T V W Y Z                        Pieces: F I L N P T V W Y Z               Pieces: F I L N P T V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+                                                           I
+                                F                          I
+                            F   F   F                      I
+                            F                              I                                                       L
+                                                           I                                           L   L   L   L
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                          GUIDED / LEVEL 4
+
+
+
+
+  A10-020-F                         PENTA 10         A10-020-I                      PENTA 10   A10-020-L                        PENTA 10
+
+  Pieces: F I L N P U V W Y Z                        Pieces: F I L N P U V W Y Z               Pieces: F I L N P U V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+                                                           I                                                            L   L   L   L
+                                                           I                                                                        L
+                            F                              I
+                            F   F   F                      I
+                                F                          I
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                          GUIDED / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                 CHALLENGES • 238
+<PARSED TEXT FOR PAGE: 239 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 10
+
+
+
+
+  A10-021-F                           PENTA 10       A10-021-I                      PENTA 10   A10-021-L                        PENTA 10
+
+  Pieces: F I L N T U V W Y Z                        Pieces: F I L N T U V W Y Z               Pieces: F I L N T U V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+                                                           I
+                          F                                I                                           L
+                          F   F   F                        I                                           L
+                              F                            I                                           L
+                                                           I                                           L   L
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                          GUIDED / LEVEL 4
+
+
+
+
+  A10-022-F                           PENTA 10       A10-022-I                      PENTA 10   A10-022-L                        PENTA 10
+
+  Pieces: F I L P T U V W Y Z                        Pieces: F I L P T U V W Y Z               Pieces: F I L P T U V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+                                                           I                                                            L   L   L   L
+                          F                                I                                                            L
+                      F   F   F                            I
+                              F                            I
+                                                           I
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                          GUIDED / LEVEL 4
+
+
+
+
+  A10-023-F                           PENTA 10       A10-023-I                      PENTA 10   A10-023-N                        PENTA 10
+
+  Pieces: F I N P T U V W Y Z                        Pieces: F I N P T U V W Y Z               Pieces: F I N P T U V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+                                                           I
+                          F                                I
+                      F   F                                I
+                          F   F                            I                                                                N   N
+                                                           I                                                        N   N   N
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                          GUIDED / LEVEL 4
+
+
+
+
+  A10-024-F                           PENTA 10       A10-024-L                      PENTA 10   A10-024-N                        PENTA 10
+
+  Pieces: F L N P T U V W Y Z                        Pieces: F L N P T U V W Y Z               Pieces: F L N P T U V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+
+
+                      F   F
+                  F   F
+                      F                                                L                                            N   N   N
+                                                           L   L   L   L                                        N   N
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                          GUIDED / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                              CHALLENGES • 239
+<PARSED TEXT FOR PAGE: 240 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 10
+
+
+
+
+  A10-025-I                            PENTA 10      A10-025-L                      PENTA 10   A10-025-N                      PENTA 10
+
+  Pieces: I L N P T U V W Y Z                        Pieces: I L N P T U V W Y Z               Pieces: I L N P T U V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+        I
+        I                                                                                                                     N
+        I                                                                                                                     N   N
+        I                                                                  L                                                      N
+        I                                                      L   L   L   L                                                      N
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                          GUIDED / LEVEL 4
+
+
+
+
+  A10-026-F                            PENTA 10      A10-026-I                      PENTA 10   A10-026-L                      PENTA 10
+
+  Pieces: F I L N P T U X Y Z                        Pieces: F I L N P T U X Y Z               Pieces: F I L N P T U X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+                                                           I
+                                                           I                                           L
+                   F                                       I                                           L
+               F   F                                       I                                           L
+                   F   F                                   I                                           L   L
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                          GUIDED / LEVEL 4
+
+
+
+
+  A10-027-F                            PENTA 10      A10-027-I                      PENTA 10   A10-027-L                      PENTA 10
+
+  Pieces: F I L N P T V X Y Z                        Pieces: F I L N P T V X Y Z               Pieces: F I L N P T V X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+                                                           I
+                                                           I
+                   F                                       I
+                   F   F                                   I                                                          L
+               F   F                                       I                                                          L   L   L   L
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                          GUIDED / LEVEL 4
+
+
+
+
+  A10-028-F                            PENTA 10      A10-028-I                      PENTA 10   A10-028-L                      PENTA 10
+
+  Pieces: F I L N P U V X Y Z                        Pieces: F I L N P U V X Y Z               Pieces: F I L N P U V X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+                           F                               I                                                          L   L   L   L
+                           F   F   F                       I                                                                      L
+                               F                           I
+                                                           I
+                                                           I
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                          GUIDED / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                              CHALLENGES • 240
+<PARSED TEXT FOR PAGE: 241 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 10
+
+
+
+
+  A10-029-F                          PENTA 10        A10-029-I                         PENTA 10   A10-029-L                      PENTA 10
+
+  Pieces: F I L N T U V X Y Z                        Pieces: F I L N T U V X Y Z                  Pieces: F I L N T U V X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                 Keep the colored piece fixed
+
+
+                                                           I
+                         F   F                             I                                               L
+                             F   F                         I                                               L
+                             F                             I                                               L
+                                                           I                                               L   L
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                             GUIDED / LEVEL 4
+
+
+
+
+  A10-030-F                          PENTA 10        A10-030-I                         PENTA 10   A10-030-L                      PENTA 10
+
+  Pieces: F I L P T U V X Y Z                        Pieces: F I L P T U V X Y Z                  Pieces: F I L P T U V X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                 Keep the colored piece fixed
+
+
+                         F                                 I                                                             L   L   L   L
+                         F   F   F                         I                                                                         L
+                             F                             I
+                                                           I
+                                                           I
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                             GUIDED / LEVEL 4
+
+
+
+
+  A10-030-P                          PENTA 10        A10-031-F                         PENTA 10   A10-031-I                      PENTA 10
+
+  Pieces: F I L P T U V X Y Z                        Pieces: F I N P T U V X Y Z                  Pieces: F I N P T U V X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                 Keep the colored piece fixed
+
+
+                                                                                                       I
+                                                                                                       I
+                                                                               F   F                   I
+                     P   P   P                                             F   F                       I
+                         P   P                                                 F                       I
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                             GUIDED / LEVEL 4
+
+
+
+
+  A10-031-N                          PENTA 10        A10-032-F                         PENTA 10   A10-032-L                      PENTA 10
+
+  Pieces: F I N P T U V X Y Z                        Pieces: F L N P T U V X Y Z                  Pieces: F L N P T U V X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                 Keep the colored piece fixed
+
+
+
+
+               N
+               N                                                   F
+           N   N                                                   F   F                                                             L
+           N                                                   F   F                                                     L   L   L   L
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                             GUIDED / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                 CHALLENGES • 241
+<PARSED TEXT FOR PAGE: 242 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 10
+
+
+
+
+  A10-032-N                           PENTA 10       A10-033-I                       PENTA 10   A10-033-L                      PENTA 10
+
+  Pieces: F L N P T U V X Y Z                        Pieces: I L N P T U V X Y Z                Pieces: I L N P T U V X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed               Keep the colored piece fixed
+
+
+                                                           I
+                                                           I                                             L
+                                      N   N                I                                             L
+                              N   N   N                    I                                             L
+                                                           I                                             L   L
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                           GUIDED / LEVEL 4
+
+
+
+
+  A10-033-N                           PENTA 10       A10-034-F                       PENTA 10   A10-034-I                      PENTA 10
+
+  Pieces: I L N P T U V X Y Z                        Pieces: F I L N P T W X Y Z                Pieces: F I L N P T W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed               Keep the colored piece fixed
+
+
+                      N   N   N                                                                      I
+                  N   N                                                                              I
+                                                                     F                               I
+                                                                     F   F                           I
+                                                                 F   F                               I
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                           GUIDED / LEVEL 4
+
+
+
+
+  A10-034-L                           PENTA 10       A10-035-F                       PENTA 10   A10-035-I                      PENTA 10
+
+  Pieces: F I L N P T W X Y Z                        Pieces: F I L N P U W X Y Z                Pieces: F I L N P U W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed               Keep the colored piece fixed
+
+
+                                                                                                     I
+                                                                         F   F                       I
+                                                                             F   F                   I
+                                          L                                  F                       I
+                              L   L   L   L                                                          I
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                           GUIDED / LEVEL 4
+
+
+
+
+  A10-035-L                           PENTA 10       A10-036-F                       PENTA 10   A10-036-I                      PENTA 10
+
+  Pieces: F I L N P U W X Y Z                        Pieces: F I L N T U W X Y Z                Pieces: F I L N T U W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed               Keep the colored piece fixed
+
+
+                  L   L   L   L                                                                      I
+                  L                                                                                  I
+                                                                     F                               I
+                                                                 F   F                               I
+                                                                     F   F                           I
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                           GUIDED / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                               CHALLENGES • 242
+<PARSED TEXT FOR PAGE: 243 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 10
+
+
+
+
+  A10-036-L                          PENTA 10        A10-037-F                         PENTA 10   A10-037-L                      PENTA 10
+
+  Pieces: F I L N T U W X Y Z                        Pieces: F L N P T U W X Y Z                  Pieces: F L N P T U W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                 Keep the colored piece fixed
+
+
+
+
+           L                                                                                           L
+           L                                                           F                               L
+           L                                                   F   F   F                               L
+           L   L                                                   F                                   L   L
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                             GUIDED / LEVEL 4
+
+
+
+
+  A10-037-N                          PENTA 10        A10-038-I                         PENTA 10   A10-038-L                      PENTA 10
+
+  Pieces: F L N P T U W X Y Z                        Pieces: I L N P T U W X Y Z                  Pieces: I L N P T U W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                 Keep the colored piece fixed
+
+
+                         N   N   N                         I                                                                         L
+                     N   N                                 I                                                                         L
+                                                           I                                                                         L
+                                                           I                                                                     L   L
+                                                           I
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                             GUIDED / LEVEL 4
+
+
+
+
+  A10-038-N                          PENTA 10        A10-039-F                         PENTA 10   A10-039-I                      PENTA 10
+
+  Pieces: I L N P T U W X Y Z                        Pieces: F I L N P V W X Y Z                  Pieces: F I L N P V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                 Keep the colored piece fixed
+
+
+                                                                                                       I
+                                                                                                       I
+                                                                               F                       I
+                             N   N                                             F   F                   I
+                                 N   N   N                                 F   F                       I
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                             GUIDED / LEVEL 4
+
+
+
+
+  A10-039-L                          PENTA 10        A10-040-F                         PENTA 10   A10-040-I                      PENTA 10
+
+  Pieces: F I L N P V W X Y Z                        Pieces: F I L P T V W X Y Z                  Pieces: F I L P T V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                 Keep the colored piece fixed
+
+
+                                     L   L                                 F   F                       I
+                                         L                             F   F                           I
+                                         L                                 F                           I
+                                         L                                                             I
+                                                                                                       I
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                             GUIDED / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                 CHALLENGES • 243
+<PARSED TEXT FOR PAGE: 244 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 10
+
+
+
+
+  A10-040-L                          PENTA 10        A10-041-F                      PENTA 10   A10-041-I                      PENTA 10
+
+  Pieces: F I L P T V W X Y Z                        Pieces: F I N P T V W X Y Z               Pieces: F I N P T V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+                                                                                                    I
+           L                                                                                        I
+           L                                                           F                            I
+           L                                                           F   F                        I
+           L   L                                                   F   F                            I
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                          GUIDED / LEVEL 4
+
+
+
+
+  A10-041-N                          PENTA 10        A10-042-F                      PENTA 10   A10-042-L                      PENTA 10
+
+  Pieces: F I N P T V W X Y Z                        Pieces: F L N P T V W X Y Z               Pieces: F L N P T V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+
+
+                                     N                                                              L
+                                     N                             F                                L
+                                     N   N                     F   F                                L
+                                         N                         F   F                            L   L
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                          GUIDED / LEVEL 4
+
+
+
+
+  A10-042-N                          PENTA 10        A10-043-I                      PENTA 10   A10-043-L                      PENTA 10
+
+  Pieces: F L N P T V W X Y Z                        Pieces: I L N P T V W X Y Z               Pieces: I L N P T V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+                                                           I
+                                                           I                                            L
+                                                           I                                            L
+                         N   N   N                         I                                            L
+                     N   N                                 I                                            L   L
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                          GUIDED / LEVEL 4
+
+
+
+
+  A10-043-N                          PENTA 10        A10-044-F                      PENTA 10   A10-044-I                      PENTA 10
+
+  Pieces: I L N P T V W X Y Z                        Pieces: F I L N U V W X Y Z               Pieces: F I L N U V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+                     N   N   N                                             F                        I
+                             N   N                                         F   F                    I
+                                                                       F   F                        I
+                                                                                                    I
+                                                                                                    I
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                          GUIDED / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                              CHALLENGES • 244
+<PARSED TEXT FOR PAGE: 245 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 10
+
+
+
+
+  A10-044-L                         PENTA 10         A10-045-F                             PENTA 10   A10-045-I                      PENTA 10
+
+  Pieces: F I L N U V W X Y Z                        Pieces: F I L P U V W X Y Z                      Pieces: F I L P U V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                     Keep the colored piece fixed
+
+
+                                                                                               F           I
+                                                                                       F   F   F           I
+                                                                                           F               I
+                                        L                                                                  I
+                            L   L   L   L                                                                  I
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                                 GUIDED / LEVEL 4
+
+
+
+
+  A10-045-L                         PENTA 10         A10-046-F                             PENTA 10   A10-046-L                      PENTA 10
+
+  Pieces: F I L P U V W X Y Z                        Pieces: F L N P U V W X Y Z                      Pieces: F L N P U V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                     Keep the colored piece fixed
+
+
+
+
+                                                                                                                                     L   L
+                                                                   F                                                                     L
+                            L                                      F   F                                                                 L
+                            L   L   L   L                      F   F                                                                     L
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                                 GUIDED / LEVEL 4
+
+
+
+
+  A10-046-N                         PENTA 10         A10-047-I                             PENTA 10   A10-047-L                      PENTA 10
+
+  Pieces: F L N P U V W X Y Z                        Pieces: I L N P U V W X Y Z                      Pieces: I L N P U V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                     Keep the colored piece fixed
+
+
+                                                           I
+            N                                              I
+            N                                              I
+        N   N                                              I                                                   L
+        N                                                  I                                                   L   L   L   L
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                                 GUIDED / LEVEL 4
+
+
+
+
+  A10-047-N                         PENTA 10         A10-048-F                             PENTA 10   A10-048-L                      PENTA 10
+
+  Pieces: I L N P U V W X Y Z                        Pieces: F L N T U V W X Y Z                      Pieces: F L N T U V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                     Keep the colored piece fixed
+
+
+                        N   N   N                                                  F
+                                N   N                                      F   F   F                       L
+                                                                               F                           L
+                                                                                                           L
+                                                                                                           L   L
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                                 GUIDED / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                         CHALLENGES • 245
+<PARSED TEXT FOR PAGE: 246 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 10
+
+
+
+
+  A10-048-N                            PENTA 10      A10-049-F                         PENTA 10   A10-049-I                         PENTA 10
+
+  Pieces: F L N T U V W X Y Z                        Pieces: F I P T U V W X Y Z                  Pieces: F I P T U V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                 Keep the colored piece fixed
+
+
+                   N   N   N                                                                           I
+               N   N                                                                                   I
+                                                                               F                       I
+                                                                               F   F   F               I
+                                                                                   F                   I
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                             GUIDED / LEVEL 4
+
+
+
+
+  A10-049-P                            PENTA 10      A10-050-F                         PENTA 10   A10-050-L                         PENTA 10
+
+  Pieces: F I P T U V W X Y Z                        Pieces: F L P T U V W X Y Z                  Pieces: F L P T U V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                 Keep the colored piece fixed
+
+
+
+
+                                                                   F
+           P   P                                                   F   F                                                                L
+           P   P   P                                           F   F                                                        L   L   L   L
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                             GUIDED / LEVEL 4
+
+
+
+
+  A10-050-P                            PENTA 10      A10-051-I                         PENTA 10   A10-051-L                         PENTA 10
+
+  Pieces: F L P T U V W X Y Z                        Pieces: I L P T U V W X Y Z                  Pieces: I L P T U V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                 Keep the colored piece fixed
+
+
+                       P   P   P                           I
+                           P   P                           I
+                                                           I
+                                                           I                                                           L
+                                                           I                                               L   L   L   L
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                             GUIDED / LEVEL 4
+
+
+
+
+  A10-051-P                            PENTA 10      A10-052-F                         PENTA 10   A10-052-N                         PENTA 10
+
+  Pieces: I L P T U V W X Y Z                        Pieces: F N P T U V W X Y Z                  Pieces: F N P T U V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                 Keep the colored piece fixed
+
+
+                               P   P
+                               P   P   P                               F
+                                                                   F   F   F
+                                                                           F                                   N   N
+                                                                                                      N    N   N
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                             GUIDED / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                     CHALLENGES • 246
+<PARSED TEXT FOR PAGE: 247 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 10
+
+
+
+
+  A10-052-P                         PENTA 10         A10-052-T                       PENTA 10   A10-053-L                      PENTA 10
+
+  Pieces: F N P T U V W X Y Z                        Pieces: F N P T U V W X Y Z                Pieces: L N P T U V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed               Keep the colored piece fixed
+
+
+                                    P   P                                T   T   T
+                                P   P   P                                    T
+                                                                             T
+                                                                                                                                   L
+                                                                                                                       L   L   L   L
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                           GUIDED / LEVEL 4
+
+
+
+
+  A10-053-N                         PENTA 10         A10-053-P                       PENTA 10   A10-053-T                      PENTA 10
+
+  Pieces: L N P T U V W X Y Z                        Pieces: L N P T U V W X Y Z                Pieces: L N P T U V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed               Keep the colored piece fixed
+
+
+                                                                                                    T
+                                                                                                    T   T   T
+                        N   N                                  P                                    T
+                            N   N   N                      P   P
+                                                           P   P
+
+
+
+  GUIDED / LEVEL 4                                   GUIDED / LEVEL 4                           GUIDED / LEVEL 4
+
+
+
+
+  B10-001                           PENTA 10         B10-002                         PENTA 10   B10-003                        PENTA 10
+
+  Pieces: F I L N P T U V W X                        Pieces: F I L N P T U V W Y                Pieces: F I L N P T U V X Y
+
+
+
+
+  FREE / LEVEL 4                                     FREE / LEVEL 4                             FREE / LEVEL 4
+
+
+
+
+  B10-004                           PENTA 10         B10-005                         PENTA 10   B10-006                        PENTA 10
+
+  Pieces: F I L N P T U W X Y                        Pieces: F I L N P T V W X Y                Pieces: F I L N P U V W X Y
+
+
+
+
+  FREE / LEVEL 4                                     FREE / LEVEL 4                             FREE / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                               CHALLENGES • 247
+<PARSED TEXT FOR PAGE: 248 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 10
+
+
+
+
+  B10-007                         PENTA 10           B10-008                       PENTA 10   B10-009                       PENTA 10
+
+  Pieces: F I L N T U V W X Y                        Pieces: F I L P T U V W X Y              Pieces: F L N P T U V W X Y
+
+
+
+
+  FREE / LEVEL 4                                     FREE / LEVEL 4                           FREE / LEVEL 4
+
+
+
+
+  B10-010                         PENTA 10           B10-011                       PENTA 10   B10-012                       PENTA 10
+
+  Pieces: I L N P T U V W X Y                        Pieces: F I L N P T U V W Z              Pieces: F I L N P T U V X Z
+
+
+
+
+  FREE / LEVEL 4                                     FREE / LEVEL 4                           FREE / LEVEL 4
+
+
+
+
+  B10-013                         PENTA 10           B10-014                       PENTA 10   B10-015                       PENTA 10
+
+  Pieces: F I L N P T V W X Z                        Pieces: F I L P T U V W X Z              Pieces: F L N P T U V W X Z
+
+
+
+
+  FREE / LEVEL 4                                     FREE / LEVEL 4                           FREE / LEVEL 4
+
+
+
+
+  B10-016                         PENTA 10           B10-017                       PENTA 10   B10-018                       PENTA 10
+
+  Pieces: I L N P T U V W X Z                        Pieces: F I L N P T U V Y Z              Pieces: F I L N P T U W Y Z
+
+
+
+
+  FREE / LEVEL 4                                     FREE / LEVEL 4                           FREE / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                            CHALLENGES • 248
+
+<PARSED TEXT FOR PAGE: 249 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 10
+
+
+
+
+  B10-019                         PENTA 10           B10-020                       PENTA 10   B10-021                       PENTA 10
+
+  Pieces: F I L N P T V W Y Z                        Pieces: F I L N P U V W Y Z              Pieces: F I L N T U V W Y Z
+
+
+
+
+  FREE / LEVEL 4                                     FREE / LEVEL 4                           FREE / LEVEL 4
+
+
+
+
+  B10-022                         PENTA 10           B10-023                       PENTA 10   B10-024                       PENTA 10
+
+  Pieces: F I L P T U V W Y Z                        Pieces: F I N P T U V W Y Z              Pieces: F L N P T U V W Y Z
+
+
+
+
+  FREE / LEVEL 4                                     FREE / LEVEL 4                           FREE / LEVEL 4
+
+
+
+
+  B10-025                         PENTA 10           B10-026                       PENTA 10   B10-027                       PENTA 10
+
+  Pieces: I L N P T U V W Y Z                        Pieces: F I L N P T U X Y Z              Pieces: F I L N P T V X Y Z
+
+
+
+
+  FREE / LEVEL 4                                     FREE / LEVEL 4                           FREE / LEVEL 4
+
+
+
+
+  B10-028                         PENTA 10           B10-029                       PENTA 10   B10-030                       PENTA 10
+
+  Pieces: F I L N P U V X Y Z                        Pieces: F I L N T U V X Y Z              Pieces: F I L P T U V X Y Z
+
+
+
+
+  FREE / LEVEL 4                                     FREE / LEVEL 4                           FREE / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                             CHALLENGES • 249
+<PARSED TEXT FOR PAGE: 250 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 10
+
+
+
+
+  B10-031                         PENTA 10           B10-032                       PENTA 10   B10-033                       PENTA 10
+
+  Pieces: F I N P T U V X Y Z                        Pieces: F L N P T U V X Y Z              Pieces: I L N P T U V X Y Z
+
+
+
+
+  FREE / LEVEL 4                                     FREE / LEVEL 4                           FREE / LEVEL 4
+
+
+
+
+  B10-034                         PENTA 10           B10-035                       PENTA 10   B10-036                       PENTA 10
+
+  Pieces: F I L N P T W X Y Z                        Pieces: F I L N P U W X Y Z              Pieces: F I L N T U W X Y Z
+
+
+
+
+  FREE / LEVEL 4                                     FREE / LEVEL 4                           FREE / LEVEL 4
+
+
+
+
+  B10-037                         PENTA 10           B10-038                       PENTA 10   B10-039                       PENTA 10
+
+  Pieces: F L N P T U W X Y Z                        Pieces: I L N P T U W X Y Z              Pieces: F I L N P V W X Y Z
+
+
+
+
+  FREE / LEVEL 4                                     FREE / LEVEL 4                           FREE / LEVEL 4
+
+
+
+
+  B10-040                         PENTA 10           B10-041                       PENTA 10   B10-042                       PENTA 10
+
+  Pieces: F I L P T V W X Y Z                        Pieces: F I N P T V W X Y Z              Pieces: F L N P T V W X Y Z
+
+
+
+
+  FREE / LEVEL 4                                     FREE / LEVEL 4                           FREE / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                            CHALLENGES • 250
+<PARSED TEXT FOR PAGE: 251 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 10
+
+
+
+
+  B10-043                         PENTA 10           B10-044                       PENTA 10   B10-045                       PENTA 10
+
+  Pieces: I L N P T V W X Y Z                        Pieces: F I L N U V W X Y Z              Pieces: F I L P U V W X Y Z
+
+
+
+
+  FREE / LEVEL 4                                     FREE / LEVEL 4                           FREE / LEVEL 4
+
+
+
+
+  B10-046                         PENTA 10           B10-047                       PENTA 10   B10-048                       PENTA 10
+
+  Pieces: F L N P U V W X Y Z                        Pieces: I L N P U V W X Y Z              Pieces: F L N T U V W X Y Z
+
+
+
+
+  FREE / LEVEL 4                                     FREE / LEVEL 4                           FREE / LEVEL 4
+
+
+
+
+  B10-049                         PENTA 10           B10-050                       PENTA 10   B10-051                       PENTA 10
+
+  Pieces: F I P T U V W X Y Z                        Pieces: F L P T U V W X Y Z              Pieces: I L P T U V W X Y Z
+
+
+
+
+  FREE / LEVEL 4                                     FREE / LEVEL 4                           FREE / LEVEL 4
+
+
+
+
+  B10-052                         PENTA 10           B10-053                       PENTA 10
+
+  Pieces: F N P T U V W X Y Z                        Pieces: L N P T U V W X Y Z
+
+
+
+
+  FREE / LEVEL 4                                     FREE / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                            CHALLENGES • 251
+<PARSED TEXT FOR PAGE: 252 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 11
+
+
+
+
+  A11-001-F                           PENTA 11       A11-001-I                           PENTA 11   A11-001-L                      PENTA 11
+
+  Pieces: F I L N P T U V W X Y                      Pieces: F I L N P T U V W X Y                  Pieces: F I L N P T U V W X Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                   Keep the colored piece fixed
+
+
+                                                         I
+                                                         I                                                 L
+                  F                                      I                                                 L
+              F   F                                      I                                                 L
+                  F   F                                  I                                                 L   L
+
+
+
+  GUIDED / LEVEL 5                                   GUIDED / LEVEL 5                               GUIDED / LEVEL 5
+
+
+
+
+  A11-001-N                           PENTA 11       A11-002-F                           PENTA 11   A11-002-I                      PENTA 11
+
+  Pieces: F I L N P T U V W X Y                      Pieces: F I L N P T U V W X Z                  Pieces: F I L N P T U V W X Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                   Keep the colored piece fixed
+
+
+                                                                                                       I
+                                                                                                       I
+                                                                                          F            I
+                      N   N                                                          F    F   F        I
+                          N   N   N                                                           F        I
+
+
+
+  GUIDED / LEVEL 5                                   GUIDED / LEVEL 5                               GUIDED / LEVEL 5
+
+
+
+
+  A11-002-L                           PENTA 11       A11-002-N                           PENTA 11   A11-003-F                      PENTA 11
+
+  Pieces: F I L N P T U V W X Z                      Pieces: F I L N P T U V W X Z                  Pieces: F I L N P T U V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                   Keep the colored piece fixed
+
+
+
+
+                                                                                                                       F   F
+                                                                                                                   F   F
+                      L                                                      N   N                                     F
+          L   L   L   L                                                          N   N    N
+
+
+
+  GUIDED / LEVEL 5                                   GUIDED / LEVEL 5                               GUIDED / LEVEL 5
+
+
+
+
+  A11-003-I                           PENTA 11       A11-003-L                           PENTA 11   A11-003-N                      PENTA 11
+
+  Pieces: F I L N P T U V W Y Z                      Pieces: F I L N P T U V W Y Z                  Pieces: F I L N P T U V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                   Keep the colored piece fixed
+
+
+      I
+      I
+      I
+      I                                                                  L                                                 N   N   N
+      I                                                      L   L   L   L                                             N   N
+
+
+
+  GUIDED / LEVEL 5                                   GUIDED / LEVEL 5                               GUIDED / LEVEL 5
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                     CHALLENGES • 252
+<PARSED TEXT FOR PAGE: 253 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 11
+
+
+
+
+  A11-004-F                       PENTA 11           A11-004-I                           PENTA 11   A11-004-L                            PENTA 11
+
+  Pieces: F I L N P T U V X Y Z                      Pieces: F I L N P T U V X Y Z                  Pieces: F I L N P T U V X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                   Keep the colored piece fixed
+
+
+                                                         I
+                                                         I
+                  F                                      I
+                  F   F                                  I                                                                                    L
+              F   F                                      I                                                                       L   L    L   L
+
+
+
+  GUIDED / LEVEL 5                                   GUIDED / LEVEL 5                               GUIDED / LEVEL 5
+
+
+
+
+  A11-004-N                       PENTA 11           A11-005-F                           PENTA 11   A11-005-I                            PENTA 11
+
+  Pieces: F I L N P T U V X Y Z                      Pieces: F I L N P T U W X Y Z                  Pieces: F I L N P T U W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                   Keep the colored piece fixed
+
+
+                                                                                                       I
+                                                                                                       I
+                                     N   N                               F                             I
+                             N   N   N                           F   F   F                             I
+                                                                     F                                 I
+
+
+
+  GUIDED / LEVEL 5                                   GUIDED / LEVEL 5                               GUIDED / LEVEL 5
+
+
+
+
+  A11-005-L                       PENTA 11           A11-005-N                           PENTA 11   A11-006-F                            PENTA 11
+
+  Pieces: F I L N P T U W X Y Z                      Pieces: F I L N P T U W X Y Z                  Pieces: F I L N P T V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                   Keep the colored piece fixed
+
+
+                                                                                 N   N   N
+          L                                                                  N   N
+          L                                                                                                      F
+          L                                                                                                  F   F
+          L   L                                                                                                  F   F
+
+
+
+  GUIDED / LEVEL 5                                   GUIDED / LEVEL 5                               GUIDED / LEVEL 5
+
+
+
+
+  A11-006-I                       PENTA 11           A11-006-L                           PENTA 11   A11-006-N                            PENTA 11
+
+  Pieces: F I L N P T V W X Y Z                      Pieces: F I L N P T V W X Y Z                  Pieces: F I L N P T V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                   Keep the colored piece fixed
+
+
+      I
+      I                                                      L
+      I                                                      L
+      I                                                      L                                                               N   N   N
+      I                                                      L   L                                                       N   N
+
+
+
+  GUIDED / LEVEL 5                                   GUIDED / LEVEL 5                               GUIDED / LEVEL 5
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                       CHALLENGES • 253
+<PARSED TEXT FOR PAGE: 254 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 11
+
+
+
+
+  A11-007-F                       PENTA 11           A11-007-I                               PENTA 11   A11-007-L                        PENTA 11
+
+  Pieces: F I L N P U V W X Y Z                      Pieces: F I L N P U V W X Y Z                      Pieces: F I L N P U V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                       Keep the colored piece fixed
+
+
+                                                         I
+                                                         I                                                                                L   L
+                  F                                      I                                                                                    L
+                  F   F                                  I                                                                                    L
+              F   F                                      I                                                                                    L
+
+
+
+  GUIDED / LEVEL 5                                   GUIDED / LEVEL 5                                   GUIDED / LEVEL 5
+
+
+
+
+  A11-007-N                       PENTA 11           A11-008-F                               PENTA 11   A11-008-I                        PENTA 11
+
+  Pieces: F I L N P U V W X Y Z                      Pieces: F I L N T U V W X Y Z                      Pieces: F I L N T U V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                       Keep the colored piece fixed
+
+
+                                                                                     F                     I
+              N                                                              F   F   F                     I
+              N                                                                  F                         I
+          N   N                                                                                            I
+          N                                                                                                I
+
+
+
+  GUIDED / LEVEL 5                                   GUIDED / LEVEL 5                                   GUIDED / LEVEL 5
+
+
+
+
+  A11-008-L                       PENTA 11           A11-008-N                               PENTA 11   A11-009-F                        PENTA 11
+
+  Pieces: F I L N T U V W X Y Z                      Pieces: F I L N T U V W X Y Z                      Pieces: F I L P T U V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                       Keep the colored piece fixed
+
+
+                                                                         N   N   N
+          L                                                        N     N
+          L                                                                                                          F
+          L                                                                                                          F   F
+          L   L                                                                                                  F   F
+
+
+
+  GUIDED / LEVEL 5                                   GUIDED / LEVEL 5                                   GUIDED / LEVEL 5
+
+
+
+
+  A11-009-I                       PENTA 11           A11-009-L                               PENTA 11   A11-009-P                        PENTA 11
+
+  Pieces: F I L P T U V W X Y Z                      Pieces: F I L P T U V W X Y Z                      Pieces: F I L P T U V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                       Keep the colored piece fixed
+
+
+      I                                                                                                                      P   P   P
+      I                                                                                                                          P   P
+      I
+      I                                                                                           L
+      I                                                                              L   L    L   L
+
+
+
+  GUIDED / LEVEL 5                                   GUIDED / LEVEL 5                                   GUIDED / LEVEL 5
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                           CHALLENGES • 254
+<PARSED TEXT FOR PAGE: 255 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 11
+
+
+
+
+  A11-010-F                             PENTA 11     A11-010-I                        PENTA 11   A11-010-N                      PENTA 11
+
+  Pieces: F I N P T U V W X Y Z                      Pieces: F I N P T U V W X Y Z               Pieces: F I N P T U V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                Keep the colored piece fixed
+
+
+                                                         I
+                    F                                    I
+                F   F   F                                I
+                        F                                I                                                      N   N
+                                                         I                                              N   N   N
+
+
+
+  GUIDED / LEVEL 5                                   GUIDED / LEVEL 5                            GUIDED / LEVEL 5
+
+
+
+
+  A11-010-P                             PENTA 11     A11-011-F                        PENTA 11   A11-011-L                      PENTA 11
+
+  Pieces: F I N P T U V W X Y Z                      Pieces: F L N P T U V W X Y Z               Pieces: F L N P T U V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                Keep the colored piece fixed
+
+
+                                         P   P
+                                    P    P   P
+                                                                                  F
+                                                                              F   F    F                        L
+                                                                                       F            L   L   L   L
+
+
+
+  GUIDED / LEVEL 5                                   GUIDED / LEVEL 5                            GUIDED / LEVEL 5
+
+
+
+
+  A11-011-N                             PENTA 11     A11-011-P                        PENTA 11   A11-012-I                      PENTA 11
+
+  Pieces: F L N P T U V W X Y Z                      Pieces: F L N P T U V W X Y Z               Pieces: I L N P T U V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                Keep the colored piece fixed
+
+
+                                                                                  P    P   P        I
+                                                                                  P    P            I
+                                                                                                    I
+                        N   N                                                                       I
+                            N   N   N                                                               I
+
+
+
+  GUIDED / LEVEL 5                                   GUIDED / LEVEL 5                            GUIDED / LEVEL 5
+
+
+
+
+  A11-012-L                             PENTA 11     A11-012-N                        PENTA 11   A11-012-P                      PENTA 11
+
+  Pieces: I L N P T U V W X Y Z                      Pieces: I L N P T U V W X Y Z               Pieces: I L N P T U V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                Keep the colored piece fixed
+
+
+
+
+                                                                          N   N                             P
+                                             L                                N   N    N                P   P
+                                L   L    L   L                                                          P   P
+
+
+
+  GUIDED / LEVEL 5                                   GUIDED / LEVEL 5                            GUIDED / LEVEL 5
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                  CHALLENGES • 255
+<PARSED TEXT FOR PAGE: 256 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 11
+
+
+
+
+  B11-001                         PENTA 11           B11-002                     PENTA 11   B11-003                     PENTA 11
+
+  Pieces: F I L N P T U V W X Y                      Pieces: F I L N P T U V W X Z          Pieces: F I L N P T U V W Y Z
+
+
+
+
+  FREE / LEVEL 5                                     FREE / LEVEL 5                         FREE / LEVEL 5
+
+
+
+
+  B11-004                         PENTA 11           B11-005                     PENTA 11   B11-006                     PENTA 11
+
+  Pieces: F I L N P T U V X Y Z                      Pieces: F I L N P T U W X Y Z          Pieces: F I L N P T V W X Y Z
+
+
+
+
+  FREE / LEVEL 5                                     FREE / LEVEL 5                         FREE / LEVEL 5
+
+
+
+
+  B11-007                         PENTA 11           B11-008                     PENTA 11   B11-009                     PENTA 11
+
+  Pieces: F I L N P U V W X Y Z                      Pieces: F I L N T U V W X Y Z          Pieces: F I L P T U V W X Y Z
+
+
+
+
+  FREE / LEVEL 5                                     FREE / LEVEL 5                         FREE / LEVEL 5
+
+
+
+
+  B11-010                         PENTA 11           B11-011                     PENTA 11   B11-012                     PENTA 11
+
+  Pieces: F I N P T U V W X Y Z                      Pieces: F L N P T U V W X Y Z          Pieces: I L N P T U V W X Y Z
+
+
+
+
+  FREE / LEVEL 5                                     FREE / LEVEL 5                         FREE / LEVEL 5
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                          CHALLENGES • 256
+<PARSED TEXT FOR PAGE: 257 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 12
+
+
+
+
+  A12-001-F                         PENTA 12         A12-001-I                      PENTA 12   A12-001-L                      PENTA 12
+
+  Pieces: F I L N P T U V W X Y Z                    Pieces: F I L N P T U V W X Y Z           Pieces: F I L N P T U V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+                                                        I
+                                                        I
+                                    F                   I
+                                F   F   F               I                                                       L
+                                        F               I                                           L   L   L   L
+
+
+
+  GUIDED / LEVEL 5                                   GUIDED / LEVEL 5                          GUIDED / LEVEL 5
+
+
+
+
+  A12-001-N                         PENTA 12         B12-001                        PENTA 12
+
+  Pieces: F I L N P T U V W X Y Z                    Pieces: F I L N P T U V W X Y Z
+  Keep the colored piece fixed
+
+
+
+
+                        N   N
+                            N   N   N
+
+
+
+  GUIDED / LEVEL 5                                   FREE / LEVEL 5
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                              CHALLENGES • 257

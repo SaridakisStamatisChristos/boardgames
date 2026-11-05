@@ -1,0 +1,148 @@
+{
+  "counts": [
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000
+  ],
+  "duplicate_candidates": 0,
+  "editorially_verified": 0,
+  "engine": {
+    "binary_sha256": "00628bd9c9855c1b7ff93d7f8d51b413586cdc6336fe637f9a14a61531a05aca",
+    "depth": 12,
+    "hash_mb": 64,
+    "id": {
+      "author": "the Stockfish developers (see AUTHORS file)",
+      "name": "Stockfish 16"
+    },
+    "multipv": 2,
+    "path": "/usr/games/stockfish",
+    "review_scope": "round-robin selection across ten books",
+    "threads": 1
+  },
+  "engine_agreeing": 100,
+  "engine_checked": 100,
+  "engine_disagreements": [],
+  "full_selection": true,
+  "generated_books": [
+    {
+      "book": 1,
+      "count": 1000,
+      "name": "Forks, Pins and Skewers"
+    },
+    {
+      "book": 2,
+      "count": 1000,
+      "name": "Discovered Attacks and Double Checks"
+    },
+    {
+      "book": 3,
+      "count": 1000,
+      "name": "Deflections and Decoys"
+    },
+    {
+      "book": 4,
+      "count": 1000,
+      "name": "Interference and Overloading"
+    },
+    {
+      "book": 5,
+      "count": 1000,
+      "name": "Clearance, Intermezzo and Quiet Moves"
+    },
+    {
+      "book": 6,
+      "count": 1000,
+      "name": "Mating Nets and King Attacks"
+    },
+    {
+      "book": 7,
+      "count": 1000,
+      "name": "Pawn Tactics and Promotion"
+    },
+    {
+      "book": 8,
+      "count": 1000,
+      "name": "Sacrifices and Material Imbalances"
+    },
+    {
+      "book": 9,
+      "count": 1000,
+      "name": "Defensive Tactics and Counterplay"
+    },
+    {
+      "book": 10,
+      "count": 1000,
+      "name": "Compound Combinations and Calculation"
+    }
+  ],
+  "invalid_examples": [],
+  "invalid_solution": 0,
+  "legal_verified": 10000,
+  "publication_ready": false,
+  "rating_bands": [
+    [
+      333,
+      334,
+      333
+    ],
+    [
+      333,
+      334,
+      333
+    ],
+    [
+      333,
+      334,
+      333
+    ],
+    [
+      333,
+      334,
+      333
+    ],
+    [
+      333,
+      334,
+      333
+    ],
+    [
+      333,
+      334,
+      333
+    ],
+    [
+      333,
+      334,
+      333
+    ],
+    [
+      333,
+      334,
+      333
+    ],
+    [
+      333,
+      334,
+      333
+    ],
+    [
+      333,
+      334,
+      333
+    ]
+  ],
+  "records_scanned": 6193530,
+  "rejected_filter": 2091521,
+  "source": "https://database.lichess.org/lichess_db_puzzle.csv.zst",
+  "source_hash_scope": "whole compressed/source file",
+  "source_hashed_bytes": 309751173,
+  "source_sha256": "7b0d235fa40cfd7fdb7df1fec56a96b3b6ee1496b32ed2eb05be90d0ebf94253",
+  "target": 10000
+}

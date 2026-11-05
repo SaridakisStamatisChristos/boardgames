@@ -1,0 +1,1035 @@
+{
+  "all_records_legally_replayed": 3865,
+  "all_source_route_moments": 37700,
+  "completed_at_utc": "2026-11-05T16:55:52.379429+00:00",
+  "distribution_status": "computational draft",
+  "editorially_reviewed": 0,
+  "engine_agreeing": 42,
+  "engine_binary_sha256": "00628bd9c9855c1b7ff93d7f8d51b413586cdc6336fe637f9a14a61531a05aca",
+  "engine_depth_requested": 12,
+  "engine_disagreements": [
+    {
+      "book": 1,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "c7c5",
+          "f8e7"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "c7c5",
+        "score_pov_active": "-19",
+        "source_next_uci": "f8e7"
+      },
+      "route_id": "OP-bffde41b5693b72fb26d"
+    },
+    {
+      "book": 1,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "d5d4",
+          "a7a5"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "d5d4",
+        "score_pov_active": "-18",
+        "source_next_uci": "c7c5"
+      },
+      "route_id": "OP-e2107c5ae02988516745"
+    },
+    {
+      "book": 1,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "d5b6",
+          "d5c3"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "d5b6",
+        "score_pov_active": "-14",
+        "source_next_uci": "f8c5"
+      },
+      "route_id": "OP-34f29802eae148f60ee3"
+    },
+    {
+      "book": 1,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "d2d4",
+          "d2d3"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "d2d4",
+        "score_pov_active": "-36",
+        "source_next_uci": "d1h5"
+      },
+      "route_id": "OP-34bd12ec792a1ebe479d"
+    },
+    {
+      "book": 1,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "c2c4",
+          "g2g3"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "c2c4",
+        "score_pov_active": "+26",
+        "source_next_uci": "g2g3"
+      },
+      "route_id": "OP-26e7cc670464d79d1e2e"
+    },
+    {
+      "book": 2,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "f1d3",
+          "a2a4"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "f1d3",
+        "score_pov_active": "+19",
+        "source_next_uci": "f1c4"
+      },
+      "route_id": "OP-e4699ea8a5dc14ff52ac"
+    },
+    {
+      "book": 2,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "c7c6",
+          "a7a5"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "c7c6",
+        "score_pov_active": "-58",
+        "source_next_uci": "b8c6"
+      },
+      "route_id": "OP-08d94350d4c2a989176a"
+    },
+    {
+      "book": 2,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "a7a6",
+          "f8g7"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "a7a6",
+        "score_pov_active": "-22",
+        "source_next_uci": "f8g7"
+      },
+      "route_id": "OP-f5039c15f3f6c6979a21"
+    },
+    {
+      "book": 2,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "d7d5",
+          "g8f6"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "d7d5",
+        "score_pov_active": "-31",
+        "source_next_uci": "f7f5"
+      },
+      "route_id": "OP-aca7ed4f8cb4bea1af20"
+    },
+    {
+      "book": 2,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "e2e4",
+          "d2d4"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "e2e4",
+        "score_pov_active": "+47",
+        "source_next_uci": "d2d4"
+      },
+      "route_id": "OP-15fe291b77a12b1515af"
+    },
+    {
+      "book": 2,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "c1e3",
+          "c1g5"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "c1e3",
+        "score_pov_active": "+35",
+        "source_next_uci": "d4d5"
+      },
+      "route_id": "OP-127408d3773e7faf2060"
+    },
+    {
+      "book": 2,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "e2e4",
+          "d2d4"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "e2e4",
+        "score_pov_active": "+47",
+        "source_next_uci": "d2d4"
+      },
+      "route_id": "OP-7e47499e6361ec8e916c"
+    },
+    {
+      "book": 2,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "f8b4",
+          "d7d5"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "f8b4",
+        "score_pov_active": "-59",
+        "source_next_uci": "f8e7"
+      },
+      "route_id": "OP-7c0409fc8934c715963a"
+    },
+    {
+      "book": 3,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "d5e4",
+          "e7e5"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "d5e4",
+        "score_pov_active": "-42",
+        "source_next_uci": "e7e5"
+      },
+      "route_id": "OP-54020cb84ab2ce3b34b0"
+    },
+    {
+      "book": 3,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "d5b6",
+          "d5b4"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "d5b6",
+        "score_pov_active": "-72",
+        "source_next_uci": "d5f4"
+      },
+      "route_id": "OP-373869b6960c93a226d2"
+    },
+    {
+      "book": 3,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "e7e5",
+          "c7c5"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "e7e5",
+        "score_pov_active": "-43",
+        "source_next_uci": "b8c6"
+      },
+      "route_id": "OP-b74ba0c703ab1e1f0fb4"
+    },
+    {
+      "book": 3,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "d4d5",
+          "d4e5"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "d4d5",
+        "score_pov_active": "+71",
+        "source_next_uci": "d4e5"
+      },
+      "route_id": "OP-26bba1e4889566c27fa0"
+    },
+    {
+      "book": 4,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "h7h6",
+          "f8e7"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "h7h6",
+        "score_pov_active": "0",
+        "source_next_uci": "b8c6"
+      },
+      "route_id": "OP-ea800ff9fe5599591e13"
+    },
+    {
+      "book": 4,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "e7e6",
+          "e7e5"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "e7e6",
+        "score_pov_active": "-15",
+        "source_next_uci": "d7d6"
+      },
+      "route_id": "OP-0b2817fb5070b8cf4a66"
+    },
+    {
+      "book": 4,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "d1d3",
+          "d1d2"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "d1d3",
+        "score_pov_active": "+64",
+        "source_next_uci": "d1d2"
+      },
+      "route_id": "OP-b20f34b40490071caed5"
+    },
+    {
+      "book": 5,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "b1c3",
+          "e4e5"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "b1c3",
+        "score_pov_active": "+65",
+        "source_next_uci": "e4e5"
+      },
+      "route_id": "OP-41c8eba9c64e0634b5e5"
+    },
+    {
+      "book": 5,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "c3e2",
+          "c3b1"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "c3e2",
+        "score_pov_active": "+62",
+        "source_next_uci": "c1g5"
+      },
+      "route_id": "OP-76e6b28322f567f785c2"
+    },
+    {
+      "book": 5,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "f1c4",
+          "f3d4"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "f1c4",
+        "score_pov_active": "+9",
+        "source_next_uci": "c2c3"
+      },
+      "route_id": "OP-4ae75df58b4a73669e59"
+    },
+    {
+      "book": 5,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "b8c6",
+          "f8e7"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "b8c6",
+        "score_pov_active": "+51",
+        "source_next_uci": "f8e7"
+      },
+      "route_id": "OP-190042bdf774f721a636"
+    },
+    {
+      "book": 5,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "g1f3",
+          "b1c3"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "g1f3",
+        "score_pov_active": "-67",
+        "source_next_uci": "d1h5"
+      },
+      "route_id": "OP-9de2a6cc5c7aadb5205b"
+    },
+    {
+      "book": 5,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "d6d5",
+          "b8c6"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "d6d5",
+        "score_pov_active": "-56",
+        "source_next_uci": "e4f6"
+      },
+      "route_id": "OP-59480fad8dd70470bfca"
+    },
+    {
+      "book": 5,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "g8f6",
+          "f8c5"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "g8f6",
+        "score_pov_active": "-38",
+        "source_next_uci": "f8c5"
+      },
+      "route_id": "OP-507f3ef386b59c8e60f5"
+    },
+    {
+      "book": 6,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "c4d3",
+          "c1b2"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "c4d3",
+        "score_pov_active": "-8",
+        "source_next_uci": "c1b2"
+      },
+      "route_id": "OP-dd9a73fa22c460dfde6a"
+    },
+    {
+      "book": 6,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "d4d3",
+          "e8c8"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "d4d3",
+        "score_pov_active": "+46",
+        "source_next_uci": "e8c8"
+      },
+      "route_id": "OP-fcbb16820bfef1cdbf1b"
+    },
+    {
+      "book": 6,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "f6e4",
+          "f8e7"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "f6e4",
+        "score_pov_active": "-27",
+        "source_next_uci": "d7d6"
+      },
+      "route_id": "OP-ea49abaf9a9eaba78757"
+    },
+    {
+      "book": 6,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "f7f5",
+          "e6f5"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "f7f5",
+        "score_pov_active": "-39",
+        "source_next_uci": "e4f2"
+      },
+      "route_id": "OP-d98b428f97a9dafd65d0"
+    },
+    {
+      "book": 6,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "c5b4",
+          "c6b4"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "c5b4",
+        "score_pov_active": "+50",
+        "source_next_uci": "c5b6"
+      },
+      "route_id": "OP-6df4d24a7299366e6a55"
+    },
+    {
+      "book": 6,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "d2d4",
+          "f1b5"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "d2d4",
+        "score_pov_active": "+38",
+        "source_next_uci": "f1c4"
+      },
+      "route_id": "OP-41ae07601e0ce9c2af2a"
+    },
+    {
+      "book": 6,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "a7a6",
+          "g8f6"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "a7a6",
+        "score_pov_active": "-15",
+        "source_next_uci": "f8c5"
+      },
+      "route_id": "OP-cc5a4164716ddb5c7ae0"
+    },
+    {
+      "book": 6,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "b7b5",
+          "f8e7"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "b7b5",
+        "score_pov_active": "-47",
+        "source_next_uci": "f6e4"
+      },
+      "route_id": "OP-3927aecb1df6bba2426b"
+    },
+    {
+      "book": 6,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "c2c3",
+          "e1g1"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "c2c3",
+        "score_pov_active": "+71",
+        "source_next_uci": "e1g1"
+      },
+      "route_id": "OP-515777bd99fbf72fc729"
+    },
+    {
+      "book": 7,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "g1f3",
+          "b1c3"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "g1f3",
+        "score_pov_active": "+64",
+        "source_next_uci": "b1c3"
+      },
+      "route_id": "OP-5c89e40f70f7f8ce609f"
+    },
+    {
+      "book": 7,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "g8f6",
+          "a7a6"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "g8f6",
+        "score_pov_active": "-24",
+        "source_next_uci": "a7a6"
+      },
+      "route_id": "OP-567114557ffd33e5804f"
+    },
+    {
+      "book": 7,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "e7c5",
+          "d5d4"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "e7c5",
+        "score_pov_active": "-36",
+        "source_next_uci": "d5d4"
+      },
+      "route_id": "OP-ddf4280f83890333526d"
+    },
+    {
+      "book": 7,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "g1f3",
+          "c1f4"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "g1f3",
+        "score_pov_active": "-1",
+        "source_next_uci": "c1g5"
+      },
+      "route_id": "OP-36abf76628817d106826"
+    },
+    {
+      "book": 7,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "d5c4",
+          "c7c6"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "d5c4",
+        "score_pov_active": "-27",
+        "source_next_uci": "c7c6"
+      },
+      "route_id": "OP-047d49ecc5d00dbd130a"
+    },
+    {
+      "book": 7,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "e2e4",
+          "d2d4"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "e2e4",
+        "score_pov_active": "+32",
+        "source_next_uci": "d2d4"
+      },
+      "route_id": "OP-63e6f60c571bbd1ee923"
+    },
+    {
+      "book": 8,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "d5c4",
+          "h7h6"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "d5c4",
+        "score_pov_active": "-9",
+        "source_next_uci": "c7c6"
+      },
+      "route_id": "OP-9375a60f5285d0ca552e"
+    },
+    {
+      "book": 8,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "c8g4",
+          "b8d7"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "c8g4",
+        "score_pov_active": "-28",
+        "source_next_uci": "c8f5"
+      },
+      "route_id": "OP-be7808f1f31a7911a565"
+    },
+    {
+      "book": 8,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "c7c5",
+          "g8f6"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "c7c5",
+        "score_pov_active": "-28",
+        "source_next_uci": "g8f6"
+      },
+      "route_id": "OP-a113b0b00003e70fd17e"
+    },
+    {
+      "book": 8,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "d4c5",
+          "c4e2"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "d4c5",
+        "score_pov_active": "+14",
+        "source_next_uci": "e1g1"
+      },
+      "route_id": "OP-00b60f9d30e4599e4ff2"
+    },
+    {
+      "book": 8,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "g1f3",
+          "d1a4"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "g1f3",
+        "score_pov_active": "+24",
+        "source_next_uci": "f1c4"
+      },
+      "route_id": "OP-266848658a685eee5223"
+    },
+    {
+      "book": 9,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "d2f4",
+          "f1c1"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "d2f4",
+        "score_pov_active": "+26",
+        "source_next_uci": "f1c1"
+      },
+      "route_id": "OP-55704ff9525b01428003"
+    },
+    {
+      "book": 9,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "a2a3",
+          "e2e3"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "a2a3",
+        "score_pov_active": "+64",
+        "source_next_uci": "g2g3"
+      },
+      "route_id": "OP-3bc8015704dfe1c2174f"
+    },
+    {
+      "book": 9,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "b2b3",
+          "f1d1"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "b2b3",
+        "score_pov_active": "+42",
+        "source_next_uci": "b1d2"
+      },
+      "route_id": "OP-a499bf94bcf6a369b723"
+    },
+    {
+      "book": 9,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "e8g8",
+          "f6e4"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "e8g8",
+        "score_pov_active": "-29",
+        "source_next_uci": "f6e4"
+      },
+      "route_id": "OP-d85afc3ca2a91f374dbf"
+    },
+    {
+      "book": 9,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "c7c5",
+          "b7b6"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "c7c5",
+        "score_pov_active": "-23",
+        "source_next_uci": "b7b6"
+      },
+      "route_id": "OP-8cd67d8746ea2346e278"
+    },
+    {
+      "book": 9,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "g1f3",
+          "g2g3"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "g1f3",
+        "score_pov_active": "+35",
+        "source_next_uci": "b1c3"
+      },
+      "route_id": "OP-a259043f43e40c28c4b7"
+    },
+    {
+      "book": 10,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "c4b5",
+          "d4d5"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "c4b5",
+        "score_pov_active": "+50",
+        "source_next_uci": "f3d2"
+      },
+      "route_id": "OP-0c96b66e3f6a11ac1177"
+    },
+    {
+      "book": 10,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "c1d2",
+          "g1f3"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "c1d2",
+        "score_pov_active": "+15",
+        "source_next_uci": "g1f3"
+      },
+      "route_id": "OP-9b4ba40df06d7fcc2919"
+    },
+    {
+      "book": 10,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "h2h3",
+          "f1e2"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "h2h3",
+        "score_pov_active": "+60",
+        "source_next_uci": "f2f3"
+      },
+      "route_id": "OP-3995cb1e8e75fe5e31c0"
+    },
+    {
+      "book": 10,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "e8g8",
+          "d7d6"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "e8g8",
+        "score_pov_active": "-55",
+        "source_next_uci": "d7d6"
+      },
+      "route_id": "OP-deeca90678a7f8a0be7e"
+    },
+    {
+      "book": 10,
+      "evidence": {
+        "agrees_with_source": false,
+        "candidates": [
+          "c7c6",
+          "e7e6"
+        ],
+        "depth_reported": 12,
+        "depth_requested": 12,
+        "engine_best_uci": "c7c6",
+        "score_pov_active": "-34",
+        "source_next_uci": "g7g6"
+      },
+      "route_id": "OP-cbd597139657517f50b0"
+    }
+  ],
+  "engine_does_not_certify_source_as_optimal": true,
+  "engine_hash_mb": 64,
+  "engine_identity": {
+    "author": "the Stockfish developers (see AUTHORS file)",
+    "name": "Stockfish 16"
+  },
+  "engine_multipv": 2,
+  "engine_path": "/usr/games/stockfish",
+  "engine_reviewed": 100,
+  "engine_threads": 1,
+  "graph_directed_edges": 8192,
+  "graph_named_terminals": 3865,
+  "graph_nodes_reached_by_distinct_route_histories": 590,
+  "graph_nodes_with_multiple_documented_continuations": 1284,
+  "graph_position_nodes": 7983,
+  "publication_ready": false,
+  "selected_by_book": [
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000
+  ],
+  "selected_fen_and_next_uci_legally_replayed": 10000,
+  "selected_route_moments": 10000,
+  "selected_unique_position_keys": 3690,
+  "selected_unique_position_move_edges": 5574,
+  "selected_unique_route_ids": 10000,
+  "source_dir": "games/chess/build/opening-source",
+  "source_files": {
+    "COPYING.txt": {
+      "bytes": 7048,
+      "rows": null,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "source_url": "https://raw.githubusercontent.com/lichess-org/chess-openings/3fd6ce992679e4d991a6bb4dade71f2b826c568a/COPYING.txt"
+    },
+    "README.md": {
+      "bytes": 2769,
+      "rows": null,
+      "sha256": "bf7f1a1dc5de97559d34371a46f9d4f83fdcba461feb33d7703479f1740d1a38",
+      "source_url": "https://raw.githubusercontent.com/lichess-org/chess-openings/3fd6ce992679e4d991a6bb4dade71f2b826c568a/README.md"
+    },
+    "a.tsv": {
+      "bytes": 67257,
+      "rows": 823,
+      "sha256": "3282e4c9155289a29224f9a85fba0decb46efa35c2fa5e39662d2ac48fb0f793",
+      "source_url": "https://raw.githubusercontent.com/lichess-org/chess-openings/3fd6ce992679e4d991a6bb4dade71f2b826c568a/a.tsv"
+    },
+    "b.tsv": {
+      "bytes": 78137,
+      "rows": 781,
+      "sha256": "2744a3890879bd9dce79093147fe5b6c3a9d9d42a3388af698e67b6829be1c48",
+      "source_url": "https://raw.githubusercontent.com/lichess-org/chess-openings/3fd6ce992679e4d991a6bb4dade71f2b826c568a/b.tsv"
+    },
+    "c.tsv": {
+      "bytes": 132304,
+      "rows": 1250,
+      "sha256": "45e843c7b7e79a0d04d5bda879c9bd23f5a10974488bd8615e4f4c5d0749986f",
+      "source_url": "https://raw.githubusercontent.com/lichess-org/chess-openings/3fd6ce992679e4d991a6bb4dade71f2b826c568a/c.tsv"
+    },
+    "d.tsv": {
+      "bytes": 73318,
+      "rows": 644,
+      "sha256": "1cf4057a8aece94f27bb3f278ad410ee2844831a642364eeceaafa091dbcceda",
+      "source_url": "https://raw.githubusercontent.com/lichess-org/chess-openings/3fd6ce992679e4d991a6bb4dade71f2b826c568a/d.tsv"
+    },
+    "e.tsv": {
+      "bytes": 44061,
+      "rows": 367,
+      "sha256": "48c6f6645b031a5937c8386839debab0e2e48837251687ba1afb6369677f8546",
+      "source_url": "https://raw.githubusercontent.com/lichess-org/chess-openings/3fd6ce992679e4d991a6bb4dade71f2b826c568a/e.tsv"
+    }
+  },
+  "source_licenses": "CC0",
+  "source_move_is_uniquely_best": "NOT CLAIMED",
+  "source_repository": "https://github.com/lichess-org/chess-openings",
+  "source_revision": "3fd6ce992679e4d991a6bb4dade71f2b826c568a",
+  "source_rows_by_book": [
+    650,
+    173,
+    621,
+    160,
+    827,
+    423,
+    474,
+    170,
+    220,
+    147
+  ],
+  "total_source_rows": 3865
+}

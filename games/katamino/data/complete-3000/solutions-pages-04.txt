@@ -1,0 +1,2778 @@
+# Katamino_All_3000_Solutions.pdf — extracted text, part 4
+
+Page-ordered text export; NOT the original PDF diagrams or binary. Page markers preserved.
+
+<PARSED TEXT FOR PAGE: 92 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-101-F                              PENTA 7     A07-101-I                               PENTA 7   A07-101-N                            PENTA 7
+
+  Pieces: F I N P U V Z                              Pieces: F I N P U V Z                             Pieces: F I N P U V Z
+
+
+
+             I   V   V   V   F   U   U                          I   V    V   V   F   U   U                      I   V   V   V   F   U   U
+             I   V   Z   Z   F   F   U                          I   V    Z   Z   F   F   U                      I   V   Z   Z   F   F   U
+             I   V   Z   F   F   U   U                          I   V    Z   F   F   U   U                      I   V   Z   F   F   U   U
+             I   Z   Z   N   N   P   P                          I   Z    Z   N   N   P   P                      I   Z   Z   N   N   P   P
+             I   N   N   N   P   P   P                          I   N    N   N   P   P   P                      I   N   N   N   P   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-102-F                              PENTA 7     A07-102-L                               PENTA 7   A07-102-N                            PENTA 7
+
+  Pieces: F L N P U V Z                              Pieces: F L N P U V Z                             Pieces: F L N P U V Z
+
+
+
+             V   V   V   Z   U   U   U                          V   V    V   Z   U   U   U                      V   V   V   Z   U   U   U
+             V   Z   Z   Z   U   F   U                          V   Z    Z   Z   U   F   U                      V   Z   Z   Z   U   F   U
+             V   Z   N   N   F   F   F                          V   Z    N   N   F   F   F                      V   Z   N   N   F   F   F
+             N   N   N   L   F   P   P                          N   N    N   L   F   P   P                      N   N   N   L   F   P   P
+             L   L   L   L   P   P   P                          L   L    L   L   P   P   P                      L   L   L   L   P   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-103-F                              PENTA 7     A07-103-L                               PENTA 7   A07-103-N                            PENTA 7
+
+  Pieces: F L N T U V Z                              Pieces: F L N T U V Z                             Pieces: F L N T U V Z
+
+
+
+             T   T   T   N   N   N   Z                          T   T    T   N   N   N   Z                      T   T   T   N   N   N   Z
+             L   T   N   N   Z   Z   Z                          L   T    N   N   Z   Z   Z                      L   T   N   N   Z   Z   Z
+             L   T   F   U   Z   U   V                          L   T    F   U   Z   U   V                      L   T   F   U   Z   U   V
+             L   F   F   U   U   U   V                          L   F    F   U   U   U   V                      L   F   F   U   U   U   V
+             L   L   F   F   V   V   V                          L   L    F   F   V   V   V                      L   L   F   F   V   V   V
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-104-I                              PENTA 7     A07-104-L                               PENTA 7   A07-104-N                            PENTA 7
+
+  Pieces: I L N T U V Z                              Pieces: I L N T U V Z                             Pieces: I L N T U V Z
+
+
+
+             I   T   T   T   V   V   V                          I   T    T   T   V   V   V                      I   T   T   T   V   V   V
+             I   L   T   U   U   U   V                          I   L    T   U   U   U   V                      I   L   T   U   U   U   V
+             I   L   T   U   Z   U   V                          I   L    T   U   Z   U   V                      I   L   T   U   Z   U   V
+             I   L   N   N   Z   Z   Z                          I   L    N   N   Z   Z   Z                      I   L   N   N   Z   Z   Z
+             I   L   L   N   N   N   Z                          I   L    L   N   N   N   Z                      I   L   L   N   N   N   Z
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 92
+<PARSED TEXT FOR PAGE: 93 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-105-F                              PENTA 7     A07-105-L                               PENTA 7   A07-105-P                            PENTA 7
+
+  Pieces: F L P T U V Z                              Pieces: F L P T U V Z                             Pieces: F L P T U V Z
+
+
+
+             T   L   L   L   L   P   P                          T   L    L   L   L   P   P                      T   L   L   L   L   P   P
+             T   T   T   Z   L   P   P                          T   T    T   Z   L   P   P                      T   T   T   Z   L   P   P
+             T   Z   Z   Z   F   P   V                          T   Z    Z   Z   F   P   V                      T   Z   Z   Z   F   P   V
+             U   Z   U   F   F   F   V                          U   Z    U   F   F   F   V                      U   Z   U   F   F   F   V
+             U   U   U   F   V   V   V                          U   U    U   F   V   V   V                      U   U   U   F   V   V   V
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-106-F                              PENTA 7     A07-106-N                               PENTA 7   A07-106-P                            PENTA 7
+
+  Pieces: F N P T U V Z                              Pieces: F N P T U V Z                             Pieces: F N P T U V Z
+
+
+
+             V   V   V   F   F   U   U                          V   V    V   F   F   U   U                      V   V   V   F   F   U   U
+             V   N   Z   Z   F   F   U                          V   N    Z   Z   F   F   U                      V   N   Z   Z   F   F   U
+             V   N   T   Z   F   U   U                          V   N    T   Z   F   U   U                      V   N   T   Z   F   U   U
+             N   N   T   Z   Z   P   P                          N   N    T   Z   Z   P   P                      N   N   T   Z   Z   P   P
+             N   T   T   T   P   P   P                          N   T    T   T   P   P   P                      N   T   T   T   P   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-107-I                              PENTA 7     A07-107-N                               PENTA 7   A07-107-P                            PENTA 7
+
+  Pieces: I N P T U V Z                              Pieces: I N P T U V Z                             Pieces: I N P T U V Z
+
+
+
+             I   T   N   N   N   U   U                          I   T    N   N   N   U   U                      I   T   N   N   N   U   U
+             I   T   T   T   N   N   U                          I   T    T   T   N   N   U                      I   T   T   T   N   N   U
+             I   T   P   V   Z   U   U                          I   T    P   V   Z   U   U                      I   T   P   V   Z   U   U
+             I   P   P   V   Z   Z   Z                          I   P    P   V   Z   Z   Z                      I   P   P   V   Z   Z   Z
+             I   P   P   V   V   V   Z                          I   P    P   V   V   V   Z                      I   P   P   V   V   V   Z
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-108-L                              PENTA 7     A07-108-N                               PENTA 7   A07-108-P                            PENTA 7
+
+  Pieces: L N P T U V Z                              Pieces: L N P T U V Z                             Pieces: L N P T U V Z
+
+
+
+             T   T   T   U   U   P   P                          T   T    T   U   U   P   P                      T   T   T   U   U   P   P
+             L   T   Z   Z   U   P   P                          L   T    Z   Z   U   P   P                      L   T   Z   Z   U   P   P
+             L   T   Z   U   U   P   V                          L   T    Z   U   U   P   V                      L   T   Z   U   U   P   V
+             L   Z   Z   N   N   N   V                          L   Z    Z   N   N   N   V                      L   Z   Z   N   N   N   V
+             L   L   N   N   V   V   V                          L   L    N   N   V   V   V                      L   L   N   N   V   V   V
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 93
+<PARSED TEXT FOR PAGE: 94 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-109-F                              PENTA 7     A07-109-L                               PENTA 7   A07-109-N                            PENTA 7
+
+  Pieces: F L N P T W Z                              Pieces: F L N P T W Z                             Pieces: F L N P T W Z
+
+
+
+             T   T   T   N   N   N   Z                          T   T    T   N   N   N   Z                      T   T   T   N   N   N   Z
+             L   T   N   N   Z   Z   Z                          L   T    N   N   Z   Z   Z                      L   T   N   N   Z   Z   Z
+             L   T   F W Z       P   P                          L   T    F W Z       P   P                      L   T   F W Z       P   P
+             L   F   F W W P         P                          L   F    F W W P         P                      L   F   F W W P         P
+             L   L   F   F W W P                                L   L    F   F W W P                            L   L   F   F W W P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-110-I                              PENTA 7     A07-110-L                               PENTA 7   A07-110-N                            PENTA 7
+
+  Pieces: I L N P T W Z                              Pieces: I L N P T W Z                             Pieces: I L N P T W Z
+
+
+
+             I   T   T   T W W P                                I   T    T   T W W P                            I   T   T   T W W P
+             I   L   T W W P         P                          I   L    T W W P         P                      I   L   T W W P         P
+             I   L   T W Z       P   P                          I   L    T W Z       P   P                      I   L   T W Z       P   P
+             I   L   N   N   Z   Z   Z                          I   L    N   N   Z   Z   Z                      I   L   N   N   Z   Z   Z
+             I   L   L   N   N   N   Z                          I   L    L   N   N   N   Z                      I   L   L   N   N   N   Z
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-111-F                              PENTA 7     A07-111-L                               PENTA 7   A07-111-N                            PENTA 7
+
+  Pieces: F L N P U W Z                              Pieces: F L N P U W Z                             Pieces: F L N P U W Z
+
+
+
+            W W Z        Z   U   U   U                         W W Z         Z   U   U   U                     W W Z        Z   U   U   U
+             L   W W Z       U   N   U                          L   W W Z        U   N   U                      L   W W Z       U   N   U
+             L   F W Z       Z   N   N                          L   F W Z        Z   N   N                      L   F W Z       Z   N   N
+             L   F   F   F   P   P   N                          L   F    F   F   P   P   N                      L   F   F   F   P   P   N
+             L   L   F   P   P   P   N                          L   L    F   P   P   P   N                      L   L   F   P   P   P   N
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-112-F                              PENTA 7     A07-112-L                               PENTA 7   A07-112-P                            PENTA 7
+
+  Pieces: F L P T V W Z                              Pieces: F L P T V W Z                             Pieces: F L P T V W Z
+
+
+
+             T   T   T   Z   V   V   V                          T   T    T   Z   V   V   V                      T   T   T   Z   V   V   V
+             L   T   F   Z   Z   Z   V                          L   T    F   Z   Z   Z   V                      L   T   F   Z   Z   Z   V
+             L   T   F   F W Z       V                          L   T    F   F W Z       V                      L   T   F   F W Z       V
+             L   F   F W W P         P                          L   F    F W W P         P                      L   F   F W W P         P
+             L   L   W W P       P   P                          L   L    W W P       P   P                      L   L   W W P       P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 94
+<PARSED TEXT FOR PAGE: 95 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-113-L                              PENTA 7     A07-113-N                               PENTA 7   A07-113-P                            PENTA 7
+
+  Pieces: L N P T V W Z                              Pieces: L N P T V W Z                             Pieces: L N P T V W Z
+
+
+
+             T   T   T W W P         P                          T   T    T W W P         P                      T   T   T W W P         P
+             L   T W W P         P   P                          L   T W W P          P   P                      L   T W W P         P   P
+             L   T W Z       V   V   V                          L   T W Z        V   V   V                      L   T W Z       V   V   V
+             L   N   N   Z   Z   Z   V                          L   N    N   Z   Z   Z   V                      L   N   N   Z   Z   Z   V
+             L   L   N   N   N   Z   V                          L   L    N   N   N   Z   V                      L   L   N   N   N   Z   V
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-114-L                              PENTA 7     A07-114-N                               PENTA 7   A07-114-P                            PENTA 7
+
+  Pieces: L N P U V W Z                              Pieces: L N P U V W Z                             Pieces: L N P U V W Z
+
+
+
+             V   V   V   Z   Z W W                              V   V    V   Z   Z W W                          V   V   V   Z   Z W W
+             V   U   U   Z W W P                                V   U    U   Z W W P                            V   U   U   Z W W P
+             V   U   Z   Z W P       P                          V   U    Z   Z W P       P                      V   U   Z   Z W P       P
+             L   U   U   N   N   P   P                          L   U    U   N   N   P   P                      L   U   U   N   N   P   P
+             L   L   L   L   N   N   N                          L   L    L   L   N   N   N                      L   L   L   L   N   N   N
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-115-F                              PENTA 7     A07-115-L                               PENTA 7   A07-115-N                            PENTA 7
+
+  Pieces: F L N P U X Z                              Pieces: F L N P U X Z                             Pieces: F L N P U X Z
+
+
+
+             U   U   U   Z   Z   F   F                          U   U    U   Z   Z   F   F                      U   U   U   Z   Z   F   F
+             U   N   U   Z   F   F   L                          U   N    U   Z   F   F   L                      U   N   U   Z   F   F   L
+             N   N   Z   Z   X   F   L                          N   N    Z   Z   X   F   L                      N   N   Z   Z   X   F   L
+             N   P   P   X   X   X   L                          N   P    P   X   X   X   L                      N   P   P   X   X   X   L
+             N   P   P   P   X   L   L                          N   P    P   P   X   L   L                      N   P   P   P   X   L   L
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-116-I                              PENTA 7     A07-116-L                               PENTA 7   A07-116-N                            PENTA 7
+
+  Pieces: I L N P U X Z                              Pieces: I L N P U X Z                             Pieces: I L N P U X Z
+
+
+
+             I   U   U   U   P   P   P                          I   U    U   U   P   P   P                      I   U   U   U   P   P   P
+             I   U   X   U   Z   P   P                          I   U    X   U   Z   P   P                      I   U   X   U   Z   P   P
+             I   X   X   X   Z   Z   Z                          I   X    X   X   Z   Z   Z                      I   X   X   X   Z   Z   Z
+             I   L   X   N   N   N   Z                          I   L    X   N   N   N   Z                      I   L   X   N   N   N   Z
+             I   L   L   L   L   N   N                          I   L    L   L   L   N   N                      I   L   L   L   L   N   N
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 95
+<PARSED TEXT FOR PAGE: 96 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-117-I                              PENTA 7     A07-117-L                               PENTA 7   A07-117-P                            PENTA 7
+
+  Pieces: I L P U V X Z                              Pieces: I L P U V X Z                             Pieces: I L P U V X Z
+
+
+
+             I   V   V   V   U   U   U                          I   V    V   V   U   U   U                      I   V   V   V   U   U   U
+             I   V   Z   Z   U   X   U                          I   V    Z   Z   U   X   U                      I   V   Z   Z   U   X   U
+             I   V   P   Z   X   X   X                          I   V    P   Z   X   X   X                      I   V   P   Z   X   X   X
+             I   P   P   Z   Z   X   L                          I   P    P   Z   Z   X   L                      I   P   P   Z   Z   X   L
+             I   P   P   L   L   L   L                          I   P    P   L   L   L   L                      I   P   P   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-118-L                              PENTA 7     A07-118-N                               PENTA 7   A07-118-P                            PENTA 7
+
+  Pieces: L N P U V X Z                              Pieces: L N P U V X Z                             Pieces: L N P U V X Z
+
+
+
+             Z   V   V   V   U   U   U                          Z   V    V   V   U   U   U                      Z   V   V   V   U   U   U
+             Z   Z   Z   V   U   X   U                          Z   Z    Z   V   U   X   U                      Z   Z   Z   V   U   X   U
+             P   P   Z   V   X   X   X                          P   P    Z   V   X   X   X                      P   P   Z   V   X   X   X
+             P   P   N   N   N   X   L                          P   P    N   N   N   X   L                      P   P   N   N   N   X   L
+             P   N   N   L   L   L   L                          P   N    N   L   L   L   L                      P   N   N   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-119-F                              PENTA 7     A07-119-I                               PENTA 7   A07-119-L                            PENTA 7
+
+  Pieces: F I L P T Y Z                              Pieces: F I L P T Y Z                             Pieces: F I L P T Y Z
+
+
+
+             I   T   T   T   F   L   L                          I   T    T   T   F   L   L                      I   T   T   T   F   L   L
+             I   Y   T   F   F   F   L                          I   Y    T   F   F   F   L                      I   Y   T   F   F   F   L
+             I   Y   T   F   Z   Z   L                          I   Y    T   F   Z   Z   L                      I   Y   T   F   Z   Z   L
+             I   Y   Y   P   P   Z   L                          I   Y    Y   P   P   Z   L                      I   Y   Y   P   P   Z   L
+             I   Y   P   P   P   Z   Z                          I   Y    P   P   P   Z   Z                      I   Y   P   P   P   Z   Z
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-120-F                              PENTA 7     A07-120-L                               PENTA 7   A07-120-N                            PENTA 7
+
+  Pieces: F L N P T Y Z                              Pieces: F L N P T Y Z                             Pieces: F L N P T Y Z
+
+
+
+             T   T   T   F   P   P   P                          T   T    T   F   P   P   P                      T   T   T   F   P   P   P
+             Y   T   F   F   F   P   P                          Y   T    F   F   F   P   P                      Y   T   F   F   F   P   P
+             Y   T   Z   Z   F   N   N                          Y   T    Z   Z   F   N   N                      Y   T   Z   Z   F   N   N
+             Y   Y   Z   N   N   N   L                          Y   Y    Z   N   N   N   L                      Y   Y   Z   N   N   N   L
+             Y   Z   Z   L   L   L   L                          Y   Z    Z   L   L   L   L                      Y   Z   Z   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 96
+<PARSED TEXT FOR PAGE: 97 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-121-I                              PENTA 7     A07-121-L                               PENTA 7   A07-121-N                            PENTA 7
+
+  Pieces: I L N P T Y Z                              Pieces: I L N P T Y Z                             Pieces: I L N P T Y Z
+
+
+
+             I   T   T   T   N   N   N                          I   T    T   T   N   N   N                      I   T   T   T   N   N   N
+             I   Y   T   N   N   L   L                          I   Y    T   N   N   L   L                      I   Y   T   N   N   L   L
+             I   Y   T   Z   Z   P   L                          I   Y    T   Z   Z   P   L                      I   Y   T   Z   Z   P   L
+             I   Y   Y   Z   P   P   L                          I   Y    Y   Z   P   P   L                      I   Y   Y   Z   P   P   L
+             I   Y   Z   Z   P   P   L                          I   Y    Z   Z   P   P   L                      I   Y   Z   Z   P   P   L
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-122-F                              PENTA 7     A07-122-I                               PENTA 7   A07-122-N                            PENTA 7
+
+  Pieces: F I N P U Y Z                              Pieces: F I N P U Y Z                             Pieces: F I N P U Y Z
+
+
+
+             I   U   U   U   Z   Z   Y                          I   U    U   U   Z   Z   Y                      I   U   U   U   Z   Z   Y
+             I   U   N   U   Z   Y   Y                          I   U    N   U   Z   Y   Y                      I   U   N   U   Z   Y   Y
+             I   N   N   Z   Z   F   Y                          I   N    N   Z   Z   F   Y                      I   N   N   Z   Z   F   Y
+             I   N   P   P   F   F   Y                          I   N    P   P   F   F   Y                      I   N   P   P   F   F   Y
+             I   N   P   P   P   F   F                          I   N    P   P   P   F   F                      I   N   P   P   P   F   F
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-123-F                              PENTA 7     A07-123-L                               PENTA 7   A07-123-N                            PENTA 7
+
+  Pieces: F L N P U Y Z                              Pieces: F L N P U Y Z                             Pieces: F L N P U Y Z
+
+
+
+             Z   Y   Y   Y   Y   U   U                          Z   Y    Y   Y   Y   U   U                      Z   Y   Y   Y   Y   U   U
+             Z   Z   Z   Y   F   F   U                          Z   Z    Z   Y   F   F   U                      Z   Z   Z   Y   F   F   U
+             N   N   Z   F   F   U   U                          N   N    Z   F   F   U   U                      N   N   Z   F   F   U   U
+             L   N   N   N   F   P   P                          L   N    N   N   F   P   P                      L   N   N   N   F   P   P
+             L   L   L   L   P   P   P                          L   L    L   L   P   P   P                      L   L   L   L   P   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-124-I                              PENTA 7     A07-124-L                               PENTA 7   A07-124-N                            PENTA 7
+
+  Pieces: I L N P U Y Z                              Pieces: I L N P U Y Z                             Pieces: I L N P U Y Z
+
+
+
+             I   L   L   L   L   N   N                          I   L    L   L   L   N   N                      I   L   L   L   L   N   N
+             I   L   Z   N   N   N   Y                          I   L    Z   N   N   N   Y                      I   L   Z   N   N   N   Y
+             I   P   Z   Z   Z   Y   Y                          I   P    Z   Z   Z   Y   Y                      I   P   Z   Z   Z   Y   Y
+             I   P   P   U   Z   U   Y                          I   P    P   U   Z   U   Y                      I   P   P   U   Z   U   Y
+             I   P   P   U   U   U   Y                          I   P    P   U   U   U   Y                      I   P   P   U   U   U   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 97
+<PARSED TEXT FOR PAGE: 98 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-125-F                              PENTA 7     A07-125-L                               PENTA 7   A07-125-N                            PENTA 7
+
+  Pieces: F L N T U Y Z                              Pieces: F L N T U Y Z                             Pieces: F L N T U Y Z
+
+
+
+             T   T   T   N   N   N   F                          T   T    T   N   N   N   F                      T   T   T   N   N   N   F
+             Y   T   N   N   F   F   F                          Y   T    N   N   F   F   F                      Y   T   N   N   F   F   F
+             Y   T   Z   Z   U   F   U                          Y   T    Z   Z   U   F   U                      Y   T   Z   Z   U   F   U
+             Y   Y   Z   L   U   U   U                          Y   Y    Z   L   U   U   U                      Y   Y   Z   L   U   U   U
+             Y   Z   Z   L   L   L   L                          Y   Z    Z   L   L   L   L                      Y   Z   Z   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-126-F                              PENTA 7     A07-126-L                               PENTA 7   A07-126-P                            PENTA 7
+
+  Pieces: F L P T U Y Z                              Pieces: F L P T U Y Z                             Pieces: F L P T U Y Z
+
+
+
+             T   T   T   U   U   P   P                          T   T    T   U   U   P   P                      T   T   T   U   U   P   P
+             L   T   Z   Z   U   P   P                          L   T    Z   Z   U   P   P                      L   T   Z   Z   U   P   P
+             L   T   Z   U   U   F   P                          L   T    Z   U   U   F   P                      L   T   Z   U   U   F   P
+             L   Z   Z   Y   F   F   F                          L   Z    Z   Y   F   F   F                      L   Z   Z   Y   F   F   F
+             L   L   Y   Y   Y   Y   F                          L   L    Y   Y   Y   Y   F                      L   L   Y   Y   Y   Y   F
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-127-I                              PENTA 7     A07-127-L                               PENTA 7   A07-127-P                            PENTA 7
+
+  Pieces: I L P T U Y Z                              Pieces: I L P T U Y Z                             Pieces: I L P T U Y Z
+
+
+
+             I   T   T   T   P   P   P                          I   T    T   T   P   P   P                      I   T   T   T   P   P   P
+             I   L   T   Z   Z   P   P                          I   L    T   Z   Z   P   P                      I   L   T   Z   Z   P   P
+             I   L   T   Z   U   U   U                          I   L    T   Z   U   U   U                      I   L   T   Z   U   U   U
+             I   L   Z   Z   U   Y   U                          I   L    Z   Z   U   Y   U                      I   L   Z   Z   U   Y   U
+             I   L   L   Y   Y   Y   Y                          I   L    L   Y   Y   Y   Y                      I   L   L   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-128-F                              PENTA 7     A07-128-N                               PENTA 7   A07-128-P                            PENTA 7
+
+  Pieces: F N P T U Y Z                              Pieces: F N P T U Y Z                             Pieces: F N P T U Y Z
+
+
+
+             U   U   U   Z   Z   F   F                          U   U    U   Z   Z   F   F                      U   U   U   Z   Z   F   F
+             U   N   U   Z   F   F   Y                          U   N    U   Z   F   F   Y                      U   N   U   Z   F   F   Y
+             N   N   Z   Z   T   F   Y                          N   N    Z   Z   T   F   Y                      N   N   Z   Z   T   F   Y
+             N   P   P   P   T   Y   Y                          N   P    P   P   T   Y   Y                      N   P   P   P   T   Y   Y
+             N   P   P   T   T   T   Y                          N   P    P   T   T   T   Y                      N   P   P   T   T   T   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 98
+<PARSED TEXT FOR PAGE: 99 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-129-I                              PENTA 7     A07-129-N                               PENTA 7   A07-129-P                            PENTA 7
+
+  Pieces: I N P T U Y Z                              Pieces: I N P T U Y Z                             Pieces: I N P T U Y Z
+
+
+
+             I   T   T   T   N   N   N                          I   T    T   T   N   N   N                      I   T   T   T   N   N   N
+             I   Y   T   N   N   P   P                          I   Y    T   N   N   P   P                      I   Y   T   N   N   P   P
+             I   Y   T   Z   Z   P   P                          I   Y    T   Z   Z   P   P                      I   Y   T   Z   Z   P   P
+             I   Y   Y   Z   U   P   U                          I   Y    Y   Z   U   P   U                      I   Y   Y   Z   U   P   U
+             I   Y   Z   Z   U   U   U                          I   Y    Z   Z   U   U   U                      I   Y   Z   Z   U   U   U
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-130-L                              PENTA 7     A07-130-N                               PENTA 7   A07-130-P                            PENTA 7
+
+  Pieces: L N P T U Y Z                              Pieces: L N P T U Y Z                             Pieces: L N P T U Y Z
+
+
+
+             T   T   T   N   U   U   U                          T   T    T   N   U   U   U                      T   T   T   N   U   U   U
+             Y   T   N   N   U   Z   U                          Y   T    N   N   U   Z   U                      Y   T   N   N   U   Z   U
+             Y   T   N   Z   Z   Z   P                          Y   T    N   Z   Z   Z   P                      Y   T   N   Z   Z   Z   P
+             Y   Y   N   Z   L   P   P                          Y   Y    N   Z   L   P   P                      Y   Y   N   Z   L   P   P
+             Y   L   L   L   L   P   P                          Y   L    L   L   L   P   P                      Y   L   L   L   L   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-131-F                              PENTA 7     A07-131-I                               PENTA 7   A07-131-L                            PENTA 7
+
+  Pieces: F I L P V Y Z                              Pieces: F I L P V Y Z                             Pieces: F I L P V Y Z
+
+
+
+             I   V   V   V   Z   L   L                          I   V    V   V   Z   L   L                      I   V   V   V   Z   L   L
+             I   V   Z   Z   Z   F   L                          I   V    Z   Z   Z   F   L                      I   V   Z   Z   Z   F   L
+             I   V   Z   F   F   F   L                          I   V    Z   F   F   F   L                      I   V   Z   F   F   F   L
+             I   P   P   P   F   Y   L                          I   P    P   P   F   Y   L                      I   P   P   P   F   Y   L
+             I   P   P   Y   Y   Y   Y                          I   P    P   Y   Y   Y   Y                      I   P   P   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-132-F                              PENTA 7     A07-132-L                               PENTA 7   A07-132-N                            PENTA 7
+
+  Pieces: F L N P V Y Z                              Pieces: F L N P V Y Z                             Pieces: F L N P V Y Z
+
+
+
+             V   V   V   L   L   L   L                          V   V    V   L   L   L   L                      V   V   V   L   L   L   L
+             V   Z   Z   N   N   N   L                          V   Z    Z   N   N   N   L                      V   Z   Z   N   N   N   L
+             V   Z   N   N   F   F   P                          V   Z    N   N   F   F   P                      V   Z   N   N   F   F   P
+             Z   Z   Y   F   F   P   P                          Z   Z    Y   F   F   P   P                      Z   Z   Y   F   F   P   P
+             Y   Y   Y   Y   F   P   P                          Y   Y    Y   Y   F   P   P                      Y   Y   Y   Y   F   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 99
+<PARSED TEXT FOR PAGE: 100 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-133-I                              PENTA 7     A07-133-L                               PENTA 7   A07-133-N                            PENTA 7
+
+  Pieces: I L N P V Y Z                              Pieces: I L N P V Y Z                             Pieces: I L N P V Y Z
+
+
+
+             I   V   V   V   N   N   L                          I   V    V   V   N   N   L                      I   V   V   V   N   N   L
+             I   V   N   N   N   Z   L                          I   V    N   N   N   Z   L                      I   V   N   N   N   Z   L
+             I   V   P   Z   Z   Z   L                          I   V    P   Z   Z   Z   L                      I   V   P   Z   Z   Z   L
+             I   P   P   Z   Y   L   L                          I   P    P   Z   Y   L   L                      I   P   P   Z   Y   L   L
+             I   P   P   Y   Y   Y   Y                          I   P    P   Y   Y   Y   Y                      I   P   P   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-134-F                              PENTA 7     A07-134-I                               PENTA 7   A07-134-L                            PENTA 7
+
+  Pieces: F I L T V Y Z                              Pieces: F I L T V Y Z                             Pieces: F I L T V Y Z
+
+
+
+             I   T   T   T   V   V   V                          I   T    T   T   V   V   V                      I   T   T   T   V   V   V
+             I   L   T   Z   Z   F   V                          I   L    T   Z   Z   F   V                      I   L   T   Z   Z   F   V
+             I   L   T   Z   F   F   V                          I   L    T   Z   F   F   V                      I   L   T   Z   F   F   V
+             I   L   Z   Z   Y   F   F                          I   L    Z   Z   Y   F   F                      I   L   Z   Z   Y   F   F
+             I   L   L   Y   Y   Y   Y                          I   L    L   Y   Y   Y   Y                      I   L   L   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-135-F                              PENTA 7     A07-135-L                               PENTA 7   A07-135-P                            PENTA 7
+
+  Pieces: F L P T V Y Z                              Pieces: F L P T V Y Z                             Pieces: F L P T V Y Z
+
+
+
+             V   V   V   T   P   P   P                          V   V    V   T   P   P   P                      V   V   V   T   P   P   P
+             V   Z   Z   T   P   P   L                          V   Z    Z   T   P   P   L                      V   Z   Z   T   P   P   L
+             V   Z   T   T   T   F   L                          V   Z    T   T   T   F   L                      V   Z   T   T   T   F   L
+             Z   Z   Y   F   F   F   L                          Z   Z    Y   F   F   F   L                      Z   Z   Y   F   F   F   L
+             Y   Y   Y   Y   F   L   L                          Y   Y    Y   Y   F   L   L                      Y   Y   Y   Y   F   L   L
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-136-I                              PENTA 7     A07-136-L                               PENTA 7   A07-136-P                            PENTA 7
+
+  Pieces: I L P T V Y Z                              Pieces: I L P T V Y Z                             Pieces: I L P T V Y Z
+
+
+
+             I   V   V   V   Z   L   L                          I   V    V   V   Z   L   L                      I   V   V   V   Z   L   L
+             I   V   Z   Z   Z   T   L                          I   V    Z   Z   Z   T   L                      I   V   Z   Z   Z   T   L
+             I   V   Z   T   T   T   L                          I   V    Z   T   T   T   L                      I   V   Z   T   T   T   L
+             I   P   P   P   Y   T   L                          I   P    P   P   Y   T   L                      I   P   P   P   Y   T   L
+             I   P   P   Y   Y   Y   Y                          I   P    P   Y   Y   Y   Y                      I   P   P   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 100
+<PARSED TEXT FOR PAGE: 101 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-137-F                              PENTA 7     A07-137-N                               PENTA 7   A07-137-P                            PENTA 7
+
+  Pieces: F N P T V Y Z                              Pieces: F N P T V Y Z                             Pieces: F N P T V Y Z
+
+
+
+             T   T   T   F   V   V   V                          T   T    T   F   V   V   V                      T   T   T   F   V   V   V
+             Y   T   F   F   F   N   V                          Y   T    F   F   F   N   V                      Y   T   F   F   F   N   V
+             Y   T   F   Z   Z   N   V                          Y   T    F   Z   Z   N   V                      Y   T   F   Z   Z   N   V
+             Y   Y   P   P   Z   N   N                          Y   Y    P   P   Z   N   N                      Y   Y   P   P   Z   N   N
+             Y   P   P   P   Z   Z   N                          Y   P    P   P   Z   Z   N                      Y   P   P   P   Z   Z   N
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-138-L                              PENTA 7     A07-138-N                               PENTA 7   A07-138-P                            PENTA 7
+
+  Pieces: L N P T V Y Z                              Pieces: L N P T V Y Z                             Pieces: L N P T V Y Z
+
+
+
+             T   T   T   N   N   N   P                          T   T    T   N   N   N   P                      T   T   T   N   N   N   P
+             Y   T   N   N   V   P   P                          Y   T    N   N   V   P   P                      Y   T   N   N   V   P   P
+             Y   T   Z   Z   V   P   P                          Y   T    Z   Z   V   P   P                      Y   T   Z   Z   V   P   P
+             Y   Y   Z   L   V   V   V                          Y   Y    Z   L   V   V   V                      Y   Y   Z   L   V   V   V
+             Y   Z   Z   L   L   L   L                          Y   Z    Z   L   L   L   L                      Y   Z   Z   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-139-F                              PENTA 7     A07-139-I                               PENTA 7   A07-139-L                            PENTA 7
+
+  Pieces: F I L U V Y Z                              Pieces: F I L U V Y Z                             Pieces: F I L U V Y Z
+
+
+
+             I   V   V   V   Z   Z   Y                          I   V    V   V   Z   Z   Y                      I   V   V   V   Z   Z   Y
+             I   V   U   U   Z   Y   Y                          I   V    U   U   Z   Y   Y                      I   V   U   U   Z   Y   Y
+             I   V   U   Z   Z   F   Y                          I   V    U   Z   Z   F   Y                      I   V   U   Z   Z   F   Y
+             I   L   U   U   F   F   Y                          I   L    U   U   F   F   Y                      I   L   U   U   F   F   Y
+             I   L   L   L   L   F   F                          I   L    L   L   L   F   F                      I   L   L   L   L   F   F
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-140-F                              PENTA 7     A07-140-I                               PENTA 7   A07-140-N                            PENTA 7
+
+  Pieces: F I N U V Y Z                              Pieces: F I N U V Y Z                             Pieces: F I N U V Y Z
+
+
+
+             I   V   V   V   F   U   U                          I   V    V   V   F   U   U                      I   V   V   V   F   U   U
+             I   V   N   F   F   F   U                          I   V    N   F   F   F   U                      I   V   N   F   F   F   U
+             I   V   N   F   Z   U   U                          I   V    N   F   Z   U   U                      I   V   N   F   Z   U   U
+             I   N   N   Y   Z   Z   Z                          I   N    N   Y   Z   Z   Z                      I   N   N   Y   Z   Z   Z
+             I   N   Y   Y   Y   Y   Z                          I   N    Y   Y   Y   Y   Z                      I   N   Y   Y   Y   Y   Z
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 101
+<PARSED TEXT FOR PAGE: 102 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-141-F                              PENTA 7     A07-141-L                               PENTA 7   A07-141-N                            PENTA 7
+
+  Pieces: F L N U V Y Z                              Pieces: F L N U V Y Z                             Pieces: F L N U V Y Z
+
+
+
+             V   V   V   F   U   U   L                          V   V    V   F   U   U   L                      V   V   V   F   U   U   L
+             V   Z   Z   F   F   U   L                          V   Z    Z   F   F   U   L                      V   Z   Z   F   F   U   L
+             V   Z   F   F   U   U   L                          V   Z    F   F   U   U   L                      V   Z   F   F   U   U   L
+             Z   Z   N   N   Y   L   L                          Z   Z    N   N   Y   L   L                      Z   Z   N   N   Y   L   L
+             N   N   N   Y   Y   Y   Y                          N   N    N   Y   Y   Y   Y                      N   N   N   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-142-F                              PENTA 7     A07-142-I                               PENTA 7   A07-142-P                            PENTA 7
+
+  Pieces: F I P U V Y Z                              Pieces: F I P U V Y Z                             Pieces: F I P U V Y Z
+
+
+
+             I   V   V   V   U   U   U                          I   V    V   V   U   U   U                      I   V   V   V   U   U   U
+             I   V   Z   Z   U   F   U                          I   V    Z   Z   U   F   U                      I   V   Z   Z   U   F   U
+             I   V   P   Z   F   F   F                          I   V    P   Z   F   F   F                      I   V   P   Z   F   F   F
+             I   P   P   Z   Z   Y   F                          I   P    P   Z   Z   Y   F                      I   P   P   Z   Z   Y   F
+             I   P   P   Y   Y   Y   Y                          I   P    P   Y   Y   Y   Y                      I   P   P   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-143-F                              PENTA 7     A07-143-L                               PENTA 7   A07-143-P                            PENTA 7
+
+  Pieces: F L P U V Y Z                              Pieces: F L P U V Y Z                             Pieces: F L P U V Y Z
+
+
+
+             V   V   V   Z   F   U   U                          V   V    V   Z   F   U   U                      V   V   V   Z   F   U   U
+             V   Z   Z   Z   F   F   U                          V   Z    Z   Z   F   F   U                      V   Z   Z   Z   F   F   U
+             V   Z   Y   F   F   U   U                          V   Z    Y   F   F   U   U                      V   Z   Y   F   F   U   U
+             L   Y   Y   Y   Y   P   P                          L   Y    Y   Y   Y   P   P                      L   Y   Y   Y   Y   P   P
+             L   L   L   L   P   P   P                          L   L    L   L   P   P   P                      L   L   L   L   P   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-144-F                              PENTA 7     A07-144-N                               PENTA 7   A07-144-P                            PENTA 7
+
+  Pieces: F N P U V Y Z                              Pieces: F N P U V Y Z                             Pieces: F N P U V Y Z
+
+
+
+             V   V   V   F   P   P   P                          V   V    V   F   P   P   P                      V   V   V   F   P   P   P
+             V   Z   Z   F   F   P   P                          V   Z    Z   F   F   P   P                      V   Z   Z   F   F   P   P
+             V   Z   F   F   U   U   U                          V   Z    F   F   U   U   U                      V   Z   F   F   U   U   U
+             Z   Z   N   N   U   Y   U                          Z   Z    N   N   U   Y   U                      Z   Z   N   N   U   Y   U
+             N   N   N   Y   Y   Y   Y                          N   N    N   Y   Y   Y   Y                      N   N   N   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 102
+
+<PARSED TEXT FOR PAGE: 103 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-145-I                              PENTA 7     A07-145-N                               PENTA 7   A07-145-P                            PENTA 7
+
+  Pieces: I N P U V Y Z                              Pieces: I N P U V Y Z                             Pieces: I N P U V Y Z
+
+
+
+             I   V   V   V   U   U   U                          I   V    V   V   U   U   U                      I   V   V   V   U   U   U
+             I   V   Z   Z   U   Y   U                          I   V    Z   Z   U   Y   U                      I   V   Z   Z   U   Y   U
+             I   V   Z   Y   Y   Y   Y                          I   V    Z   Y   Y   Y   Y                      I   V   Z   Y   Y   Y   Y
+             I   Z   Z   N   N   P   P                          I   Z    Z   N   N   P   P                      I   Z   Z   N   N   P   P
+             I   N   N   N   P   P   P                          I   N    N   N   P   P   P                      I   N   N   N   P   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-146-L                              PENTA 7     A07-146-N                               PENTA 7   A07-146-P                            PENTA 7
+
+  Pieces: L N P U V Y Z                              Pieces: L N P U V Y Z                             Pieces: L N P U V Y Z
+
+
+
+             V   V   V   Z   U   U   Y                          V   V    V   Z   U   U   Y                      V   V   V   Z   U   U   Y
+             V   Z   Z   Z   U   Y   Y                          V   Z    Z   Z   U   Y   Y                      V   Z   Z   Z   U   Y   Y
+             V   Z   N   N   U   U   Y                          V   Z    N   N   U   U   Y                      V   Z   N   N   U   U   Y
+             N   N   N   L   P   P   Y                          N   N    N   L   P   P   Y                      N   N   N   L   P   P   Y
+             L   L   L   L   P   P   P                          L   L    L   L   P   P   P                      L   L   L   L   P   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-147-L                              PENTA 7     A07-147-N                               PENTA 7   A07-147-T                            PENTA 7
+
+  Pieces: L N T U V Y Z                              Pieces: L N T U V Y Z                             Pieces: L N T U V Y Z
+
+
+
+             T   T   T   L   L   L   L                          T   T    T   L   L   L   L                      T   T   T   L   L   L   L
+             Y   T   V   V   V   N   L                          Y   T    V   V   V   N   L                      Y   T   V   V   V   N   L
+             Y   T   Z   Z   V   N   N                          Y   T    Z   Z   V   N   N                      Y   T   Z   Z   V   N   N
+             Y   Y   Z   U   V   U   N                          Y   Y    Z   U   V   U   N                      Y   Y   Z   U   V   U   N
+             Y   Z   Z   U   U   U   N                          Y   Z    Z   U   U   U   N                      Y   Z   Z   U   U   U   N
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-148-L                              PENTA 7     A07-148-P                               PENTA 7   A07-148-T                            PENTA 7
+
+  Pieces: L P T U V Y Z                              Pieces: L P T U V Y Z                             Pieces: L P T U V Y Z
+
+
+
+             T   T   T   V   V   V   Z                          T   T    T   V   V   V   Z                      T   T   T   V   V   V   Z
+             L   T   Y   V   Z   Z   Z                          L   T    Y   V   Z   Z   Z                      L   T   Y   V   Z   Z   Z
+             L   T   Y   V   Z   U   U                          L   T    Y   V   Z   U   U                      L   T   Y   V   Z   U   U
+             L   Y   Y   P   P   P   U                          L   Y    Y   P   P   P   U                      L   Y   Y   P   P   P   U
+             L   L   Y   P   P   U   U                          L   L    Y   P   P   U   U                      L   L   Y   P   P   U   U
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 103
+<PARSED TEXT FOR PAGE: 104 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-149-N                              PENTA 7     A07-149-P                               PENTA 7   A07-149-T                            PENTA 7
+
+  Pieces: N P T U V Y Z                              Pieces: N P T U V Y Z                             Pieces: N P T U V Y Z
+
+
+
+             V   V   V   T   U   U   U                          V   V    V   T   U   U   U                      V   V   V   T   U   U   U
+             V   Z   Z   T   U   N   U                          V   Z    Z   T   U   N   U                      V   Z   Z   T   U   N   U
+             V   Z   T   T   T   N   N                          V   Z    T   T   T   N   N                      V   Z   T   T   T   N   N
+             Z   Z   Y   P   P   P   N                          Z   Z    Y   P   P   P   N                      Z   Z   Y   P   P   P   N
+             Y   Y   Y   Y   P   P   N                          Y   Y    Y   Y   P   P   N                      Y   Y   Y   Y   P   P   N
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-150-F                              PENTA 7     A07-150-I                               PENTA 7   A07-150-L                            PENTA 7
+
+  Pieces: F I L P W Y Z                              Pieces: F I L P W Y Z                             Pieces: F I L P W Y Z
+
+
+
+             I   L   L   L   L   F   F                          I   L    L   L   L   F   F                      I   L   L   L   L   F   F
+             I   L   W W F       F   Y                          I   L    W W F       F   Y                      I   L   W W F       F   Y
+             I   W W Z       Z   F   Y                          I   W W Z        Z   F   Y                      I   W W Z       Z   F   Y
+             I   W P     P   Z   Y   Y                          I   W P      P   Z   Y   Y                      I   W P     P   Z   Y   Y
+             I   P   P   P   Z   Z   Y                          I   P    P   P   Z   Z   Y                      I   P   P   P   Z   Z   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-151-F                              PENTA 7     A07-151-L                               PENTA 7   A07-151-N                            PENTA 7
+
+  Pieces: F L N P W Y Z                              Pieces: F L N P W Y Z                             Pieces: F L N P W Y Z
+
+
+
+             L   L   L   L   Z   Z   Y                          L   L    L   L   Z   Z   Y                      L   L   L   L   Z   Z   Y
+             L   N   N   N   Z   Y   Y                          L   N    N   N   Z   Y   Y                      L   N   N   N   Z   Y   Y
+             N   N W Z       Z   F   Y                          N   N W Z        Z   F   Y                      N   N W Z       Z   F   Y
+             P   P W W F         F   Y                          P   P W W F          F   Y                      P   P W W F         F   Y
+             P   P   P W W F         F                          P   P    P W W F         F                      P   P   P W W F         F
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-152-I                              PENTA 7     A07-152-L                               PENTA 7   A07-152-N                            PENTA 7
+
+  Pieces: I L N P W Y Z                              Pieces: I L N P W Y Z                             Pieces: I L N P W Y Z
+
+
+
+             I   W W P       P   P   N                          I   W W P        P   P   N                      I   W W P       P   P   N
+             I   Y W W P         P   N                          I   Y W W P          P   N                      I   Y W W P         P   N
+             I   Y   Y W Z       N   N                          I   Y    Y W Z       N   N                      I   Y   Y W Z       N   N
+             I   Y   Z   Z   Z   N   L                          I   Y    Z   Z   Z   N   L                      I   Y   Z   Z   Z   N   L
+             I   Y   Z   L   L   L   L                          I   Y    Z   L   L   L   L                      I   Y   Z   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 104
+<PARSED TEXT FOR PAGE: 105 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-153-F                              PENTA 7     A07-153-L                               PENTA 7   A07-153-P                            PENTA 7
+
+  Pieces: F L P T W Y Z                              Pieces: F L P T W Y Z                             Pieces: F L P T W Y Z
+
+
+
+             T   T   T W W F         F                          T   T    T W W F         F                      T   T   T W W F         F
+             L   T W W F         F   Y                          L   T W W F          F   Y                      L   T W W F         F   Y
+             L   T W Z       Z   F   Y                          L   T W Z        Z   F   Y                      L   T W Z       Z   F   Y
+             L   P   P   P   Z   Y   Y                          L   P    P   P   Z   Y   Y                      L   P   P   P   Z   Y   Y
+             L   L   P   P   Z   Z   Y                          L   L    P   P   Z   Z   Y                      L   L   P   P   Z   Z   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-154-I                              PENTA 7     A07-154-L                               PENTA 7   A07-154-P                            PENTA 7
+
+  Pieces: I L P T W Y Z                              Pieces: I L P T W Y Z                             Pieces: I L P T W Y Z
+
+
+
+             I   T   T   T W W Y                                I   T    T   T W W Y                            I   T   T   T W W Y
+             I   L   T W W Y         Y                          I   L    T W W Y         Y                      I   L   T W W Y         Y
+             I   L   T W Z       Z   Y                          I   L    T W Z       Z   Y                      I   L   T W Z       Z   Y
+             I   L   P   P   P   Z   Y                          I   L    P   P   P   Z   Y                      I   L   P   P   P   Z   Y
+             I   L   L   P   P   Z   Z                          I   L    L   P   P   Z   Z                      I   L   L   P   P   Z   Z
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-155-L                              PENTA 7     A07-155-N                               PENTA 7   A07-155-P                            PENTA 7
+
+  Pieces: L N P T W Y Z                              Pieces: L N P T W Y Z                             Pieces: L N P T W Y Z
+
+
+
+             T   T   T   P   P   P   Y                          T   T    T   P   P   P   Y                      T   T   T   P   P   P   Y
+             L   T W P       P   Y   Y                          L   T W P        P   Y   Y                      L   T W P       P   Y   Y
+             L   T W W Z         Z   Y                          L   T W W Z          Z   Y                      L   T W W Z         Z   Y
+             L   N   N W W Z         Y                          L   N    N W W Z         Y                      L   N   N W W Z         Y
+             L   L   N   N   N   Z   Z                          L   L    N   N   N   Z   Z                      L   L   N   N   N   Z   Z
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-156-F                              PENTA 7     A07-156-L                               PENTA 7   A07-156-N                            PENTA 7
+
+  Pieces: F L N U W Y Z                              Pieces: F L N U W Y Z                             Pieces: F L N U W Y Z
+
+
+
+             Z   Y   Y   Y   Y   L   L                          Z   Y    Y   Y   Y   L   L                      Z   Y   Y   Y   Y   L   L
+             Z   Z   Z   Y W W       L                          Z   Z    Z   Y W W       L                      Z   Z   Z   Y W W       L
+             U   U   Z W W F         L                          U   U    Z W W F         L                      U   U   Z W W F         L
+             U   N   N W F       F   L                          U   N    N W F       F   L                      U   N   N W F       F   L
+             U   U   N   N   N   F   F                          U   U    N   N   N   F   F                      U   U   N   N   N   F   F
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 105
+<PARSED TEXT FOR PAGE: 106 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-157-F                              PENTA 7     A07-157-L                               PENTA 7   A07-157-P                            PENTA 7
+
+  Pieces: F L P U W Y Z                              Pieces: F L P U W Y Z                             Pieces: F L P U W Y Z
+
+
+
+            W W Z        Z   U   U   U                         W W Z         Z   U   U   U                     W W Z        Z   U   U   U
+             L   W W Z       U   P   U                          L   W W Z        U   P   U                      L   W W Z       U   P   U
+             L   F W Z       Z   P   P                          L   F W Z        Z   P   P                      L   F W Z       Z   P   P
+             L   F   F   F   Y   P   P                          L   F    F   F   Y   P   P                      L   F   F   F   Y   P   P
+             L   L   F   Y   Y   Y   Y                          L   L    F   Y   Y   Y   Y                      L   L   F   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-158-L                              PENTA 7     A07-158-N                               PENTA 7   A07-158-P                            PENTA 7
+
+  Pieces: L N P U W Y Z                              Pieces: L N P U W Y Z                             Pieces: L N P U W Y Z
+
+
+
+             Z   N   N   N   U   U   L                          Z   N    N   N   U   U   L                      Z   N   N   N   U   U   L
+             Z   Z   Z   N   N   U   L                          Z   Z    Z   N   N   U   L                      Z   Z   Z   N   N   U   L
+             P   P   Z W U       U   L                          P   P    Z W U       U   L                      P   P   Z W U       U   L
+             P   P W W Y         L   L                          P   P W W Y          L   L                      P   P W W Y         L   L
+             P W W Y         Y   Y   Y                          P W W Y          Y   Y   Y                      P W W Y         Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-159-I                              PENTA 7     A07-159-N                               PENTA 7   A07-159-T                            PENTA 7
+
+  Pieces: I N T U W Y Z                              Pieces: I N T U W Y Z                             Pieces: I N T U W Y Z
+
+
+
+             I   T   N   N   N   U   U                          I   T    N   N   N   U   U                      I   T   N   N   N   U   U
+             I   T   T   T   N   N   U                          I   T    T   T   N   N   U                      I   T   T   T   N   N   U
+             I   T W W Z         U   U                          I   T W W Z          U   U                      I   T W W Z         U   U
+             I   W W Y       Z   Z   Z                          I   W W Y        Z   Z   Z                      I   W W Y       Z   Z   Z
+             I   W Y     Y   Y   Y   Z                          I   W Y      Y   Y   Y   Z                      I   W Y     Y   Y   Y   Z
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-160-F                              PENTA 7     A07-160-L                               PENTA 7   A07-160-N                            PENTA 7
+
+  Pieces: F L N V W Y Z                              Pieces: F L N V W Y Z                             Pieces: F L N V W Y Z
+
+
+
+             V   V   V W W       L   L                          V   V    V W W       L   L                     V    V   V W W       L   L
+             V   Z   Z   F W W       L                          V   Z    Z   F W W       L                     V    Z   Z   F W W       L
+             V   Z   F   F   F W     L                          V   Z    F   F   F W     L                     V    Z   F   F   F W     L
+             Z   Z   N   N   F   Y   L                          Z   Z    N   N   F   Y   L                      Z   Z   N   N   F   Y   L
+             N   N   N   Y   Y   Y   Y                          N   N    N   Y   Y   Y   Y                     N    N   N   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 106
+<PARSED TEXT FOR PAGE: 107 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-161-F                              PENTA 7     A07-161-L                               PENTA 7   A07-161-P                            PENTA 7
+
+  Pieces: F L P V W Y Z                              Pieces: F L P V W Y Z                             Pieces: F L P V W Y Z
+
+
+
+             V   V   V   P   P   P   Y                          V   V    V   P   P   P   Y                      V   V   V   P   P   P   Y
+             V W W P         P   Y   Y                          V W W P          P   Y   Y                      V W W P         P   Y   Y
+             V   F W W Z         Z   Y                          V   F W W Z          Z   Y                      V   F W W Z         Z   Y
+             F   F   F W     L   Z   Y                          F   F    F W     L   Z   Y                      F   F   F W     L   Z   Y
+             F   L   L   L   L   Z   Z                          F   L    L   L   L   Z   Z                      F   L   L   L   L   Z   Z
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-162-I                              PENTA 7     A07-162-L                               PENTA 7   A07-162-P                            PENTA 7
+
+  Pieces: I L P V W Y Z                              Pieces: I L P V W Y Z                             Pieces: I L P V W Y Z
+
+
+
+             I   V   V   V   Y   L   L                          I   V    V   V   Y   L   L                      I   V   V   V   Y   L   L
+             I   V   Y   Y   Y   Y   L                          I   V    Y   Y   Y   Y   L                      I   V   Y   Y   Y   Y   L
+             I   V W W Z         Z   L                          I   V W W Z          Z   L                      I   V W W Z         Z   L
+             I   P   P W W Z         L                          I   P    P W W Z         L                      I   P   P W W Z         L
+             I   P   P   P W Z       Z                          I   P    P   P W Z       Z                      I   P   P   P W Z       Z
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-163-F                              PENTA 7     A07-163-N                               PENTA 7   A07-163-P                            PENTA 7
+
+  Pieces: F N P V W Y Z                              Pieces: F N P V W Y Z                             Pieces: F N P V W Y Z
+
+
+
+             V   V   V W W F         F                          V   V    V W W F         F                      V   V   V W W F         F
+             V   N W W F         F   Y                          V   N W W F          F   Y                      V   N W W F         F   Y
+             V   N W Z       Z   F   Y                          V   N W Z        Z   F   Y                      V   N W Z       Z   F   Y
+             N   N   P   P   Z   Y   Y                          N   N    P   P   Z   Y   Y                      N   N   P   P   Z   Y   Y
+             N   P   P   P   Z   Z   Y                          N   P    P   P   Z   Z   Y                      N   P   P   P   Z   Z   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-164-I                              PENTA 7     A07-164-N                               PENTA 7   A07-164-P                            PENTA 7
+
+  Pieces: I N P V W Y Z                              Pieces: I N P V W Y Z                             Pieces: I N P V W Y Z
+
+
+
+             I   V   V   V W W Y                                I   V    V   V W W Y                            I   V   V   V W W Y
+             I   V   N W W Y         Y                          I   V    N W W Y         Y                      I   V   N W W Y         Y
+             I   V   N W Z       Z   Y                          I   V    N W Z       Z   Y                      I   V   N W Z       Z   Y
+             I   N   N   P   P   Z   Y                          I   N    N   P   P   Z   Y                      I   N   N   P   P   Z   Y
+             I   N   P   P   P   Z   Z                          I   N    P   P   P   Z   Z                      I   N   P   P   P   Z   Z
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 107
+<PARSED TEXT FOR PAGE: 108 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-165-L                              PENTA 7     A07-165-N                               PENTA 7   A07-165-P                            PENTA 7
+
+  Pieces: L N P V W Y Z                              Pieces: L N P V W Y Z                             Pieces: L N P V W Y Z
+
+
+
+             V   V   V   Y   Y   Y   Y                          V   V    V   Y   Y   Y   Y                      V   V   V   Y   Y   Y   Y
+             V   Z   Z   P   P   Y W                            V   Z    Z   P   P   Y W                        V   Z   Z   P   P   Y W
+             V   Z   P   P   P W W                              V   Z    P   P   P W W                          V   Z   P   P   P W W
+             Z   Z   N   N W W       L                          Z   Z    N   N W W       L                      Z   Z   N   N W W       L
+             N   N   N   L   L   L   L                          N   N    N   L   L   L   L                      N   N   N   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-166-F                              PENTA 7     A07-166-L                               PENTA 7   A07-166-T                            PENTA 7
+
+  Pieces: F L T V W Y Z                              Pieces: F L T V W Y Z                             Pieces: F L T V W Y Z
+
+
+
+             T   T   T W W F         F                          T   T    T W W F         F                      T   T   T W W F         F
+             V   T W W F         F   Y                          V   T W W F          F   Y                      V   T W W F         F   Y
+             V   T W Z       Z   F   Y                          V   T W Z        Z   F   Y                      V   T W Z       Z   F   Y
+             V   V   V   L   Z   Y   Y                          V   V    V   L   Z   Y   Y                      V   V   V   L   Z   Y   Y
+             L   L   L   L   Z   Z   Y                          L   L    L   L   Z   Z   Y                      L   L   L   L   Z   Z   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-167-I                              PENTA 7     A07-167-L                               PENTA 7   A07-167-T                            PENTA 7
+
+  Pieces: I L T V W Y Z                              Pieces: I L T V W Y Z                             Pieces: I L T V W Y Z
+
+
+
+             I   T   T   T W W Y                                I   T    T   T W W Y                            I   T   T   T W W Y
+             I   V   T W W Y         Y                          I   V    T W W Y         Y                      I   V   T W W Y         Y
+             I   V   T W Z       Z   Y                          I   V    T W Z       Z   Y                      I   V   T W Z       Z   Y
+             I   V   V   V   L   Z   Y                          I   V    V   V   L   Z   Y                      I   V   V   V   L   Z   Y
+             I   L   L   L   L   Z   Z                          I   L    L   L   L   Z   Z                      I   L   L   L   L   Z   Z
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-168-L                              PENTA 7     A07-168-P                               PENTA 7   A07-168-T                            PENTA 7
+
+  Pieces: L P T V W Y Z                              Pieces: L P T V W Y Z                             Pieces: L P T V W Y Z
+
+
+
+             V   V   V   Y   Y   Y   Y                          V   V    V   Y   Y   Y   Y                      V   V   V   Y   Y   Y   Y
+             V   Z   Z W W Y         T                          V   Z    Z W W Y         T                      V   Z   Z W W Y         T
+             V   Z W W T         T   T                          V   Z W W T          T   T                      V   Z W W T         T   T
+             Z   Z W     L   P   P   T                          Z   Z W      L   P   P   T                      Z   Z W     L   P   P   T
+             L   L   L   L   P   P   P                          L   L    L   L   P   P   P                      L   L   L   L   P   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 108
+<PARSED TEXT FOR PAGE: 109 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-169-N                              PENTA 7     A07-169-P                               PENTA 7   A07-169-T                            PENTA 7
+
+  Pieces: N P T V W Y Z                              Pieces: N P T V W Y Z                             Pieces: N P T V W Y Z
+
+
+
+             T   V   V   V   P   P   P                          T   V    V   V   P   P   P                     T    V   V   V   P   P   P
+             T   T   T   V   Z   P   P                          T   T    T   V   Z   P   P                     T    T   T   V   Z   P   P
+             T W W V         Z   Z   Z                          T W W V          Z   Z   Z                     T W W V          Z   Z   Z
+            W W N        N   N   Y   Z                         W W N         N   N   Y   Z                     W W N        N   N   Y   Z
+            W N      N   Y   Y   Y   Y                         W N       N   Y   Y   Y   Y                     W N      N   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-170-F                              PENTA 7     A07-170-L                               PENTA 7   A07-170-U                            PENTA 7
+
+  Pieces: F L U V W Y Z                              Pieces: F L U V W Y Z                             Pieces: F L U V W Y Z
+
+
+
+             V   V   V   Y   Y   Y   Y                          V   V    V   Y   Y   Y   Y                     V    V   V   Y   Y   Y   Y
+             V   Z   Z W W Y         F                          V   Z    Z W W Y         F                     V    Z   Z W W Y         F
+             V   Z W W F         F   F                          V   Z W W F          F   F                     V    Z W W F         F   F
+             Z   Z W     L   U   F   U                          Z   Z W      L   U   F   U                     Z    Z W     L   U   F   U
+             L   L   L   L   U   U   U                          L   L    L   L   U   U   U                      L   L   L   L   U   U   U
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-171-I                              PENTA 7     A07-171-N                               PENTA 7   A07-171-U                            PENTA 7
+
+  Pieces: I N U V W Y Z                              Pieces: I N U V W Y Z                             Pieces: I N U V W Y Z
+
+
+
+             I   V   V   V   U   U   U                          I   V    V   V   U   U   U                      I   V   V   V   U   U   U
+             I   V   Z   Z   U   N   U                          I   V    Z   Z   U   N   U                      I   V   Z   Z   U   N   U
+             I   V   Z W W N         N                          I   V    Z W W N         N                      I   V   Z W W N         N
+             I   Z   Z   Y W W N                                I   Z    Z   Y W W N                            I   Z   Z   Y W W N
+             I   Y   Y   Y   Y W N                              I   Y    Y   Y   Y W N                          I   Y   Y   Y   Y W N
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-172-L                              PENTA 7     A07-172-P                               PENTA 7   A07-172-U                            PENTA 7
+
+  Pieces: L P U V W Y Z                              Pieces: L P U V W Y Z                             Pieces: L P U V W Y Z
+
+
+
+             V   V   V   Z   Z W W                              V   V    V   Z   Z W W                         V    V   V   Z   Z W W
+             V   U   U   Z W W Y                                V   U    U   Z W W Y                           V    U   U   Z W W Y
+             V   U   Z   Z W Y       Y                          V   U    Z   Z W Y       Y                     V    U   Z   Z W Y       Y
+             L   U   U   P   P   P   Y                          L   U    U   P   P   P   Y                      L   U   U   P   P   P   Y
+             L   L   L   L   P   P   Y                          L   L    L   L   P   P   Y                      L   L   L   L   P   P   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 109
+<PARSED TEXT FOR PAGE: 110 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-173-F                              PENTA 7     A07-173-L                               PENTA 7   A07-173-P                            PENTA 7
+
+  Pieces: F L P U X Y Z                              Pieces: F L P U X Y Z                             Pieces: F L P U X Y Z
+
+
+
+             Z   Z   F   L   L   L   L                          Z   Z    F   L   L   L   L                      Z   Z   F   L   L   L   L
+             Y   Z   F   F   F   X   L                          Y   Z    F   F   F   X   L                      Y   Z   F   F   F   X   L
+             Y   Z   Z   F   X   X   X                          Y   Z    Z   F   X   X   X                      Y   Z   Z   F   X   X   X
+             Y   Y   P   P   U   X   U                          Y   Y    P   P   U   X   U                      Y   Y   P   P   U   X   U
+             Y   P   P   P   U   U   U                          Y   P    P   P   U   U   U                      Y   P   P   P   U   U   U
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-174-L                              PENTA 7     A07-174-N                               PENTA 7   A07-174-P                            PENTA 7
+
+  Pieces: L N P U X Y Z                              Pieces: L N P U X Y Z                             Pieces: L N P U X Y Z
+
+
+
+             Z   Z   P   P   U   U   U                          Z   Z    P   P   U   U   U                      Z   Z   P   P   U   U   U
+             Y   Z   P   P   U   X   U                          Y   Z    P   P   U   X   U                      Y   Z   P   P   U   X   U
+             Y   Z   Z   P   X   X   X                          Y   Z    Z   P   X   X   X                      Y   Z   Z   P   X   X   X
+             Y   Y   N   N   N   X   L                          Y   Y    N   N   N   X   L                      Y   Y   N   N   N   X   L
+             Y   N   N   L   L   L   L                          Y   N    N   L   L   L   L                      Y   N   N   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-175-L                              PENTA 7     A07-175-P                               PENTA 7   A07-175-T                            PENTA 7
+
+  Pieces: L P T U X Y Z                              Pieces: L P T U X Y Z                             Pieces: L P T U X Y Z
+
+
+
+             U   U   U   Y   Y   Y   Y                          U   U    U   Y   Y   Y   Y                      U   U   U   Y   Y   Y   Y
+             U   X   U   Z   Z   Y   T                          U   X    U   Z   Z   Y   T                      U   X   U   Z   Z   Y   T
+             X   X   X   Z   T   T   T                          X   X    X   Z   T   T   T                      X   X   X   Z   T   T   T
+             L   X   Z   Z   P   P   T                          L   X    Z   Z   P   P   T                      L   X   Z   Z   P   P   T
+             L   L   L   L   P   P   P                          L   L    L   L   P   P   P                      L   L   L   L   P   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-176-F                              PENTA 7     A07-176-L                               PENTA 7   A07-176-T                            PENTA 7
+
+  Pieces: F L T V X Y Z                              Pieces: F L T V X Y Z                             Pieces: F L T V X Y Z
+
+
+
+             T   T   T   F   V   V   V                          T   T    T   F   V   V   V                      T   T   T   F   V   V   V
+             L   T   F   F   Z   Z   V                          L   T    F   F   Z   Z   V                      L   T   F   F   Z   Z   V
+             L   T   X   F   F   Z   V                          L   T    X   F   F   Z   V                      L   T   X   F   F   Z   V
+             L   X   X   X   Y   Z   Z                          L   X    X   X   Y   Z   Z                      L   X   X   X   Y   Z   Z
+             L   L   X   Y   Y   Y   Y                          L   L    X   Y   Y   Y   Y                      L   L   X   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 110
+<PARSED TEXT FOR PAGE: 111 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-177-F                              PENTA 7     A07-177-L                               PENTA 7   A07-177-U                            PENTA 7
+
+  Pieces: F L U V X Y Z                              Pieces: F L U V X Y Z                             Pieces: F L U V X Y Z
+
+
+
+             V   V   V   L   L   L   L                          V   V    V   L   L   L   L                      V   V   V   L   L   L   L
+             V   Z   Z   X   F   F   L                          V   Z    Z   X   F   F   L                      V   Z   Z   X   F   F   L
+             V   Z   X   X   X   F   F                          V   Z    X   X   X   F   F                      V   Z   X   X   X   F   F
+             Z   Z   Y   X   U   F   U                          Z   Z    Y   X   U   F   U                      Z   Z   Y   X   U   F   U
+             Y   Y   Y   Y   U   U   U                          Y   Y    Y   Y   U   U   U                      Y   Y   Y   Y   U   U   U
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-178-L                              PENTA 7     A07-178-N                               PENTA 7   A07-178-U                            PENTA 7
+
+  Pieces: L N U V X Y Z                              Pieces: L N U V X Y Z                             Pieces: L N U V X Y Z
+
+
+
+             V   V   V   L   L   L   L                          V   V    V   L   L   L   L                      V   V   V   L   L   L   L
+             V   Z   Z   N   N   N   L                          V   Z    Z   N   N   N   L                      V   Z   Z   N   N   N   L
+             V   Z   N   N   X   U   U                          V   Z    N   N   X   U   U                      V   Z   N   N   X   U   U
+             Z   Z   Y   X   X   X   U                          Z   Z    Y   X   X   X   U                      Z   Z   Y   X   X   X   U
+             Y   Y   Y   Y   X   U   U                          Y   Y    Y   Y   X   U   U                      Y   Y   Y   Y   X   U   U
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-179-F                              PENTA 7     A07-179-P                               PENTA 7   A07-179-U                            PENTA 7
+
+  Pieces: F P U V X Y Z                              Pieces: F P U V X Y Z                             Pieces: F P U V X Y Z
+
+
+
+             V   V   V   F   P   P   P                          V   V    V   F   P   P   P                      V   V   V   F   P   P   P
+             V   Z   Z   F   F   P   P                          V   Z    Z   F   F   P   P                      V   Z   Z   F   F   P   P
+             V   Z   F   F   X   U   U                          V   Z    F   F   X   U   U                      V   Z   F   F   X   U   U
+             Z   Z   Y   X   X   X   U                          Z   Z    Y   X   X   X   U                      Z   Z   Y   X   X   X   U
+             Y   Y   Y   Y   X   U   U                          Y   Y    Y   Y   X   U   U                      Y   Y   Y   Y   X   U   U
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-180-L                              PENTA 7     A07-180-P                               PENTA 7   A07-180-U                            PENTA 7
+
+  Pieces: L P U V X Y Z                              Pieces: L P U V X Y Z                             Pieces: L P U V X Y Z
+
+
+
+             V   V   V   L   L   L   L                          V   V    V   L   L   L   L                      V   V   V   L   L   L   L
+             P   P   V   Z   Z   X   L                          P   P    V   Z   Z   X   L                      P   P   V   Z   Z   X   L
+             P   P   V   Z   X   X   X                          P   P    V   Z   X   X   X                      P   P   V   Z   X   X   X
+             P   Y   Z   Z   U   X   U                          P   Y    Z   Z   U   X   U                      P   Y   Z   Z   U   X   U
+             Y   Y   Y   Y   U   U   U                          Y   Y    Y   Y   U   U   U                      Y   Y   Y   Y   U   U   U
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 111
+<PARSED TEXT FOR PAGE: 112 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-181-N                              PENTA 7     A07-181-P                               PENTA 7   A07-181-U                            PENTA 7
+
+  Pieces: N P U V X Y Z                              Pieces: N P U V X Y Z                             Pieces: N P U V X Y Z
+
+
+
+             V   V   V   P   P   P   N                          V   V    V   P   P   P   N                      V   V   V   P   P   P   N
+             V   Z   Z   X   P   P   N                          V   Z    Z   X   P   P   N                      V   Z   Z   X   P   P   N
+             V   Z   X   X   X   N   N                          V   Z    X   X   X   N   N                      V   Z   X   X   X   N   N
+             Z   Z   Y   X   U   N   U                          Z   Z    Y   X   U   N   U                      Z   Z   Y   X   U   N   U
+             Y   Y   Y   Y   U   U   U                          Y   Y    Y   Y   U   U   U                      Y   Y   Y   Y   U   U   U
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  A07-182-L                              PENTA 7     A07-182-P                               PENTA 7   A07-182-V                            PENTA 7
+
+  Pieces: L P V W X Y Z                              Pieces: L P V W X Y Z                             Pieces: L P V W X Y Z
+
+
+
+             V   V   V W W       L   L                          V   V    V W W       L   L                      V   V   V W W       L   L
+             V   Z   Z   X W W       L                          V   Z    Z   X W W       L                      V   Z   Z   X W W       L
+             V   Z   X   X   X W     L                          V   Z    X   X   X W     L                      V   Z   X   X   X W     L
+             Z   Z   Y   X   P   P   L                          Z   Z    Y   X   P   P   L                      Z   Z   Y   X   P   P   L
+             Y   Y   Y   Y   P   P   P                          Y   Y    Y   Y   P   P   P                      Y   Y   Y   Y   P   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-001                                PENTA 7     B07-002                                 PENTA 7   B07-003                              PENTA 7
+
+  Pieces: F I L N P T U                              Pieces: F I L N P T V                             Pieces: F I L N P U V
+
+
+
+             I   T   T   T   U   U   U                          I   T    T   T   V   V   V                      I   V   V   V   U   U   U
+             I   L   T   F   U   N   U                          I   L    T   P   P   P   V                      I   V   N   L   U   F   U
+             I   L   T   F   F   N   N                          I   L    T   P   P   F   V                      I   V   N   L   F   F   F
+             I   L   F   F   P   P   N                          I   L    N   N   F   F   F                      I   N   N   L   F   P   P
+             I   L   L   P   P   P   N                          I   L    L   N   N   N   F                      I   N   L   L   P   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-004                                PENTA 7     B07-005                                 PENTA 7   B07-006                              PENTA 7
+
+  Pieces: F I L P T U V                              Pieces: F L N P T U V                             Pieces: I L N P T U V
+
+
+
+             I   T   T   T   V   V   V                          V   V    V   F   P   P   P                      I   V   V   V   N   N   N
+             I   L   T   U   U   U   V                          V   T    F   F   F   P   P                      I   V   T   N   N   L   L
+             I   L   T   U   F   U   V                          V   T    T   T   F   N   N                      I   V   T   T   T   P   L
+             I   L   F   F   F   P   P                          U   T    U   N   N   N   L                      I   U   T   U   P   P   L
+             I   L   L   F   P   P   P                          U   U    U   L   L   L   L                      I   U   U   U   P   P   L
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 112
+<PARSED TEXT FOR PAGE: 113 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-007                                PENTA 7     B07-008                                 PENTA 7   B07-009                              PENTA 7
+
+  Pieces: F I L N P T W                              Pieces: F I L N T V W                             Pieces: F L N P T V W
+
+
+
+             I   T   T   T   N   N   N                          I   T    T   T W W N                            T   T   T W P       P   P
+             I   L   T   N   N W W                              I   L    T W W N         N                      L   T   F W W P         P
+             I   L   T   F W W P                                I   L    T W F       N   V                      L   T   F   F W W V
+             I   L   F   F W P       P                          I   L    F   F   F   N   V                      L   F   F   N   N   N   V
+             I   L   L   F   F   P   P                          I   L    L   F   V   V   V                      L   L   N   N   V   V   V
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-010                                PENTA 7     B07-011                                 PENTA 7   B07-012                              PENTA 7
+
+  Pieces: F I L N U V W                              Pieces: F I N P U V W                             Pieces: F L N P U V W
+
+
+
+             I   V   V   V   U   U   U                          I   V    V   V   F   U   U                      V   V   V   L   L   L   L
+             I   V W W U         N   U                          I   V    N   F   F   F   U                      V   N   N   N   F   F   L
+             I   V   F W W N         N                          I   V    N   F W U       U                      V W W N         N   F   F
+             I   F   F   F W     L   N                          I   N    N W W P         P                      P   P W W U         F   U
+             I   F   L   L   L   L   N                          I   N W W P          P   P                      P   P   P W U       U   U
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-013                                PENTA 7     B07-014                                 PENTA 7   B07-015                              PENTA 7
+
+  Pieces: I L N P U V W                              Pieces: F L P T U V W                             Pieces: L N P T U V W
+
+
+
+             I   V   V   V   N   N   N                          T   T    T W W U         U                      V   V   V   L   L   L   L
+             I   V W N       N   L   L                          V   T W W F          F   U                      V   T   T   T W W       L
+             I   V W W U         U   L                          V   T W F        F   U   U                      V   P   T W W U         U
+             I   P   P W W U         L                          V   V    V   L   F   P   P                      P   P   T W N       N   U
+             I   P   P   P   U   U   L                          L   L    L   L   P   P   P                      P   P   N   N   N   U   U
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-016                                PENTA 7     B07-017                                 PENTA 7   B07-018                              PENTA 7
+
+  Pieces: F I L P T U X                              Pieces: F L N P T U X                             Pieces: I L N P T U X
+
+
+
+             I   T   T   T   X   U   U                          T   T    T   N   N   N   F                      I   U   U   U   P   P   P
+             I   L   T   X   X   X   U                          L   T    N   N   F   F   F                      I   U   X   U   P   P   T
+             I   L   T   F   X   U   U                          L   T    X   U   U   F   P                      I   X   X   X   T   T   T
+             I   L   F   F   P   P   P                          L   X    X   X   U   P   P                      I   L   X   N   N   N   T
+             I   L   L   F   F   P   P                          L   L    X   U   U   P   P                      I   L   L   L   L   N   N
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 113
+
+<PARSED TEXT FOR PAGE: 114 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-019                                PENTA 7     B07-020                                 PENTA 7   B07-021                              PENTA 7
+
+  Pieces: F I L N T V X                              Pieces: F I N P U V X                             Pieces: F L N P U V X
+
+
+
+             I   T   T   T   N   N   N                          I   V    V   V   X   U   U                      V   V   V   N   N   F   F
+             I   L   T   N   N   F   F                          I   V    N   X   X   X   U                      V   N   N   N   F   F   L
+             I   L   T   X   F   F   V                          I   V    N   F   X   U   U                      V   P   U   U   X   F   L
+             I   L   X   X   X   F   V                          I   N    N   F   F   P   P                      P   P   U   X   X   X   L
+             I   L   L   X   V   V   V                          I   N    F   F   P   P   P                      P   P   U   U   X   L   L
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-022                                PENTA 7     B07-023                                 PENTA 7   B07-024                              PENTA 7
+
+  Pieces: I L N P U V X                              Pieces: F L P T U V X                             Pieces: F N P T U V X
+
+
+
+             I   V   V   V   U   U   U                          U   U    U   V   V   V   F                      V   V   V   F   F   P   P
+             I   P   P   V   U   X   U                          U   X    U   V   F   F   F                      V   N   F   F   P   P   P
+             I   P   P   V   X   X   X                          X   X    X   V   T   F   P                      V   N   T   F   X   U   U
+             I   P   N   N   N   X   L                          L   X    T   T   T   P   P                      N   N   T   X   X   X   U
+             I   N   N   L   L   L   L                          L   L    L   L   T   P   P                      N   T   T   T   X   U   U
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-025                                PENTA 7     B07-026                                 PENTA 7   B07-027                              PENTA 7
+
+  Pieces: I N P T U V X                              Pieces: L N P T U V X                             Pieces: F L P T V W X
+
+
+
+             I   V   V   V   X   U   U                          T   V    V   V   U   U   U                      T   T   T   X   V   V   V
+             I   V   N   X   X   X   U                          T   T    T   V   U   X   U                      L   T   X   X   X W V
+             I   V   N   T   X   U   U                          T   N    N   V   X   X   X                      L   T   F   X W W V
+             I   N   N   T   P   P   P                          P   P    N   N   N   X   L                      L   F   F W W P         P
+             I   N   T   T   T   P   P                          P   P    P   L   L   L   L                      L   L   F   F   P   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-028                                PENTA 7     B07-029                                 PENTA 7   B07-030                              PENTA 7
+
+  Pieces: I L P T V W X                              Pieces: L N T U V W X                             Pieces: F I L N P T Y
+
+
+
+             I   T   T   T   P   P   P                          T   V    V   V   U   U   U                      I   T   T   T   P   P   P
+             I   L   T W W P         P                          T   T    T   V   U   X   U                      I   L   T   F   P   P   Y
+             I   L   T   X W W V                                T W W V          X   X   X                      I   L   T   F   F   F   Y
+             I   L   X   X   X W V                             W W N         N   N   X   L                      I   L   N   N   F   Y   Y
+             I   L   L   X   V   V   V                         W N       N   L   L   L   L                      I   L   L   N   N   N   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 114
+<PARSED TEXT FOR PAGE: 115 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-031                                PENTA 7     B07-032                                 PENTA 7   B07-033                              PENTA 7
+
+  Pieces: F I L N P U Y                              Pieces: F I L N T U Y                             Pieces: F I L P T U Y
+
+
+
+             I   U   U   U   N   L   L                          I   T    T   T   N   N   N                      I   T   T   T   U   U   U
+             I   U   F   U   N   N   L                          I   Y    T   N   N   L   L                      I   L   T   Y   U   F   U
+             I   P   F   F   F   N   L                          I   Y    T   F   U   U   L                      I   L   T   Y   F   F   F
+             I   P   P   F   Y   N   L                          I   Y    Y   F   F   U   L                      I   L   Y   Y   F   P   P
+             I   P   P   Y   Y   Y   Y                          I   Y    F   F   U   U   L                      I   L   L   Y   P   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-034                                PENTA 7     B07-035                                 PENTA 7   B07-036                              PENTA 7
+
+  Pieces: F I N P T U Y                              Pieces: F L N P T U Y                             Pieces: I L N P T U Y
+
+
+
+             I   U   U   U   P   P   P                          T   T    T   Y   U   U   U                      I   T   T   T   U   U   U
+             I   U   N   U   P   P   T                          L   T    Y   Y   U   N   U                      I   L   T   Y   U   N   U
+             I   N   N   F   T   T   T                          L   T    F   Y   P   N   N                      I   L   T   Y   P   N   N
+             I   N   F   F   F   Y   T                          L   F    F   Y   P   P   N                      I   L   Y   Y   P   P   N
+             I   N   F   Y   Y   Y   Y                          L   L    F   F   P   P   N                      I   L   L   Y   P   P   N
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-037                                PENTA 7     B07-038                                 PENTA 7   B07-039                              PENTA 7
+
+  Pieces: F I L N P V Y                              Pieces: F L N P T V Y                             Pieces: I L N P T V Y
+
+
+
+             I   V   V   V   N   L   L                          T   T    T   F   V   V   V                      I   T   T   T   N   N   N
+             I   V   F   F   N   N   L                          L   T    F   F   F   N   V                      I   Y   T   N   N   L   L
+             I   V   P   F   F   N   L                          L   T    P   P   F   N   V                      I   Y   T   V   V   V   L
+             I   P   P   F   Y   N   L                          L   P    P   P   Y   N   N                      I   Y   Y   P   P   V   L
+             I   P   P   Y   Y   Y   Y                          L   L    Y   Y   Y   Y   N                      I   Y   P   P   P   V   L
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-040                                PENTA 7     B07-041                                 PENTA 7   B07-042                              PENTA 7
+
+  Pieces: F I L P U V Y                              Pieces: F I N P U V Y                             Pieces: F L N P U V Y
+
+
+
+             I   V   V   V   Y   L   L                          I   V    V   V   N   N   Y                      V   V   V   U   U   F   F
+             I   V   Y   Y   Y   Y   L                          I   V    N   N   N   Y   Y                      V   N   L   U   F   F   Y
+             I   V   P   U   U   F   L                          I   V    P   U   U   F   Y                      V   N   L   U   U   F   Y
+             I   P   P   U   F   F   L                          I   P    P   U   F   F   Y                      N   N   L   P   P   Y   Y
+             I   P   P   U   U   F   F                          I   P    P   U   U   F   F                      N   L   L   P   P   P   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 115
+<PARSED TEXT FOR PAGE: 116 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-043                                PENTA 7     B07-044                                 PENTA 7   B07-045                              PENTA 7
+
+  Pieces: I L N P U V Y                              Pieces: F I L T U V Y                             Pieces: F L N T U V Y
+
+
+
+             I   V   V   V   U   U   Y                          I   V    V   V   U   U   U                      V   V   V   L   L   L   L
+             I   V   N   L   U   Y   Y                          I   L    L   V   U   F   U                      V   N   Y   Y   Y   Y   L
+             I   V   N   L   U   U   Y                          I   L    T   V   F   F   F                      V   N   T   F   Y   U   U
+             I   N   N   L   P   P   Y                          I   L    T   T   T   Y   F                      N   N   T   F   F   F   U
+             I   N   L   L   P   P   P                          I   L    T   Y   Y   Y   Y                      N   T   T   T   F   U   U
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-046                                PENTA 7     B07-047                                 PENTA 7   B07-048                              PENTA 7
+
+  Pieces: F L P T U V Y                              Pieces: I L P T U V Y                             Pieces: F N P T U V Y
+
+
+
+             T   T   T   Y   Y   Y   Y                          I   T    T   T   V   V   V                      T   T   T   N   U   U   U
+             V   T   P   P   P   Y   F                          I   L    T   Y   V   P   P                      Y   T   N   N   U   F   U
+             V   T   P   P   F   F   F                          I   L    T   Y   V   P   P                      Y   T   N   V   F   F   F
+             V   V   V   L   U   F   U                          I   L    Y   Y   U   P   U                      Y   Y   N   V   F   P   P
+             L   L   L   L   U   U   U                          I   L    L   Y   U   U   U                      Y   V   V   V   P   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-049                                PENTA 7     B07-050                                 PENTA 7   B07-051                              PENTA 7
+
+  Pieces: L N P T U V Y                              Pieces: F I L P T W Y                             Pieces: F L N P T W Y
+
+
+
+             V   V   V   N   N   N   Y                          I   T    T   T   P   P   Y                      T   T   T W W P         P
+             V   T   N   N   P   Y   Y                          I   L    T   P   P   P   Y                      Y   T W W F         P   P
+             V   T   T   T   P   P   Y                          I   L    T   F W Y       Y                      Y   T W F       F   F   P
+             U   T   U   L   P   P   Y                          I   L    F   F W W Y                            Y   Y   N   N   N   F   L
+             U   U   U   L   L   L   L                          I   L    L   F   F W W                          Y   N   N   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-052                                PENTA 7     B07-053                                 PENTA 7   B07-054                              PENTA 7
+
+  Pieces: I L N P T W Y                              Pieces: F I L N U W Y                             Pieces: F I L P U W Y
+
+
+
+             I   T   T   T   P   P   P                          I   U    U   N   N   N   Y                      I   W W Y       Y   Y   Y
+             I   L   T W P       P   Y                          I   U    N   N W Y       Y                      I   L   W W U       Y   U
+             I   L   T W W Y         Y                          I   U    U W W F         Y                      I   L   F W U       U   U
+             I   L   N   N W W Y                                I   L    W W F       F   Y                      I   L   F   F   F   P   P
+             I   L   L   N   N   N   Y                          I   L    L   L   L   F   F                      I   L   L   F   P   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 116
+<PARSED TEXT FOR PAGE: 117 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-055                                PENTA 7     B07-056                                 PENTA 7   B07-057                              PENTA 7
+
+  Pieces: F L N P U W Y                              Pieces: I L N P U W Y                             Pieces: F I P T U W Y
+
+
+
+            W W N        N   N   U   U                          I   W W Y        Y   Y   Y                      I   T   T   T   F   U   U
+             Y W W F         N   N   U                          I   P W W Y          L   L                      I   Y   T   F   F   F   U
+             Y   Y W F       F   U   U                          I   P    P W U       U   L                      I   Y   T   F W U       U
+             Y   L   F   F   P   P   P                          I   P    P   N   N   U   L                      I   Y   Y W W P         P
+             Y   L   L   L   L   P   P                          I   N    N   N   U   U   L                      I   Y W W P         P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-058                                PENTA 7     B07-059                                 PENTA 7   B07-060                              PENTA 7
+
+  Pieces: F L P T U W Y                              Pieces: L N P T U W Y                             Pieces: F I L P V W Y
+
+
+
+             T   T   T W W P         P                          T   T    T   L   L   L   L                      I   V   V   V   F   L   L
+             L   T W W P         P   P                          Y   T    U   U   U   N   L                      I   V   F   F   F W     L
+             L   T W F       U   U   U                          Y   T    U W U       N   N                      I   V   P   F W W       L
+             L   F   F   F   U   Y   U                          Y   Y W W P          P   N                      I   P   P W W Y         L
+             L   L   F   Y   Y   Y   Y                          Y W W P          P   P   N                      I   P   P   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-061                                PENTA 7     B07-062                                 PENTA 7   B07-063                              PENTA 7
+
+  Pieces: F I N P V W Y                              Pieces: F L N P V W Y                             Pieces: I L N P V W Y
+
+
+
+             I   V   V   V   N   N   N                          V   V    V W W F         F                      I   V   L   L   L   L   Y
+             I   V   F   N   N W W                              V   N W W F          F   L                      I   V   L   W W Y       Y
+             I   V   F   F W W P                                V   N W P        P   F   L                      I   V   V   V W W Y
+             I   F   F   Y W P       P                          N   N    Y   P   P   P   L                      I   P   P   N   N W Y
+             I   Y   Y   Y   Y   P   P                          N   Y    Y   Y   Y   L   L                      I   P   P   P   N   N   N
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-064                                PENTA 7     B07-065                                 PENTA 7   B07-066                              PENTA 7
+
+  Pieces: F I P T V W Y                              Pieces: F L P T V W Y                             Pieces: F N P T V W Y
+
+
+
+             I   T   T   T   P   P   P                          T   T    T   Y   V   V   V                      V   V   V   F   F W W
+             I   Y   T W W P         P                          L   T    Y   Y   Y   Y   V                      V   N   F   F W W Y
+             I   Y   T   F W W V                                L   T    F   F W W V                            V   N   T   F W Y       Y
+             I   Y   Y   F   F W V                              L   F    F   P   P W W                          N   N   T   P   P   P   Y
+             I   Y   F   F   V   V   V                          L   L    F   P   P   P W                        N   T   T   T   P   P   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 117
+<PARSED TEXT FOR PAGE: 118 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-067                                PENTA 7     B07-068                                 PENTA 7   B07-069                              PENTA 7
+
+  Pieces: I N P T V W Y                              Pieces: L N P T V W Y                             Pieces: F L N U V W Y
+
+
+
+             I   T   Y   Y   Y   Y W                            T   T    T   N   V   V   V                      V   V   V   F   U   U   L
+             I   T   T   T   Y W W                              Y   T    N   N W W V                            V   N   F   F   F   U   L
+             I   T   N   N W W V                                Y   T    N W W P         V                      V   N   F W U       U   L
+             I   P   P   N   N   N   V                          Y   Y    N W     L   P   P                      N   N W W Y         L   L
+             I   P   P   P   V   V   V                          Y   L    L   L   L   P   P                      N W W Y         Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-070                                PENTA 7     B07-071                                 PENTA 7   B07-072                              PENTA 7
+
+  Pieces: F L P U V W Y                              Pieces: I L P U V W Y                             Pieces: F N P U V W Y
+
+
+
+             V   V   V   L   L   L   L                          I   V    V   V   P   P   P                      V   V   V   F   P   P   P
+             V W Y       Y   Y   Y   L                          I   V    U   U   P   P   Y                      V   N   F   F   F   P   P
+             V W W Y         F   U   U                          I   V    U W W Y         Y                      V   N   F W U       U   U
+             P   P W W F         F   U                          I   L    U   U W W Y                            N   N W W U         Y   U
+             P   P   P   F   F   U   U                          I   L    L   L   L   W Y                        N W W Y         Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-073                                PENTA 7     B07-074                                 PENTA 7   B07-075                              PENTA 7
+
+  Pieces: L N P U V W Y                              Pieces: F N T U V W Y                             Pieces: F P T U V W Y
+
+
+
+             V   V   V   L   L   L   L                          T   V    V   V   U   U   U                      V   V   V   T   T   T   Y
+             V   N W     L   U   U   U                          T   T    T   V   U   N   U                      V   U   U   U   T   Y   Y
+             V   N W W U         P   U                          T W W V          F   N   N                      V   U W U       T   F   Y
+             N   N   Y W W P         P                         W W Y         F   F   F   N                      P   P W W F         F   Y
+             N   Y   Y   Y   Y   P   P                         W Y       Y   Y   Y   F   N                      P   P   P W W F         F
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-076                                PENTA 7     B07-077                                 PENTA 7   B07-078                              PENTA 7
+
+  Pieces: I P T U V W Y                              Pieces: L P T U V W Y                             Pieces: F I L P U X Y
+
+
+
+             I   T   T   T   V   V   V                          T   T    T W W P         P                      I   U   U   U   P   P   P
+             I   Y   T   U   U   U   V                          V   T W W P          P   P                      I   U   X   U   P   P   Y
+             I   Y   T   U W U       V                          V   T W Y        Y   Y   Y                      I   X   X   X   F   Y   Y
+             I   Y   Y W W P         P                          V   V    V   L   U   Y   U                      I   L   X   F   F   F   Y
+             I   Y W W P         P   P                          L   L    L   L   U   U   U                      I   L   L   L   L   F   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 118
+<PARSED TEXT FOR PAGE: 119 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-079                                PENTA 7     B07-080                                 PENTA 7   B07-081                              PENTA 7
+
+  Pieces: F L N P U X Y                              Pieces: I L N P U X Y                             Pieces: F I P T U X Y
+
+
+
+             U   U   X   L   L   L   L                          I   U    U   U   P   P   Y                      I   T   T   T   X   U   U
+             U   X   X   X   F   N   L                          I   U    X   U   P   P   Y                      I   Y   T   X   X   X   U
+             U   U   X   F   F   N   N                          I   X    X   X   P   Y   Y                      I   Y   T   F   X   U   U
+             P   P   P   Y   F   F   N                          I   L    X   N   N   N   Y                      I   Y   Y   F   F   P   P
+             P   P   Y   Y   Y   Y   N                          I   L    L   L   L   N   N                      I   Y   F   F   P   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-082                                PENTA 7     B07-083                                 PENTA 7   B07-084                              PENTA 7
+
+  Pieces: F L P T U X Y                              Pieces: L N P T U X Y                             Pieces: F L P T V X Y
+
+
+
+             T   T   T   F   F   P   P                          T   T    T   P   U   U   U                      T   T   T   X   V   V   V
+             L   T   F   F   P   P   P                          Y   T    P   P   U   X   U                      Y   T   X   X   X   P   V
+             L   T   X   F   U   U   U                          Y   T    P   P   X   X   X                      Y   T   F   X   P   P   V
+             L   X   X   X   U   Y   U                          Y   Y    N   N   N   X   L                      Y   Y   F   F   P   P   L
+             L   L   X   Y   Y   Y   Y                          Y   N    N   L   L   L   L                      Y   F   F   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-085                                PENTA 7     B07-086                                 PENTA 7   B07-087                              PENTA 7
+
+  Pieces: F L N U V X Y                              Pieces: F I P U V X Y                             Pieces: F N P U V X Y
+
+
+
+             V   V   V   X   U   U   L                          I   V    V   V   X   U   U                      V   V   V   X   P   P   P
+             V   N   X   X   X   U   L                          I   V    F   X   X   X   U                      V   N   X   X   X   P   P
+             V   N   F   X   U   U   L                          I   V    F   F   X   U   U                      V   N   F   X   U   U   U
+             N   N   F   F   Y   L   L                          I   F    F   Y   P   P   P                      N   N   F   F   U   Y   U
+             N   F   F   Y   Y   Y   Y                          I   Y    Y   Y   Y   P   P                      N   F   F   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-088                                PENTA 7     B07-089                                 PENTA 7   B07-090                              PENTA 7
+
+  Pieces: L N P U V X Y                              Pieces: F L T U V X Y                             Pieces: L N T U V X Y
+
+
+
+             U   U   U   V   P   P   P                          V   V    V   L   L   L   L                      V   V   V   L   L   L   L
+             U   X   U   V   P   P   Y                          V   F    T   T   T   X   L                      V   N   Y   Y   Y   Y   L
+             X   X   X   V   V   V   Y                          V   F    F   T   X   X   X                      V   N   T   Y   X   U   U
+             L   X   N   N   N   Y   Y                          F   F    Y   T   U   X   U                      N   N   T   X   X   X   U
+             L   L   L   L   N   N   Y                          Y   Y    Y   Y   U   U   U                      N   T   T   T   X   U   U
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 119
+<PARSED TEXT FOR PAGE: 120 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-091                                PENTA 7     B07-092                                 PENTA 7   B07-093                              PENTA 7
+
+  Pieces: L P T U V X Y                              Pieces: F L P T W X Y                             Pieces: L P U V W X Y
+
+
+
+             T   T   T   Y   V   V   V                          T   T    T   F   F W W                          V   V   V   X   U   U   L
+             L   T   Y   Y   Y   Y   V                          L   T    F   F W W Y                            V W X       X   X   U   L
+             L   T   X   U   U   P   V                          L   T    X   F W Y       Y                      V W W X         U   U   L
+             L   X   X   X   U   P   P                          L   X    X   X   P   P   Y                      P   P W W Y         L   L
+             L   L   X   U   U   P   P                          L   L    X   P   P   P   Y                      P   P   P   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-094                                PENTA 7     B07-095                                 PENTA 7   B07-096                              PENTA 7
+
+  Pieces: F I L N T U Z                              Pieces: F I L P T U Z                             Pieces: F L N P T U Z
+
+
+
+             I   T   T   T   F   U   U                          I   T    T   T   P   P   P                      T   T   T   N   N   N   Z
+             I   L   T   F   F   F   U                          I   L    T   Z   Z   P   P                      L   T   N   N   Z   Z   Z
+             I   L   T   F   Z   U   U                          I   L    T   F   Z   U   U                      L   T   F   F   Z   U   U
+             I   L   N   N   Z   Z   Z                          I   L    F   F   Z   Z   U                      L   F   F   P   P   P   U
+             I   L   L   N   N   N   Z                          I   L    L   F   F   U   U                      L   L   F   P   P   U   U
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-097                                PENTA 7     B07-098                                 PENTA 7   B07-099                              PENTA 7
+
+  Pieces: F I L N P V Z                              Pieces: F I L N T V Z                             Pieces: F L N P T V Z
+
+
+
+             I   V   V   V   F   L   L                          I   T    T   T   N   N   N                      T   T   T   Z   V   V   V
+             I   V   N   F   F   F   L                          I   L    T   N   N   Z   Z                      L   T   F   Z   Z   Z   V
+             I   V   N   F   Z   Z   L                          I   L    T   F   F   Z   V                      L   T   F   F   F   Z   V
+             I   N   N   P   P   Z   L                          I   L    F   F   Z   Z   V                      L   N   N   F   P   P   P
+             I   N   P   P   P   Z   Z                          I   L    L   F   V   V   V                      L   L   N   N   N   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-100                                PENTA 7     B07-101                                 PENTA 7   B07-102                              PENTA 7
+
+  Pieces: I L N P T V Z                              Pieces: F I N P U V Z                             Pieces: F L N P U V Z
+
+
+
+             I   V   V   V   Z   L   L                          I   V    V   V   F   U   U                      V   V   V   Z   U   U   U
+             I   V   Z   Z   Z   T   L                          I   V    Z   Z   F   F   U                      V   Z   Z   Z   U   F   U
+             I   V   Z   T   T   T   L                          I   V    Z   F   F   U   U                      V   Z   N   N   F   F   F
+             I   P   P   N   N   T   L                          I   Z    Z   N   N   P   P                      N   N   N   L   F   P   P
+             I   P   P   P   N   N   N                          I   N    N   N   P   P   P                      L   L   L   L   P   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 120
+<PARSED TEXT FOR PAGE: 121 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-103                                PENTA 7     B07-104                                 PENTA 7   B07-105                              PENTA 7
+
+  Pieces: F L N T U V Z                              Pieces: I L N T U V Z                             Pieces: F L P T U V Z
+
+
+
+             T   T   T   N   N   N   Z                          I   T    T   T   V   V   V                      T   L   L   L   L   P   P
+             L   T   N   N   Z   Z   Z                          I   L    T   U   U   U   V                      T   T   T   Z   L   P   P
+             L   T   F   U   Z   U   V                          I   L    T   U   Z   U   V                      T   Z   Z   Z   F   P   V
+             L   F   F   U   U   U   V                          I   L    N   N   Z   Z   Z                      U   Z   U   F   F   F   V
+             L   L   F   F   V   V   V                          I   L    L   N   N   N   Z                      U   U   U   F   V   V   V
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-106                                PENTA 7     B07-107                                 PENTA 7   B07-108                              PENTA 7
+
+  Pieces: F N P T U V Z                              Pieces: I N P T U V Z                             Pieces: L N P T U V Z
+
+
+
+             V   V   V   F   F   U   U                          I   T    N   N   N   U   U                      T   T   T   U   U   P   P
+             V   N   Z   Z   F   F   U                          I   T    T   T   N   N   U                      L   T   Z   Z   U   P   P
+             V   N   T   Z   F   U   U                          I   T    P   V   Z   U   U                      L   T   Z   U   U   P   V
+             N   N   T   Z   Z   P   P                          I   P    P   V   Z   Z   Z                      L   Z   Z   N   N   N   V
+             N   T   T   T   P   P   P                          I   P    P   V   V   V   Z                      L   L   N   N   V   V   V
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-109                                PENTA 7     B07-110                                 PENTA 7   B07-111                              PENTA 7
+
+  Pieces: F L N P T W Z                              Pieces: I L N P T W Z                             Pieces: F L N P U W Z
+
+
+
+             T   T   T   N   N   N   Z                          I   T    T   T W W P                           W W Z        Z   U   U   U
+             L   T   N   N   Z   Z   Z                          I   L    T W W P         P                      L   W W Z       U   N   U
+             L   T   F W Z       P   P                          I   L    T W Z       P   P                      L   F W Z       Z   N   N
+             L   F   F W W P         P                          I   L    N   N   Z   Z   Z                      L   F   F   F   P   P   N
+             L   L   F   F W W P                                I   L    L   N   N   N   Z                      L   L   F   P   P   P   N
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-112                                PENTA 7     B07-113                                 PENTA 7   B07-114                              PENTA 7
+
+  Pieces: F L P T V W Z                              Pieces: L N P T V W Z                             Pieces: L N P U V W Z
+
+
+
+             T   T   T   Z   V   V   V                          T   T    T W W P         P                      V   V   V   Z   Z W W
+             L   T   F   Z   Z   Z   V                          L   T W W P          P   P                      V   U   U   Z W W P
+             L   T   F   F W Z       V                          L   T W Z        V   V   V                      V   U   Z   Z W P       P
+             L   F   F W W P         P                          L   N    N   Z   Z   Z   V                      L   U   U   N   N   P   P
+             L   L   W W P       P   P                          L   L    N   N   N   Z   V                      L   L   L   L   N   N   N
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 121
+<PARSED TEXT FOR PAGE: 122 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-115                                PENTA 7     B07-116                                 PENTA 7   B07-117                              PENTA 7
+
+  Pieces: F L N P U X Z                              Pieces: I L N P U X Z                             Pieces: I L P U V X Z
+
+
+
+             U   U   U   Z   Z   F   F                          I   U    U   U   P   P   P                      I   V   V   V   U   U   U
+             U   N   U   Z   F   F   L                          I   U    X   U   Z   P   P                      I   V   Z   Z   U   X   U
+             N   N   Z   Z   X   F   L                          I   X    X   X   Z   Z   Z                      I   V   P   Z   X   X   X
+             N   P   P   X   X   X   L                          I   L    X   N   N   N   Z                      I   P   P   Z   Z   X   L
+             N   P   P   P   X   L   L                          I   L    L   L   L   N   N                      I   P   P   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-118                                PENTA 7     B07-119                                 PENTA 7   B07-120                              PENTA 7
+
+  Pieces: L N P U V X Z                              Pieces: F I L P T Y Z                             Pieces: F L N P T Y Z
+
+
+
+             Z   V   V   V   U   U   U                          I   T    T   T   F   L   L                      T   T   T   F   P   P   P
+             Z   Z   Z   V   U   X   U                          I   Y    T   F   F   F   L                      Y   T   F   F   F   P   P
+             P   P   Z   V   X   X   X                          I   Y    T   F   Z   Z   L                      Y   T   Z   Z   F   N   N
+             P   P   N   N   N   X   L                          I   Y    Y   P   P   Z   L                      Y   Y   Z   N   N   N   L
+             P   N   N   L   L   L   L                          I   Y    P   P   P   Z   Z                      Y   Z   Z   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-121                                PENTA 7     B07-122                                 PENTA 7   B07-123                              PENTA 7
+
+  Pieces: I L N P T Y Z                              Pieces: F I N P U Y Z                             Pieces: F L N P U Y Z
+
+
+
+             I   T   T   T   N   N   N                          I   U    U   U   Z   Z   Y                      Z   Y   Y   Y   Y   U   U
+             I   Y   T   N   N   L   L                          I   U    N   U   Z   Y   Y                      Z   Z   Z   Y   F   F   U
+             I   Y   T   Z   Z   P   L                          I   N    N   Z   Z   F   Y                      N   N   Z   F   F   U   U
+             I   Y   Y   Z   P   P   L                          I   N    P   P   F   F   Y                      L   N   N   N   F   P   P
+             I   Y   Z   Z   P   P   L                          I   N    P   P   P   F   F                      L   L   L   L   P   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-124                                PENTA 7     B07-125                                 PENTA 7   B07-126                              PENTA 7
+
+  Pieces: I L N P U Y Z                              Pieces: F L N T U Y Z                             Pieces: F L P T U Y Z
+
+
+
+             I   L   L   L   L   N   N                          T   T    T   N   N   N   F                      T   T   T   U   U   P   P
+             I   L   Z   N   N   N   Y                          Y   T    N   N   F   F   F                      L   T   Z   Z   U   P   P
+             I   P   Z   Z   Z   Y   Y                          Y   T    Z   Z   U   F   U                      L   T   Z   U   U   F   P
+             I   P   P   U   Z   U   Y                          Y   Y    Z   L   U   U   U                      L   Z   Z   Y   F   F   F
+             I   P   P   U   U   U   Y                          Y   Z    Z   L   L   L   L                      L   L   Y   Y   Y   Y   F
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 122
+<PARSED TEXT FOR PAGE: 123 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-127                                PENTA 7     B07-128                                 PENTA 7   B07-129                              PENTA 7
+
+  Pieces: I L P T U Y Z                              Pieces: F N P T U Y Z                             Pieces: I N P T U Y Z
+
+
+
+             I   T   T   T   P   P   P                          U   U    U   Z   Z   F   F                      I   T   T   T   N   N   N
+             I   L   T   Z   Z   P   P                          U   N    U   Z   F   F   Y                      I   Y   T   N   N   P   P
+             I   L   T   Z   U   U   U                          N   N    Z   Z   T   F   Y                      I   Y   T   Z   Z   P   P
+             I   L   Z   Z   U   Y   U                          N   P    P   P   T   Y   Y                      I   Y   Y   Z   U   P   U
+             I   L   L   Y   Y   Y   Y                          N   P    P   T   T   T   Y                      I   Y   Z   Z   U   U   U
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-130                                PENTA 7     B07-131                                 PENTA 7   B07-132                              PENTA 7
+
+  Pieces: L N P T U Y Z                              Pieces: F I L P V Y Z                             Pieces: F L N P V Y Z
+
+
+
+             T   T   T   N   U   U   U                          I   V    V   V   Z   L   L                      V   V   V   L   L   L   L
+             Y   T   N   N   U   Z   U                          I   V    Z   Z   Z   F   L                      V   Z   Z   N   N   N   L
+             Y   T   N   Z   Z   Z   P                          I   V    Z   F   F   F   L                      V   Z   N   N   F   F   P
+             Y   Y   N   Z   L   P   P                          I   P    P   P   F   Y   L                      Z   Z   Y   F   F   P   P
+             Y   L   L   L   L   P   P                          I   P    P   Y   Y   Y   Y                      Y   Y   Y   Y   F   P   P
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-133                                PENTA 7     B07-134                                 PENTA 7   B07-135                              PENTA 7
+
+  Pieces: I L N P V Y Z                              Pieces: F I L T V Y Z                             Pieces: F L P T V Y Z
+
+
+
+             I   V   V   V   N   N   L                          I   T    T   T   V   V   V                      V   V   V   T   P   P   P
+             I   V   N   N   N   Z   L                          I   L    T   Z   Z   F   V                      V   Z   Z   T   P   P   L
+             I   V   P   Z   Z   Z   L                          I   L    T   Z   F   F   V                      V   Z   T   T   T   F   L
+             I   P   P   Z   Y   L   L                          I   L    Z   Z   Y   F   F                      Z   Z   Y   F   F   F   L
+             I   P   P   Y   Y   Y   Y                          I   L    L   Y   Y   Y   Y                      Y   Y   Y   Y   F   L   L
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-136                                PENTA 7     B07-137                                 PENTA 7   B07-138                              PENTA 7
+
+  Pieces: I L P T V Y Z                              Pieces: F N P T V Y Z                             Pieces: L N P T V Y Z
+
+
+
+             I   V   V   V   Z   L   L                          T   T    T   F   V   V   V                      T   T   T   N   N   N   P
+             I   V   Z   Z   Z   T   L                          Y   T    F   F   F   N   V                      Y   T   N   N   V   P   P
+             I   V   Z   T   T   T   L                          Y   T    F   Z   Z   N   V                      Y   T   Z   Z   V   P   P
+             I   P   P   P   Y   T   L                          Y   Y    P   P   Z   N   N                      Y   Y   Z   L   V   V   V
+             I   P   P   Y   Y   Y   Y                          Y   P    P   P   Z   Z   N                      Y   Z   Z   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 123
+<PARSED TEXT FOR PAGE: 124 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-139                                PENTA 7     B07-140                                 PENTA 7   B07-141                              PENTA 7
+
+  Pieces: F I L U V Y Z                              Pieces: F I N U V Y Z                             Pieces: F L N U V Y Z
+
+
+
+             I   V   V   V   Z   Z   Y                          I   V    V   V   F   U   U                      V   V   V   F   U   U   L
+             I   V   U   U   Z   Y   Y                          I   V    N   F   F   F   U                      V   Z   Z   F   F   U   L
+             I   V   U   Z   Z   F   Y                          I   V    N   F   Z   U   U                      V   Z   F   F   U   U   L
+             I   L   U   U   F   F   Y                          I   N    N   Y   Z   Z   Z                      Z   Z   N   N   Y   L   L
+             I   L   L   L   L   F   F                          I   N    Y   Y   Y   Y   Z                      N   N   N   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-142                                PENTA 7     B07-143                                 PENTA 7   B07-144                              PENTA 7
+
+  Pieces: F I P U V Y Z                              Pieces: F L P U V Y Z                             Pieces: F N P U V Y Z
+
+
+
+             I   V   V   V   U   U   U                          V   V    V   Z   F   U   U                      V   V   V   F   P   P   P
+             I   V   Z   Z   U   F   U                          V   Z    Z   Z   F   F   U                      V   Z   Z   F   F   P   P
+             I   V   P   Z   F   F   F                          V   Z    Y   F   F   U   U                      V   Z   F   F   U   U   U
+             I   P   P   Z   Z   Y   F                          L   Y    Y   Y   Y   P   P                      Z   Z   N   N   U   Y   U
+             I   P   P   Y   Y   Y   Y                          L   L    L   L   P   P   P                      N   N   N   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-145                                PENTA 7     B07-146                                 PENTA 7   B07-147                              PENTA 7
+
+  Pieces: I N P U V Y Z                              Pieces: L N P U V Y Z                             Pieces: L N T U V Y Z
+
+
+
+             I   V   V   V   U   U   U                          V   V    V   Z   U   U   Y                      T   T   T   L   L   L   L
+             I   V   Z   Z   U   Y   U                          V   Z    Z   Z   U   Y   Y                      Y   T   V   V   V   N   L
+             I   V   Z   Y   Y   Y   Y                          V   Z    N   N   U   U   Y                      Y   T   Z   Z   V   N   N
+             I   Z   Z   N   N   P   P                          N   N    N   L   P   P   Y                      Y   Y   Z   U   V   U   N
+             I   N   N   N   P   P   P                          L   L    L   L   P   P   P                      Y   Z   Z   U   U   U   N
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+  B07-148                                PENTA 7     B07-149                                 PENTA 7   B07-150                              PENTA 7
+
+  Pieces: L P T U V Y Z                              Pieces: N P T U V Y Z                             Pieces: F I L P W Y Z
+
+
+
+             T   T   T   V   V   V   Z                          V   V    V   T   U   U   U                      I   L   L   L   L   F   F
+             L   T   Y   V   Z   Z   Z                          V   Z    Z   T   U   N   U                      I   L   W W F       F   Y
+             L   T   Y   V   Z   U   U                          V   Z    T   T   T   N   N                      I   W W Z       Z   F   Y
+             L   Y   Y   P   P   P   U                          Z   Z    Y   P   P   P   N                      I   W P     P   Z   Y   Y
+             L   L   Y   P   P   U   U                          Y   Y    Y   Y   P   P   N                      I   P   P   P   Z   Z   Y
+
+
+
+  SOLUTION / LEVEL 3                                 SOLUTION / LEVEL 3                                SOLUTION / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                              ANSWERS • 124

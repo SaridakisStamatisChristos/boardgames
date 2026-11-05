@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   full-corpus-audit:
@@ -41,3 +41,24 @@ jobs:
           path: games/chess/build/independent-content-audit/
           if-no-files-found: warn
           retention-days: 90
+
+      - name: Preserve successful independent audit and all flagged study IDs permanently
+        if: success()
+        run: |
+          set -euo pipefail
+          SRC=games/chess/build/independent-content-audit
+          DEST=games/chess/audit/evidence
+          mkdir -p "$DEST"
+          cp "$SRC"/AUDIT.json "$DEST"/AUDIT.json
+          cp "$SRC"/AUDIT.md "$DEST"/AUDIT.md
+          cp "$SRC"/MOTIF_AUDIT.json "$DEST"/MOTIF_AUDIT.json
+          cp "$SRC"/MOTIF_AUDIT.md "$DEST"/MOTIF_AUDIT.md
+          git config user.name "chess-codex-actions"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$DEST"
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive independent Chess Codex integrity audit with 249 flagged lesson IDs"
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi

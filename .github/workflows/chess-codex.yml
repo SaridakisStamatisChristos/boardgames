@@ -1,0 +1,71 @@
+name: Chess Codex - audit and publish draft books
+
+on:
+  push:
+    paths:
+      - 'games/chess/**'
+      - '.github/workflows/chess-codex.yml'
+  workflow_dispatch:
+    inputs:
+      edition:
+        type: choice
+        description: Which edition to build
+        options:
+          - sample
+          - full
+        default: sample
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  unit-and-print:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 250
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: games/chess/requirements.txt
+      - name: Install libraries and Stockfish
+        run: |
+          python -m pip install -r games/chess/requirements.txt
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq stockfish fonts-dejavu-core
+      - name: Execute independent pipeline tests
+        run: python -m unittest discover -s games/chess/tests -v
+      - name: Build legally verified sample and engine evidence
+        run: |
+          python games/chess/tools/build.py \
+            --source games/chess/tests/fixtures/lichess_sample.csv \
+            --count-per-book 3 --allow-partial \
+            --engine /usr/games/stockfish --depth 10 --engine-limit 2 \
+            --out games/chess/build/sample
+      - name: Archive sample books, cards and QA
+        uses: actions/upload-artifact@v4
+        with:
+          name: chess-codex-sample
+          path: games/chess/build/sample/
+          retention-days: 30
+      - name: Generate entire 10,000-exercise draft corpus
+        if: >-
+          (github.event_name == 'workflow_dispatch' && inputs.edition == 'full')
+          || contains(github.event.head_commit.message, '[codex-full]')
+        run: |
+          python games/chess/tools/build.py \
+            --source https://database.lichess.org/lichess_db_puzzle.csv.zst \
+            --count-per-book 1000 \
+            --engine /usr/games/stockfish --depth 12 --engine-limit 100 \
+            --out games/chess/build/full
+      - name: Archive full ten-book draft and audit
+        if: >-
+          (github.event_name == 'workflow_dispatch' && inputs.edition == 'full')
+          || contains(github.event.head_commit.message, '[codex-full]')
+        uses: actions/upload-artifact@v4
+        with:
+          name: chess-codex-10000-draft
+          path: games/chess/build/full/
+          retention-days: 90

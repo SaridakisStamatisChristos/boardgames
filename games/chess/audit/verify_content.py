@@ -143,10 +143,20 @@ def verify_record(n,row):
         if board.san(chess.Move.from_uci(row["key_uci"]))!=row["key_san"]:
             raise ValueError("Tablebase key SAN wrong")
         line_board=board.copy()
-        for entry in row["mainline"]:
+        line=row.get("mainline")
+        if line is None:
+            if row["analysis"]["mainline"]!="not_queried":
+                raise ValueError("Absent continuation unexpectedly marked validated")
+            return {"tablebase_legal_moves_checked":len(listed),
+                    "full_mainline_records_checked":0,"mainline_plies":0,
+                    "full_mainline_records_not_available":1}
+        if row["analysis"]["mainline"]!="validated":
+            raise ValueError("Available continuation does not claim validation")
+        for entry in line:
             step(line_board,entry["uci"],entry["san"])
         return {"tablebase_legal_moves_checked":len(listed),
-                "mainline_plies":len(row["mainline"])}
+                "full_mainline_records_checked":1,"mainline_plies":len(line),
+                "full_mainline_records_not_available":0}
     if n==3:
         prefix=chess.Board()
         for move in row["route_prefix_uci"]:step(prefix,move)

@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'games/chess/audit/verify_content.py'
+      - 'games/chess/audit/verify_motifs.py'
       - '.github/workflows/chess-independent-content-audit.yml'
   workflow_dispatch:
 
@@ -28,6 +29,10 @@ jobs:
           python -m py_compile games/chess/audit/verify_content.py
           python games/chess/audit/verify_content.py \
             --out games/chess/build/independent-content-audit
+      - name: Independently reconstruct all 10,000 strategy motif witnesses
+        run: |
+          python -m py_compile games/chess/audit/verify_motifs.py
+          python games/chess/audit/verify_motifs.py             --out games/chess/build/independent-content-audit
       - name: Upload source-to-answer audit, including any encountered failures
         if: always()
         uses: actions/upload-artifact@v4

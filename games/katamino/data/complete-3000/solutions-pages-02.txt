@@ -1,0 +1,2778 @@
+# Katamino_All_3000_Solutions.pdf — extracted text, part 2
+
+Page-ordered text export; NOT the original PDF diagrams or binary. Page markers preserved.
+
+<PARSED TEXT FOR PAGE: 25 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 5
+
+
+
+
+  A05-037-L                         PENTA 5          A05-037-N                           PENTA 5   A05-037-U                       PENTA 5
+
+  Pieces: L N U V Z                                  Pieces: L N U V Z                             Pieces: L N U V Z
+
+
+
+                Z   Z   U   U   U                                  Z     Z   U   U   U                         Z   Z   U   U   U
+                V   Z   U   N   U                                  V     Z   U   N   U                         V   Z   U   N   U
+                V   Z   Z   N   N                                  V     Z   Z   N   N                         V   Z   Z   N   N
+                V   V   V   L   N                                  V     V   V   L   N                         V   V   V   L   N
+                L   L   L   L   N                                  L     L   L   L   N                         L   L   L   L   N
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A05-038-I                         PENTA 5          A05-038-P                           PENTA 5   A05-038-U                       PENTA 5
+
+  Pieces: I P U V Z                                  Pieces: I P U V Z                             Pieces: I P U V Z
+
+
+
+                I   V   V   V   Z                                  I     V   V   V   Z                         I   V   V   V   Z
+                I   V   Z   Z   Z                                  I     V   Z   Z   Z                         I   V   Z   Z   Z
+                I   V   Z   U   U                                  I     V   Z   U   U                         I   V   Z   U   U
+                I   P   P   P   U                                  I     P   P   P   U                         I   P   P   P   U
+                I   P   P   U   U                                  I     P   P   U   U                         I   P   P   U   U
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A05-039-I                         PENTA 5          A05-039-L                           PENTA 5   A05-039-P                       PENTA 5
+
+  Pieces: I L P Y Z                                  Pieces: I L P Y Z                             Pieces: I L P Y Z
+
+
+
+                I   L   P   P   P                                  I     L   P   P   P                         I   L   P   P   P
+                I   L   Z   P   P                                  I     L   Z   P   P                         I   L   Z   P   P
+                I   L   Z   Z   Z                                  I     L   Z   Z   Z                         I   L   Z   Z   Z
+                I   L   L   Y   Z                                  I     L   L   Y   Z                         I   L   L   Y   Z
+                I   Y   Y   Y   Y                                  I     Y   Y   Y   Y                         I   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A05-040-F                         PENTA 5          A05-040-L                           PENTA 5   A05-040-U                       PENTA 5
+
+  Pieces: F L U Y Z                                  Pieces: F L U Y Z                             Pieces: F L U Y Z
+
+
+
+                Z   Z   U   U   U                                  Z     Z   U   U   U                         Z   Z   U   U   U
+                Y   Z   U   F   U                                  Y     Z   U   F   U                         Y   Z   U   F   U
+                Y   Z   Z   F   F                                  Y     Z   Z   F   F                         Y   Z   Z   F   F
+                Y   Y   F   F   L                                  Y     Y   F   F   L                         Y   Y   F   F   L
+                Y   L   L   L   L                                  Y     L   L   L   L                         Y   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                         ANSWERS • 25
+<PARSED TEXT FOR PAGE: 26 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 5
+
+
+
+
+  A05-041-N                         PENTA 5          A05-041-P                           PENTA 5   A05-041-U                       PENTA 5
+
+  Pieces: N P U Y Z                                  Pieces: N P U Y Z                             Pieces: N P U Y Z
+
+
+
+                Z   Z   U   U   U                                  Z     Z   U   U   U                         Z   Z   U   U   U
+                Y   Z   U   N   U                                  Y     Z   U   N   U                         Y   Z   U   N   U
+                Y   Z   Z   N   N                                  Y     Z   Z   N   N                         Y   Z   Z   N   N
+                Y   Y   P   P   N                                  Y     Y   P   P   N                         Y   Y   P   P   N
+                Y   P   P   P   N                                  Y     P   P   P   N                         Y   P   P   P   N
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A05-042-L                         PENTA 5          A05-042-P                           PENTA 5   A05-042-V                       PENTA 5
+
+  Pieces: L P V Y Z                                  Pieces: L P V Y Z                             Pieces: L P V Y Z
+
+
+
+                Z   Z   P   P   P                                  Z     Z   P   P   P                         Z   Z   P   P   P
+                V   Z   P   P   Y                                  V     Z   P   P   Y                         V   Z   P   P   Y
+                V   Z   Z   Y   Y                                  V     Z   Z   Y   Y                         V   Z   Z   Y   Y
+                V   V   V   L   Y                                  V     V   V   L   Y                         V   V   V   L   Y
+                L   L   L   L   Y                                  L     L   L   L   Y                         L   L   L   L   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A05-043-L                         PENTA 5          A05-043-U                           PENTA 5   A05-043-V                       PENTA 5
+
+  Pieces: L U V Y Z                                  Pieces: L U V Y Z                             Pieces: L U V Y Z
+
+
+
+                V   V   V   Z   Z                                  V     V   V   Z   Z                         V   V   V   Z   Z
+                V   U   U   Z   Y                                  V     U   U   Z   Y                         V   U   U   Z   Y
+                V   U   Z   Z   Y                                  V     U   Z   Z   Y                         V   U   Z   Z   Y
+                L   U   U   Y   Y                                  L     U   U   Y   Y                         L   U   U   Y   Y
+                L   L   L   L   Y                                  L     L   L   L   Y                         L   L   L   L   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A05-044-L                         PENTA 5          A05-044-P                           PENTA 5   A05-044-W                       PENTA 5
+
+  Pieces: L P W Y Z                                  Pieces: L P W Y Z                             Pieces: L P W Y Z
+
+
+
+                Z   Z   P   P   P                                  Z     Z   P   P   P                         Z   Z   P   P   P
+                Y   Z   P   P W                                    Y     Z   P   P W                           Y   Z   P   P W
+                Y   Z   Z W W                                      Y     Z   Z W W                             Y   Z   Z W W
+                Y   Y W W       L                                  Y     Y W W       L                         Y   Y W W       L
+                Y   L   L   L   L                                  Y     L   L   L   L                         Y   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                         ANSWERS • 26
+<PARSED TEXT FOR PAGE: 27 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 5
+
+
+
+
+  A05-045-P                         PENTA 5          A05-045-V                           PENTA 5   A05-045-W                       PENTA 5
+
+  Pieces: P V W Y Z                                  Pieces: P V W Y Z                             Pieces: P V W Y Z
+
+
+
+                V   V   V   Z   Y                                  V     V   V   Z   Y                         V   V   V   Z   Y
+                V   Z   Z   Z   Y                                  V     Z   Z   Z   Y                         V   Z   Z   Z   Y
+                V   Z W Y       Y                                  V     Z W Y       Y                         V   Z W Y       Y
+                P   P W W Y                                        P     P W W Y                               P   P W W Y
+                P   P   P W W                                      P     P   P W W                             P   P   P W W
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  B05-001                           PENTA 5          B05-002                             PENTA 5   B05-003                         PENTA 5
+
+  Pieces: F I L P U                                  Pieces: I L N P U                             Pieces: I L P T V
+
+
+
+                I   U   U   F   F                                  I     U   U   U   N                         I   T   T   T   P
+                I   U   F   F   L                                  I     U   P   U   N                         I   V   T   P   P
+                I   U   U   F   L                                  I     P   P   N   N                         I   V   T   P   P
+                I   P   P   P   L                                  I     P   P   N   L                         I   V   V   V   L
+                I   P   P   L   L                                  I     L   L   L   L                         I   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  B05-004                           PENTA 5          B05-005                             PENTA 5   B05-006                         PENTA 5
+
+  Pieces: F I L U V                                  Pieces: F N P U V                             Pieces: L N P T W
+
+
+
+                I   V   V   V   F                                  V     V   V   N   N                         T   T   T W W
+                I   V   F   F   F                                  V     N   N   N   F                         L   T W W P
+                I   V   U   F   U                                  V     P   F   F   F                         L   T W P       P
+                I   L   U   U   U                                  P     P   U   F   U                         L   N   N   P   P
+                I   L   L   L   L                                  P     P   U   U   U                         L   L   N   N   N
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  B05-007                           PENTA 5          B05-008                             PENTA 5   B05-009                         PENTA 5
+
+  Pieces: F L P U W                                  Pieces: F L P V W                             Pieces: I P T V W
+
+
+
+                W W P       P   P                                  V     V   V   F   F                         I   T   V   V   V
+                L   W W P       P                                  V W F         F   L                         I   T   T   T   V
+                L   F W U       U                                  V W W F           L                         I   T W W V
+                L   F   F   F   U                                  P     P W W       L                         I   P   P W W
+                L   L   F   U   U                                  P     P   P   L   L                         I   P   P   P W
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                         ANSWERS • 27
+<PARSED TEXT FOR PAGE: 28 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 5
+
+
+
+
+  B05-010                           PENTA 5          B05-011                             PENTA 5   B05-012                         PENTA 5
+
+  Pieces: L P U V W                                  Pieces: F L P U X                             Pieces: L P T U X
+
+
+
+                V   V   V   L   L                                  U     U   U   P   P                         T   T   T   P   P
+                V   U   U   U   L                                  U     X   U   P   P                         L   T   P   P   P
+                V   U W U       L                                  X     X   X   F   P                         L   T   X   U   U
+                P   P W W       L                                  L     X   F   F   F                         L   X   X   X   U
+                P   P   P W W                                      L     L   L   L   F                         L   L   X   U   U
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  B05-013                           PENTA 5          B05-014                             PENTA 5   B05-015                         PENTA 5
+
+  Pieces: F I L T Y                                  Pieces: I L P T Y                             Pieces: F I L U Y
+
+
+
+                I   T   T   T   Y                                  I     L   P   P   P                         I   U   U   U   L
+                I   L   T   Y   Y                                  I     L   P   P   T                         I   U   F   U   L
+                I   L   T   F   Y                                  I     L   T   T   T                         I   F   F   F   L
+                I   L   F   F   Y                                  I     L   L   Y   T                         I   F   Y   L   L
+                I   L   L   F   F                                  I     Y   Y   Y   Y                         I   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  B05-016                           PENTA 5          B05-017                             PENTA 5   B05-018                         PENTA 5
+
+  Pieces: F I P U Y                                  Pieces: I L P U Y                             Pieces: I N P U Y
+
+
+
+                I   U   U   F   F                                  I     L   L   P   P                         I   U   U   U   Y
+                I   U   F   F   Y                                  I     L   P   P   P                         I   U   N   U   Y
+                I   U   U   F   Y                                  I     L   U   U   U                         I   N   N   Y   Y
+                I   P   P   Y   Y                                  I     L   U   Y   U                         I   N   P   P   Y
+                I   P   P   P   Y                                  I     Y   Y   Y   Y                         I   N   P   P   P
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  B05-019                           PENTA 5          B05-020                             PENTA 5   B05-021                         PENTA 5
+
+  Pieces: F P T U Y                                  Pieces: F L P V Y                             Pieces: I L P V Y
+
+
+
+                T   T   T   P   P                                  V     V   V   L   L                         I   V   V   V   Y
+                Y   T   P   P   P                                  V     P   P   P   L                         I   V   P   Y   Y
+                Y   T   F   U   U                                  V     F   P   P   L                         I   V   P   P   Y
+                Y   Y   F   F   U                                  F     F   F   Y   L                         I   L   P   P   Y
+                Y   F   F   U   U                                  F     Y   Y   Y   Y                         I   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                         ANSWERS • 28
+<PARSED TEXT FOR PAGE: 29 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 5
+
+
+
+
+  B05-022                           PENTA 5          B05-023                             PENTA 5   B05-024                         PENTA 5
+
+  Pieces: L N P V Y                                  Pieces: F N T V Y                             Pieces: I N T V Y
+
+
+
+                V   V   V   L   L                                  V     V   V   N   N                         I   T   T   T   N
+                V   N   P   P   L                                  V     N   N   N   T                         I   Y   T   N   N
+                V   N   P   P   L                                  V     F   T   T   T                         I   Y   T   N   V
+                N   N   P   Y   L                                  F     F   F   Y   T                         I   Y   Y   N   V
+                N   Y   Y   Y   Y                                  F     Y   Y   Y   Y                         I   Y   V   V   V
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  B05-025                           PENTA 5          B05-026                             PENTA 5   B05-027                         PENTA 5
+
+  Pieces: I L U V Y                                  Pieces: N P U V Y                             Pieces: I L P W Y
+
+
+
+                I   V   V   V   Y                                  V     V   V   N   N                         I   W W     L   L
+                I   V   U   U   Y                                  V     N   N   N   Y                         I   Y W W       L
+                I   V   U   Y   Y                                  V     P   U   U   Y                         I   Y   Y W     L
+                I   L   U   U   Y                                  P     P   U   Y   Y                         I   Y   P   P   L
+                I   L   L   L   L                                  P     P   U   U   Y                         I   Y   P   P   P
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  B05-028                           PENTA 5          B05-029                             PENTA 5   B05-030                         PENTA 5
+
+  Pieces: L N P W Y                                  Pieces: L P T W Y                             Pieces: L N U W Y
+
+
+
+                W W P       P   P                                  T     T   T W W                             U   U   U   L   L
+                Y W W P         P                                  L     T W W Y                               U   N   U W     L
+                Y   Y W N       N                                  L     T W Y       Y                         N   N W W       L
+                Y   N   N   N   L                                  L     P   P   P   Y                         N W W Y         L
+                Y   L   L   L   L                                  L     L   P   P   Y                         N   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  B05-031                           PENTA 5          B05-032                             PENTA 5   B05-033                         PENTA 5
+
+  Pieces: N P V W Y                                  Pieces: L T V W Y                             Pieces: L N P U Z
+
+
+
+                V   V   V W W                                      T     T   T W W                             Z   Z   U   U   U
+                V   N W W Y                                        V     T W W Y                               L   Z   U   N   U
+                V   N W Y       Y                                  V     T W Y       Y                         L   Z   Z   N   N
+                N   N   P   P   Y                                  V     V   V   L   Y                         L   P   P   P   N
+                N   P   P   P   Y                                  L     L   L   L   Y                         L   L   P   P   N
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                         ANSWERS • 29
+<PARSED TEXT FOR PAGE: 30 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 5
+
+
+
+
+  B05-034                           PENTA 5          B05-035                             PENTA 5   B05-036                         PENTA 5
+
+  Pieces: L P T U Z                                  Pieces: I L N V Z                             Pieces: I L P V Z
+
+
+
+                T   T   T   U   U                                  I     V   V   V   Z                         I   V   V   V   Z
+                L   T   Z   Z   U                                  I     V   Z   Z   Z                         I   V   Z   Z   Z
+                L   T   Z   U   U                                  I     V   Z   N   N                         I   V   Z   P   P
+                L   Z   Z   P   P                                  I     N   N   N   L                         I   L   P   P   P
+                L   L   P   P   P                                  I     L   L   L   L                         I   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  B05-037                           PENTA 5          B05-038                             PENTA 5   B05-039                         PENTA 5
+
+  Pieces: L N U V Z                                  Pieces: I P U V Z                             Pieces: I L P Y Z
+
+
+
+                Z   Z   U   U   U                                  I     V   V   V   Z                         I   L   P   P   P
+                V   Z   U   N   U                                  I     V   Z   Z   Z                         I   L   Z   P   P
+                V   Z   Z   N   N                                  I     V   Z   U   U                         I   L   Z   Z   Z
+                V   V   V   L   N                                  I     P   P   P   U                         I   L   L   Y   Z
+                L   L   L   L   N                                  I     P   P   U   U                         I   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  B05-040                           PENTA 5          B05-041                             PENTA 5   B05-042                         PENTA 5
+
+  Pieces: F L U Y Z                                  Pieces: N P U Y Z                             Pieces: L P V Y Z
+
+
+
+                Z   Z   U   U   U                                  Z     Z   U   U   U                         Z   Z   P   P   P
+                Y   Z   U   F   U                                  Y     Z   U   N   U                         V   Z   P   P   Y
+                Y   Z   Z   F   F                                  Y     Z   Z   N   N                         V   Z   Z   Y   Y
+                Y   Y   F   F   L                                  Y     Y   P   P   N                         V   V   V   L   Y
+                Y   L   L   L   L                                  Y     P   P   P   N                         L   L   L   L   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  B05-043                           PENTA 5          B05-044                             PENTA 5   B05-045                         PENTA 5
+
+  Pieces: L U V Y Z                                  Pieces: L P W Y Z                             Pieces: P V W Y Z
+
+
+
+                V   V   V   Z   Z                                  Z     Z   P   P   P                         V   V   V   Z   Y
+                V   U   U   Z   Y                                  Y     Z   P   P W                           V   Z   Z   Z   Y
+                V   U   Z   Z   Y                                  Y     Z   Z W W                             V   Z W Y       Y
+                L   U   U   Y   Y                                  Y     Y W W       L                         P   P W W Y
+                L   L   L   L   Y                                  Y     L   L   L   L                         P   P   P W W
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                         ANSWERS • 30
+<PARSED TEXT FOR PAGE: 31 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-001-F                            PENTA 6       A06-001-L                            PENTA 6   A06-001-N                          PENTA 6
+
+  Pieces: F L N P T U                                Pieces: F L N P T U                            Pieces: F L N P T U
+
+
+
+               T   T   T   U   U   U                             T    T   T   U   U   U                       T    T   T   U   U   U
+               L   T   F   U   N   U                             L    T   F   U   N   U                       L    T   F   U   N   U
+               L   T   F   F   N   N                             L    T   F   F   N   N                       L    T   F   F   N   N
+               L   F   F   P   P   N                             L    F   F   P   P   N                       L    F   F   P   P   N
+               L   L   P   P   P   N                             L    L   P   P   P   N                       L    L   P   P   P   N
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-002-F                            PENTA 6       A06-002-L                            PENTA 6   A06-002-N                          PENTA 6
+
+  Pieces: F L N P T V                                Pieces: F L N P T V                            Pieces: F L N P T V
+
+
+
+               T   T   T   V   V   V                             T    T   T   V   V   V                       T    T   T   V   V   V
+               L   T   P   P   P   V                             L    T   P   P   P   V                       L    T   P   P   P   V
+               L   T   P   P   F   V                             L    T   P   P   F   V                       L    T   P   P   F   V
+               L   N   N   F   F   F                             L    N   N   F   F   F                       L    N   N   F   F   F
+               L   L   N   N   N   F                             L    L   N   N   N   F                       L    L   N   N   N   F
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-003-F                            PENTA 6       A06-003-I                            PENTA 6   A06-003-N                          PENTA 6
+
+  Pieces: F I N P U V                                Pieces: F I N P U V                            Pieces: F I N P U V
+
+
+
+               I   V   V   V   N   N                              I   V   V   V   N   N                        I   V   V   V   N   N
+               I   V   N   N   N   F                              I   V   N   N   N   F                        I   V   N   N   N   F
+               I   V   P   F   F   F                              I   V   P   F   F   F                        I   V   P   F   F   F
+               I   P   P   U   F   U                              I   P   P   U   F   U                        I   P   P   U   F   U
+               I   P   P   U   U   U                              I   P   P   U   U   U                        I   P   P   U   U   U
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-004-F                            PENTA 6       A06-004-L                            PENTA 6   A06-004-N                          PENTA 6
+
+  Pieces: F L N P U V                                Pieces: F L N P U V                            Pieces: F L N P U V
+
+
+
+              V    V   V   U   U   U                             V    V   V   U   U   U                       V    V   V   U   U   U
+              V    N   L   U   F   U                             V    N   L   U   F   U                       V    N   L   U   F   U
+              V    N   L   F   F   F                             V    N   L   F   F   F                       V    N   L   F   F   F
+              N    N   L   F   P   P                             N    N   L   F   P   P                       N    N   L   F   P   P
+              N    L   L   P   P   P                             N    L   L   P   P   P                       N    L   L   P   P   P
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                             ANSWERS • 31
+<PARSED TEXT FOR PAGE: 32 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-005-F                            PENTA 6       A06-005-L                            PENTA 6   A06-005-P                         PENTA 6
+
+  Pieces: F L P T U V                                Pieces: F L P T U V                            Pieces: F L P T U V
+
+
+
+               T   T   T   V   V   V                             T    T   T   V   V   V                       T   T   T   V   V   V
+               L   T   U   U   U   V                             L    T   U   U   U   V                       L   T   U   U   U   V
+               L   T   U   F   U   V                             L    T   U   F   U   V                       L   T   U   F   U   V
+               L   F   F   F   P   P                             L    F   F   F   P   P                       L   F   F   F   P   P
+               L   L   F   P   P   P                             L    L   F   P   P   P                       L   L   F   P   P   P
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-006-L                            PENTA 6       A06-006-N                            PENTA 6   A06-006-P                         PENTA 6
+
+  Pieces: L N P T U V                                Pieces: L N P T U V                            Pieces: L N P T U V
+
+
+
+              V    V   V   N   N   N                             V    V   V   N   N   N                       V   V   V   N   N   N
+              V    T   N   N   L   L                             V    T   N   N   L   L                       V   T   N   N   L   L
+              V    T   T   T   P   L                             V    T   T   T   P   L                       V   T   T   T   P   L
+              U    T   U   P   P   L                             U    T   U   P   P   L                       U   T   U   P   P   L
+              U    U   U   P   P   L                             U    U   U   P   P   L                       U   U   U   P   P   L
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-007-F                            PENTA 6       A06-007-L                            PENTA 6   A06-007-N                         PENTA 6
+
+  Pieces: F L N P T W                                Pieces: F L N P T W                            Pieces: F L N P T W
+
+
+
+               T   T   T   N   N   N                             T    T   T   N   N   N                       T   T   T   N   N   N
+               L   T   N   N W W                                 L    T   N   N W W                           L   T   N   N W W
+               L   T   F W W P                                   L    T   F W W P                             L   T   F W W P
+               L   F   F W P       P                             L    F   F W P       P                       L   F   F W P       P
+               L   L   F   F   P   P                             L    L   F   F   P   P                       L   L   F   F   P   P
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-008-I                            PENTA 6       A06-008-L                            PENTA 6   A06-008-N                         PENTA 6
+
+  Pieces: I L N P T W                                Pieces: I L N P T W                            Pieces: I L N P T W
+
+
+
+               I   T   T   T W W                                  I   T   T   T W W                           I   T   T   T W W
+               I   L   T W W P                                    I   L   T W W P                             I   L   T W W P
+               I   L   T W P       P                              I   L   T W P       P                       I   L   T W P       P
+               I   L   N   N   P   P                              I   L   N   N   P   P                       I   L   N   N   P   P
+               I   L   L   N   N   N                              I   L   L   N   N   N                       I   L   L   N   N   N
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                            ANSWERS • 32
+<PARSED TEXT FOR PAGE: 33 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-009-F                            PENTA 6       A06-009-I                            PENTA 6   A06-009-L                          PENTA 6
+
+  Pieces: F I L P U W                                Pieces: F I L P U W                            Pieces: F I L P U W
+
+
+
+               I   W W P       P   P                              I   W W P       P   P                        I   W W P       P   P
+               I   L   W W P       P                              I   L   W W P       P                        I   L   W W P       P
+               I   L   F W U       U                              I   L   F W U       U                        I   L   F W U       U
+               I   L   F   F   F   U                              I   L   F   F   F   U                        I   L   F   F   F   U
+               I   L   L   F   U   U                              I   L   L   F   U   U                        I   L   L   F   U   U
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-010-F                            PENTA 6       A06-010-I                            PENTA 6   A06-010-L                          PENTA 6
+
+  Pieces: F I L P V W                                Pieces: F I L P V W                            Pieces: F I L P V W
+
+
+
+               I   V   V   V   F   F                              I   V   V   V   F   F                        I   V   V   V   F   F
+               I   V W F       F   L                              I   V W F       F   L                        I   V W F       F   L
+               I   V W W F         L                              I   V W W F         L                        I   V W W F         L
+               I   P   P W W       L                              I   P   P W W       L                        I   P   P W W       L
+               I   P   P   P   L   L                              I   P   P   P   L   L                        I   P   P   P   L   L
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-011-F                            PENTA 6       A06-011-L                            PENTA 6   A06-011-N                          PENTA 6
+
+  Pieces: F L N T V W                                Pieces: F L N T V W                            Pieces: F L N T V W
+
+
+
+               T   T   T W W N                                   T    T   T W W N                             T    T   T W W N
+               L   T W W N         N                             L    T W W N         N                       L    T W W N         N
+               L   T W F       N   V                             L    T W F       N   V                       L    T W F       N   V
+               L   F   F   F   N   V                             L    F   F   F   N   V                       L    F   F   F   N   V
+               L   L   F   V   V   V                             L    L   F   V   V   V                       L    L   F   V   V   V
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-012-F                            PENTA 6       A06-012-L                            PENTA 6   A06-012-N                          PENTA 6
+
+  Pieces: F L N U V W                                Pieces: F L N U V W                            Pieces: F L N U V W
+
+
+
+              V    V   V   U   U   U                             V    V   V   U   U   U                       V    V   V   U   U   U
+              V W W U          N   U                             V W W U          N   U                       V W W U          N   U
+              V    F W W N         N                             V    F W W N         N                       V    F W W N         N
+               F   F   F W     L   N                             F    F   F W     L   N                       F    F   F W     L   N
+               F   L   L   L   L   N                             F    L   L   L   L   N                       F    L   L   L   L   N
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                             ANSWERS • 33
+<PARSED TEXT FOR PAGE: 34 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-013-I                            PENTA 6       A06-013-L                            PENTA 6   A06-013-P                          PENTA 6
+
+  Pieces: I L P U V W                                Pieces: I L P U V W                            Pieces: I L P U V W
+
+
+
+               I   V   V   V   L   L                              I   V   V   V   L   L                        I   V   V   V   L   L
+               I   V   U   U   U   L                              I   V   U   U   U   L                        I   V   U   U   U   L
+               I   V   U W U       L                              I   V   U W U       L                        I   V   U W U       L
+               I   P   P W W       L                              I   P   P W W       L                        I   P   P W W       L
+               I   P   P   P W W                                  I   P   P   P W W                            I   P   P   P W W
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-014-F                            PENTA 6       A06-014-N                            PENTA 6   A06-014-P                          PENTA 6
+
+  Pieces: F N P U V W                                Pieces: F N P U V W                            Pieces: F N P U V W
+
+
+
+              V    V   V   F   U   U                             V    V   V   F   U   U                        V   V   V   F   U   U
+              V    N   F   F   F   U                             V    N   F   F   F   U                        V   N   F   F   F   U
+              V    N   F W U       U                             V    N   F W U       U                        V   N   F W U       U
+              N    N W W P         P                             N    N W W P         P                       N    N W W P         P
+              N W W P          P   P                             N W W P          P   P                       N W W P          P   P
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-015-L                            PENTA 6       A06-015-N                            PENTA 6   A06-015-P                          PENTA 6
+
+  Pieces: L N P U V W                                Pieces: L N P U V W                            Pieces: L N P U V W
+
+
+
+              V    V   V   N   N   N                             V    V   V   N   N   N                        V   V   V   N   N   N
+              V W N        N   L   L                             V W N        N   L   L                        V W N       N   L   L
+              V W W U          U   L                             V W W U          U   L                        V W W U         U   L
+              P    P W W U         L                             P    P W W U         L                        P   P W W U         L
+              P    P   P   U   U   L                             P    P   P   U   U   L                        P   P   P   U   U   L
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-016-F                            PENTA 6       A06-016-I                            PENTA 6   A06-016-L                          PENTA 6
+
+  Pieces: F I L P U X                                Pieces: F I L P U X                            Pieces: F I L P U X
+
+
+
+               I   U   U   U   P   P                              I   U   U   U   P   P                        I   U   U   U   P   P
+               I   U   X   U   P   P                              I   U   X   U   P   P                        I   U   X   U   P   P
+               I   X   X   X   F   P                              I   X   X   X   F   P                        I   X   X   X   F   P
+               I   L   X   F   F   F                              I   L   X   F   F   F                        I   L   X   F   F   F
+               I   L   L   L   L   F                              I   L   L   L   L   F                        I   L   L   L   L   F
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                             ANSWERS • 34
+<PARSED TEXT FOR PAGE: 35 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-017-F                            PENTA 6       A06-017-L                            PENTA 6   A06-017-P                          PENTA 6
+
+  Pieces: F L P T U X                                Pieces: F L P T U X                            Pieces: F L P T U X
+
+
+
+               T   T   T   X   U   U                             T    T   T   X   U   U                        T   T   T   X   U   U
+               L   T   X   X   X   U                             L    T   X   X   X   U                        L   T   X   X   X   U
+               L   T   F   X   U   U                             L    T   F   X   U   U                        L   T   F   X   U   U
+               L   F   F   P   P   P                             L    F   F   P   P   P                        L   F   F   P   P   P
+               L   L   F   F   P   P                             L    L   F   F   P   P                        L   L   F   F   P   P
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-018-I                            PENTA 6       A06-018-L                            PENTA 6   A06-018-P                          PENTA 6
+
+  Pieces: I L P T U X                                Pieces: I L P T U X                            Pieces: I L P T U X
+
+
+
+               I   T   T   T   P   P                              I   T   T   T   P   P                        I   T   T   T   P   P
+               I   L   T   P   P   P                              I   L   T   P   P   P                        I   L   T   P   P   P
+               I   L   T   X   U   U                              I   L   T   X   U   U                        I   L   T   X   U   U
+               I   L   X   X   X   U                              I   L   X   X   X   U                        I   L   X   X   X   U
+               I   L   L   X   U   U                              I   L   L   X   U   U                        I   L   L   X   U   U
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-019-L                            PENTA 6       A06-019-N                            PENTA 6   A06-019-P                          PENTA 6
+
+  Pieces: L N P T U X                                Pieces: L N P T U X                            Pieces: L N P T U X
+
+
+
+              U    U   U   P   P   P                             U    U   U   P   P   P                       U    U   U   P   P   P
+              U    X   U   P   P   T                             U    X   U   P   P   T                       U    X   U   P   P   T
+              X    X   X   T   T   T                             X    X   X   T   T   T                       X    X   X   T   T   T
+               L   X   N   N   N   T                             L    X   N   N   N   T                        L   X   N   N   N   T
+               L   L   L   L   N   N                             L    L   L   L   N   N                        L   L   L   L   N   N
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-020-F                            PENTA 6       A06-020-L                            PENTA 6   A06-020-N                          PENTA 6
+
+  Pieces: F L N T V X                                Pieces: F L N T V X                            Pieces: F L N T V X
+
+
+
+               T   T   T   N   N   N                             T    T   T   N   N   N                        T   T   T   N   N   N
+               L   T   N   N   F   F                             L    T   N   N   F   F                        L   T   N   N   F   F
+               L   T   X   F   F   V                             L    T   X   F   F   V                        L   T   X   F   F   V
+               L   X   X   X   F   V                             L    X   X   X   F   V                        L   X   X   X   F   V
+               L   L   X   V   V   V                             L    L   X   V   V   V                        L   L   X   V   V   V
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                             ANSWERS • 35
+
+<PARSED TEXT FOR PAGE: 36 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-021-F                            PENTA 6       A06-021-N                           PENTA 6   A06-021-P                         PENTA 6
+
+  Pieces: F N P U V X                                Pieces: F N P U V X                           Pieces: F N P U V X
+
+
+
+              V    V   V   X   U   U                             V   V   V   X   U   U                       V   V   V   X   U   U
+              V    N   X   X   X   U                             V   N   X   X   X   U                       V   N   X   X   X   U
+              V    N   F   X   U   U                             V   N   F   X   U   U                       V   N   F   X   U   U
+              N    N   F   F   P   P                             N   N   F   F   P   P                       N   N   F   F   P   P
+              N    F   F   P   P   P                             N   F   F   P   P   P                       N   F   F   P   P   P
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-022-L                            PENTA 6       A06-022-N                           PENTA 6   A06-022-P                         PENTA 6
+
+  Pieces: L N P U V X                                Pieces: L N P U V X                           Pieces: L N P U V X
+
+
+
+              V    V   V   U   U   U                             V   V   V   U   U   U                       V   V   V   U   U   U
+              P    P   V   U   X   U                             P   P   V   U   X   U                       P   P   V   U   X   U
+              P    P   V   X   X   X                             P   P   V   X   X   X                       P   P   V   X   X   X
+              P    N   N   N   X   L                             P   N   N   N   X   L                       P   N   N   N   X   L
+              N    N   L   L   L   L                             N   N   L   L   L   L                       N   N   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-023-N                            PENTA 6       A06-023-P                           PENTA 6   A06-023-T                         PENTA 6
+
+  Pieces: N P T U V X                                Pieces: N P T U V X                           Pieces: N P T U V X
+
+
+
+              V    V   V   X   U   U                             V   V   V   X   U   U                       V   V   V   X   U   U
+              V    N   X   X   X   U                             V   N   X   X   X   U                       V   N   X   X   X   U
+              V    N   T   X   U   U                             V   N   T   X   U   U                       V   N   T   X   U   U
+              N    N   T   P   P   P                             N   N   T   P   P   P                       N   N   T   P   P   P
+              N    T   T   T   P   P                             N   T   T   T   P   P                       N   T   T   T   P   P
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-024-L                            PENTA 6       A06-024-P                           PENTA 6   A06-024-T                         PENTA 6
+
+  Pieces: L P T V W X                                Pieces: L P T V W X                           Pieces: L P T V W X
+
+
+
+               T   T   T   P   P   P                             T   T   T   P   P   P                       T   T   T   P   P   P
+               L   T W W P         P                             L   T W W P         P                       L   T W W P         P
+               L   T   X W W V                                   L   T   X W W V                             L   T   X W W V
+               L   X   X   X W V                                 L   X   X   X W V                           L   X   X   X W V
+               L   L   X   V   V   V                             L   L   X   V   V   V                       L   L   X   V   V   V
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                           ANSWERS • 36
+<PARSED TEXT FOR PAGE: 37 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-025-F                            PENTA 6       A06-025-L                            PENTA 6   A06-025-N                          PENTA 6
+
+  Pieces: F L N P T Y                                Pieces: F L N P T Y                            Pieces: F L N P T Y
+
+
+
+               T   T   T   P   P   P                             T    T   T   P   P   P                        T   T   T   P   P   P
+               L   T   F   P   P   Y                             L    T   F   P   P   Y                        L   T   F   P   P   Y
+               L   T   F   F   F   Y                             L    T   F   F   F   Y                        L   T   F   F   F   Y
+               L   N   N   F   Y   Y                             L    N   N   F   Y   Y                        L   N   N   F   Y   Y
+               L   L   N   N   N   Y                             L    L   N   N   N   Y                        L   L   N   N   N   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-026-F                            PENTA 6       A06-026-L                            PENTA 6   A06-026-N                          PENTA 6
+
+  Pieces: F L N P U Y                                Pieces: F L N P U Y                            Pieces: F L N P U Y
+
+
+
+              U    U   U   N   L   L                             U    U   U   N   L   L                        U   U   U   N   L   L
+              U    F   U   N   N   L                             U    F   U   N   N   L                        U   F   U   N   N   L
+              P    F   F   F   N   L                             P    F   F   F   N   L                        P   F   F   F   N   L
+              P    P   F   Y   N   L                             P    P   F   Y   N   L                        P   P   F   Y   N   L
+              P    P   Y   Y   Y   Y                             P    P   Y   Y   Y   Y                        P   P   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-027-F                            PENTA 6       A06-027-L                            PENTA 6   A06-027-N                          PENTA 6
+
+  Pieces: F L N T U Y                                Pieces: F L N T U Y                            Pieces: F L N T U Y
+
+
+
+               T   T   T   N   N   N                             T    T   T   N   N   N                        T   T   T   N   N   N
+              Y    T   N   N   L   L                             Y    T   N   N   L   L                        Y   T   N   N   L   L
+              Y    T   F   U   U   L                             Y    T   F   U   U   L                        Y   T   F   U   U   L
+              Y    Y   F   F   U   L                             Y    Y   F   F   U   L                        Y   Y   F   F   U   L
+              Y    F   F   U   U   L                             Y    F   F   U   U   L                        Y   F   F   U   U   L
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-028-F                            PENTA 6       A06-028-I                            PENTA 6   A06-028-P                          PENTA 6
+
+  Pieces: F I P T U Y                                Pieces: F I P T U Y                            Pieces: F I P T U Y
+
+
+
+               I   T   T   T   P   P                              I   T   T   T   P   P                        I   T   T   T   P   P
+               I   Y   T   P   P   P                              I   Y   T   P   P   P                        I   Y   T   P   P   P
+               I   Y   T   F   U   U                              I   Y   T   F   U   U                        I   Y   T   F   U   U
+               I   Y   Y   F   F   U                              I   Y   Y   F   F   U                        I   Y   Y   F   F   U
+               I   Y   F   F   U   U                              I   Y   F   F   U   U                        I   Y   F   F   U   U
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                             ANSWERS • 37
+<PARSED TEXT FOR PAGE: 38 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-029-F                            PENTA 6       A06-029-L                            PENTA 6   A06-029-P                          PENTA 6
+
+  Pieces: F L P T U Y                                Pieces: F L P T U Y                            Pieces: F L P T U Y
+
+
+
+               T   T   T   U   U   U                             T    T   T   U   U   U                        T   T   T   U   U   U
+               L   T   Y   U   F   U                             L    T   Y   U   F   U                        L   T   Y   U   F   U
+               L   T   Y   F   F   F                             L    T   Y   F   F   F                        L   T   Y   F   F   F
+               L   Y   Y   F   P   P                             L    Y   Y   F   P   P                        L   Y   Y   F   P   P
+               L   L   Y   P   P   P                             L    L   Y   P   P   P                        L   L   Y   P   P   P
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-030-F                            PENTA 6       A06-030-N                            PENTA 6   A06-030-P                          PENTA 6
+
+  Pieces: F N P T U Y                                Pieces: F N P T U Y                            Pieces: F N P T U Y
+
+
+
+              U    U   U   P   P   P                             U    U   U   P   P   P                        U   U   U   P   P   P
+              U    N   U   P   P   T                             U    N   U   P   P   T                        U   N   U   P   P   T
+              N    N   F   T   T   T                             N    N   F   T   T   T                        N   N   F   T   T   T
+              N    F   F   F   Y   T                             N    F   F   F   Y   T                        N   F   F   F   Y   T
+              N    F   Y   Y   Y   Y                             N    F   Y   Y   Y   Y                        N   F   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-031-L                            PENTA 6       A06-031-N                            PENTA 6   A06-031-P                          PENTA 6
+
+  Pieces: L N P T U Y                                Pieces: L N P T U Y                            Pieces: L N P T U Y
+
+
+
+               T   T   T   U   U   U                             T    T   T   U   U   U                        T   T   T   U   U   U
+               L   T   Y   U   N   U                             L    T   Y   U   N   U                        L   T   Y   U   N   U
+               L   T   Y   P   N   N                             L    T   Y   P   N   N                        L   T   Y   P   N   N
+               L   Y   Y   P   P   N                             L    Y   Y   P   P   N                        L   Y   Y   P   P   N
+               L   L   Y   P   P   N                             L    L   Y   P   P   N                        L   L   Y   P   P   N
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-032-F                            PENTA 6       A06-032-I                            PENTA 6   A06-032-L                          PENTA 6
+
+  Pieces: F I L P V Y                                Pieces: F I L P V Y                            Pieces: F I L P V Y
+
+
+
+               I   V   V   V   L   L                              I   V   V   V   L   L                        I   V   V   V   L   L
+               I   V   P   P   P   L                              I   V   P   P   P   L                        I   V   P   P   P   L
+               I   V   F   P   P   L                              I   V   F   P   P   L                        I   V   F   P   P   L
+               I   F   F   F   Y   L                              I   F   F   F   Y   L                        I   F   F   F   Y   L
+               I   F   Y   Y   Y   Y                              I   F   Y   Y   Y   Y                        I   F   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                             ANSWERS • 38
+<PARSED TEXT FOR PAGE: 39 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-033-F                            PENTA 6       A06-033-L                            PENTA 6   A06-033-N                          PENTA 6
+
+  Pieces: F L N P V Y                                Pieces: F L N P V Y                            Pieces: F L N P V Y
+
+
+
+              V    V   V   N   L   L                             V    V   V   N   L   L                       V    V   V   N   L   L
+              V    F   F   N   N   L                             V    F   F   N   N   L                       V    F   F   N   N   L
+              V    P   F   F   N   L                             V    P   F   F   N   L                       V    P   F   F   N   L
+              P    P   F   Y   N   L                             P    P   F   Y   N   L                       P    P   F   Y   N   L
+              P    P   Y   Y   Y   Y                             P    P   Y   Y   Y   Y                       P    P   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-034-I                            PENTA 6       A06-034-L                            PENTA 6   A06-034-N                          PENTA 6
+
+  Pieces: I L N P V Y                                Pieces: I L N P V Y                            Pieces: I L N P V Y
+
+
+
+               I   V   V   V   L   L                              I   V   V   V   L   L                        I   V   V   V   L   L
+               I   V   N   P   P   L                              I   V   N   P   P   L                        I   V   N   P   P   L
+               I   V   N   P   P   L                              I   V   N   P   P   L                        I   V   N   P   P   L
+               I   N   N   P   Y   L                              I   N   N   P   Y   L                        I   N   N   P   Y   L
+               I   N   Y   Y   Y   Y                              I   N   Y   Y   Y   Y                        I   N   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-035-F                            PENTA 6       A06-035-I                            PENTA 6   A06-035-N                          PENTA 6
+
+  Pieces: F I N T V Y                                Pieces: F I N T V Y                            Pieces: F I N T V Y
+
+
+
+               I   V   V   V   N   N                              I   V   V   V   N   N                        I   V   V   V   N   N
+               I   V   N   N   N   T                              I   V   N   N   N   T                        I   V   N   N   N   T
+               I   V   F   T   T   T                              I   V   F   T   T   T                        I   V   F   T   T   T
+               I   F   F   F   Y   T                              I   F   F   F   Y   T                        I   F   F   F   Y   T
+               I   F   Y   Y   Y   Y                              I   F   Y   Y   Y   Y                        I   F   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-036-L                            PENTA 6       A06-036-N                            PENTA 6   A06-036-P                          PENTA 6
+
+  Pieces: L N P T V Y                                Pieces: L N P T V Y                            Pieces: L N P T V Y
+
+
+
+               T   T   T   N   N   N                             T    T   T   N   N   N                        T   T   T   N   N   N
+              Y    T   N   N   L   L                             Y    T   N   N   L   L                       Y    T   N   N   L   L
+              Y    T   V   V   V   L                             Y    T   V   V   V   L                       Y    T   V   V   V   L
+              Y    Y   P   P   V   L                             Y    Y   P   P   V   L                       Y    Y   P   P   V   L
+              Y    P   P   P   V   L                             Y    P   P   P   V   L                       Y    P   P   P   V   L
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                             ANSWERS • 39
+<PARSED TEXT FOR PAGE: 40 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-037-F                            PENTA 6       A06-037-L                            PENTA 6   A06-037-P                          PENTA 6
+
+  Pieces: F L P U V Y                                Pieces: F L P U V Y                            Pieces: F L P U V Y
+
+
+
+              V    V   V   Y   L   L                             V    V   V   Y   L   L                       V    V   V   Y   L   L
+              V    Y   Y   Y   Y   L                             V    Y   Y   Y   Y   L                       V    Y   Y   Y   Y   L
+              V    P   U   U   F   L                             V    P   U   U   F   L                       V    P   U   U   F   L
+              P    P   U   F   F   L                             P    P   U   F   F   L                       P    P   U   F   F   L
+              P    P   U   U   F   F                             P    P   U   U   F   F                       P    P   U   U   F   F
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-038-F                            PENTA 6       A06-038-N                            PENTA 6   A06-038-P                          PENTA 6
+
+  Pieces: F N P U V Y                                Pieces: F N P U V Y                            Pieces: F N P U V Y
+
+
+
+              V    V   V   N   N   Y                             V    V   V   N   N   Y                       V    V   V   N   N   Y
+              V    N   N   N   Y   Y                             V    N   N   N   Y   Y                       V    N   N   N   Y   Y
+              V    P   U   U   F   Y                             V    P   U   U   F   Y                       V    P   U   U   F   Y
+              P    P   U   F   F   Y                             P    P   U   F   F   Y                       P    P   U   F   F   Y
+              P    P   U   U   F   F                             P    P   U   U   F   F                       P    P   U   U   F   F
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-039-I                            PENTA 6       A06-039-N                            PENTA 6   A06-039-P                          PENTA 6
+
+  Pieces: I N P U V Y                                Pieces: I N P U V Y                            Pieces: I N P U V Y
+
+
+
+               I   V   V   V   N   N                              I   V   V   V   N   N                        I   V   V   V   N   N
+               I   V   N   N   N   Y                              I   V   N   N   N   Y                        I   V   N   N   N   Y
+               I   V   P   U   U   Y                              I   V   P   U   U   Y                        I   V   P   U   U   Y
+               I   P   P   U   Y   Y                              I   P   P   U   Y   Y                        I   P   P   U   Y   Y
+               I   P   P   U   U   Y                              I   P   P   U   U   Y                        I   P   P   U   U   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-040-L                            PENTA 6       A06-040-N                            PENTA 6   A06-040-P                          PENTA 6
+
+  Pieces: L N P U V Y                                Pieces: L N P U V Y                            Pieces: L N P U V Y
+
+
+
+              V    V   V   U   U   Y                             V    V   V   U   U   Y                       V    V   V   U   U   Y
+              V    N   L   U   Y   Y                             V    N   L   U   Y   Y                       V    N   L   U   Y   Y
+              V    N   L   U   U   Y                             V    N   L   U   U   Y                       V    N   L   U   U   Y
+              N    N   L   P   P   Y                             N    N   L   P   P   Y                       N    N   L   P   P   Y
+              N    L   L   P   P   P                             N    L   L   P   P   P                       N    L   L   P   P   P
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                             ANSWERS • 40
+<PARSED TEXT FOR PAGE: 41 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-041-F                            PENTA 6       A06-041-L                            PENTA 6   A06-041-T                         PENTA 6
+
+  Pieces: F L T U V Y                                Pieces: F L T U V Y                            Pieces: F L T U V Y
+
+
+
+              V    V   V   U   U   U                             V    V   V   U   U   U                       V   V   V   U   U   U
+               L   L   V   U   F   U                             L    L   V   U   F   U                       L   L   V   U   F   U
+               L   T   V   F   F   F                             L    T   V   F   F   F                       L   T   V   F   F   F
+               L   T   T   T   Y   F                             L    T   T   T   Y   F                       L   T   T   T   Y   F
+               L   T   Y   Y   Y   Y                             L    T   Y   Y   Y   Y                       L   T   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-042-L                            PENTA 6       A06-042-P                            PENTA 6   A06-042-T                         PENTA 6
+
+  Pieces: L P T U V Y                                Pieces: L P T U V Y                            Pieces: L P T U V Y
+
+
+
+               T   T   T   V   V   V                             T    T   T   V   V   V                       T   T   T   V   V   V
+               L   T   Y   V   P   P                             L    T   Y   V   P   P                       L   T   Y   V   P   P
+               L   T   Y   V   P   P                             L    T   Y   V   P   P                       L   T   Y   V   P   P
+               L   Y   Y   U   P   U                             L    Y   Y   U   P   U                       L   Y   Y   U   P   U
+               L   L   Y   U   U   U                             L    L   Y   U   U   U                       L   L   Y   U   U   U
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-043-I                            PENTA 6       A06-043-L                            PENTA 6   A06-043-N                         PENTA 6
+
+  Pieces: I L N P W Y                                Pieces: I L N P W Y                            Pieces: I L N P W Y
+
+
+
+               I   W W P       P   P                              I   W W P       P   P                       I   W W P       P   P
+               I   Y W W P         P                              I   Y W W P         P                       I   Y W W P         P
+               I   Y   Y W N       N                              I   Y   Y W N       N                       I   Y   Y W N       N
+               I   Y   N   N   N   L                              I   Y   N   N   N   L                       I   Y   N   N   N   L
+               I   Y   L   L   L   L                              I   Y   L   L   L   L                       I   Y   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-044-F                            PENTA 6       A06-044-L                            PENTA 6   A06-044-P                         PENTA 6
+
+  Pieces: F L P T W Y                                Pieces: F L P T W Y                            Pieces: F L P T W Y
+
+
+
+               T   T   T   P   P   Y                             T    T   T   P   P   Y                       T   T   T   P   P   Y
+               L   T   P   P   P   Y                             L    T   P   P   P   Y                       L   T   P   P   P   Y
+               L   T   F W Y       Y                             L    T   F W Y       Y                       L   T   F W Y       Y
+               L   F   F W W Y                                   L    F   F W W Y                             L   F   F W W Y
+               L   L   F   F W W                                 L    L   F   F W W                           L   L   F   F W W
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                            ANSWERS • 41
+<PARSED TEXT FOR PAGE: 42 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-045-I                            PENTA 6       A06-045-L                            PENTA 6   A06-045-P                          PENTA 6
+
+  Pieces: I L P T W Y                                Pieces: I L P T W Y                            Pieces: I L P T W Y
+
+
+
+               I   T   T   T W W                                  I   T   T   T W W                            I   T   T   T W W
+               I   L   T W W Y                                    I   L   T W W Y                              I   L   T W W Y
+               I   L   T W Y       Y                              I   L   T W Y       Y                        I   L   T W Y       Y
+               I   L   P   P   P   Y                              I   L   P   P   P   Y                        I   L   P   P   P   Y
+               I   L   L   P   P   Y                              I   L   L   P   P   Y                        I   L   L   P   P   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-046-L                            PENTA 6       A06-046-N                            PENTA 6   A06-046-P                          PENTA 6
+
+  Pieces: L N P T W Y                                Pieces: L N P T W Y                            Pieces: L N P T W Y
+
+
+
+               T   T   T   P   P   P                             T    T   T   P   P   P                       T    T   T   P   P   P
+               L   T W P       P   Y                             L    T W P       P   Y                       L    T W P       P   Y
+               L   T W W Y         Y                             L    T W W Y         Y                       L    T W W Y         Y
+               L   N   N W W Y                                   L    N   N W W Y                             L    N   N W W Y
+               L   L   N   N   N   Y                             L    L   N   N   N   Y                       L    L   N   N   N   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-047-F                            PENTA 6       A06-047-L                            PENTA 6   A06-047-N                          PENTA 6
+
+  Pieces: F L N U W Y                                Pieces: F L N U W Y                            Pieces: F L N U W Y
+
+
+
+              U    U   N   N   N   Y                             U    U   N   N   N   Y                       U    U   N   N   N   Y
+              U    N   N W Y       Y                             U    N   N W Y       Y                       U    N   N W Y       Y
+              U    U W W F         Y                             U    U W W F         Y                       U    U W W F         Y
+               L   W W F       F   Y                             L    W W F       F   Y                       L    W W F       F   Y
+               L   L   L   L   F   F                             L    L   L   L   F   F                       L    L   L   L   F   F
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-048-I                            PENTA 6       A06-048-L                            PENTA 6   A06-048-N                          PENTA 6
+
+  Pieces: I L N U W Y                                Pieces: I L N U W Y                            Pieces: I L N U W Y
+
+
+
+               I   U   U   U   L   L                              I   U   U   U   L   L                        I   U   U   U   L   L
+               I   U   N   U W     L                              I   U   N   U W     L                        I   U   N   U W     L
+               I   N   N W W       L                              I   N   N W W       L                        I   N   N W W       L
+               I   N W W Y         L                              I   N W W Y         L                        I   N W W Y         L
+               I   N   Y   Y   Y   Y                              I   N   Y   Y   Y   Y                        I   N   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                             ANSWERS • 42
+<PARSED TEXT FOR PAGE: 43 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-049-F                            PENTA 6       A06-049-L                           PENTA 6   A06-049-P                         PENTA 6
+
+  Pieces: F L P U W Y                                Pieces: F L P U W Y                           Pieces: F L P U W Y
+
+
+
+              W W Y        Y   Y   Y                             W W Y       Y   Y   Y                       W W Y       Y   Y   Y
+               L   W W U       Y   U                             L   W W U       Y   U                       L   W W U       Y   U
+               L   F W U       U   U                             L   F W U       U   U                       L   F W U       U   U
+               L   F   F   F   P   P                             L   F   F   F   P   P                       L   F   F   F   P   P
+               L   L   F   P   P   P                             L   L   F   P   P   P                       L   L   F   P   P   P
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-050-L                            PENTA 6       A06-050-N                           PENTA 6   A06-050-P                         PENTA 6
+
+  Pieces: L N P U W Y                                Pieces: L N P U W Y                           Pieces: L N P U W Y
+
+
+
+              W W Y        Y   Y   Y                             W W Y       Y   Y   Y                       W W Y       Y   Y   Y
+              P W W Y          L   L                             P W W Y         L   L                       P W W Y         L   L
+              P    P W U       U   L                             P   P W U       U   L                       P   P W U       U   L
+              P    P   N   N   U   L                             P   P   N   N   U   L                       P   P   N   N   U   L
+              N    N   N   U   U   L                             N   N   N   U   U   L                       N   N   N   U   U   L
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-051-F                            PENTA 6       A06-051-P                           PENTA 6   A06-051-T                         PENTA 6
+
+  Pieces: F P T U W Y                                Pieces: F P T U W Y                           Pieces: F P T U W Y
+
+
+
+               T   T   T   F   U   U                             T   T   T   F   U   U                       T   T   T   F   U   U
+              Y    T   F   F   F   U                             Y   T   F   F   F   U                       Y   T   F   F   F   U
+              Y    T   F W U       U                             Y   T   F W U       U                       Y   T   F W U       U
+              Y    Y W W P         P                             Y   Y W W P         P                       Y   Y W W P         P
+              Y W W P          P   P                             Y W W P         P   P                       Y W W P         P   P
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-052-F                            PENTA 6       A06-052-L                           PENTA 6   A06-052-P                         PENTA 6
+
+  Pieces: F L P V W Y                                Pieces: F L P V W Y                           Pieces: F L P V W Y
+
+
+
+              V    V   V   F   L   L                             V   V   V   F   L   L                       V   V   V   F   L   L
+              V    F   F   F W     L                             V   F   F   F W     L                       V   F   F   F W     L
+              V    P   F W W       L                             V   P   F W W       L                       V   P   F W W       L
+              P    P W W Y         L                             P   P W W Y         L                       P   P W W Y         L
+              P    P   Y   Y   Y   Y                             P   P   Y   Y   Y   Y                       P   P   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                           ANSWERS • 43
+<PARSED TEXT FOR PAGE: 44 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-053-F                            PENTA 6       A06-053-N                            PENTA 6   A06-053-P                         PENTA 6
+
+  Pieces: F N P V W Y                                Pieces: F N P V W Y                            Pieces: F N P V W Y
+
+
+
+              V    V   V   N   N   N                             V    V   V   N   N   N                       V   V   V   N   N   N
+              V    F   N   N W W                                 V    F   N   N W W                           V   F   N   N W W
+              V    F   F W W P                                   V    F   F W W P                             V   F   F W W P
+               F   F   Y W P       P                             F    F   Y W P       P                       F   F   Y W P       P
+              Y    Y   Y   Y   P   P                             Y    Y   Y   Y   P   P                       Y   Y   Y   Y   P   P
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-054-I                            PENTA 6       A06-054-N                            PENTA 6   A06-054-P                         PENTA 6
+
+  Pieces: I N P V W Y                                Pieces: I N P V W Y                            Pieces: I N P V W Y
+
+
+
+               I   V   V   V W W                                  I   V   V   V W W                           I   V   V   V W W
+               I   V   N W W Y                                    I   V   N W W Y                             I   V   N W W Y
+               I   V   N W Y       Y                              I   V   N W Y       Y                       I   V   N W Y       Y
+               I   N   N   P   P   Y                              I   N   N   P   P   Y                       I   N   N   P   P   Y
+               I   N   P   P   P   Y                              I   N   P   P   P   Y                       I   N   P   P   P   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-055-L                            PENTA 6       A06-055-N                            PENTA 6   A06-055-P                         PENTA 6
+
+  Pieces: L N P V W Y                                Pieces: L N P V W Y                            Pieces: L N P V W Y
+
+
+
+              V    L   L   L   L   Y                             V    L   L   L   L   Y                       V   L   L   L   L   Y
+              V    L   W W Y       Y                             V    L   W W Y       Y                       V   L   W W Y       Y
+              V    V   V W W Y                                   V    V   V W W Y                             V   V   V W W Y
+              P    P   N   N W Y                                 P    P   N   N W Y                           P   P   N   N W Y
+              P    P   P   N   N   N                             P    P   P   N   N   N                       P   P   P   N   N   N
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-056-I                            PENTA 6       A06-056-L                            PENTA 6   A06-056-T                         PENTA 6
+
+  Pieces: I L T V W Y                                Pieces: I L T V W Y                            Pieces: I L T V W Y
+
+
+
+               I   T   T   T W W                                  I   T   T   T W W                           I   T   T   T W W
+               I   V   T W W Y                                    I   V   T W W Y                             I   V   T W W Y
+               I   V   T W Y       Y                              I   V   T W Y       Y                       I   V   T W Y       Y
+               I   V   V   V   L   Y                              I   V   V   V   L   Y                       I   V   V   V   L   Y
+               I   L   L   L   L   Y                              I   L   L   L   L   Y                       I   L   L   L   L   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                            ANSWERS • 44
+<PARSED TEXT FOR PAGE: 45 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-057-F                            PENTA 6       A06-057-P                           PENTA 6   A06-057-T                         PENTA 6
+
+  Pieces: F P T V W Y                                Pieces: F P T V W Y                           Pieces: F P T V W Y
+
+
+
+               T   T   T   P   P   P                             T   T   T   P   P   P                       T   T   T   P   P   P
+              Y    T W W P         P                             Y   T W W P         P                       Y   T W W P         P
+              Y    T   F W W V                                   Y   T   F W W V                             Y   T   F W W V
+              Y    Y   F   F W V                                 Y   Y   F   F W V                           Y   Y   F   F W V
+              Y    F   F   V   V   V                             Y   F   F   V   V   V                       Y   F   F   V   V   V
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-058-N                            PENTA 6       A06-058-P                           PENTA 6   A06-058-T                         PENTA 6
+
+  Pieces: N P T V W Y                                Pieces: N P T V W Y                           Pieces: N P T V W Y
+
+
+
+               T   Y   Y   Y   Y W                               T   Y   Y   Y   Y W                         T   Y   Y   Y   Y W
+               T   T   T   Y W W                                 T   T   T   Y W W                           T   T   T   Y W W
+               T   N   N W W V                                   T   N   N W W V                             T   N   N W W V
+              P    P   N   N   N   V                             P   P   N   N   N   V                       P   P   N   N   N   V
+              P    P   P   V   V   V                             P   P   P   V   V   V                       P   P   P   V   V   V
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-059-L                            PENTA 6       A06-059-P                           PENTA 6   A06-059-U                         PENTA 6
+
+  Pieces: L P U V W Y                                Pieces: L P U V W Y                           Pieces: L P U V W Y
+
+
+
+              V    V   V   P   P   P                             V   V   V   P   P   P                       V   V   V   P   P   P
+              V    U   U   P   P   Y                             V   U   U   P   P   Y                       V   U   U   P   P   Y
+              V    U W W Y         Y                             V   U W W Y         Y                       V   U W W Y         Y
+               L   U   U W W Y                                   L   U   U W W Y                             L   U   U W W Y
+               L   L   L   L   W Y                               L   L   L   L   W Y                         L   L   L   L   W Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-060-P                            PENTA 6       A06-060-T                           PENTA 6   A06-060-U                         PENTA 6
+
+  Pieces: P T U V W Y                                Pieces: P T U V W Y                           Pieces: P T U V W Y
+
+
+
+               T   T   T   V   V   V                             T   T   T   V   V   V                       T   T   T   V   V   V
+              Y    T   U   U   U   V                             Y   T   U   U   U   V                       Y   T   U   U   U   V
+              Y    T   U W U       V                             Y   T   U W U       V                       Y   T   U W U       V
+              Y    Y W W P         P                             Y   Y W W P         P                       Y   Y W W P         P
+              Y W W P          P   P                             Y W W P         P   P                       Y W W P         P   P
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                           ANSWERS • 45
+<PARSED TEXT FOR PAGE: 46 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-061-F                            PENTA 6       A06-061-L                           PENTA 6   A06-061-P                         PENTA 6
+
+  Pieces: F L P U X Y                                Pieces: F L P U X Y                           Pieces: F L P U X Y
+
+
+
+              U    U   U   P   P   P                             U   U   U   P   P   P                       U   U   U   P   P   P
+              U    X   U   P   P   Y                             U   X   U   P   P   Y                       U   X   U   P   P   Y
+              X    X   X   F   Y   Y                             X   X   X   F   Y   Y                       X   X   X   F   Y   Y
+               L   X   F   F   F   Y                             L   X   F   F   F   Y                       L   X   F   F   F   Y
+               L   L   L   L   F   Y                             L   L   L   L   F   Y                       L   L   L   L   F   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-062-L                            PENTA 6       A06-062-N                           PENTA 6   A06-062-P                         PENTA 6
+
+  Pieces: L N P U X Y                                Pieces: L N P U X Y                           Pieces: L N P U X Y
+
+
+
+              U    U   U   P   P   Y                             U   U   U   P   P   Y                       U   U   U   P   P   Y
+              U    X   U   P   P   Y                             U   X   U   P   P   Y                       U   X   U   P   P   Y
+              X    X   X   P   Y   Y                             X   X   X   P   Y   Y                       X   X   X   P   Y   Y
+               L   X   N   N   N   Y                             L   X   N   N   N   Y                       L   X   N   N   N   Y
+               L   L   L   L   N   N                             L   L   L   L   N   N                       L   L   L   L   N   N
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-063-F                            PENTA 6       A06-063-P                           PENTA 6   A06-063-T                         PENTA 6
+
+  Pieces: F P T U X Y                                Pieces: F P T U X Y                           Pieces: F P T U X Y
+
+
+
+               T   T   T   X   U   U                             T   T   T   X   U   U                       T   T   T   X   U   U
+              Y    T   X   X   X   U                             Y   T   X   X   X   U                       Y   T   X   X   X   U
+              Y    T   F   X   U   U                             Y   T   F   X   U   U                       Y   T   F   X   U   U
+              Y    Y   F   F   P   P                             Y   Y   F   F   P   P                       Y   Y   F   F   P   P
+              Y    F   F   P   P   P                             Y   F   F   P   P   P                       Y   F   F   P   P   P
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-064-F                            PENTA 6       A06-064-P                           PENTA 6   A06-064-U                         PENTA 6
+
+  Pieces: F P U V X Y                                Pieces: F P U V X Y                           Pieces: F P U V X Y
+
+
+
+              V    V   V   X   U   U                             V   V   V   X   U   U                       V   V   V   X   U   U
+              V    F   X   X   X   U                             V   F   X   X   X   U                       V   F   X   X   X   U
+              V    F   F   X   U   U                             V   F   F   X   U   U                       V   F   F   X   U   U
+               F   F   Y   P   P   P                             F   F   Y   P   P   P                       F   F   Y   P   P   P
+              Y    Y   Y   Y   P   P                             Y   Y   Y   Y   P   P                       Y   Y   Y   Y   P   P
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                           ANSWERS • 46
+
+<PARSED TEXT FOR PAGE: 47 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-065-I                            PENTA 6       A06-065-L                            PENTA 6   A06-065-N                          PENTA 6
+
+  Pieces: I L N P U Z                                Pieces: I L N P U Z                            Pieces: I L N P U Z
+
+
+
+               I   Z   Z   U   U   U                              I   Z   Z   U   U   U                        I   Z   Z   U   U   U
+               I   L   Z   U   N   U                              I   L   Z   U   N   U                        I   L   Z   U   N   U
+               I   L   Z   Z   N   N                              I   L   Z   Z   N   N                        I   L   Z   Z   N   N
+               I   L   P   P   P   N                              I   L   P   P   P   N                        I   L   P   P   P   N
+               I   L   L   P   P   N                              I   L   L   P   P   N                        I   L   L   P   P   N
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-066-F                            PENTA 6       A06-066-L                            PENTA 6   A06-066-N                          PENTA 6
+
+  Pieces: F L N T U Z                                Pieces: F L N T U Z                            Pieces: F L N T U Z
+
+
+
+               T   T   T   F   U   U                             T    T   T   F   U   U                        T   T   T   F   U   U
+               L   T   F   F   F   U                             L    T   F   F   F   U                        L   T   F   F   F   U
+               L   T   F   Z   U   U                             L    T   F   Z   U   U                        L   T   F   Z   U   U
+               L   N   N   Z   Z   Z                             L    N   N   Z   Z   Z                        L   N   N   Z   Z   Z
+               L   L   N   N   N   Z                             L    L   N   N   N   Z                        L   L   N   N   N   Z
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-067-F                            PENTA 6       A06-067-L                            PENTA 6   A06-067-P                          PENTA 6
+
+  Pieces: F L P T U Z                                Pieces: F L P T U Z                            Pieces: F L P T U Z
+
+
+
+               T   T   T   P   P   P                             T    T   T   P   P   P                        T   T   T   P   P   P
+               L   T   Z   Z   P   P                             L    T   Z   Z   P   P                        L   T   Z   Z   P   P
+               L   T   F   Z   U   U                             L    T   F   Z   U   U                        L   T   F   Z   U   U
+               L   F   F   Z   Z   U                             L    F   F   Z   Z   U                        L   F   F   Z   Z   U
+               L   L   F   F   U   U                             L    L   F   F   U   U                        L   L   F   F   U   U
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-068-I                            PENTA 6       A06-068-L                            PENTA 6   A06-068-P                          PENTA 6
+
+  Pieces: I L P T U Z                                Pieces: I L P T U Z                            Pieces: I L P T U Z
+
+
+
+               I   T   T   T   U   U                              I   T   T   T   U   U                        I   T   T   T   U   U
+               I   L   T   Z   Z   U                              I   L   T   Z   Z   U                        I   L   T   Z   Z   U
+               I   L   T   Z   U   U                              I   L   T   Z   U   U                        I   L   T   Z   U   U
+               I   L   Z   Z   P   P                              I   L   Z   Z   P   P                        I   L   Z   Z   P   P
+               I   L   L   P   P   P                              I   L   L   P   P   P                        I   L   L   P   P   P
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                             ANSWERS • 47
+<PARSED TEXT FOR PAGE: 48 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-069-F                            PENTA 6       A06-069-L                            PENTA 6   A06-069-N                          PENTA 6
+
+  Pieces: F L N P V Z                                Pieces: F L N P V Z                            Pieces: F L N P V Z
+
+
+
+              V    V   V   F   L   L                             V    V   V   F   L   L                       V    V   V   F   L   L
+              V    N   F   F   F   L                             V    N   F   F   F   L                       V    N   F   F   F   L
+              V    N   F   Z   Z   L                             V    N   F   Z   Z   L                       V    N   F   Z   Z   L
+              N    N   P   P   Z   L                             N    N   P   P   Z   L                       N    N   P   P   Z   L
+              N    P   P   P   Z   Z                             N    P   P   P   Z   Z                       N    P   P   P   Z   Z
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-070-F                            PENTA 6       A06-070-L                            PENTA 6   A06-070-N                          PENTA 6
+
+  Pieces: F L N T V Z                                Pieces: F L N T V Z                            Pieces: F L N T V Z
+
+
+
+               T   T   T   N   N   N                             T    T   T   N   N   N                       T    T   T   N   N   N
+               L   T   N   N   Z   Z                             L    T   N   N   Z   Z                       L    T   N   N   Z   Z
+               L   T   F   F   Z   V                             L    T   F   F   Z   V                       L    T   F   F   Z   V
+               L   F   F   Z   Z   V                             L    F   F   Z   Z   V                       L    F   F   Z   Z   V
+               L   L   F   V   V   V                             L    L   F   V   V   V                       L    L   F   V   V   V
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-071-L                            PENTA 6       A06-071-N                            PENTA 6   A06-071-P                          PENTA 6
+
+  Pieces: L N P T V Z                                Pieces: L N P T V Z                            Pieces: L N P T V Z
+
+
+
+              V    V   V   Z   L   L                             V    V   V   Z   L   L                       V    V   V   Z   L   L
+              V    Z   Z   Z   T   L                             V    Z   Z   Z   T   L                       V    Z   Z   Z   T   L
+              V    Z   T   T   T   L                             V    Z   T   T   T   L                       V    Z   T   T   T   L
+              P    P   N   N   T   L                             P    P   N   N   T   L                       P    P   N   N   T   L
+              P    P   P   N   N   N                             P    P   P   N   N   N                       P    P   P   N   N   N
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-072-I                            PENTA 6       A06-072-L                            PENTA 6   A06-072-N                          PENTA 6
+
+  Pieces: I L N U V Z                                Pieces: I L N U V Z                            Pieces: I L N U V Z
+
+
+
+               I   Z   Z   U   U   U                              I   Z   Z   U   U   U                        I   Z   Z   U   U   U
+               I   V   Z   U   N   U                              I   V   Z   U   N   U                        I   V   Z   U   N   U
+               I   V   Z   Z   N   N                              I   V   Z   Z   N   N                        I   V   Z   Z   N   N
+               I   V   V   V   L   N                              I   V   V   V   L   N                        I   V   V   V   L   N
+               I   L   L   L   L   N                              I   L   L   L   L   N                        I   L   L   L   L   N
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                             ANSWERS • 48
+<PARSED TEXT FOR PAGE: 49 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-073-F                            PENTA 6       A06-073-N                           PENTA 6   A06-073-P                         PENTA 6
+
+  Pieces: F N P U V Z                                Pieces: F N P U V Z                           Pieces: F N P U V Z
+
+
+
+              V    V   V   F   U   U                             V   V   V   F   U   U                       V   V   V   F   U   U
+              V    Z   Z   F   F   U                             V   Z   Z   F   F   U                       V   Z   Z   F   F   U
+              V    Z   F   F   U   U                             V   Z   F   F   U   U                       V   Z   F   F   U   U
+              Z    Z   N   N   P   P                             Z   Z   N   N   P   P                       Z   Z   N   N   P   P
+              N    N   N   P   P   P                             N   N   N   P   P   P                       N   N   N   P   P   P
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-074-L                            PENTA 6       A06-074-N                           PENTA 6   A06-074-T                         PENTA 6
+
+  Pieces: L N T U V Z                                Pieces: L N T U V Z                           Pieces: L N T U V Z
+
+
+
+               T   T   T   V   V   V                             T   T   T   V   V   V                       T   T   T   V   V   V
+               L   T   U   U   U   V                             L   T   U   U   U   V                       L   T   U   U   U   V
+               L   T   U   Z   U   V                             L   T   U   Z   U   V                       L   T   U   Z   U   V
+               L   N   N   Z   Z   Z                             L   N   N   Z   Z   Z                       L   N   N   Z   Z   Z
+               L   L   N   N   N   Z                             L   L   N   N   N   Z                       L   L   N   N   N   Z
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-075-N                            PENTA 6       A06-075-P                           PENTA 6   A06-075-T                         PENTA 6
+
+  Pieces: N P T U V Z                                Pieces: N P T U V Z                           Pieces: N P T U V Z
+
+
+
+               T   N   N   N   U   U                             T   N   N   N   U   U                       T   N   N   N   U   U
+               T   T   T   N   N   U                             T   T   T   N   N   U                       T   T   T   N   N   U
+               T   P   V   Z   U   U                             T   P   V   Z   U   U                       T   P   V   Z   U   U
+              P    P   V   Z   Z   Z                             P   P   V   Z   Z   Z                       P   P   V   Z   Z   Z
+              P    P   V   V   V   Z                             P   P   V   V   V   Z                       P   P   V   V   V   Z
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-076-L                            PENTA 6       A06-076-N                           PENTA 6   A06-076-P                         PENTA 6
+
+  Pieces: L N P T W Z                                Pieces: L N P T W Z                           Pieces: L N P T W Z
+
+
+
+               T   T   T W W P                                   T   T   T W W P                             T   T   T W W P
+               L   T W W P         P                             L   T W W P         P                       L   T W W P         P
+               L   T W Z       P   P                             L   T W Z       P   P                       L   T W Z       P   P
+               L   N   N   Z   Z   Z                             L   N   N   Z   Z   Z                       L   N   N   Z   Z   Z
+               L   L   N   N   N   Z                             L   L   N   N   N   Z                       L   L   N   N   N   Z
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                           ANSWERS • 49
+<PARSED TEXT FOR PAGE: 50 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-077-L                            PENTA 6       A06-077-N                           PENTA 6   A06-077-P                         PENTA 6
+
+  Pieces: L N P U X Z                                Pieces: L N P U X Z                           Pieces: L N P U X Z
+
+
+
+              U    U   U   P   P   P                             U   U   U   P   P   P                       U   U   U   P   P   P
+              U    X   U   Z   P   P                             U   X   U   Z   P   P                       U   X   U   Z   P   P
+              X    X   X   Z   Z   Z                             X   X   X   Z   Z   Z                       X   X   X   Z   Z   Z
+               L   X   N   N   N   Z                             L   X   N   N   N   Z                       L   X   N   N   N   Z
+               L   L   L   L   N   N                             L   L   L   L   N   N                       L   L   L   L   N   N
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-078-L                            PENTA 6       A06-078-P                           PENTA 6   A06-078-U                         PENTA 6
+
+  Pieces: L P U V X Z                                Pieces: L P U V X Z                           Pieces: L P U V X Z
+
+
+
+              V    V   V   U   U   U                             V   V   V   U   U   U                       V   V   V   U   U   U
+              V    Z   Z   U   X   U                             V   Z   Z   U   X   U                       V   Z   Z   U   X   U
+              V    P   Z   X   X   X                             V   P   Z   X   X   X                       V   P   Z   X   X   X
+              P    P   Z   Z   X   L                             P   P   Z   Z   X   L                       P   P   Z   Z   X   L
+              P    P   L   L   L   L                             P   P   L   L   L   L                       P   P   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-079-F                            PENTA 6       A06-079-L                           PENTA 6   A06-079-P                         PENTA 6
+
+  Pieces: F L P T Y Z                                Pieces: F L P T Y Z                           Pieces: F L P T Y Z
+
+
+
+               T   T   T   F   L   L                             T   T   T   F   L   L                       T   T   T   F   L   L
+              Y    T   F   F   F   L                             Y   T   F   F   F   L                       Y   T   F   F   F   L
+              Y    T   F   Z   Z   L                             Y   T   F   Z   Z   L                       Y   T   F   Z   Z   L
+              Y    Y   P   P   Z   L                             Y   Y   P   P   Z   L                       Y   Y   P   P   Z   L
+              Y    P   P   P   Z   Z                             Y   P   P   P   Z   Z                       Y   P   P   P   Z   Z
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-080-L                            PENTA 6       A06-080-N                           PENTA 6   A06-080-P                         PENTA 6
+
+  Pieces: L N P T Y Z                                Pieces: L N P T Y Z                           Pieces: L N P T Y Z
+
+
+
+               T   T   T   N   N   N                             T   T   T   N   N   N                       T   T   T   N   N   N
+              Y    T   N   N   L   L                             Y   T   N   N   L   L                       Y   T   N   N   L   L
+              Y    T   Z   Z   P   L                             Y   T   Z   Z   P   L                       Y   T   Z   Z   P   L
+              Y    Y   Z   P   P   L                             Y   Y   Z   P   P   L                       Y   Y   Z   P   P   L
+              Y    Z   Z   P   P   L                             Y   Z   Z   P   P   L                       Y   Z   Z   P   P   L
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                           ANSWERS • 50
+<PARSED TEXT FOR PAGE: 51 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-081-F                            PENTA 6       A06-081-I                            PENTA 6   A06-081-L                          PENTA 6
+
+  Pieces: F I L U Y Z                                Pieces: F I L U Y Z                            Pieces: F I L U Y Z
+
+
+
+               I   Z   Z   U   U   U                              I   Z   Z   U   U   U                        I   Z   Z   U   U   U
+               I   Y   Z   U   F   U                              I   Y   Z   U   F   U                        I   Y   Z   U   F   U
+               I   Y   Z   Z   F   F                              I   Y   Z   Z   F   F                        I   Y   Z   Z   F   F
+               I   Y   Y   F   F   L                              I   Y   Y   F   F   L                        I   Y   Y   F   F   L
+               I   Y   L   L   L   L                              I   Y   L   L   L   L                        I   Y   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-082-F                            PENTA 6       A06-082-N                            PENTA 6   A06-082-P                          PENTA 6
+
+  Pieces: F N P U Y Z                                Pieces: F N P U Y Z                            Pieces: F N P U Y Z
+
+
+
+              U    U   U   Z   Z   Y                             U    U   U   Z   Z   Y                       U    U   U   Z   Z   Y
+              U    N   U   Z   Y   Y                             U    N   U   Z   Y   Y                       U    N   U   Z   Y   Y
+              N    N   Z   Z   F   Y                             N    N   Z   Z   F   Y                       N    N   Z   Z   F   Y
+              N    P   P   F   F   Y                             N    P   P   F   F   Y                       N    P   P   F   F   Y
+              N    P   P   P   F   F                             N    P   P   P   F   F                       N    P   P   P   F   F
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-083-I                            PENTA 6       A06-083-N                            PENTA 6   A06-083-P                          PENTA 6
+
+  Pieces: I N P U Y Z                                Pieces: I N P U Y Z                            Pieces: I N P U Y Z
+
+
+
+               I   Z   Z   U   U   U                              I   Z   Z   U   U   U                        I   Z   Z   U   U   U
+               I   Y   Z   U   N   U                              I   Y   Z   U   N   U                        I   Y   Z   U   N   U
+               I   Y   Z   Z   N   N                              I   Y   Z   Z   N   N                        I   Y   Z   Z   N   N
+               I   Y   Y   P   P   N                              I   Y   Y   P   P   N                        I   Y   Y   P   P   N
+               I   Y   P   P   P   N                              I   Y   P   P   P   N                        I   Y   P   P   P   N
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-084-L                            PENTA 6       A06-084-N                            PENTA 6   A06-084-P                          PENTA 6
+
+  Pieces: L N P U Y Z                                Pieces: L N P U Y Z                            Pieces: L N P U Y Z
+
+
+
+               L   L   L   L   N   N                             L    L   L   L   N   N                        L   L   L   L   N   N
+               L   Z   N   N   N   Y                             L    Z   N   N   N   Y                        L   Z   N   N   N   Y
+              P    Z   Z   Z   Y   Y                             P    Z   Z   Z   Y   Y                        P   Z   Z   Z   Y   Y
+              P    P   U   Z   U   Y                             P    P   U   Z   U   Y                        P   P   U   Z   U   Y
+              P    P   U   U   U   Y                             P    P   U   U   U   Y                        P   P   U   U   U   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                             ANSWERS • 51
+<PARSED TEXT FOR PAGE: 52 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-085-L                            PENTA 6       A06-085-P                            PENTA 6   A06-085-T                          PENTA 6
+
+  Pieces: L P T U Y Z                                Pieces: L P T U Y Z                            Pieces: L P T U Y Z
+
+
+
+               T   T   T   P   P   P                             T    T   T   P   P   P                        T   T   T   P   P   P
+               L   T   Z   Z   P   P                             L    T   Z   Z   P   P                        L   T   Z   Z   P   P
+               L   T   Z   U   U   U                             L    T   Z   U   U   U                        L   T   Z   U   U   U
+               L   Z   Z   U   Y   U                             L    Z   Z   U   Y   U                        L   Z   Z   U   Y   U
+               L   L   Y   Y   Y   Y                             L    L   Y   Y   Y   Y                        L   L   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-086-N                            PENTA 6       A06-086-P                            PENTA 6   A06-086-T                          PENTA 6
+
+  Pieces: N P T U Y Z                                Pieces: N P T U Y Z                            Pieces: N P T U Y Z
+
+
+
+               T   T   T   N   N   N                             T    T   T   N   N   N                        T   T   T   N   N   N
+              Y    T   N   N   P   P                             Y    T   N   N   P   P                        Y   T   N   N   P   P
+              Y    T   Z   Z   P   P                             Y    T   Z   Z   P   P                        Y   T   Z   Z   P   P
+              Y    Y   Z   U   P   U                             Y    Y   Z   U   P   U                        Y   Y   Z   U   P   U
+              Y    Z   Z   U   U   U                             Y    Z   Z   U   U   U                        Y   Z   Z   U   U   U
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-087-F                            PENTA 6       A06-087-L                            PENTA 6   A06-087-P                          PENTA 6
+
+  Pieces: F L P V Y Z                                Pieces: F L P V Y Z                            Pieces: F L P V Y Z
+
+
+
+              V    V   V   Z   L   L                             V    V   V   Z   L   L                        V   V   V   Z   L   L
+              V    Z   Z   Z   F   L                             V    Z   Z   Z   F   L                        V   Z   Z   Z   F   L
+              V    Z   F   F   F   L                             V    Z   F   F   F   L                        V   Z   F   F   F   L
+              P    P   P   F   Y   L                             P    P   P   F   Y   L                        P   P   P   F   Y   L
+              P    P   Y   Y   Y   Y                             P    P   Y   Y   Y   Y                        P   P   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-088-I                            PENTA 6       A06-088-L                            PENTA 6   A06-088-P                          PENTA 6
+
+  Pieces: I L P V Y Z                                Pieces: I L P V Y Z                            Pieces: I L P V Y Z
+
+
+
+               I   Z   Z   P   P   P                              I   Z   Z   P   P   P                        I   Z   Z   P   P   P
+               I   V   Z   P   P   Y                              I   V   Z   P   P   Y                        I   V   Z   P   P   Y
+               I   V   Z   Z   Y   Y                              I   V   Z   Z   Y   Y                        I   V   Z   Z   Y   Y
+               I   V   V   V   L   Y                              I   V   V   V   L   Y                        I   V   V   V   L   Y
+               I   L   L   L   L   Y                              I   L   L   L   L   Y                        I   L   L   L   L   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                             ANSWERS • 52
+<PARSED TEXT FOR PAGE: 53 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-089-L                            PENTA 6       A06-089-N                           PENTA 6   A06-089-P                         PENTA 6
+
+  Pieces: L N P V Y Z                                Pieces: L N P V Y Z                           Pieces: L N P V Y Z
+
+
+
+              V    V   V   N   N   L                             V   V   V   N   N   L                       V   V   V   N   N   L
+              V    N   N   N   Z   L                             V   N   N   N   Z   L                       V   N   N   N   Z   L
+              V    P   Z   Z   Z   L                             V   P   Z   Z   Z   L                       V   P   Z   Z   Z   L
+              P    P   Z   Y   L   L                             P   P   Z   Y   L   L                       P   P   Z   Y   L   L
+              P    P   Y   Y   Y   Y                             P   P   Y   Y   Y   Y                       P   P   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-090-F                            PENTA 6       A06-090-L                           PENTA 6   A06-090-T                         PENTA 6
+
+  Pieces: F L T V Y Z                                Pieces: F L T V Y Z                           Pieces: F L T V Y Z
+
+
+
+               T   T   T   V   V   V                             T   T   T   V   V   V                       T   T   T   V   V   V
+               L   T   Z   Z   F   V                             L   T   Z   Z   F   V                       L   T   Z   Z   F   V
+               L   T   Z   F   F   V                             L   T   Z   F   F   V                       L   T   Z   F   F   V
+               L   Z   Z   Y   F   F                             L   Z   Z   Y   F   F                       L   Z   Z   Y   F   F
+               L   L   Y   Y   Y   Y                             L   L   Y   Y   Y   Y                       L   L   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-091-L                            PENTA 6       A06-091-P                           PENTA 6   A06-091-T                         PENTA 6
+
+  Pieces: L P T V Y Z                                Pieces: L P T V Y Z                           Pieces: L P T V Y Z
+
+
+
+              V    V   V   Z   L   L                             V   V   V   Z   L   L                       V   V   V   Z   L   L
+              V    Z   Z   Z   T   L                             V   Z   Z   Z   T   L                       V   Z   Z   Z   T   L
+              V    Z   T   T   T   L                             V   Z   T   T   T   L                       V   Z   T   T   T   L
+              P    P   P   Y   T   L                             P   P   P   Y   T   L                       P   P   P   Y   T   L
+              P    P   Y   Y   Y   Y                             P   P   Y   Y   Y   Y                       P   P   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-092-F                            PENTA 6       A06-092-L                           PENTA 6   A06-092-U                         PENTA 6
+
+  Pieces: F L U V Y Z                                Pieces: F L U V Y Z                           Pieces: F L U V Y Z
+
+
+
+              V    V   V   Z   Z   Y                             V   V   V   Z   Z   Y                       V   V   V   Z   Z   Y
+              V    U   U   Z   Y   Y                             V   U   U   Z   Y   Y                       V   U   U   Z   Y   Y
+              V    U   Z   Z   F   Y                             V   U   Z   Z   F   Y                       V   U   Z   Z   F   Y
+               L   U   U   F   F   Y                             L   U   U   F   F   Y                       L   U   U   F   F   Y
+               L   L   L   L   F   F                             L   L   L   L   F   F                       L   L   L   L   F   F
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                           ANSWERS • 53
+<PARSED TEXT FOR PAGE: 54 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-093-I                            PENTA 6       A06-093-L                            PENTA 6   A06-093-U                          PENTA 6
+
+  Pieces: I L U V Y Z                                Pieces: I L U V Y Z                            Pieces: I L U V Y Z
+
+
+
+               I   V   V   V   Z   Z                              I   V   V   V   Z   Z                        I   V   V   V   Z   Z
+               I   V   U   U   Z   Y                              I   V   U   U   Z   Y                        I   V   U   U   Z   Y
+               I   V   U   Z   Z   Y                              I   V   U   Z   Z   Y                        I   V   U   Z   Z   Y
+               I   L   U   U   Y   Y                              I   L   U   U   Y   Y                        I   L   U   U   Y   Y
+               I   L   L   L   L   Y                              I   L   L   L   L   Y                        I   L   L   L   L   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-094-F                            PENTA 6       A06-094-N                            PENTA 6   A06-094-U                          PENTA 6
+
+  Pieces: F N U V Y Z                                Pieces: F N U V Y Z                            Pieces: F N U V Y Z
+
+
+
+              V    V   V   F   U   U                             V    V   V   F   U   U                       V    V   V   F   U   U
+              V    N   F   F   F   U                             V    N   F   F   F   U                       V    N   F   F   F   U
+              V    N   F   Z   U   U                             V    N   F   Z   U   U                       V    N   F   Z   U   U
+              N    N   Y   Z   Z   Z                             N    N   Y   Z   Z   Z                       N    N   Y   Z   Z   Z
+              N    Y   Y   Y   Y   Z                             N    Y   Y   Y   Y   Z                       N    Y   Y   Y   Y   Z
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-095-F                            PENTA 6       A06-095-P                            PENTA 6   A06-095-U                          PENTA 6
+
+  Pieces: F P U V Y Z                                Pieces: F P U V Y Z                            Pieces: F P U V Y Z
+
+
+
+              V    V   V   U   U   U                             V    V   V   U   U   U                       V    V   V   U   U   U
+              V    Z   Z   U   F   U                             V    Z   Z   U   F   U                       V    Z   Z   U   F   U
+              V    P   Z   F   F   F                             V    P   Z   F   F   F                       V    P   Z   F   F   F
+              P    P   Z   Z   Y   F                             P    P   Z   Z   Y   F                       P    P   Z   Z   Y   F
+              P    P   Y   Y   Y   Y                             P    P   Y   Y   Y   Y                       P    P   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-096-N                            PENTA 6       A06-096-P                            PENTA 6   A06-096-U                          PENTA 6
+
+  Pieces: N P U V Y Z                                Pieces: N P U V Y Z                            Pieces: N P U V Y Z
+
+
+
+              V    V   V   U   U   U                             V    V   V   U   U   U                       V    V   V   U   U   U
+              V    Z   Z   U   Y   U                             V    Z   Z   U   Y   U                       V    Z   Z   U   Y   U
+              V    Z   Y   Y   Y   Y                             V    Z   Y   Y   Y   Y                       V    Z   Y   Y   Y   Y
+              Z    Z   N   N   P   P                             Z    Z   N   N   P   P                       Z    Z   N   N   P   P
+              N    N   N   P   P   P                             N    N   N   P   P   P                       N    N   N   P   P   P
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                             ANSWERS • 54
+<PARSED TEXT FOR PAGE: 55 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-097-F                            PENTA 6       A06-097-L                            PENTA 6   A06-097-P                         PENTA 6
+
+  Pieces: F L P W Y Z                                Pieces: F L P W Y Z                            Pieces: F L P W Y Z
+
+
+
+               L   L   L   L   F   F                             L    L   L   L   F   F                       L   L   L   L   F   F
+               L   W W F       F   Y                             L    W W F       F   Y                       L   W W F       F   Y
+              W W Z        Z   F   Y                             W W Z        Z   F   Y                       W W Z       Z   F   Y
+              W P      P   Z   Y   Y                             W P      P   Z   Y   Y                       W P     P   Z   Y   Y
+              P    P   P   Z   Z   Y                             P    P   P   Z   Z   Y                       P   P   P   Z   Z   Y
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-098-I                            PENTA 6       A06-098-L                            PENTA 6   A06-098-P                         PENTA 6
+
+  Pieces: I L P W Y Z                                Pieces: I L P W Y Z                            Pieces: I L P W Y Z
+
+
+
+               I   Z   Z   P   P   P                              I   Z   Z   P   P   P                       I   Z   Z   P   P   P
+               I   Y   Z   P   P W                                I   Y   Z   P   P W                         I   Y   Z   P   P W
+               I   Y   Z   Z W W                                  I   Y   Z   Z W W                           I   Y   Z   Z W W
+               I   Y   Y W W       L                              I   Y   Y W W       L                       I   Y   Y W W       L
+               I   Y   L   L   L   L                              I   Y   L   L   L   L                       I   Y   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-099-L                            PENTA 6       A06-099-N                            PENTA 6   A06-099-P                         PENTA 6
+
+  Pieces: L N P W Y Z                                Pieces: L N P W Y Z                            Pieces: L N P W Y Z
+
+
+
+              W W P        P   P   N                             W W P        P   P   N                       W W P       P   P   N
+              Y W W P          P   N                             Y W W P          P   N                       Y W W P         P   N
+              Y    Y W Z       N   N                             Y    Y W Z       N   N                       Y   Y W Z       N   N
+              Y    Z   Z   Z   N   L                             Y    Z   Z   Z   N   L                       Y   Z   Z   Z   N   L
+              Y    Z   L   L   L   L                             Y    Z   L   L   L   L                       Y   Z   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-100-L                            PENTA 6       A06-100-P                            PENTA 6   A06-100-T                         PENTA 6
+
+  Pieces: L P T W Y Z                                Pieces: L P T W Y Z                            Pieces: L P T W Y Z
+
+
+
+               T   T   T W W Y                                   T    T   T W W Y                             T   T   T W W Y
+               L   T W W Y         Y                             L    T W W Y         Y                       L   T W W Y         Y
+               L   T W Z       Z   Y                             L    T W Z       Z   Y                       L   T W Z       Z   Y
+               L   P   P   P   Z   Y                             L    P   P   P   Z   Y                       L   P   P   P   Z   Y
+               L   L   P   P   Z   Z                             L    L   P   P   Z   Z                       L   L   P   P   Z   Z
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                            ANSWERS • 55
+<PARSED TEXT FOR PAGE: 56 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-101-N                            PENTA 6       A06-101-T                            PENTA 6   A06-101-U                         PENTA 6
+
+  Pieces: N T U W Y Z                                Pieces: N T U W Y Z                            Pieces: N T U W Y Z
+
+
+
+               T   N   N   N   U   U                             T    N   N   N   U   U                       T   N   N   N   U   U
+               T   T   T   N   N   U                             T    T   T   N   N   U                       T   T   T   N   N   U
+               T W W Z         U   U                             T W W Z          U   U                       T W W Z         U   U
+              W W Y        Z   Z   Z                             W W Y        Z   Z   Z                       W W Y       Z   Z   Z
+              W Y      Y   Y   Y   Z                             W Y      Y   Y   Y   Z                       W Y     Y   Y   Y   Z
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-102-I                            PENTA 6       A06-102-P                            PENTA 6   A06-102-V                         PENTA 6
+
+  Pieces: I P V W Y Z                                Pieces: I P V W Y Z                            Pieces: I P V W Y Z
+
+
+
+               I   V   V   V   Z   Y                              I   V   V   V   Z   Y                       I   V   V   V   Z   Y
+               I   V   Z   Z   Z   Y                              I   V   Z   Z   Z   Y                       I   V   Z   Z   Z   Y
+               I   V   Z W Y       Y                              I   V   Z W Y       Y                       I   V   Z W Y       Y
+               I   P   P W W Y                                    I   P   P W W Y                             I   P   P W W Y
+               I   P   P   P W W                                  I   P   P   P W W                           I   P   P   P W W
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-103-L                            PENTA 6       A06-103-P                            PENTA 6   A06-103-V                         PENTA 6
+
+  Pieces: L P V W Y Z                                Pieces: L P V W Y Z                            Pieces: L P V W Y Z
+
+
+
+              V    V   V   Y   L   L                             V    V   V   Y   L   L                       V   V   V   Y   L   L
+              V    Y   Y   Y   Y   L                             V    Y   Y   Y   Y   L                       V   Y   Y   Y   Y   L
+              V W W Z          Z   L                             V W W Z          Z   L                       V W W Z         Z   L
+              P    P W W Z         L                             P    P W W Z         L                       P   P W W Z         L
+              P    P   P W Z       Z                             P    P   P W Z       Z                       P   P   P W Z       Z
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+  A06-104-N                            PENTA 6       A06-104-P                            PENTA 6   A06-104-V                         PENTA 6
+
+  Pieces: N P V W Y Z                                Pieces: N P V W Y Z                            Pieces: N P V W Y Z
+
+
+
+              V    V   V W W Y                                   V    V   V W W Y                             V   V   V W W Y
+              V    N W W Y         Y                             V    N W W Y         Y                       V   N W W Y         Y
+              V    N W Z       Z   Y                             V    N W Z       Z   Y                       V   N W Z       Z   Y
+              N    N   P   P   Z   Y                             N    N   P   P   Z   Y                       N   N   P   P   Z   Y
+              N    P   P   P   Z   Z                             N    P   P   P   Z   Z                       N   P   P   P   Z   Z
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                             SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                            ANSWERS • 56
+<PARSED TEXT FOR PAGE: 57 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 6
+
+
+
+
+  A06-105-L                            PENTA 6       A06-105-T                           PENTA 6   A06-105-V                          PENTA 6
+
+  Pieces: L T V W Y Z                                Pieces: L T V W Y Z                           Pieces: L T V W Y Z
+
+
+
+               T   T   T W W Y                                   T   T   T W W Y                             T    T   T W W Y
+              V    T W W Y         Y                             V   T W W Y         Y                       V    T W W Y         Y
+              V    T W Z       Z   Y                             V   T W Z       Z   Y                       V    T W Z       Z   Y
+              V    V   V   L   Z   Y                             V   V   V   L   Z   Y                       V    V   V   L   Z   Y
+               L   L   L   L   Z   Z                             L   L   L   L   Z   Z                       L    L   L   L   Z   Z
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  A06-106-N                            PENTA 6       A06-106-U                           PENTA 6   A06-106-V                          PENTA 6
+
+  Pieces: N U V W Y Z                                Pieces: N U V W Y Z                           Pieces: N U V W Y Z
+
+
+
+              V    V   V   U   U   U                             V   V   V   U   U   U                       V    V   V   U   U   U
+              V    Z   Z   U   N   U                             V   Z   Z   U   N   U                       V    Z   Z   U   N   U
+              V    Z W W N         N                             V   Z W W N         N                       V    Z W W N         N
+              Z    Z   Y W W N                                   Z   Z   Y W W N                             Z    Z   Y W W N
+              Y    Y   Y   Y W N                                 Y   Y   Y   Y W N                           Y    Y   Y   Y W N
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  B06-001                              PENTA 6       B06-002                             PENTA 6   B06-003                            PENTA 6
+
+  Pieces: F L N P T U                                Pieces: F L N P T V                           Pieces: F I N P U V
+
+
+
+               T   T   T   U   U   U                             T   T   T   V   V   V                        I   V   V   V   N   N
+               L   T   F   U   N   U                             L   T   P   P   P   V                        I   V   N   N   N   F
+               L   T   F   F   N   N                             L   T   P   P   F   V                        I   V   P   F   F   F
+               L   F   F   P   P   N                             L   N   N   F   F   F                        I   P   P   U   F   U
+               L   L   P   P   P   N                             L   L   N   N   N   F                        I   P   P   U   U   U
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+  B06-004                              PENTA 6       B06-005                             PENTA 6   B06-006                            PENTA 6
+
+  Pieces: F L N P U V                                Pieces: F L P T U V                           Pieces: L N P T U V
+
+
+
+              V    V   V   U   U   U                             T   T   T   V   V   V                       V    V   V   N   N   N
+              V    N   L   U   F   U                             L   T   U   U   U   V                       V    T   N   N   L   L
+              V    N   L   F   F   F                             L   T   U   F   U   V                       V    T   T   T   P   L
+              N    N   L   F   P   P                             L   F   F   F   P   P                       U    T   U   P   P   L
+              N    L   L   P   P   P                             L   L   F   P   P   P                       U    U   U   P   P   L
+
+
+
+  SOLUTION / LEVEL 2                                 SOLUTION / LEVEL 2                            SOLUTION / LEVEL 2
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                            ANSWERS • 57

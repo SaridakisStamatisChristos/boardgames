@@ -111,7 +111,8 @@ class EndgameValidation(unittest.TestCase):
             self.assertTrue(list(out.rglob("endgames.pgn")))
             records=list(out.rglob("endgames.jsonl"))
             self.assertEqual(sum(bool(x.read_text().strip()) for x in records),1)
-            self.assertEqual(json.loads(records[0].read_text())["id"],p["id"])
+            nonempty=next(f for f in records if f.read_text().strip())
+            self.assertEqual(json.loads(nonempty.read_text())["id"],p["id"])
 
 if __name__=="__main__":
     unittest.main()

@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - 'games/chess/volume-05/tools/**'
+      - 'games/chess/volume-05/books/**'
+      - 'games/chess/volume-05/research/**'
       - '.github/workflows/chess-history.yml'
   workflow_dispatch:
 permissions:
@@ -31,3 +33,49 @@ jobs:
           name: chess-codex-v-history-ten-book-draft
           path: games/chess/build/history-full/
           retention-days: 90
+      - name: Recheck full anthology, claims and all pages
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from pypdf import PdfReader
+          root=Path('games/chess/build/history-full')
+          qa=json.loads((root/'QA_MANIFEST.json').read_text())
+          assert qa['books']==10 and qa['source_records']==25
+          assert qa['claims']==32 and qa['claim_pinpoints_verified']==0
+          assert qa['unresolved_conflicts']>0 and not qa['publication_ready']
+          assert qa['complete_markdown_words']>12500
+          pdfs=list(root.glob('*.pdf'))
+          assert len(pdfs)==11
+          for pdf in pdfs:
+              doc=PdfReader(str(pdf))
+              assert len(doc.pages)>3
+              for index in (0,len(doc.pages)//2,len(doc.pages)-1):
+                  assert (doc.pages[index].extract_text() or '').strip()
+          print('Verified history corpus:',qa['complete_markdown_words'],'words, 11 PDFs')
+          PY
+      - name: Archive source-checked draft to main branch
+        run: |
+          set -euo pipefail
+          SOURCE=games/chess/build/history-full
+          DEST=games/chess/editions/volume-05
+          mkdir -p "$DEST"
+          (cd "$SOURCE" && zip -q -9 -r ../../editions/volume-05/Chess_Codex_V_Historical_Anthology_Ten_Books_Draft.zip .)
+          cp "$SOURCE/Chess_Codex_Volume_V_The_Evolution_of_Chess_Thought_Draft.pdf" "$DEST/"
+          cp "$SOURCE/Chess_Codex_Volume_V_The_Evolution_of_Chess_Thought_Draft.md" "$DEST/"
+          cp "$SOURCE/QA_MANIFEST.json" "$DEST/"
+          cp "$SOURCE/SHA256SUMS" "$DEST/CONTENT_SHA256SUMS.txt"
+          cp "$SOURCE/CRITICAL_CLAIM_AUDIT.md" "$DEST/"
+          cp "$SOURCE/HISTORICAL_TIMELINE.md" "$DEST/"
+          cp "$SOURCE/SOURCE_INDEX.md" "$DEST/"
+          sha256sum "$DEST/Chess_Codex_V_Historical_Anthology_Ten_Books_Draft.zip" > "$DEST/ARCHIVE_SHA256SUMS.txt"
+          sha256sum "$DEST/Chess_Codex_Volume_V_The_Evolution_of_Chess_Thought_Draft.pdf" > "$DEST/MONOGRAPH_SHA256SUMS.txt"
+          git config user.name "chess-codex-actions"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$DEST"
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive Chess Codex V ten-book historical edition and source audit"
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi

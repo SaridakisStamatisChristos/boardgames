@@ -1,0 +1,33 @@
+name: Chess Codex V historical anthology
+on:
+  push:
+    paths:
+      - 'games/chess/volume-05/tools/**'
+      - '.github/workflows/chess-history.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install renderer
+        run: |
+          python -m pip install reportlab==4.5.1 pypdf==6.4.0
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-dejavu-core
+      - name: Compile and publish source-checked books
+        run: |
+          python -m py_compile games/chess/volume-05/tools/publish_history.py
+          python games/chess/volume-05/tools/publish_history.py --out games/chess/build/history-full
+      - name: Upload ten books and omnibus
+        uses: actions/upload-artifact@v4
+        with:
+          name: chess-codex-v-history-ten-book-draft
+          path: games/chess/build/history-full/
+          retention-days: 90

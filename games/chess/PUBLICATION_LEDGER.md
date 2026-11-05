@@ -76,3 +76,12 @@ Volume V, *The Evolution of Chess Thought*, is now a complete **ten-book origina
 Published and source/QA-checked in GitHub Actions https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42085733502 . Full evidence [Volume V ledger](volume-05/PUBLICATION_LEDGER.md); [permanent distribution](editions/volume-05/README.md).
 
 **Series count:** Volumes I–IV still represent 40,000 computational exercise RECORDS under four distinct verification contracts. Volume V is a *historical research manuscript*, **not** another 10,000 machine-generated chess puzzle corpus. No increase to the 40,000 exercise total should be claimed. Volumes I–V now have original archived draft editions, with substantial editorial gates still open; Volume VI is planned.
+
+
+## Volume VI — mathematics and algorithms research capstone, 2026-11-05
+
+The sixth planned volume has now produced a complete **ten-book original draft** and **44-page** combined mathematical textbook of **16,603 words**, with explicit finite-tree proofs, source criticism, counterexamples, six distributed Python code/test/benchmark files, and an empirical evidence ledger. The official reference suite passed **15 tests** (exact startpos perft 197,281 at depth four, randomized minimax/alpha-beta equivalence, history/draw traps, abstract DAG TT flags, retrograde WDL and seeded UCT). Nine benchmark scenarios measured with 7 repetitions each on a documented CI host. Source registry: 14 named works with transparent verification limitations. Complete distribution: ten individual A4 PDFs, one omnibus PDF, Markdown, exact code and reported measurements.
+
+CI: https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42090501954 . Permanent archive, exact SHA-256 hashes and evidence: [Volume VI](editions/volume-06/README.md) and [Volume VI ledger](volume-06/PUBLICATION_LEDGER.md).
+
+**Series reconciliation:** all SIX planned Chess Codex volumes now have source-backed **DRAFT** editions archived in GitHub. Volumes I–IV preserve **40,000 computationally audited study/exercise records** under distinct evidence conditions. Volume V adds a separate original **18,205-word history** (its 25-source, 32-claim dossier is not page-verified scholarship). Volume VI is a separate **16,603-word technical textbook**, not additional solved chess positions. The combined record count remains 40,000; the six editions are **NOT** peer-reviewed final critical publications. Specialist review, exact historical and mathematical citations, and physical publication preflight remain open.

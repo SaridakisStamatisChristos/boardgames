@@ -37,6 +37,9 @@ Volume VI is intentionally different from the four preceding computational exerc
 - [Reference/claim registry](research/SOURCES.json)
 - [Proof obligations and documented counterexamples](research/PROOFS_AND_LIMITS.md)
 - [Evidence ledger](PUBLICATION_LEDGER.md)
-- [Typeset book archive](../editions/volume-06/README.md) after CI build
+- [Verified full ten-book PDF/Markdown/source-and-benchmark edition](../editions/volume-06/README.md)
 
 **Not claimed:** complete formally verified game-theoretic value of chess, SOTA move selection, comprehensive human scholarly peer review or a complete chess engine implementation. All verified milestones are recorded only after execution.
+
+
+**Full publisher build succeeded:** [GitHub Actions #42090501954](https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42090501954). Ten 5–6-page book PDFs, a 44-page complete omnibus PDF, full 16,603-word editable Markdown, six executable Python files, fourteen source records and nine measured benchmark workloads were independently checked. The details and open gaps are in the [evidence ledger](PUBLICATION_LEDGER.md). Historical first-publication status preserved; human scholarly review and formal machine proofs remain open.

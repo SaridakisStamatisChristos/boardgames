@@ -14,3 +14,21 @@
 **Intended counterexamples:** naïve TT exact-store on a cutoff, ignoring fifty-move/repetition history, treating depth-0 evaluations as game-theoretic outcomes, using a search benchmark at a different engine revision as strength equivalence, equating all NNUE estimates with proofs.
 
 The final ledger must record actual CI observations, including failed tests and corrections.
+
+
+## Observed computational-evidence update — 2026-11-05
+
+The source code was tested in successful [reference workflow #42088116545](https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42088116545) and in [publisher workflow #42090501954](https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42090501954) with **15 executed and passing unittest tests**. The 197,281 depth-four starting-position perft, legal en passant/castling, threefold-history counterexample, 50/75-move distinction, mate outcome, random legal search, 80 layered random DAGs, cyclic retrograde WDL and seeded UCT were exercised. No other proof assistant was invoked.
+
+| Claim | Observed upgrade | What has NOT been established |
+|---|---|---|
+| P01 finite-tree negamax | Direct textbook induction plus reference testing | No formal proof assistant artifact |
+| P02 alpha-beta finite-tree bounds | Standard human-readable bounding argument and differential random tests | Formal verification, complete characterization of all selective engine pruning |
+| P03 perft route recurrence | Direct combinatorial argument; exact startpos counts through depth four | Independent implementation of all chess movement rules |
+| P04 history-sensitive repetition | Actual legal knight-loop counterexample with claim status comparison | Production TT design fully proving all path-dependent draws |
+| P05 TT bound flags | Tested on 80 random finite layered DAG cases and one hand-built transposition | General history-dependent chess TT correctness |
+| P06 opening path provenance | Concrete multiroute accumulator; full Volume III route corpus separately archived | All possible opening names/transpositions exhaustively catalogued |
+| P07 UCT toy search | Seeded root-choice behavior checked on a two-action zero-sum toy tree | General chess convergence or a full trained AlphaZero reproduction |
+| P08 generalized chess complexity | Accurate attribution to [M05] and [M13] | Original EXPTIME reduction independently reproved or fixed 8×8 game solved |
+
+The above are the strongest current evidence levels, not guarantees of external peer review. Exact paper passages remain to be audited.

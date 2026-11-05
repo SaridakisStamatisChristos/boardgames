@@ -50,8 +50,20 @@ def board_picture(c, fen, x, y, extent, font):
                 c.drawCentredString(x+(file+.5)*square,
                                     y+(rank+.13)*square,
                                     SYMBOLS[piece.symbol()])
+    # Coordinates sit in the corners; the board still fits its bounding box.
+    c.setFont(font,max(5,square*.23))
+    for file in range(8):
+        c.setFillColor(HexColor("#faf7f0") if file%2==0
+                       else HexColor("#242424"))
+        c.drawRightString(x+(file+.91)*square,y+1.4,
+                          "abcdefgh"[file])
+    for rank in range(8):
+        c.setFillColor(HexColor("#faf7f0") if rank%2==0
+                       else HexColor("#242424"))
+        c.drawString(x+1.4,y+(rank+.72)*square,str(rank+1))
     c.setStrokeColor(HexColor("#666666"))
     c.rect(x,y,extent,extent,stroke=1,fill=0)
+    c.setFillColor(HexColor("#222222"))
 
 
 class BoardFlowable(Flowable):
@@ -142,7 +154,7 @@ def printable_cards(group, filename, title):
                 c.setFillColor(HexColor("#222222"))
                 c.setFont(font,10)
                 c.drawString(x+12,y+card_h-20,
-                    "CODEx  "+str(offset+k+1).zfill(4)+" / "+p["id"])
+                    "CHESS CODEX  "+str(offset+k+1).zfill(4)+" / "+p["id"])
                 if reverse:
                     c.setFont(font,9)
                     c.drawString(x+12,y+card_h-43,"ANSWER")

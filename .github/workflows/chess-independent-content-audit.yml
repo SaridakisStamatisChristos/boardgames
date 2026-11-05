@@ -1,0 +1,38 @@
+name: Chess Codex — independent content and legality audit
+
+on:
+  push:
+    paths:
+      - 'games/chess/audit/verify_content.py'
+      - '.github/workflows/chess-independent-content-audit.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  full-corpus-audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    steps:
+      - name: Checkout exact canonical published six-volume source and collected manuscripts
+        uses: actions/checkout@v4
+      - name: Install pinned independent rules verifier
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install python-chess 1.11.2
+        run: python -m pip install chess==1.11.2
+      - name: Full 40,000-record source-manifest and chess replay audit
+        run: |
+          python -m py_compile games/chess/audit/verify_content.py
+          python games/chess/audit/verify_content.py \
+            --out games/chess/build/independent-content-audit
+      - name: Upload source-to-answer audit, including any encountered failures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: chess-codex-full-independent-content-audit
+          path: games/chess/build/independent-content-audit/
+          if-no-files-found: warn
+          retention-days: 90

@@ -1,0 +1,113 @@
+{
+  "audit_date_utc": "2026-11-05T21:25:48.519841+00:00",
+  "audit_scope": "all 40,000 source rows, independent full chess rules/replay and exact combined Markdown correspondence",
+  "reference_tool": "python-chess v1.11.2",
+  "record_count": 40000,
+  "failed_record_count": 0,
+  "volumes": [
+    {
+      "volume": "I",
+      "records": 10000,
+      "independent_legal_chess_oracle": "python-chess 1.11.2",
+      "all_members_sha256_verified": 71,
+      "source_zip_sha256": "84c00f993e4c7254d76bb62e88db4908f974d41752f63990162f57a1f17a2af0",
+      "distinct_source_ids": 10000,
+      "distinct_exact_fens": 10000,
+      "checks": {
+        "records_examined": 10000,
+        "printed_fens_and_answers_matched": 10000,
+        "legal_oracle_replay_passed": 10000,
+        "puzzle_solution_plies": 44858
+      },
+      "failed_records": 0,
+      "example_failures": [],
+      "analysis_not_proved": "Tactical best defense or depth-unlimited forced line"
+    },
+    {
+      "volume": "II",
+      "records": 10000,
+      "independent_legal_chess_oracle": "python-chess 1.11.2",
+      "all_members_sha256_verified": 75,
+      "source_zip_sha256": "efd8b889e536d60a69f6928dea54e5f19980010c7c9b801d014abfd2df99197f",
+      "distinct_source_ids": 10000,
+      "distinct_exact_fens": 10000,
+      "checks": {
+        "records_examined": 10000,
+        "printed_fens_and_answers_matched": 10000,
+        "legal_oracle_replay_passed": 10000,
+        "tablebase_legal_moves_checked": 168810,
+        "full_mainline_records_checked": 250,
+        "mainline_plies": 3467,
+        "full_mainline_records_not_available": 9750
+      },
+      "failed_records": 0,
+      "example_failures": [],
+      "analysis_not_proved": "Independent WDL/DTZ tablebase reprobe; this checked recorded WDL internal consistency only"
+    },
+    {
+      "volume": "III",
+      "records": 10000,
+      "independent_legal_chess_oracle": "python-chess 1.11.2",
+      "all_members_sha256_verified": 86,
+      "source_zip_sha256": "2afd4a937d6290ed9aeb95ac29514d368a540157c8a95fede55c5f153b083074",
+      "distinct_source_ids": 10000,
+      "distinct_exact_fens": 3802,
+      "checks": {
+        "records_examined": 10000,
+        "printed_fens_and_answers_matched": 10000,
+        "legal_oracle_replay_passed": 10000,
+        "route_prefix_plies": 85073,
+        "catalogue_remaining_plies": 24524
+      },
+      "failed_records": 0,
+      "example_failures": [],
+      "analysis_not_proved": "Opening-name scholarship and unique best move (not claimed)"
+    },
+    {
+      "volume": "IV",
+      "records": 10000,
+      "independent_legal_chess_oracle": "python-chess 1.11.2",
+      "all_members_sha256_verified": 77,
+      "source_zip_sha256": "61d3e4cf104243d9a9d121ea9c131d7bf98888972c3c7b28a93d601cbd23d9c2",
+      "distinct_source_ids": 10000,
+      "distinct_exact_fens": 10000,
+      "checks": {
+        "records_examined": 10000,
+        "printed_fens_and_answers_matched": 10000,
+        "legal_oracle_replay_passed": 10000,
+        "source_game_prefix_plies": 330828,
+        "motif_witnesses": 11298
+      },
+      "failed_records": 0,
+      "example_failures": [],
+      "analysis_not_proved": "Strategic quality of human plans or objective move strength"
+    }
+  ],
+  "historical_and_mathematical": {
+    "V": {
+      "books": 10,
+      "claims": 32,
+      "verified_original_page_pinpoints": 0,
+      "scholarly_page_audit_complete": false,
+      "automatically_verified_here": false
+    },
+    "VI": {
+      "books": 10,
+      "machine_formal_proof_certified": false,
+      "publication_ready": false,
+      "automatically_verified_here": false
+    }
+  },
+  "not_proved_by_this_audit": [
+    "FIDE-complete retroactive verification of tournament outcomes",
+    "independent Syzygy WDL/DTZ repack / re-probe",
+    "engine-best tactical continuations for every one of 10000 tactical puzzles",
+    "human-quality strategic advice in 10000 structural exercises",
+    "opening name historical attribution, transposition route scholarship",
+    "fact-by-fact original historical page-pinpoint proof of Volume V",
+    "proof assistant certification / independent proof of Volume VI",
+    "readability and typography of every one of 20040 PDF pages",
+    "human expert editorial approval or print publication readiness"
+  ],
+  "conclusion": "PASS bounded structural+legal check"
+}

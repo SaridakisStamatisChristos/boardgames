@@ -112,7 +112,10 @@ def verify_witness(board,kind,w,fen):
     elif kind=="_central_tension":
         side=w["side"];src=w["pawn_from"];dst=w["capture_on"]
         assert board.get(src)==own("p",side)
-        assert w["legal_uci"]==src+dst
+        # Promotion captures add a fifth UCI character, q/r/b/n.
+        assert w["legal_uci"].startswith(src+dst)
+        assert len(w["legal_uci"])==4 or (
+            len(w["legal_uci"])==5 and w["legal_uci"][-1] in "qrbn")
         assert abs(ord(src[0])-ord(dst[0]))==1
         opposite=board.get(dst)
         if opposite is None:

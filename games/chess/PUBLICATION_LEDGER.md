@@ -49,3 +49,12 @@ Further release work is tracked in [GitHub issue #1](https://github.com/Saridaki
 Volume II, The Encyclopedia of Chess Endgames, now has **10,000 unique Syzygy-classified exercise records** in ten complete 1,000-exercise book sets, with source notes, the original endgame teaching manuscript, 30 printable PDFs, PGN/JSONL and move-level evidence. The final GitHub run at https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42063893767 succeeded. Permanent [Volume II archive](editions/volume-02/README.md) and detailed [Volume II evidence ledger](volume-02/PUBLICATION_LEDGER.md).
 
 This is separate from Volume I's 10,000 legally reconstructed tactical records. **Chess Codex now preserves 20,000 machine-audited exercise records in Volumes I and II**, under DIFFERENT verification methods: Volume I legal replay plus 100 sampled engine checks; Volume II exact local Syzygy WDL for all 10,000. The second volume is not peer-reviewed or final print-proofed, and Volumes III–VI remain plans.
+
+
+## Volume III exact build milestone — 2026-11-05
+
+The *Encyclopedia of Chess Openings* joined Volumes I–II as the third full ten-book computational edition. Based on 3,865 source-named legal Lichess CC0 opening records, 10,000 route-moment exercises (1,000/book) were generated, print-proof sampled and permanently archived with a graph of 7,983 canonical nodes and 8,192 directed moves. Selected exercises represent 3,690 distinct board states, **not** 10,000 unique chess positions. The original 14-chapter instructional manuscript and ten per-book editorial guides have a separate 16-page standalone draft PDF.
+
+Full build: https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42069394380 . Monograph: https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42070481219 . Archive and precise audit: [Volume III](editions/volume-03/README.md) / [Evidence ledger](volume-03/PUBLICATION_LEDGER.md).
+
+**Series total:** 30,000 computationally checked exercise records across Volumes I, II and III under intentionally DIFFERENT evidence contracts: Volume I legal tactical replay with 100 sampled engine checks; Volume II 10,000 exact Syzygy WDL classifications; Volume III 10,000 legal source-route contexts with 100 sampled engine comparisons. A source next move need not be an objectively best move. All three volumes remain editorial drafts; Volumes IV–VI are planned, not claimed complete.

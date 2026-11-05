@@ -21,7 +21,7 @@ A source-faithful, repertoire-neutral library of chess-opening names, legal cont
 
 ## Distinct outputs and what they mean
 
-The edition targets **10,000 route-moment practice entries**, 1,000 per book. Each is a specific named source line plus a ply on that line plus its next legally replayed move. This is **not** a claim of 10,000 distinct FEN positions, named openings, or objectively best moves: identical board states, and even edges, may appear on different source-defined opening routes. Their multiplicity must be explicitly recorded in the manifest.
+The completed draft contains **10,000 legally verified route-moment practice entries**, 1,000 per book (verified by CI 42069394380). Each is a specific named source line plus a ply on that line plus its next legally replayed move. This is **not** a claim of 10,000 distinct FEN positions, named openings, or objectively best moves: identical board states, and even edges, may appear on different source-defined opening routes. Their multiplicity must be explicitly recorded in the manifest.
 
 The build also produces the entire named-source opening catalogue, a canonical transposition graph, move-order indices, ten A4 exercise books, ten A4 answer books, ten printable cut-card PDFs, per-book JSONL and PGN, SHA-256 manifests, and an original explanatory manuscript.
 
@@ -48,3 +48,10 @@ From the repository root:
 The optional engine stage accepts --engine, --depth, and --engine-per-book. Production CI is .github/workflows/chess-openings.yml. A reproducible manuscript is at editorial/THEORY_OF_OPENINGS.md and the live audit is PUBLICATION_LEDGER.md.
 
 **Status at architecture creation:** manuscript and publisher preparation; no full edition is called complete before real CI evidence.
+
+
+## Verified distribution and current release status
+
+The full 10,000-route edition is permanently preserved in [Volume III editions](../editions/volume-03/README.md); it is supported by 3,865 legally parsed source records, 3,690 distinct selected canonical positions, and 5,574 selected source-transition edges. See [the 2026-11-05 evidence ledger](PUBLICATION_LEDGER.md) for source and archive hashes, total source graph metrics and sample engine discrepancies.
+
+A **standalone, 16-page original theory-and-editorial-guide PDF** and full Markdown are preserved alongside the main edition, from the successful independent documentation workflow. Neither document nor the exercise corpus is yet a human-approved scholarly critical edition.

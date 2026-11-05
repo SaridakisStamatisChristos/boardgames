@@ -1,0 +1,119 @@
+{
+  "book_families": [
+    [
+      "isolated-pawns",
+      "Isolated Pawns and Blockade"
+    ],
+    [
+      "doubled-pawns",
+      "Doubled Pawns and File Concessions"
+    ],
+    [
+      "passed-pawns",
+      "Passed Pawns and Restraint"
+    ],
+    [
+      "wing-majorities",
+      "Wing Majorities and Pawn Races"
+    ],
+    [
+      "rook-files",
+      "Open Files and Rook Activity"
+    ],
+    [
+      "knight-outposts",
+      "Knight Outposts and Weak Squares"
+    ],
+    [
+      "bishop-pair",
+      "The Bishop Pair and Material Imbalances"
+    ],
+    [
+      "king-shelter",
+      "Local Pawn Shelter and King Safety"
+    ],
+    [
+      "central-tension",
+      "Central Pawn Tension and Breaks"
+    ],
+    [
+      "pawn-islands",
+      "Pawn Islands and Structural Fragmentation"
+    ]
+  ],
+  "distribution_category": "computational structural atlas; not peer reviewed",
+  "editorially_reviewed": 0,
+  "eligible_games_scanned": 10002,
+  "engine_binary_sha256": "00628bd9c9855c1b7ff93d7f8d51b413586cdc6336fe637f9a14a61531a05aca",
+  "engine_candidate_records": [],
+  "engine_coverage_by_book": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+  ],
+  "engine_depth": 12,
+  "engine_hash_mb": 64,
+  "engine_identity": {
+    "author": "the Stockfish developers (see AUTHORS file)",
+    "name": "Stockfish 16"
+  },
+  "engine_multipv": 2,
+  "engine_played_move_agreements": 363,
+  "engine_reviewed": 1000,
+  "engine_threads": 1,
+  "games_eligible_per_theme": {
+    "1": 9082,
+    "10": 9967,
+    "2": 5921,
+    "3": 6365,
+    "4": 9400,
+    "5": 9597,
+    "6": 2124,
+    "7": 6212,
+    "8": 9552,
+    "9": 5108
+  },
+  "games_read": 12372,
+  "games_rejected_rating": 574,
+  "games_too_short": 1796,
+  "generated_at_utc": "2026-11-05T17:25:17.653612+00:00",
+  "historical_move_is_optimal": "NOT CLAIMED",
+  "human_editorial_approved": 0,
+  "positions_selected": 10000,
+  "publication_ready": false,
+  "selected_counts": [
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000
+  ],
+  "selected_distinct_games": 10000,
+  "selected_position_keys": 10000,
+  "selected_unique_canonical_positions": 10000,
+  "selected_unique_real_game_ids": 10000,
+  "source": {
+    "cc0_notice": "https://database.lichess.org/",
+    "compressed_bytes": 17761302,
+    "sha256": "aa40b3671fa3cf1072eb182892cd90b0e1e003a4a5943492f64b77e7f3fd1635",
+    "source_license": "Lichess database CC0",
+    "source_month": "2013-01",
+    "source_url": "https://database.lichess.org/standard/lichess_db_standard_rated_2013-01.pgn.zst"
+  },
+  "structural_theme_implies_good_plan": "NOT CLAIMED",
+  "target_complete": true,
+  "target_per_book": 1000,
+  "validation": "legal real-game replay + deterministic board predicates"
+}

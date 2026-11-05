@@ -1,0 +1,69 @@
+name: Chess Codex IV - promote verified build artifact to main
+
+on:
+  push:
+    paths:
+      - 'games/chess/volume-04/REPACKAGE_REQUEST.md'
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: write
+
+concurrency:
+  group: chess-strategy-promote
+  cancel-in-progress: false
+
+jobs:
+  preserve-tested-artifact:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download the completed prior full build artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: chess-codex-iv-10000-structural-studies-draft
+          run-id: 42073409919
+          repository: ${{ github.repository }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: games/chess/build/strategy-full
+      - name: Recheck source manifest, exact counts and positions
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json
+          folder=Path('games/chess/build/strategy-full')
+          qa=json.loads((folder/'qa_manifest.json').read_text())
+          assert qa['target_complete']
+          assert qa['selected_counts']==[1000]*10
+          assert qa['selected_unique_canonical_positions']==10000
+          assert qa['selected_unique_real_game_ids']==10000
+          assert qa['engine_reviewed']==1000
+          assert len(list(folder.glob('book-*')))==10
+          assert len(list(folder.rglob('*.pdf')))==30
+          print('Revalidated source archive SHA:',qa['source']['sha256'])
+          PY
+      - name: Commit distribution after test without overwriting concurrent work
+        run: |
+          set -euo pipefail
+          SOURCE=games/chess/build/strategy-full
+          DEST=games/chess/editions/volume-04
+          mkdir -p "$DEST"
+          (cd "$SOURCE" && zip -q -9 -r ../../editions/volume-04/Chess_Codex_Volume_IV_10000_Strategy_Draft.zip .)
+          cp "$SOURCE/qa_manifest.json" "$DEST/qa_manifest.json"
+          cp "$SOURCE/SHA256SUMS" "$DEST/CONTENT_SHA256SUMS.txt"
+          sha256sum "$DEST/Chess_Codex_Volume_IV_10000_Strategy_Draft.zip" > "$DEST/ARCHIVE_SHA256SUMS.txt"
+          git config user.name "chess-codex-actions"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$DEST"
+          if git diff --cached --quiet; then
+            echo "Archive already present"
+          else
+            git commit -m "Promote verified Chess Codex IV full strategy study archive"
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi

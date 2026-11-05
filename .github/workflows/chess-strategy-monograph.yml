@@ -1,0 +1,78 @@
+name: Chess Codex IV - original strategy monograph PDF
+
+on:
+  push:
+    paths:
+      - 'games/chess/volume-04/production/**'
+      - '.github/workflows/chess-strategy-monograph.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: chess-codex-strategy-monograph
+  cancel-in-progress: false
+
+jobs:
+  render-and-preserve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install publication fonts and PDF verification tools
+        run: |
+          python -m pip install reportlab==4.5.1 pypdf==6.4.0
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-dejavu-core
+      - name: Render source-faithful strategy monograph from Markdown
+        run: |
+          python -m py_compile games/chess/volume-04/production/print_theory.py
+          python games/chess/volume-04/production/print_theory.py
+      - name: Check complete critical-draft text and PDF
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from pypdf import PdfReader
+          import hashlib
+          dest=Path('games/chess/editions/volume-04')
+          pdf=dest/'Chess_Codex_Volume_IV_Theory_and_Editorial_Guide_Draft.pdf'
+          md=dest/'Chess_Codex_Volume_IV_Theory_and_Editorial_Guide_Draft.md'
+          assert pdf.stat().st_size>30_000 and md.stat().st_size>20_000
+          book=PdfReader(str(pdf))
+          assert len(book.pages)>=12
+          text=' '.join(p.extract_text() or '' for p in book.pages)
+          for target in ('THE ENCYCLOPEDIA','Chapter 14','Appendix A','Appendix B'):
+              assert target in text,target
+          digest=hashlib.sha256(pdf.read_bytes()).hexdigest()
+          (dest/'MONOGRAPH_SHA256SUMS.txt').write_text(digest+'  '+pdf.name+'\n')
+          print('Standalone strategy monograph pages:',len(book.pages),'sha256',digest)
+          PY
+      - name: Publish source Markdown and manuscript PDF workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: chess-codex-iv-strategy-monograph
+          path: |
+            games/chess/editions/volume-04/Chess_Codex_Volume_IV_Theory_and_Editorial_Guide_Draft.pdf
+            games/chess/editions/volume-04/Chess_Codex_Volume_IV_Theory_and_Editorial_Guide_Draft.md
+            games/chess/editions/volume-04/MONOGRAPH_SHA256SUMS.txt
+          retention-days: 90
+      - name: Commit permanent standalone monograph into main
+        run: |
+          set -euo pipefail
+          git config user.name "chess-codex-actions"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add games/chess/editions/volume-04/Chess_Codex_Volume_IV_Theory_and_Editorial_Guide_Draft.pdf \
+                  games/chess/editions/volume-04/Chess_Codex_Volume_IV_Theory_and_Editorial_Guide_Draft.md \
+                  games/chess/editions/volume-04/MONOGRAPH_SHA256SUMS.txt
+          if git diff --cached --quiet; then
+            echo "No manuscript changes"
+          else
+            git commit -m "Archive Chess Codex IV original strategy monograph in PDF and Markdown"
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi

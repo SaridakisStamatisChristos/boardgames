@@ -1,0 +1,150 @@
+{
+  "benchmark_observed": true,
+  "benchmarks": {
+    "benchmark_git_sha": "70da9f336365252d77fb2f127ee3757f014ca644",
+    "benchmark_samples": 9,
+    "cpu_model": "AMD EPYC 7763 64-Core Processor",
+    "python": "3.12.16",
+    "python_chess": "1.11.2",
+    "repetitions": 7,
+    "warmups": 2
+  },
+  "book_source_ids": {
+    "01_FORMAL_STATES_AND_RULES.md": [
+      "M01",
+      "M02"
+    ],
+    "02_COMBINATORICS_AND_PERFT.md": [
+      "M05",
+      "M13"
+    ],
+    "03_MINIMAX_AND_ALPHA_BETA.md": [
+      "M03",
+      "M04",
+      "M14"
+    ],
+    "04_TRANSPOSITION_TABLES_AND_HASHES.md": [
+      "M01",
+      "M02",
+      "M06"
+    ],
+    "05_DEEPENING_QUIESCENCE_AND_HORIZONS.md": [
+      "M04",
+      "M08",
+      "M12"
+    ],
+    "06_EVALUATION_AND_UNCERTAINTY.md": [
+      "M08",
+      "M11",
+      "M12"
+    ],
+    "07_RETROGRADE_ANALYSIS_AND_TABLEBASES.md": [
+      "M01",
+      "M07"
+    ],
+    "08_MONTE_CARLO_AND_LEARNED_SEARCH.md": [
+      "M09",
+      "M10",
+      "M11"
+    ],
+    "09_OPENING_GRAPHS_AND_TRANSPOSITIONS.md": [],
+    "10_ENGINEERING_VERIFICATION_AND_LIMITS.md": [
+      "M03",
+      "M05",
+      "M08",
+      "M12",
+      "M13",
+      "M14"
+    ]
+  },
+  "books": 10,
+  "chess_solved": false,
+  "complete_markdown_word_count": 16603,
+  "date": "2026-11-05",
+  "human_specialist_reviewed": false,
+  "machine_formal_proof_certified": false,
+  "manuscript_word_counts": {
+    "01_FORMAL_STATES_AND_RULES.md": 1491,
+    "02_COMBINATORICS_AND_PERFT.md": 1394,
+    "03_MINIMAX_AND_ALPHA_BETA.md": 1514,
+    "04_TRANSPOSITION_TABLES_AND_HASHES.md": 1481,
+    "05_DEEPENING_QUIESCENCE_AND_HORIZONS.md": 1377,
+    "06_EVALUATION_AND_UNCERTAINTY.md": 1297,
+    "07_RETROGRADE_ANALYSIS_AND_TABLEBASES.md": 1538,
+    "08_MONTE_CARLO_AND_LEARNED_SEARCH.md": 1429,
+    "09_OPENING_GRAPHS_AND_TRANSPOSITIONS.md": 1453,
+    "10_ENGINEERING_VERIFICATION_AND_LIMITS.md": 1786
+  },
+  "pdfs": [
+    {
+      "bytes": 75293,
+      "name": "Chess_Codex_VI_Book_01.pdf",
+      "pages": 5,
+      "sha256": "f5d6c985bc08f8a1503eac07037971cc907b1a02a290b6ff7c35b690919c80e7"
+    },
+    {
+      "bytes": 75140,
+      "name": "Chess_Codex_VI_Book_02.pdf",
+      "pages": 5,
+      "sha256": "c009ced47b3549b308798294609622dedb53670305a150058373f37c88f6e764"
+    },
+    {
+      "bytes": 75279,
+      "name": "Chess_Codex_VI_Book_03.pdf",
+      "pages": 5,
+      "sha256": "a13ae8e8a45ec70439a6cd9df8630d769f6a8fe69e36e290b9d9e7e458a13c74"
+    },
+    {
+      "bytes": 76061,
+      "name": "Chess_Codex_VI_Book_04.pdf",
+      "pages": 5,
+      "sha256": "109869ea35a4b13b8fff30a16b50bd3d706198709ca8bd42ec5041428d45ede6"
+    },
+    {
+      "bytes": 75352,
+      "name": "Chess_Codex_VI_Book_05.pdf",
+      "pages": 5,
+      "sha256": "92f0b0c8cac9f9d6bf81a598e29f3436e7ddc5ed561aa2afba77db8644e13f38"
+    },
+    {
+      "bytes": 75103,
+      "name": "Chess_Codex_VI_Book_06.pdf",
+      "pages": 5,
+      "sha256": "0e2d4938fd2ff239eff8272e4a899a593468543e5312bcdb57b962f567f5edbe"
+    },
+    {
+      "bytes": 75486,
+      "name": "Chess_Codex_VI_Book_07.pdf",
+      "pages": 5,
+      "sha256": "485815f9f78e6957f64f9cf8d12d160960b74520b1c5db3a606d417a425e8f81"
+    },
+    {
+      "bytes": 75857,
+      "name": "Chess_Codex_VI_Book_08.pdf",
+      "pages": 5,
+      "sha256": "77aa509c26604895f4900dddbf4f67773f948debcd925ed321ca286ebbf0d089"
+    },
+    {
+      "bytes": 76344,
+      "name": "Chess_Codex_VI_Book_09.pdf",
+      "pages": 6,
+      "sha256": "37076ce9ca99022d14fa3f52459dc43ebd710da231655602398dc5b38068feaa"
+    },
+    {
+      "bytes": 78427,
+      "name": "Chess_Codex_VI_Book_10.pdf",
+      "pages": 6,
+      "sha256": "fbf43f7e53411755fc83af89daf81d795d1b435b698b3605e4f09f82211ac922"
+    },
+    {
+      "bytes": 180766,
+      "name": "Chess_Codex_Volume_VI_Mathematics_and_Algorithms_Draft.pdf",
+      "pages": 44,
+      "sha256": "d9d0d0f7fc1f3549acdff9615a9620f6279a02561ae798c8ce9e92b0755f1d8b"
+    }
+  ],
+  "publication_ready": false,
+  "source_registry_count": 14,
+  "status": "executed mathematical textbook draft, not an independently peer-reviewed edition",
+  "tested_code_files": 6
+}

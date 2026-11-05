@@ -1,0 +1,196 @@
+{
+  "claims_not_supported": [
+    "not a comparison of two equally optimized implementations",
+    "no SOTA chess strength established",
+    "small workload and shared CI runners may distort latency",
+    "no general theoretical complexity inferred from empirical data"
+  ],
+  "clock": "time.perf_counter_ns; wall clock; no dedicated CPU isolation",
+  "cpu_model": "AMD EPYC 7763 64-Core Processor",
+  "fixed_search": [
+    "full root window",
+    "integer material evaluator",
+    "claim_draw=False",
+    "unchanged python-chess move ordering"
+  ],
+  "github_runner": "Linux",
+  "github_sha": "70da9f336365252d77fb2f127ee3757f014ca644",
+  "machine": "x86_64",
+  "os": "Linux-7.0.0-1017-azure-x86_64-with-glibc2.39",
+  "python": "3.12.16",
+  "python_chess_module": "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/chess/__init__.py",
+  "python_chess_version": "1.11.2",
+  "repetitions": 7,
+  "results": [
+    {
+      "max_ns": 1627761,
+      "median_ns": 1096455,
+      "min_ns": 1007618,
+      "p95_ns": 1627761,
+      "result": 400,
+      "workload": "start_perft_2"
+    },
+    {
+      "max_ns": 35264598,
+      "median_ns": 18634783,
+      "min_ns": 18375127,
+      "p95_ns": 35264598,
+      "result": 8902,
+      "workload": "start_perft_3"
+    },
+    {
+      "max_ns": 448691208,
+      "median_ns": 429111772,
+      "min_ns": 427840428,
+      "p95_ns": 448691208,
+      "result": 197281,
+      "workload": "start_perft_4"
+    },
+    {
+      "algorithms": {
+        "alpha_beta": {
+          "max_ns": 2467118,
+          "median_ns": 2424698,
+          "min_ns": 2397868,
+          "move_uci": "g1h3",
+          "nodes": 60,
+          "p95_ns": 2467118,
+          "value_cp": 0
+        },
+        "negamax": {
+          "max_ns": 12199602,
+          "median_ns": 12060473,
+          "min_ns": 11929447,
+          "move_uci": "g1h3",
+          "nodes": 421,
+          "p95_ns": 12199602,
+          "value_cp": 0
+        }
+      },
+      "depth": 2,
+      "workload": "initial_position"
+    },
+    {
+      "algorithms": {
+        "alpha_beta": {
+          "max_ns": 18361770,
+          "median_ns": 17962545,
+          "min_ns": 17849282,
+          "move_uci": "g1h3",
+          "nodes": 581,
+          "p95_ns": 18361770,
+          "value_cp": 0
+        },
+        "negamax": {
+          "max_ns": 273033030,
+          "median_ns": 271394601,
+          "min_ns": 270088912,
+          "move_uci": "g1h3",
+          "nodes": 9323,
+          "p95_ns": 273033030,
+          "value_cp": 0
+        }
+      },
+      "depth": 3,
+      "workload": "initial_position"
+    },
+    {
+      "algorithms": {
+        "alpha_beta": {
+          "max_ns": 3823621,
+          "median_ns": 3752668,
+          "min_ns": 3723684,
+          "move_uci": "g1h3",
+          "nodes": 87,
+          "p95_ns": 3823621,
+          "value_cp": 0
+        },
+        "negamax": {
+          "max_ns": 25010617,
+          "median_ns": 24922973,
+          "min_ns": 24768846,
+          "move_uci": "g1h3",
+          "nodes": 865,
+          "p95_ns": 25010617,
+          "value_cp": 0
+        }
+      },
+      "depth": 2,
+      "workload": "after_e4_e5"
+    },
+    {
+      "algorithms": {
+        "alpha_beta": {
+          "max_ns": 34936044,
+          "median_ns": 34656972,
+          "min_ns": 34384504,
+          "move_uci": "g1f3",
+          "nodes": 1070,
+          "p95_ns": 34936044,
+          "value_cp": 100
+        },
+        "negamax": {
+          "max_ns": 762476089,
+          "median_ns": 755744581,
+          "min_ns": 747931316,
+          "move_uci": "g1f3",
+          "nodes": 25690,
+          "p95_ns": 762476089,
+          "value_cp": 100
+        }
+      },
+      "depth": 3,
+      "workload": "after_e4_e5"
+    },
+    {
+      "algorithms": {
+        "alpha_beta": {
+          "max_ns": 6283641,
+          "median_ns": 6016111,
+          "min_ns": 5968854,
+          "move_uci": "d1a4",
+          "nodes": 155,
+          "p95_ns": 6283641,
+          "value_cp": 0
+        },
+        "negamax": {
+          "max_ns": 29992725,
+          "median_ns": 29651318,
+          "min_ns": 29360415,
+          "move_uci": "d1a4",
+          "nodes": 1017,
+          "p95_ns": 29992725,
+          "value_cp": 0
+        }
+      },
+      "depth": 2,
+      "workload": "after_queens_pawn"
+    },
+    {
+      "algorithms": {
+        "alpha_beta": {
+          "max_ns": 53012245,
+          "median_ns": 52663734,
+          "min_ns": 52021515,
+          "move_uci": "d1a4",
+          "nodes": 1594,
+          "p95_ns": 53012245,
+          "value_cp": 100
+        },
+        "negamax": {
+          "max_ns": 943845728,
+          "median_ns": 924021159,
+          "min_ns": 900996462,
+          "move_uci": "d1a4",
+          "nodes": 30899,
+          "p95_ns": 943845728,
+          "value_cp": 100
+        }
+      },
+      "depth": 3,
+      "workload": "after_queens_pawn"
+    }
+  ],
+  "status": "MEASURED_NOT_PROVED",
+  "warmups": 2
+}

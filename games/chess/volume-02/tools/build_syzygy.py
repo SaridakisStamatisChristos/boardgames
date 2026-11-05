@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import shutil
 from pathlib import Path
 import sys
 
@@ -150,6 +151,11 @@ def main(argv=None):
     b.export(books,qa,args.out)
     from print_endgames import render_editions
     render_editions(books,args.out)
+    # Distribute the complete original monograph and source policy.
+    source=Path(__file__).resolve().parents[1]
+    for rel in ("editorial/THEORY_OF_ENDGAMES.md",
+                "BOOK_EDITORIAL_NOTES.md","SOURCES.md","README.md"):
+        shutil.copy2(source/rel,Path(args.out)/Path(rel).name)
     b.checksums(args.out)
     print(json.dumps({"books":qa["counts"],"total":qa["total"],
         "exact_wdl":qa["tablebase_probed_and_validated"],

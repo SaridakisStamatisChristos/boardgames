@@ -348,7 +348,7 @@ def explanation(p):
         s+=" Other WDL-preserving SAN moves: "+", ".join(p["preserving_san"][1:])+"."
     tb=p["tablebase"]
     if tb.get("dtz") is not None:
-        s+=" Root DTZ reported by the server: "+str(tb["dtz"])+"."
+        s+=" Root DTZ reported by the tablebase: "+str(tb["dtz"])+"."
         if tb.get("precise_dtz") is None:
             s+=" Precise DTZ was not supplied; no unsupported precision is inferred."
         else:
@@ -378,14 +378,14 @@ def export(groups,qa,out):
                      "the solution evidence is in the separately printed answer book.\n\n")
             sf.write("# Volume II, Book "+str(index+1)+": "+title+
                      " — Tablebase Answer Book\n\n"
-                     "Lichess tablebase WDL evidence is exact for the supported "
+                     "Syzygy tablebase WDL evidence is exact for the supported "
                      "states but is not a human-reviewed explanation. See the "
                      "QA manifest and source notes.\n\n")
             for number,p in enumerate(group,1):
                 jf.write(json.dumps(p,sort_keys=True,ensure_ascii=False)+"\n")
                 pre=("## "+str(number).zfill(4)+" — "+p["id"]+"\n\n"+
                      p["side_to_move"]+" to move.\n\n"+
-                     "FEN: \`"+p["fen"]+"\`\n\n")
+                     "FEN: `"+p["fen"]+"`\n\n")
                 pf.write(pre+"Determine the theoretical result, select a move "
                          "that preserves it, and identify any tempting error.\n\n---\n\n")
                 sf.write(pre+explanation(p)+"\n\n---\n\n")

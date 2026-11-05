@@ -61,3 +61,13 @@ Production workflow: \`.github/workflows/chess-endgames.yml\`, which writes veri
 The generator's output positions are algorithmically constructed; a FEN alone is a fact of a board state. Tablebase server responses are used only as compact numerical/result annotations and move data, not copied prose. The official server's open-source code is AGPL and is not incorporated or redistributed. Neither this volume nor its exercise source copies chess annotations, diagrams, or problem sequences from third-party books. See [SOURCES.md](SOURCES.md).
 
 **Do not distribute this as a peer-reviewed critical edition before expert editorial review and print proofing.**
+
+
+## First full production target
+
+After the successful 20-position, ten-book Syzygy proof sample, the production
+workflow is configured for **10,000 exact-WDL endgame exercises (1,000 per
+book)**. The planned count is not itself a completed count: actual final
+counts must be established from the subsequent GitHub CI manifest and preserved
+release archive. The combined edition also includes the original theory
+manuscript, these editorial notes and the source bibliography.

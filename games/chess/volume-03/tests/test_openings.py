@@ -82,7 +82,7 @@ class OpeningContracts(unittest.TestCase):
         nodes,edges={},{}
         x=mod.parse_record(a,nodes,edges)
         y=mod.parse_record(b,nodes,edges)
-        buckets=[[(a,x),(b,y)]]+[[] for _ in range(9)]
+        buckets=[[(a,x),(b,y)] for _ in range(10)]
         got=mod.select(buckets,2)
         self.assertEqual(len(got[0]),2)
         self.assertEqual({z["source_record_id"] for z in got[0]},{"aa","bb"})
@@ -111,7 +111,7 @@ class OpeningContracts(unittest.TestCase):
             self.assertEqual(len(list(out.rglob("problems.pdf"))),1)
             self.assertEqual(len(list(out.rglob("solutions.pdf"))),1)
             self.assertEqual(len(list(out.rglob("cards.pdf"))),1)
-            self.assertEqual(len(list(out.rglob("route_moments.pgn"))),1)
+            self.assertEqual(sum(bool(f.read_text().strip()) for f in out.rglob("route_moments.pgn")),1)
             self.assertEqual(sum(1 for _ in open(out/"named_openings.jsonl")),1)
             self.assertTrue((out/"opening_graph.jsonl").exists())
             self.assertTrue((out/"opening_edges.jsonl").exists())

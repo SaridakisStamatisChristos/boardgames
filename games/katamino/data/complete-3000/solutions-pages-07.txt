@@ -1,0 +1,2778 @@
+# Katamino_All_3000_Solutions.pdf — extracted text, part 7
+
+Page-ordered text export; NOT the original PDF diagrams or binary. Page markers preserved.
+
+<PARSED TEXT FOR PAGE: 193 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-009-F                               PENTA 9    A09-009-I                               PENTA 9   A09-009-L                             PENTA 9
+
+  Pieces: F I L N P T V W Y                          Pieces: F I L N P T V W Y                         Pieces: F I L N P T V W Y
+
+
+
+          I   T   T   T W W V         V   V                  I   T   T   T W W V         V   V               I   T   T   T W W V         V   V
+          I   L   T W W P         P   N   V                  I   L   T W W P         P   N   V               I   L   T W W P         P   N   V
+          I   L   T W F       P   P   N   V                  I   L   T W F       P   P   N   V               I   L   T W F       P   P   N   V
+          I   L   F   F   F   P   Y   N   N                  I   L   F   F   F   P   Y   N   N               I   L   F   F   F   P   Y   N   N
+          I   L   L   F   Y   Y   Y   Y   N                  I   L   L   F   Y   Y   Y   Y   N               I   L   L   F   Y   Y   Y   Y   N
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-010-F                               PENTA 9    A09-010-I                               PENTA 9   A09-010-L                             PENTA 9
+
+  Pieces: F I L N P U V W Y                          Pieces: F I L N P U V W Y                         Pieces: F I L N P U V W Y
+
+
+
+          I   V   V   V W W U         U   L                  I   V   V   V W W U         U   L               I   V   V   V W W U         U   L
+          I   V   N W W F         F   U   L                  I   V   N W W F         F   U   L               I   V   N W W F         F   U   L
+          I   V   N W F       F   U   U   L                  I   V   N W F       F   U   U   L               I   V   N W F       F   U   U   L
+          I   N   N   P   P   F   Y   L   L                  I   N   N   P   P   F   Y   L   L               I   N   N   P   P   F   Y   L   L
+          I   N   P   P   P   Y   Y   Y   Y                  I   N   P   P   P   Y   Y   Y   Y               I   N   P   P   P   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-011-F                               PENTA 9    A09-011-I                               PENTA 9   A09-011-L                             PENTA 9
+
+  Pieces: F I L N T U V W Y                          Pieces: F I L N T U V W Y                         Pieces: F I L N T U V W Y
+
+
+
+          I   T   T   T   Y   Y   Y   Y W                    I   T   T   T   Y   Y   Y   Y W                 I   T   T   T   Y   Y   Y   Y W
+          I   L   T   U   U   U   Y W W                      I   L   T   U   U   U   Y W W                   I   L   T   U   U   U   Y W W
+          I   L   T   U   F   U W W V                        I   L   T   U   F   U W W V                     I   L   T   U   F   U W W V
+          I   L   F   F   F   N   N   N   V                  I   L   F   F   F   N   N   N   V               I   L   F   F   F   N   N   N   V
+          I   L   L   F   N   N   V   V   V                  I   L   L   F   N   N   V   V   V               I   L   L   F   N   N   V   V   V
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-012-F                               PENTA 9    A09-012-I                               PENTA 9   A09-012-L                             PENTA 9
+
+  Pieces: F I L P T U V W Y                          Pieces: F I L P T U V W Y                         Pieces: F I L P T U V W Y
+
+
+
+          I   T   T   T W W U         U   U                  I   T   T   T W W U         U   U               I   T   T   T W W U         U   U
+          I   V   T W W Y         U   F   U                  I   V   T W W Y         U   F   U               I   V   T W W Y         U   F   U
+          I   V   T W Y       Y   F   F   F                  I   V   T W Y       Y   F   F   F               I   V   T W Y       Y   F   F   F
+          I   V   V   V   L   Y   F   P   P                  I   V   V   V   L   Y   F   P   P               I   V   V   V   L   Y   F   P   P
+          I   L   L   L   L   Y   P   P   P                  I   L   L   L   L   Y   P   P   P               I   L   L   L   L   Y   P   P   P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 193
+<PARSED TEXT FOR PAGE: 194 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-013-F                               PENTA 9    A09-013-I                               PENTA 9   A09-013-N                             PENTA 9
+
+  Pieces: F I N P T U V W Y                          Pieces: F I N P T U V W Y                         Pieces: F I N P T U V W Y
+
+
+
+          I   T   T   T   F   U   U   P   P                  I   T   T   T   F   U   U   P   P               I   T   T   T   F   U   U   P   P
+          I   Y   T   F   F   F   U   P   P                  I   Y   T   F   F   F   U   P   P               I   Y   T   F   F   F   U   P   P
+          I   Y   T   F W U       U   P   V                  I   Y   T   F W U       U   P   V               I   Y   T   F W U       U   P   V
+          I   Y   Y W W N         N   N   V                  I   Y   Y W W N         N   N   V               I   Y   Y W W N         N   N   V
+          I   Y W W N         N   V   V   V                  I   Y W W N         N   V   V   V               I   Y W W N         N   V   V   V
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-014-F                               PENTA 9    A09-014-L                               PENTA 9   A09-014-N                             PENTA 9
+
+  Pieces: F L N P T U V W Y                          Pieces: F L N P T U V W Y                         Pieces: F L N P T U V W Y
+
+
+
+         T    T   T   V   V   V   F   U   U                 T    T   T   V   V   V   F   U   U               T   T   T   V   V   V   F   U   U
+          L   T   Y   V   N   F   F   F   U                 L    T   Y   V   N   F   F   F   U               L   T   Y   V   N   F   F   F   U
+          L   T   Y   V   N   F W U       U                 L    T   Y   V   N   F W U       U               L   T   Y   V   N   F W U       U
+          L   Y   Y   N   N W W P         P                 L    Y   Y   N   N W W P         P               L   Y   Y   N   N W W P         P
+          L   L   Y   N W W P         P   P                 L    L   Y   N W W P         P   P               L   L   Y   N W W P         P   P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-015-I                               PENTA 9    A09-015-L                               PENTA 9   A09-015-N                             PENTA 9
+
+  Pieces: I L N P T U V W Y                          Pieces: I L N P T U V W Y                         Pieces: I L N P T U V W Y
+
+
+
+          I   T   T   T W W U         U   U                  I   T   T   T W W U         U   U               I   T   T   T W W U         U   U
+          I   V   T W W Y         U   N   U                  I   V   T W W Y         U   N   U               I   V   T W W Y         U   N   U
+          I   V   T W Y       Y   P   N   N                  I   V   T W Y       Y   P   N   N               I   V   T W Y       Y   P   N   N
+          I   V   V   V   L   Y   P   P   N                  I   V   V   V   L   Y   P   P   N               I   V   V   V   L   Y   P   P   N
+          I   L   L   L   L   Y   P   P   N                  I   L   L   L   L   Y   P   P   N               I   L   L   L   L   Y   P   P   N
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-016-F                               PENTA 9    A09-016-I                               PENTA 9   A09-016-L                             PENTA 9
+
+  Pieces: F I L N P T U X Y                          Pieces: F I L N P T U X Y                         Pieces: F I L N P T U X Y
+
+
+
+          I   T   T   T   N   N   N   F   Y                  I   T   T   T   N   N   N   F   Y               I   T   T   T   N   N   N   F   Y
+          I   L   T   N   N   F   F   F   Y                  I   L   T   N   N   F   F   F   Y               I   L   T   N   N   F   F   F   Y
+          I   L   T   X   U   U   F   Y   Y                  I   L   T   X   U   U   F   Y   Y               I   L   T   X   U   U   F   Y   Y
+          I   L   X   X   X   U   P   P   Y                  I   L   X   X   X   U   P   P   Y               I   L   X   X   X   U   P   P   Y
+          I   L   L   X   U   U   P   P   P                  I   L   L   X   U   U   P   P   P               I   L   L   X   U   U   P   P   P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 194
+<PARSED TEXT FOR PAGE: 195 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-017-F                               PENTA 9    A09-017-I                               PENTA 9   A09-017-L                             PENTA 9
+
+  Pieces: F I L N P T V X Y                          Pieces: F I L N P T V X Y                         Pieces: F I L N P T V X Y
+
+
+
+          I   T   T   T   X   L   L   L   L                  I   T   T   T   X   L   L   L   L               I   T   T   T   X   L   L   L   L
+          I   Y   T   X   X   X   P   P   L                  I   Y   T   X   X   X   P   P   L               I   Y   T   X   X   X   P   P   L
+          I   Y   T   F   X   P   P   P   V                  I   Y   T   F   X   P   P   P   V               I   Y   T   F   X   P   P   P   V
+          I   Y   Y   F   F   N   N   N   V                  I   Y   Y   F   F   N   N   N   V               I   Y   Y   F   F   N   N   N   V
+          I   Y   F   F   N   N   V   V   V                  I   Y   F   F   N   N   V   V   V               I   Y   F   F   N   N   V   V   V
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-018-F                               PENTA 9    A09-018-I                               PENTA 9   A09-018-L                             PENTA 9
+
+  Pieces: F I L N P U V X Y                          Pieces: F I L N P U V X Y                         Pieces: F I L N P U V X Y
+
+
+
+          I   V   V   V   N   N   X   L   L                  I   V   V   V   N   N   X   L   L               I   V   V   V   N   N   X   L   L
+          I   V   N   N   N   X   X   X   L                  I   V   N   N   N   X   X   X   L               I   V   N   N   N   X   X   X   L
+          I   V   P   U   U   U   X   F   L                  I   V   P   U   U   U   X   F   L               I   V   P   U   U   U   X   F   L
+          I   P   P   U   Y   U   F   F   L                  I   P   P   U   Y   U   F   F   L               I   P   P   U   Y   U   F   F   L
+          I   P   P   Y   Y   Y   Y   F   F                  I   P   P   Y   Y   Y   Y   F   F               I   P   P   Y   Y   Y   Y   F   F
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-019-F                               PENTA 9    A09-019-I                               PENTA 9   A09-019-L                             PENTA 9
+
+  Pieces: F I L N T U V X Y                          Pieces: F I L N T U V X Y                         Pieces: F I L N T U V X Y
+
+
+
+          I   V   V   V   X   F   F   U   U                  I   V   V   V   X   F   F   U   U               I   V   V   V   X   F   F   U   U
+          I   V   N   X   X   X   F   F   U                  I   V   N   X   X   X   F   F   U               I   V   N   X   X   X   F   F   U
+          I   V   N   T   X   Y   F   U   U                  I   V   N   T   X   Y   F   U   U               I   V   N   T   X   Y   F   U   U
+          I   N   N   T   Y   Y   Y   Y   L                  I   N   N   T   Y   Y   Y   Y   L               I   N   N   T   Y   Y   Y   Y   L
+          I   N   T   T   T   L   L   L   L                  I   N   T   T   T   L   L   L   L               I   N   T   T   T   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-020-F                               PENTA 9    A09-020-I                               PENTA 9   A09-020-L                             PENTA 9
+
+  Pieces: F I L P T U V X Y                          Pieces: F I L P T U V X Y                         Pieces: F I L P T U V X Y
+
+
+
+          I   T   T   T   X   U   U   P   P                  I   T   T   T   X   U   U   P   P               I   T   T   T   X   U   U   P   P
+          I   L   T   X   X   X   U   P   P                  I   L   T   X   X   X   U   P   P               I   L   T   X   X   X   U   P   P
+          I   L   T   F   X   U   U   P   V                  I   L   T   F   X   U   U   P   V               I   L   T   F   X   U   U   P   V
+          I   L   F   F   Y   Y   Y   Y   V                  I   L   F   F   Y   Y   Y   Y   V               I   L   F   F   Y   Y   Y   Y   V
+          I   L   L   F   F   Y   V   V   V                  I   L   L   F   F   Y   V   V   V               I   L   L   F   F   Y   V   V   V
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 195
+<PARSED TEXT FOR PAGE: 196 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-021-F                               PENTA 9    A09-021-I                               PENTA 9   A09-021-N                             PENTA 9
+
+  Pieces: F I N P T U V X Y                          Pieces: F I N P T U V X Y                         Pieces: F I N P T U V X Y
+
+
+
+          I   T   T   T   X   U   U   P   P                  I   T   T   T   X   U   U   P   P               I   T   T   T   X   U   U   P   P
+          I   Y   T   X   X   X   U   P   P                  I   Y   T   X   X   X   U   P   P               I   Y   T   X   X   X   U   P   P
+          I   Y   T   F   X   U   U   P   V                  I   Y   T   F   X   U   U   P   V               I   Y   T   F   X   U   U   P   V
+          I   Y   Y   F   F   N   N   N   V                  I   Y   Y   F   F   N   N   N   V               I   Y   Y   F   F   N   N   N   V
+          I   Y   F   F   N   N   V   V   V                  I   Y   F   F   N   N   V   V   V               I   Y   F   F   N   N   V   V   V
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-022-F                               PENTA 9    A09-022-L                               PENTA 9   A09-022-N                             PENTA 9
+
+  Pieces: F L N P T U V X Y                          Pieces: F L N P T U V X Y                         Pieces: F L N P T U V X Y
+
+
+
+         T    T   T   X   U   U   V   V   V                 T    T   T   X   U   U   V   V   V               T   T   T   X   U   U   V   V   V
+         Y    T   X   X   X   U   V   N   L                 Y    T   X   X   X   U   V   N   L               Y   T   X   X   X   U   V   N   L
+         Y    T   F   X   U   U   V   N   L                 Y    T   F   X   U   U   V   N   L               Y   T   F   X   U   U   V   N   L
+         Y    Y   F   F   P   P   N   N   L                 Y    Y   F   F   P   P   N   N   L               Y   Y   F   F   P   P   N   N   L
+         Y    F   F   P   P   P   N   L   L                 Y    F   F   P   P   P   N   L   L               Y   F   F   P   P   P   N   L   L
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-023-I                               PENTA 9    A09-023-L                               PENTA 9   A09-023-N                             PENTA 9
+
+  Pieces: I L N P T U V X Y                          Pieces: I L N P T U V X Y                         Pieces: I L N P T U V X Y
+
+
+
+          I   V   V   V   Y   L   L   L   L                  I   V   V   V   Y   L   L   L   L               I   V   V   V   Y   L   L   L   L
+          I   V   N   Y   Y   Y   Y   X   L                  I   V   N   Y   Y   Y   Y   X   L               I   V   N   Y   Y   Y   Y   X   L
+          I   V   N   T   P   P   X   X   X                  I   V   N   T   P   P   X   X   X               I   V   N   T   P   P   X   X   X
+          I   N   N   T   P   P   U   X   U                  I   N   N   T   P   P   U   X   U               I   N   N   T   P   P   U   X   U
+          I   N   T   T   T   P   U   U   U                  I   N   T   T   T   P   U   U   U               I   N   T   T   T   P   U   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-024-F                               PENTA 9    A09-024-I                               PENTA 9   A09-024-L                             PENTA 9
+
+  Pieces: F I L N P T W X Y                          Pieces: F I L N P T W X Y                         Pieces: F I L N P T W X Y
+
+
+
+          I   T   T   T   N   N   N   P   P                  I   T   T   T   N   N   N   P   P               I   T   T   T   N   N   N   P   P
+          I   L   T   N   N   F   F   P   P                  I   L   T   N   N   F   F   P   P               I   L   T   N   N   F   F   P   P
+          I   L   T   X   F   F W W P                        I   L   T   X   F   F W W P                     I   L   T   X   F   F W W P
+          I   L   X   X   X   F   Y W W                      I   L   X   X   X   F   Y W W                   I   L   X   X   X   F   Y W W
+          I   L   L   X   Y   Y   Y   Y W                    I   L   L   X   Y   Y   Y   Y W                 I   L   L   X   Y   Y   Y   Y W
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 196
+<PARSED TEXT FOR PAGE: 197 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-025-F                               PENTA 9    A09-025-I                               PENTA 9   A09-025-L                             PENTA 9
+
+  Pieces: F I L N P U W X Y                          Pieces: F I L N P U W X Y                         Pieces: F I L N P U W X Y
+
+
+
+          I   W W N       N   N   P   P   P                  I   W W N       N   N   P   P   P               I   W W N       N   N   P   P   P
+          I   Y W W F         N   N   P   P                  I   Y W W F         N   N   P   P               I   Y W W F         N   N   P   P
+          I   Y   Y W F       F   X   U   U                  I   Y   Y W F       F   X   U   U               I   Y   Y W F       F   X   U   U
+          I   Y   L   F   F   X   X   X   U                  I   Y   L   F   F   X   X   X   U               I   Y   L   F   F   X   X   X   U
+          I   Y   L   L   L   L   X   U   U                  I   Y   L   L   L   L   X   U   U               I   Y   L   L   L   L   X   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-026-F                               PENTA 9    A09-026-I                               PENTA 9   A09-026-L                             PENTA 9
+
+  Pieces: F I L N T U W X Y                          Pieces: F I L N T U W X Y                         Pieces: F I L N T U W X Y
+
+
+
+          I   T   T   T   X   L   L   L   L                  I   T   T   T   X   L   L   L   L               I   T   T   T   X   L   L   L   L
+          I   Y   T   X   X   X W W       L                  I   Y   T   X   X   X W W       L               I   Y   T   X   X   X W W       L
+          I   Y   T   F   X W W U         U                  I   Y   T   F   X W W U         U               I   Y   T   F   X W W U         U
+          I   Y   Y   F   F W N       N   U                  I   Y   Y   F   F W N       N   U               I   Y   Y   F   F W N       N   U
+          I   Y   F   F   N   N   N   U   U                  I   Y   F   F   N   N   N   U   U               I   Y   F   F   N   N   N   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-027-F                               PENTA 9    A09-027-I                               PENTA 9   A09-027-L                             PENTA 9
+
+  Pieces: F I L P T U W X Y                          Pieces: F I L P T U W X Y                         Pieces: F I L P T U W X Y
+
+
+
+          I   T   T   T W W U         U   U                  I   T   T   T W W U         U   U               I   T   T   T W W U         U   U
+          I   Y   T W W X         U   F   U                  I   Y   T W W X         U   F   U               I   Y   T W W X         U   F   U
+          I   Y   T W X       X   X   F   F                  I   Y   T W X       X   X   F   F               I   Y   T W X       X   X   F   F
+          I   Y   Y   P   P   X   F   F   L                  I   Y   Y   P   P   X   F   F   L               I   Y   Y   P   P   X   F   F   L
+          I   Y   P   P   P   L   L   L   L                  I   Y   P   P   P   L   L   L   L               I   Y   P   P   P   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-028-F                               PENTA 9    A09-028-L                               PENTA 9   A09-028-N                             PENTA 9
+
+  Pieces: F L N P T U W X Y                          Pieces: F L N P T U W X Y                         Pieces: F L N P T U W X Y
+
+
+
+         T    T   T W W F         F   P   P                 T    T   T W W F         F   P   P               T   T   T W W F         F   P   P
+          L   T W W F         F   P   P   P                 L    T W W F         F   P   P   P               L   T W W F         F   P   P   P
+          L   T W N       N   F   X   U   U                 L    T W N       N   F   X   U   U               L   T W N       N   F   X   U   U
+          L   N   N   N   Y   X   X   X   U                 L    N   N   N   Y   X   X   X   U               L   N   N   N   Y   X   X   X   U
+          L   L   Y   Y   Y   Y   X   U   U                 L    L   Y   Y   Y   Y   X   U   U               L   L   Y   Y   Y   Y   X   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 197
+<PARSED TEXT FOR PAGE: 198 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-029-I                               PENTA 9    A09-029-L                               PENTA 9   A09-029-N                             PENTA 9
+
+  Pieces: I L N P T U W X Y                          Pieces: I L N P T U W X Y                         Pieces: I L N P T U W X Y
+
+
+
+          I   T   T   T W W X         U   U                  I   T   T   T W W X         U   U               I   T   T   T W W X         U   U
+          I   L   T W W X         X   X   U                  I   L   T W W X         X   X   U               I   L   T W W X         X   X   U
+          I   L   T W N       N   X   U   U                  I   L   T W N       N   X   U   U               I   L   T W N       N   X   U   U
+          I   L   N   N   N   Y   P   P   P                  I   L   N   N   N   Y   P   P   P               I   L   N   N   N   Y   P   P   P
+          I   L   L   Y   Y   Y   Y   P   P                  I   L   L   Y   Y   Y   Y   P   P               I   L   L   Y   Y   Y   Y   P   P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-030-F                               PENTA 9    A09-030-I                               PENTA 9   A09-030-L                             PENTA 9
+
+  Pieces: F I L N P V W X Y                          Pieces: F I L N P V W X Y                         Pieces: F I L N P V W X Y
+
+
+
+          I   V   V   V   X   L   L   L   L                  I   V   V   V   X   L   L   L   L               I   V   V   V   X   L   L   L   L
+          I   V W X       X   X   F   N   L                  I   V W X       X   X   F   N   L               I   V W X       X   X   F   N   L
+          I   V W W X         F   F   N   N                  I   V W W X         F   F   N   N               I   V W W X         F   F   N   N
+          I   P   P W W Y         F   F   N                  I   P   P W W Y         F   F   N               I   P   P W W Y         F   F   N
+          I   P   P   P   Y   Y   Y   Y   N                  I   P   P   P   Y   Y   Y   Y   N               I   P   P   P   Y   Y   Y   Y   N
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-031-F                               PENTA 9    A09-031-I                               PENTA 9   A09-031-L                             PENTA 9
+
+  Pieces: F I L P T V W X Y                          Pieces: F I L P T V W X Y                         Pieces: F I L P T V W X Y
+
+
+
+          I   T   T   T   Y   Y   Y   Y   F                  I   T   T   T   Y   Y   Y   Y   F               I   T   T   T   Y   Y   Y   Y   F
+          I   L   T W W Y         F   F   F                  I   L   T W W Y         F   F   F               I   L   T W W Y         F   F   F
+          I   L   T   X W W V         F   P                  I   L   T   X W W V         F   P               I   L   T   X W W V         F   P
+          I   L   X   X   X W V       P   P                  I   L   X   X   X W V       P   P               I   L   X   X   X W V       P   P
+          I   L   L   X   V   V   V   P   P                  I   L   L   X   V   V   V   P   P               I   L   L   X   V   V   V   P   P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-032-F                               PENTA 9    A09-032-I                               PENTA 9   A09-032-N                             PENTA 9
+
+  Pieces: F I N P T V W X Y                          Pieces: F I N P T V W X Y                         Pieces: F I N P T V W X Y
+
+
+
+          I   V   V   V   X   Y   Y   Y   Y                  I   V   V   V   X   Y   Y   Y   Y               I   V   V   V   X   Y   Y   Y   Y
+          I   V   N   X   X   X   Y W W                      I   V   N   X   X   X   Y W W                   I   V   N   X   X   X   Y W W
+          I   V   N   T   X   F W W P                        I   V   N   T   X   F W W P                     I   V   N   T   X   F W W P
+          I   N   N   T   F   F W P       P                  I   N   N   T   F   F W P       P               I   N   N   T   F   F W P       P
+          I   N   T   T   T   F   F   P   P                  I   N   T   T   T   F   F   P   P               I   N   T   T   T   F   F   P   P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 198
+<PARSED TEXT FOR PAGE: 199 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-033-F                               PENTA 9    A09-033-L                               PENTA 9   A09-033-N                             PENTA 9
+
+  Pieces: F L N P T V W X Y                          Pieces: F L N P T V W X Y                         Pieces: F L N P T V W X Y
+
+
+
+         T    T   T   X W W V         V   V                 T    T   T   X W W V         V   V               T   T   T   X W W V         V   V
+          L   T   X   X   X W W N         V                 L    T   X   X   X W W N         V               L   T   X   X   X W W N         V
+          L   T   F   X   P   P W N       V                 L    T   F   X   P   P W N       V               L   T   F   X   P   P W N       V
+          L   F   F   P   P   P   Y   N   N                 L    F   F   P   P   P   Y   N   N               L   F   F   P   P   P   Y   N   N
+          L   L   F   F   Y   Y   Y   Y   N                 L    L   F   F   Y   Y   Y   Y   N               L   L   F   F   Y   Y   Y   Y   N
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-034-I                               PENTA 9    A09-034-L                               PENTA 9   A09-034-N                             PENTA 9
+
+  Pieces: I L N P T V W X Y                          Pieces: I L N P T V W X Y                         Pieces: I L N P T V W X Y
+
+
+
+          I   T   T   T   Y   Y   Y   Y W                    I   T   T   T   Y   Y   Y   Y W                 I   T   T   T   Y   Y   Y   Y W
+          I   L   T   P   P   P   Y W W                      I   L   T   P   P   P   Y W W                   I   L   T   P   P   P   Y W W
+          I   L   T   X   P   P W W V                        I   L   T   X   P   P W W V                     I   L   T   X   P   P W W V
+          I   L   X   X   X   N   N   N   V                  I   L   X   X   X   N   N   N   V               I   L   X   X   X   N   N   N   V
+          I   L   L   X   N   N   V   V   V                  I   L   L   X   N   N   V   V   V               I   L   L   X   N   N   V   V   V
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-035-F                               PENTA 9    A09-035-I                               PENTA 9   A09-035-L                             PENTA 9
+
+  Pieces: F I L N U V W X Y                          Pieces: F I L N U V W X Y                         Pieces: F I L N U V W X Y
+
+
+
+          I   V   V   V   F   L   L   L   L                  I   V   V   V   F   L   L   L   L               I   V   V   V   F   L   L   L   L
+          I   V   N W F       F   F   X   L                  I   V   N W F       F   F   X   L               I   V   N W F       F   F   X   L
+          I   V   N W W F         X   X   X                  I   V   N W W F         X   X   X               I   V   N W W F         X   X   X
+          I   N   N   Y W W U         X   U                  I   N   N   Y W W U         X   U               I   N   N   Y W W U         X   U
+          I   N   Y   Y   Y   Y   U   U   U                  I   N   Y   Y   Y   Y   U   U   U               I   N   Y   Y   Y   Y   U   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-036-F                               PENTA 9    A09-036-I                               PENTA 9   A09-036-L                             PENTA 9
+
+  Pieces: F I L P U V W X Y                          Pieces: F I L P U V W X Y                         Pieces: F I L P U V W X Y
+
+
+
+          I   V   V   V   X   Y   Y   Y   Y                  I   V   V   V   X   Y   Y   Y   Y               I   V   V   V   X   Y   Y   Y   Y
+          I   V W X       X   X   Y   L   L                  I   V W X       X   X   Y   L   L               I   V W X       X   X   Y   L   L
+          I   V W W X         F   U   U   L                  I   V W W X         F   U   U   L               I   V W W X         F   U   U   L
+          I   P   P W W F         F   U   L                  I   P   P W W F         F   U   L               I   P   P W W F         F   U   L
+          I   P   P   P   F   F   U   U   L                  I   P   P   P   F   F   U   U   L               I   P   P   P   F   F   U   U   L
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 199
+<PARSED TEXT FOR PAGE: 200 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-037-F                               PENTA 9    A09-037-L                               PENTA 9   A09-037-N                             PENTA 9
+
+  Pieces: F L N P U V W X Y                          Pieces: F L N P U V W X Y                         Pieces: F L N P U V W X Y
+
+
+
+         V    V   V   X   Y   Y   Y   Y   N                 V    V   V   X   Y   Y   Y   Y   N               V   V   V   X   Y   Y   Y   Y   N
+         V    P   X   X   X   Y W W N                       V    P   X   X   X   Y W W N                     V   P   X   X   X   Y W W N
+         V    P   P   X   F W W N         N                 V    P   P   X   F W W N         N               V   P   P   X   F W W N         N
+          L   P   P   F   F W U       N   U                 L    P   P   F   F W U       N   U               L   P   P   F   F W U       N   U
+          L   L   L   L   F   F   U   U   U                 L    L   L   L   F   F   U   U   U               L   L   L   L   F   F   U   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-038-F                               PENTA 9    A09-038-L                               PENTA 9   A09-038-N                             PENTA 9
+
+  Pieces: F L N T U V W X Y                          Pieces: F L N T U V W X Y                         Pieces: F L N T U V W X Y
+
+
+
+         T    T   T   N   N   L   L   L   L                 T    T   T   N   N   L   L   L   L               T   T   T   N   N   L   L   L   L
+         Y    T W W N         N   N   X   L                 Y    T W W N         N   N   X   L               Y   T W W N         N   N   X   L
+         Y    T   F W W V         X   X   X                 Y    T   F W W V         X   X   X               Y   T   F W W V         X   X   X
+         Y    Y   F   F W V       U   X   U                 Y    Y   F   F W V       U   X   U               Y   Y   F   F W V       U   X   U
+         Y    F   F   V   V   V   U   U   U                 Y    F   F   V   V   V   U   U   U               Y   F   F   V   V   V   U   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-039-F                               PENTA 9    A09-039-L                               PENTA 9   A09-039-P                             PENTA 9
+
+  Pieces: F L P T U V W X Y                          Pieces: F L P T U V W X Y                         Pieces: F L P T U V W X Y
+
+
+
+         T    T   T W W X         P   P   P                 T    T   T W W X         P   P   P               T   T   T W W X         P   P   P
+         V    T W W X         X   X   P   P                 V    T W W X         X   X   P   P               V   T W W X         X   X   P   P
+         V    T W F       F   X   U   U   U                 V    T W F       F   X   U   U   U               V   T W F       F   X   U   U   U
+         V    V   V   L   F   F   U   Y   U                 V    V   V   L   F   F   U   Y   U               V   V   V   L   F   F   U   Y   U
+          L   L   L   L   F   Y   Y   Y   Y                 L    L   L   L   F   Y   Y   Y   Y               L   L   L   L   F   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-040-I                               PENTA 9    A09-040-L                               PENTA 9   A09-040-P                             PENTA 9
+
+  Pieces: I L P T U V W X Y                          Pieces: I L P T U V W X Y                         Pieces: I L P T U V W X Y
+
+
+
+          I   T   T   T W W V         V   V                  I   T   T   T W W V         V   V               I   T   T   T W W V         V   V
+          I   Y   T W W X         U   U   V                  I   Y   T W W X         U   U   V               I   Y   T W W X         U   U   V
+          I   Y   T W X       X   X   U   V                  I   Y   T W X       X   X   U   V               I   Y   T W X       X   X   U   V
+          I   Y   Y   P   P   X   U   U   L                  I   Y   Y   P   P   X   U   U   L               I   Y   Y   P   P   X   U   U   L
+          I   Y   P   P   P   L   L   L   L                  I   Y   P   P   P   L   L   L   L               I   Y   P   P   P   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 200
+<PARSED TEXT FOR PAGE: 201 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-041-L                               PENTA 9    A09-041-N                               PENTA 9   A09-041-P                             PENTA 9
+
+  Pieces: L N P T U V W X Y                          Pieces: L N P T U V W X Y                         Pieces: L N P T U V W X Y
+
+
+
+         T    T   T   N   N   N   V   V   V                 T    T   T   N   N   N   V   V   V               T   T   T   N   N   N   V   V   V
+          L   T   N   N   Y   Y   Y   Y   V                 L    T   N   N   Y   Y   Y   Y   V               L   T   N   N   Y   Y   Y   Y   V
+          L   T   X   U   U   Y W W V                       L    T   X   U   U   Y W W V                     L   T   X   U   U   Y W W V
+          L   X   X   X   U   P   P W W                     L    X   X   X   U   P   P W W                   L   X   X   X   U   P   P W W
+          L   L   X   U   U   P   P   P W                   L    L   X   U   U   P   P   P W                 L   L   X   U   U   P   P   P W
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-042-F                               PENTA 9    A09-042-I                               PENTA 9   A09-042-L                             PENTA 9
+
+  Pieces: F I L N P T U V Z                          Pieces: F I L N P T U V Z                         Pieces: F I L N P T U V Z
+
+
+
+          I   T   T   T   N   N   V   V   V                  I   T   T   T   N   N   V   V   V               I   T   T   T   N   N   V   V   V
+          I   L   T   Z   Z   N   N   N   V                  I   L   T   Z   Z   N   N   N   V               I   L   T   Z   Z   N   N   N   V
+          I   L   T   F   Z   U   U   P   V                  I   L   T   F   Z   U   U   P   V               I   L   T   F   Z   U   U   P   V
+          I   L   F   F   Z   Z   U   P   P                  I   L   F   F   Z   Z   U   P   P               I   L   F   F   Z   Z   U   P   P
+          I   L   L   F   F   U   U   P   P                  I   L   L   F   F   U   U   P   P               I   L   L   F   F   U   U   P   P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-043-F                               PENTA 9    A09-043-I                               PENTA 9   A09-043-L                             PENTA 9
+
+  Pieces: F I L N P T U W Z                          Pieces: F I L N P T U W Z                         Pieces: F I L N P T U W Z
+
+
+
+          I   T   T   T W W N         N   N                  I   T   T   T W W N         N   N               I   T   T   T W W N         N   N
+          I   L   T W W N         N   P   P                  I   L   T W W N         N   P   P               I   L   T W W N         N   P   P
+          I   L   T W F       Z   Z   P   P                  I   L   T W F       Z   Z   P   P               I   L   T W F       Z   Z   P   P
+          I   L   F   F   F   Z   U   P   U                  I   L   F   F   F   Z   U   P   U               I   L   F   F   F   Z   U   P   U
+          I   L   L   F   Z   Z   U   U   U                  I   L   L   F   Z   Z   U   U   U               I   L   L   F   Z   Z   U   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-044-F                               PENTA 9    A09-044-I                               PENTA 9   A09-044-L                             PENTA 9
+
+  Pieces: F I L N P T V W Z                          Pieces: F I L N P T V W Z                         Pieces: F I L N P T V W Z
+
+
+
+          I   T   T   T   N   N   N   Z   V                  I   T   T   T   N   N   N   Z   V               I   T   T   T   N   N   N   Z   V
+          I   L   T   N   N   Z   Z   Z   V                  I   L   T   N   N   Z   Z   Z   V               I   L   T   N   N   Z   Z   Z   V
+          I   L   T   F W Z       V   V   V                  I   L   T   F W Z       V   V   V               I   L   T   F W Z       V   V   V
+          I   L   F   F W W P         P   P                  I   L   F   F W W P         P   P               I   L   F   F W W P         P   P
+          I   L   L   F   F W W P         P                  I   L   L   F   F W W P         P               I   L   L   F   F W W P         P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 201
+<PARSED TEXT FOR PAGE: 202 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-045-F                               PENTA 9    A09-045-I                               PENTA 9   A09-045-L                             PENTA 9
+
+  Pieces: F I L N P U V W Z                          Pieces: F I L N P U V W Z                         Pieces: F I L N P U V W Z
+
+
+
+          I   V   V   V   Z   Z   N   N   N                  I   V   V   V   Z   Z   N   N   N               I   V   V   V   Z   Z   N   N   N
+          I   V   U   U   Z   N   N W W                      I   V   U   U   Z   N   N W W                   I   V   U   U   Z   N   N W W
+          I   V   U   Z   Z   F W W P                        I   V   U   Z   Z   F W W P                     I   V   U   Z   Z   F W W P
+          I   L   U   U   F   F W P       P                  I   L   U   U   F   F W P       P               I   L   U   U   F   F W P       P
+          I   L   L   L   L   F   F   P   P                  I   L   L   L   L   F   F   P   P               I   L   L   L   L   F   F   P   P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-046-F                               PENTA 9    A09-046-L                               PENTA 9   A09-046-N                             PENTA 9
+
+  Pieces: F L N P T U V W Z                          Pieces: F L N P T U V W Z                         Pieces: F L N P T U V W Z
+
+
+
+         T    T   T W W V         V   V   Z                 T    T   T W W V         V   V   Z               T   T   T W W V         V   V   Z
+          L   T W W F         V   Z   Z   Z                 L    T W W F         V   Z   Z   Z               L   T W W F         V   Z   Z   Z
+          L   T W F       F   V   Z   U   U                 L    T W F       F   V   Z   U   U               L   T W F       F   V   Z   U   U
+          L   P   P   P   F   F   N   N   U                 L    P   P   P   F   F   N   N   U               L   P   P   P   F   F   N   N   U
+          L   L   P   P   N   N   N   U   U                 L    L   P   P   N   N   N   U   U               L   L   P   P   N   N   N   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-047-F                               PENTA 9    A09-047-I                               PENTA 9   A09-047-L                             PENTA 9
+
+  Pieces: F I L N P T U X Z                          Pieces: F I L N P T U X Z                         Pieces: F I L N P T U X Z
+
+
+
+          I   T   T   T   F   F   N   N   N                  I   T   T   T   F   F   N   N   N               I   T   T   T   F   F   N   N   N
+          I   L   T   F   F   N   N   P   P                  I   L   T   F   F   N   N   P   P               I   L   T   F   F   N   N   P   P
+          I   L   T   X   F   Z   Z   P   P                  I   L   T   X   F   Z   Z   P   P               I   L   T   X   F   Z   Z   P   P
+          I   L   X   X   X   Z   U   P   U                  I   L   X   X   X   Z   U   P   U               I   L   X   X   X   Z   U   P   U
+          I   L   L   X   Z   Z   U   U   U                  I   L   L   X   Z   Z   U   U   U               I   L   L   X   Z   Z   U   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-048-F                               PENTA 9    A09-048-I                               PENTA 9   A09-048-L                             PENTA 9
+
+  Pieces: F I L N P U V X Z                          Pieces: F I L N P U V X Z                         Pieces: F I L N P U V X Z
+
+
+
+          I   V   V   V   P   P   U   U   U                  I   V   V   V   P   P   U   U   U               I   V   V   V   P   P   U   U   U
+          I   V   N   P   P   P   U   X   U                  I   V   N   P   P   P   U   X   U               I   V   N   P   P   P   U   X   U
+          I   V   N   Z   Z   F   X   X   X                  I   V   N   Z   Z   F   X   X   X               I   V   N   Z   Z   F   X   X   X
+          I   N   N   Z   F   F   F   X   L                  I   N   N   Z   F   F   F   X   L               I   N   N   Z   F   F   F   X   L
+          I   N   Z   Z   F   L   L   L   L                  I   N   Z   Z   F   L   L   L   L               I   N   Z   Z   F   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 202
+<PARSED TEXT FOR PAGE: 203 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-049-F                               PENTA 9    A09-049-L                               PENTA 9   A09-049-N                             PENTA 9
+
+  Pieces: F L N P T U V X Z                          Pieces: F L N P T U V X Z                         Pieces: F L N P T U V X Z
+
+
+
+         T    T   T   X   U   U   V   V   V                 T    T   T   X   U   U   V   V   V               T   T   T   X   U   U   V   V   V
+          L   T   X   X   X   U   Z   Z   V                 L    T   X   X   X   U   Z   Z   V               L   T   X   X   X   U   Z   Z   V
+          L   T   F   X   U   U   Z   P   V                 L    T   F   X   U   U   Z   P   V               L   T   F   X   U   U   Z   P   V
+          L   F   F   N   N   Z   Z   P   P                 L    F   F   N   N   Z   Z   P   P               L   F   F   N   N   Z   Z   P   P
+          L   L   F   F   N   N   N   P   P                 L    L   F   F   N   N   N   P   P               L   L   F   F   N   N   N   P   P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-050-I                               PENTA 9    A09-050-L                               PENTA 9   A09-050-N                             PENTA 9
+
+  Pieces: I L N P T U V X Z                          Pieces: I L N P T U V X Z                         Pieces: I L N P T U V X Z
+
+
+
+          I   T   T   T   N   N   N   P   P                  I   T   T   T   N   N   N   P   P               I   T   T   T   N   N   N   P   P
+          I   L   T   N   N   Z   Z   P   P                  I   L   T   N   N   Z   Z   P   P               I   L   T   N   N   Z   Z   P   P
+          I   L   T   X   U   U   Z   P   V                  I   L   T   X   U   U   Z   P   V               I   L   T   X   U   U   Z   P   V
+          I   L   X   X   X   U   Z   Z   V                  I   L   X   X   X   U   Z   Z   V               I   L   X   X   X   U   Z   Z   V
+          I   L   L   X   U   U   V   V   V                  I   L   L   X   U   U   V   V   V               I   L   L   X   U   U   V   V   V
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-051-F                               PENTA 9    A09-051-I                               PENTA 9   A09-051-L                             PENTA 9
+
+  Pieces: F I L N P V W X Z                          Pieces: F I L N P V W X Z                         Pieces: F I L N P V W X Z
+
+
+
+          I   V   V   V   X W W       L   L                  I   V   V   V   X W W       L   L               I   V   V   V   X W W       L   L
+          I   V   N   X   X   X W W       L                  I   V   N   X   X   X W W       L               I   V   N   X   X   X W W       L
+          I   V   N   F   X   Z   Z W     L                  I   V   N   F   X   Z   Z W     L               I   V   N   F   X   Z   Z W     L
+          I   N   N   F   F   Z   P   P   L                  I   N   N   F   F   Z   P   P   L               I   N   N   F   F   Z   P   P   L
+          I   N   F   F   Z   Z   P   P   P                  I   N   F   F   Z   Z   P   P   P               I   N   F   F   Z   Z   P   P   P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-052-F                               PENTA 9    A09-052-I                               PENTA 9   A09-052-L                             PENTA 9
+
+  Pieces: F I L P T V W X Z                          Pieces: F I L P T V W X Z                         Pieces: F I L P T V W X Z
+
+
+
+          I   T   T   T   F   Z   V   V   V                  I   T   T   T   F   Z   V   V   V               I   T   T   T   F   Z   V   V   V
+          I   L   T   F   F   Z   Z   Z   V                  I   L   T   F   F   Z   Z   Z   V               I   L   T   F   F   Z   Z   Z   V
+          I   L   T   X   F   F W Z       V                  I   L   T   X   F   F W Z       V               I   L   T   X   F   F W Z       V
+          I   L   X   X   X W W P         P                  I   L   X   X   X W W P         P               I   L   X   X   X W W P         P
+          I   L   L   X W W P         P   P                  I   L   L   X W W P         P   P               I   L   L   X W W P         P   P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 203
+
+<PARSED TEXT FOR PAGE: 204 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-053-F                               PENTA 9    A09-053-L                               PENTA 9   A09-053-N                             PENTA 9
+
+  Pieces: F L N P T V W X Z                          Pieces: F L N P T V W X Z                         Pieces: F L N P T V W X Z
+
+
+
+         T    T   T W W X         V   V   V                 T    T   T W W X         V   V   V               T   T   T W W X         V   V   V
+          L   T W W X         X   X   N   V                 L    T W W X         X   X   N   V               L   T W W X         X   X   N   V
+          L   T W Z       Z   X   F   N   V                 L    T W Z       Z   X   F   N   V               L   T W Z       Z   X   F   N   V
+          L   P   P   P   Z   F   F   N   N                 L    P   P   P   Z   F   F   N   N               L   P   P   P   Z   F   F   N   N
+          L   L   P   P   Z   Z   F   F   N                 L    L   P   P   Z   Z   F   F   N               L   L   P   P   Z   Z   F   F   N
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-054-F                               PENTA 9    A09-054-I                               PENTA 9   A09-054-L                             PENTA 9
+
+  Pieces: F I L P U V W X Z                          Pieces: F I L P U V W X Z                         Pieces: F I L P U V W X Z
+
+
+
+          I   V   V   V   X   L   L   L   L                  I   V   V   V   X   L   L   L   L               I   V   V   V   X   L   L   L   L
+          I   V W X       X   X   F   F   L                  I   V W X       X   X   F   F   L               I   V W X       X   X   F   F   L
+          I   V W W X         Z   Z   F   F                  I   V W W X         Z   Z   F   F               I   V W W X         Z   Z   F   F
+          I   P   P W W Z         U   F   U                  I   P   P W W Z         U   F   U               I   P   P W W Z         U   F   U
+          I   P   P   P   Z   Z   U   U   U                  I   P   P   P   Z   Z   U   U   U               I   P   P   P   Z   Z   U   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-055-I                               PENTA 9    A09-055-L                               PENTA 9   A09-055-N                             PENTA 9
+
+  Pieces: I L N P U V W X Z                          Pieces: I L N P U V W X Z                         Pieces: I L N P U V W X Z
+
+
+
+          I   V   V   V   Z   L   L   L   L                  I   V   V   V   Z   L   L   L   L               I   V   V   V   Z   L   L   L   L
+          I   V   Z   Z   Z   N   N   N   L                  I   V   Z   Z   Z   N   N   N   L               I   V   Z   Z   Z   N   N   N   L
+          I   V   Z W N       N   X   U   U                  I   V   Z W N       N   X   U   U               I   V   Z W N       N   X   U   U
+          I   P   P W W X         X   X   U                  I   P   P W W X         X   X   U               I   P   P W W X         X   X   U
+          I   P   P   P W W X         U   U                  I   P   P   P W W X         U   U               I   P   P   P W W X         U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-056-F                               PENTA 9    A09-056-L                               PENTA 9   A09-056-P                             PENTA 9
+
+  Pieces: F L P T U V W X Z                          Pieces: F L P T U V W X Z                         Pieces: F L P T U V W X Z
+
+
+
+         T    T   T W W F         F   P   P                 T    T   T W W F         F   P   P               T   T   T W W F         F   P   P
+         V    T W W F         F   P   P   P                 V    T W W F         F   P   P   P               V   T W W F         F   P   P   P
+         V    T W Z       Z   F   X   U   U                 V    T W Z       Z   F   X   U   U               V   T W Z       Z   F   X   U   U
+         V    V   V   L   Z   X   X   X   U                 V    V   V   L   Z   X   X   X   U               V   V   V   L   Z   X   X   X   U
+          L   L   L   L   Z   Z   X   U   U                 L    L   L   L   Z   Z   X   U   U               L   L   L   L   Z   Z   X   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 204
+<PARSED TEXT FOR PAGE: 205 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-057-I                               PENTA 9    A09-057-L                               PENTA 9   A09-057-P                             PENTA 9
+
+  Pieces: I L P T U V W X Z                          Pieces: I L P T U V W X Z                         Pieces: I L P T U V W X Z
+
+
+
+          I   T   T   T W W X         U   U                  I   T   T   T W W X         U   U               I   T   T   T W W X         U   U
+          I   V   T W W X         X   X   U                  I   V   T W W X         X   X   U               I   V   T W W X         X   X   U
+          I   V   T W Z       Z   X   U   U                  I   V   T W Z       Z   X   U   U               I   V   T W Z       Z   X   U   U
+          I   V   V   V   L   Z   P   P   P                  I   V   V   V   L   Z   P   P   P               I   V   V   V   L   Z   P   P   P
+          I   L   L   L   L   Z   Z   P   P                  I   L   L   L   L   Z   Z   P   P               I   L   L   L   L   Z   Z   P   P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-058-L                               PENTA 9    A09-058-N                               PENTA 9   A09-058-P                             PENTA 9
+
+  Pieces: L N P T U V W X Z                          Pieces: L N P T U V W X Z                         Pieces: L N P T U V W X Z
+
+
+
+         V    V   V W W       L   L   L   L                 V    V   V W W       L   L   L   L               V   V   V W W       L   L   L   L
+         V    N W W T         T   T   X   L                 V    N W W T         T   T   X   L               V   N W W T         T   T   X   L
+         V    N W Z       Z   T   X   X   X                 V    N W Z       Z   T   X   X   X               V   N W Z       Z   T   X   X   X
+         N    N   P   P   Z   T   U   X   U                 N    N   P   P   Z   T   U   X   U               N   N   P   P   Z   T   U   X   U
+         N    P   P   P   Z   Z   U   U   U                 N    P   P   P   Z   Z   U   U   U               N   P   P   P   Z   Z   U   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-059-F                               PENTA 9    A09-059-I                               PENTA 9   A09-059-L                             PENTA 9
+
+  Pieces: F I L N P T U Y Z                          Pieces: F I L N P T U Y Z                         Pieces: F I L N P T U Y Z
+
+
+
+          I   T   T   T   Z   Z   U   U   U                  I   T   T   T   Z   Z   U   U   U               I   T   T   T   Z   Z   U   U   U
+          I   Y   T   P   P   Z   U   F   U                  I   Y   T   P   P   Z   U   F   U               I   Y   T   P   P   Z   U   F   U
+          I   Y   T   P   P   Z   Z   F   F                  I   Y   T   P   P   Z   Z   F   F               I   Y   T   P   P   Z   Z   F   F
+          I   Y   Y   P   N   N   F   F   L                  I   Y   Y   P   N   N   F   F   L               I   Y   Y   P   N   N   F   F   L
+          I   Y   N   N   N   L   L   L   L                  I   Y   N   N   N   L   L   L   L               I   Y   N   N   N   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-060-F                               PENTA 9    A09-060-I                               PENTA 9   A09-060-L                             PENTA 9
+
+  Pieces: F I L N P T V Y Z                          Pieces: F I L N P T V Y Z                         Pieces: F I L N P T V Y Z
+
+
+
+          I   T   T   T   Y   Y   Y   Y   F                  I   T   T   T   Y   Y   Y   Y   F               I   T   T   T   Y   Y   Y   Y   F
+          I   L   T   Z   Z   Y   F   F   F                  I   L   T   Z   Z   Y   F   F   F               I   L   T   Z   Z   Y   F   F   F
+          I   L   T   Z   N   N   N   F   V                  I   L   T   Z   N   N   N   F   V               I   L   T   Z   N   N   N   F   V
+          I   L   Z   Z   P   P   N   N   V                  I   L   Z   Z   P   P   N   N   V               I   L   Z   Z   P   P   N   N   V
+          I   L   L   P   P   P   V   V   V                  I   L   L   P   P   P   V   V   V               I   L   L   P   P   P   V   V   V
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 205
+<PARSED TEXT FOR PAGE: 206 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-061-F                               PENTA 9    A09-061-I                               PENTA 9   A09-061-L                             PENTA 9
+
+  Pieces: F I L N P U V Y Z                          Pieces: F I L N P U V Y Z                         Pieces: F I L N P U V Y Z
+
+
+
+          I   V   V   V   Z   Z   N   L   L                  I   V   V   V   Z   Z   N   L   L               I   V   V   V   Z   Z   N   L   L
+          I   V   U   U   U   Z   N   N   L                  I   V   U   U   U   Z   N   N   L               I   V   U   U   U   Z   N   N   L
+          I   V   U   F   U   Z   Z   N   L                  I   V   U   F   U   Z   Z   N   L               I   V   U   F   U   Z   Z   N   L
+          I   P   P   F   F   F   Y   N   L                  I   P   P   F   F   F   Y   N   L               I   P   P   F   F   F   Y   N   L
+          I   P   P   P   F   Y   Y   Y   Y                  I   P   P   P   F   Y   Y   Y   Y               I   P   P   P   F   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-062-F                               PENTA 9    A09-062-I                               PENTA 9   A09-062-L                             PENTA 9
+
+  Pieces: F I L N T U V Y Z                          Pieces: F I L N T U V Y Z                         Pieces: F I L N T U V Y Z
+
+
+
+          I   V   V   V   T   L   L   L   L                  I   V   V   V   T   L   L   L   L               I   V   V   V   T   L   L   L   L
+          I   V   Z   Z   T   L   U   U   U                  I   V   Z   Z   T   L   U   U   U               I   V   Z   Z   T   L   U   U   U
+          I   V   Z   T   T   T   U   F   U                  I   V   Z   T   T   T   U   F   U               I   V   Z   T   T   T   U   F   U
+          I   Z   Z   N   N   Y   F   F   F                  I   Z   Z   N   N   Y   F   F   F               I   Z   Z   N   N   Y   F   F   F
+          I   N   N   N   Y   Y   Y   Y   F                  I   N   N   N   Y   Y   Y   Y   F               I   N   N   N   Y   Y   Y   Y   F
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-063-F                               PENTA 9    A09-063-I                               PENTA 9   A09-063-L                             PENTA 9
+
+  Pieces: F I L P T U V Y Z                          Pieces: F I L P T U V Y Z                         Pieces: F I L P T U V Y Z
+
+
+
+          I   T   T   T   Y   V   V   V   Z                  I   T   T   T   Y   V   V   V   Z               I   T   T   T   Y   V   V   V   Z
+          I   L   T   Y   Y   V   Z   Z   Z                  I   L   T   Y   Y   V   Z   Z   Z               I   L   T   Y   Y   V   Z   Z   Z
+          I   L   T   F   Y   V   Z   U   U                  I   L   T   F   Y   V   Z   U   U               I   L   T   F   Y   V   Z   U   U
+          I   L   F   F   Y   P   P   P   U                  I   L   F   F   Y   P   P   P   U               I   L   F   F   Y   P   P   P   U
+          I   L   L   F   F   P   P   U   U                  I   L   L   F   F   P   P   U   U               I   L   L   F   F   P   P   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-064-F                               PENTA 9    A09-064-I                               PENTA 9   A09-064-N                             PENTA 9
+
+  Pieces: F I N P T U V Y Z                          Pieces: F I N P T U V Y Z                         Pieces: F I N P T U V Y Z
+
+
+
+          I   T   T   T   N   N   N   P   P                  I   T   T   T   N   N   N   P   P               I   T   T   T   N   N   N   P   P
+          I   Y   T   N   N   Z   Z   P   P                  I   Y   T   N   N   Z   Z   P   P               I   Y   T   N   N   Z   Z   P   P
+          I   Y   T   F   U   U   Z   P   V                  I   Y   T   F   U   U   Z   P   V               I   Y   T   F   U   U   Z   P   V
+          I   Y   Y   F   F   U   Z   Z   V                  I   Y   Y   F   F   U   Z   Z   V               I   Y   Y   F   F   U   Z   Z   V
+          I   Y   F   F   U   U   V   V   V                  I   Y   F   F   U   U   V   V   V               I   Y   F   F   U   U   V   V   V
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 206
+<PARSED TEXT FOR PAGE: 207 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-065-F                               PENTA 9    A09-065-L                               PENTA 9   A09-065-N                             PENTA 9
+
+  Pieces: F L N P T U V Y Z                          Pieces: F L N P T U V Y Z                         Pieces: F L N P T U V Y Z
+
+
+
+         T    T   T   V   V   V   F   U   U                 T    T   T   V   V   V   F   U   U               T   T   T   V   V   V   F   U   U
+          L   T   Y   V   Z   Z   F   F   U                 L    T   Y   V   Z   Z   F   F   U               L   T   Y   V   Z   Z   F   F   U
+          L   T   Y   V   Z   F   F   U   U                 L    T   Y   V   Z   F   F   U   U               L   T   Y   V   Z   F   F   U   U
+          L   Y   Y   Z   Z   N   N   P   P                 L    Y   Y   Z   Z   N   N   P   P               L   Y   Y   Z   Z   N   N   P   P
+          L   L   Y   N   N   N   P   P   P                 L    L   Y   N   N   N   P   P   P               L   L   Y   N   N   N   P   P   P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-066-I                               PENTA 9    A09-066-L                               PENTA 9   A09-066-N                             PENTA 9
+
+  Pieces: I L N P T U V Y Z                          Pieces: I L N P T U V Y Z                         Pieces: I L N P T U V Y Z
+
+
+
+          I   T   T   T   Z   Z   V   V   V                  I   T   T   T   Z   Z   V   V   V               I   T   T   T   Z   Z   V   V   V
+          I   Y   T   P   P   Z   U   U   V                  I   Y   T   P   P   Z   U   U   V               I   Y   T   P   P   Z   U   U   V
+          I   Y   T   P   P   Z   Z   U   V                  I   Y   T   P   P   Z   Z   U   V               I   Y   T   P   P   Z   Z   U   V
+          I   Y   Y   P   N   N   U   U   L                  I   Y   Y   P   N   N   U   U   L               I   Y   Y   P   N   N   U   U   L
+          I   Y   N   N   N   L   L   L   L                  I   Y   N   N   N   L   L   L   L               I   Y   N   N   N   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-067-F                               PENTA 9    A09-067-I                               PENTA 9   A09-067-L                             PENTA 9
+
+  Pieces: F I L N P T W Y Z                          Pieces: F I L N P T W Y Z                         Pieces: F I L N P T W Y Z
+
+
+
+          I   T   T   T   N   N   N   Z   Z                  I   T   T   T   N   N   N   Z   Z               I   T   T   T   N   N   N   Z   Z
+          I   L   T   N   N W W Z         Y                  I   L   T   N   N W W Z         Y               I   L   T   N   N W W Z         Y
+          I   L   T   F W W Z         Z   Y                  I   L   T   F W W Z         Z   Y               I   L   T   F W W Z         Z   Y
+          I   L   F   F W P       P   Y   Y                  I   L   F   F W P       P   Y   Y               I   L   F   F W P       P   Y   Y
+          I   L   L   F   F   P   P   P   Y                  I   L   L   F   F   P   P   P   Y               I   L   L   F   F   P   P   P   Y
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-068-F                               PENTA 9    A09-068-I                               PENTA 9   A09-068-L                             PENTA 9
+
+  Pieces: F I L N P U W Y Z                          Pieces: F I L N P U W Y Z                         Pieces: F I L N P U W Y Z
+
+
+
+          I   W W Z       Z   L   L   L   L                  I   W W Z       Z   L   L   L   L               I   W W Z       Z   L   L   L   L
+          I   Y W W Z         L   U   U   U                  I   Y W W Z         L   U   U   U               I   Y W W Z         L   U   U   U
+          I   Y   Y W Z       Z   U   F   U                  I   Y   Y W Z       Z   U   F   U               I   Y   Y W Z       Z   U   F   U
+          I   Y   P   P   N   N   F   F   F                  I   Y   P   P   N   N   F   F   F               I   Y   P   P   N   N   F   F   F
+          I   Y   P   P   P   N   N   N   F                  I   Y   P   P   P   N   N   N   F               I   Y   P   P   P   N   N   N   F
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 207
+<PARSED TEXT FOR PAGE: 208 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-069-F                               PENTA 9    A09-069-I                               PENTA 9   A09-069-L                             PENTA 9
+
+  Pieces: F I L P T U W Y Z                          Pieces: F I L P T U W Y Z                         Pieces: F I L P T U W Y Z
+
+
+
+          I   T   T   T   P   P   U   U   U                  I   T   T   T   P   P   U   U   U               I   T   T   T   P   P   U   U   U
+          I   Y   T   P   P   P   U   F   U                  I   Y   T   P   P   P   U   F   U               I   Y   T   P   P   P   U   F   U
+          I   Y   T   Z   Z W W F         F                  I   Y   T   Z   Z W W F         F               I   Y   T   Z   Z W W F         F
+          I   Y   Y   Z W W F         F   L                  I   Y   Y   Z W W F         F   L               I   Y   Y   Z W W F         F   L
+          I   Y   Z   Z W     L   L   L   L                  I   Y   Z   Z W     L   L   L   L               I   Y   Z   Z W     L   L   L   L
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-070-F                               PENTA 9    A09-070-I                               PENTA 9   A09-070-N                             PENTA 9
+
+  Pieces: F I N P T U W Y Z                          Pieces: F I N P T U W Y Z                         Pieces: F I N P T U W Y Z
+
+
+
+          I   T   T   T   F   P   P   P   N                  I   T   T   T   F   P   P   P   N               I   T   T   T   F   P   P   P   N
+          I   Y   T   F   F   F   P   P   N                  I   Y   T   F   F   F   P   P   N               I   Y   T   F   F   F   P   P   N
+          I   Y   T   F W Z       Z   N   N                  I   Y   T   F W Z       Z   N   N               I   Y   T   F W Z       Z   N   N
+          I   Y   Y W W Z         U   N   U                  I   Y   Y W W Z         U   N   U               I   Y   Y W W Z         U   N   U
+          I   Y W W Z         Z   U   U   U                  I   Y W W Z         Z   U   U   U               I   Y W W Z         Z   U   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-071-F                               PENTA 9    A09-071-L                               PENTA 9   A09-071-N                             PENTA 9
+
+  Pieces: F L N P T U W Y Z                          Pieces: F L N P T U W Y Z                         Pieces: F L N P T U W Y Z
+
+
+
+         T    T   T W W F         F   U   U                 T    T   T W W F         F   U   U               T   T   T W W F         F   U   U
+          L   T   Z   Z W W F         F   U                 L    T   Z   Z W W F         F   U               L   T   Z   Z W W F         F   U
+          L   T   Z   N   N W F       U   U                 L    T   Z   N   N W F       U   U               L   T   Z   N   N W F       U   U
+          L   Z   Z   Y   N   N   N   P   P                 L    Z   Z   Y   N   N   N   P   P               L   Z   Z   Y   N   N   N   P   P
+          L   L   Y   Y   Y   Y   P   P   P                 L    L   Y   Y   Y   Y   P   P   P               L   L   Y   Y   Y   Y   P   P   P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-072-I                               PENTA 9    A09-072-L                               PENTA 9   A09-072-N                             PENTA 9
+
+  Pieces: I L N P T U W Y Z                          Pieces: I L N P T U W Y Z                         Pieces: I L N P T U W Y Z
+
+
+
+          I   T   T   T W W P         P   P                  I   T   T   T W W P         P   P               I   T   T   T W W P         P   P
+          I   L   T   Z   Z W W P         P                  I   L   T   Z   Z W W P         P               I   L   T   Z   Z W W P         P
+          I   L   T   Z   N   N W U       U                  I   L   T   Z   N   N W U       U               I   L   T   Z   N   N W U       U
+          I   L   Z   Z   Y   N   N   N   U                  I   L   Z   Z   Y   N   N   N   U               I   L   Z   Z   Y   N   N   N   U
+          I   L   L   Y   Y   Y   Y   U   U                  I   L   L   Y   Y   Y   Y   U   U               I   L   L   Y   Y   Y   Y   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 208
+<PARSED TEXT FOR PAGE: 209 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-073-F                               PENTA 9    A09-073-I                               PENTA 9   A09-073-L                             PENTA 9
+
+  Pieces: F I L N P V W Y Z                          Pieces: F I L N P V W Y Z                         Pieces: F I L N P V W Y Z
+
+
+
+          I   V   V   V   L   L   L   L   F                  I   V   V   V   L   L   L   L   F               I   V   V   V   L   L   L   L   F
+          I   V   Z   Z   L   N   F   F   F                  I   V   Z   Z   L   N   F   F   F               I   V   Z   Z   L   N   F   F   F
+          I   V   Z W W N         N   F   P                  I   V   Z W W N         N   F   P               I   V   Z W W N         N   F   P
+          I   Z   Z   Y W W N         P   P                  I   Z   Z   Y W W N         P   P               I   Z   Z   Y W W N         P   P
+          I   Y   Y   Y   Y W N       P   P                  I   Y   Y   Y   Y W N       P   P               I   Y   Y   Y   Y W N       P   P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-074-F                               PENTA 9    A09-074-I                               PENTA 9   A09-074-L                             PENTA 9
+
+  Pieces: F I L P T V W Y Z                          Pieces: F I L P T V W Y Z                         Pieces: F I L P T V W Y Z
+
+
+
+          I   T   T   T W Y       Y   Y   Y                  I   T   T   T W Y       Y   Y   Y               I   T   T   T W Y       Y   Y   Y
+          I   L   T   F W W Y         Z   Z                  I   L   T   F W W Y         Z   Z               I   L   T   F W W Y         Z   Z
+          I   L   T   F   F W W Z         V                  I   L   T   F   F W W Z         V               I   L   T   F   F W W Z         V
+          I   L   F   F   P   P   Z   Z   V                  I   L   F   F   P   P   Z   Z   V               I   L   F   F   P   P   Z   Z   V
+          I   L   L   P   P   P   V   V   V                  I   L   L   P   P   P   V   V   V               I   L   L   P   P   P   V   V   V
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-075-F                               PENTA 9    A09-075-I                               PENTA 9   A09-075-N                             PENTA 9
+
+  Pieces: F I N P T V W Y Z                          Pieces: F I N P T V W Y Z                         Pieces: F I N P T V W Y Z
+
+
+
+          I   V   V   V   F   F W W Y                        I   V   V   V   F   F W W Y                     I   V   V   V   F   F W W Y
+          I   V   N   F   F W W Y         Y                  I   V   N   F   F W W Y         Y               I   V   N   F   F W W Y         Y
+          I   V   N   T   F W Z       Z   Y                  I   V   N   T   F W Z       Z   Y               I   V   N   T   F W Z       Z   Y
+          I   N   N   T   P   P   P   Z   Y                  I   N   N   T   P   P   P   Z   Y               I   N   N   T   P   P   P   Z   Y
+          I   N   T   T   T   P   P   Z   Z                  I   N   T   T   T   P   P   Z   Z               I   N   T   T   T   P   P   Z   Z
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-076-F                               PENTA 9    A09-076-L                               PENTA 9   A09-076-N                             PENTA 9
+
+  Pieces: F L N P T V W Y Z                          Pieces: F L N P T V W Y Z                         Pieces: F L N P T V W Y Z
+
+
+
+         T    T   T W W N         N   N   Y                 T    T   T W W N         N   N   Y               T   T   T W W N         N   N   Y
+         V    T W W N         N   F   Y   Y                 V    T W W N         N   F   Y   Y               V   T W W N         N   F   Y   Y
+         V    T W Z       Z   F   F   F   Y                 V    T W Z       Z   F   F   F   Y               V   T W Z       Z   F   F   F   Y
+         V    V   V   L   Z   F   P   P   Y                 V    V   V   L   Z   F   P   P   Y               V   V   V   L   Z   F   P   P   Y
+          L   L   L   L   Z   Z   P   P   P                 L    L   L   L   Z   Z   P   P   P               L   L   L   L   Z   Z   P   P   P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 209
+<PARSED TEXT FOR PAGE: 210 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-077-I                               PENTA 9    A09-077-L                               PENTA 9   A09-077-N                             PENTA 9
+
+  Pieces: I L N P T V W Y Z                          Pieces: I L N P T V W Y Z                         Pieces: I L N P T V W Y Z
+
+
+
+          I   T   V   V   V   L   L   L   L                  I   T   V   V   V   L   L   L   L               I   T   V   V   V   L   L   L   L
+          I   T   T   T   V   Z   Z   N   L                  I   T   T   T   V   Z   Z   N   L               I   T   T   T   V   Z   Z   N   L
+          I   T W W V         Z   P   N   N                  I   T W W V         Z   P   N   N               I   T W W V         Z   P   N   N
+          I   W W Y       Z   Z   P   P   N                  I   W W Y       Z   Z   P   P   N               I   W W Y       Z   Z   P   P   N
+          I   W Y     Y   Y   Y   P   P   N                  I   W Y     Y   Y   Y   P   P   N               I   W Y     Y   Y   Y   P   P   N
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-078-F                               PENTA 9    A09-078-I                               PENTA 9   A09-078-L                             PENTA 9
+
+  Pieces: F I L N U V W Y Z                          Pieces: F I L N U V W Y Z                         Pieces: F I L N U V W Y Z
+
+
+
+          I   V   V   V   N   N   N   U   U                  I   V   V   V   N   N   N   U   U               I   V   V   V   N   N   N   U   U
+          I   V   Z   Z   F W N       N   U                  I   V   Z   Z   F W N       N   U               I   V   Z   Z   F W N       N   U
+          I   V   Z   F   F W W U         U                  I   V   Z   F   F W W U         U               I   V   Z   F   F W W U         U
+          I   Z   Z   Y   F   F W W       L                  I   Z   Z   Y   F   F W W       L               I   Z   Z   Y   F   F W W       L
+          I   Y   Y   Y   Y   L   L   L   L                  I   Y   Y   Y   Y   L   L   L   L               I   Y   Y   Y   Y   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-079-F                               PENTA 9    A09-079-I                               PENTA 9   A09-079-L                             PENTA 9
+
+  Pieces: F I L P U V W Y Z                          Pieces: F I L P U V W Y Z                         Pieces: F I L P U V W Y Z
+
+
+
+          I   V   V   V   Z   Z   P   P   Y                  I   V   V   V   Z   Z   P   P   Y               I   V   V   V   Z   Z   P   P   Y
+          I   V   U   U   Z   P   P   P   Y                  I   V   U   U   Z   P   P   P   Y               I   V   U   U   Z   P   P   P   Y
+          I   V   U   Z   Z   F W Y       Y                  I   V   U   Z   Z   F W Y       Y               I   V   U   Z   Z   F W Y       Y
+          I   L   U   U   F   F W W Y                        I   L   U   U   F   F W W Y                     I   L   U   U   F   F W W Y
+          I   L   L   L   L   F   F W W                      I   L   L   L   L   F   F W W                   I   L   L   L   L   F   F W W
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-080-F                               PENTA 9    A09-080-I                               PENTA 9   A09-080-N                             PENTA 9
+
+  Pieces: F I N P U V W Y Z                          Pieces: F I N P U V W Y Z                         Pieces: F I N P U V W Y Z
+
+
+
+          I   V   V   V   F   Y   Y   Y   Y                  I   V   V   V   F   Y   Y   Y   Y               I   V   V   V   F   Y   Y   Y   Y
+          I   V   N   F   F   F   Y   P   P                  I   V   N   F   F   F   Y   P   P               I   V   N   F   F   F   Y   P   P
+          I   V   N   F W Z       Z   P   P                  I   V   N   F W Z       Z   P   P               I   V   N   F W Z       Z   P   P
+          I   N   N W W Z         U   P   U                  I   N   N W W Z         U   P   U               I   N   N W W Z         U   P   U
+          I   N W W Z         Z   U   U   U                  I   N W W Z         Z   U   U   U               I   N W W Z         Z   U   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 210
+<PARSED TEXT FOR PAGE: 211 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-081-F                               PENTA 9    A09-081-L                               PENTA 9   A09-081-N                             PENTA 9
+
+  Pieces: F L N P U V W Y Z                          Pieces: F L N P U V W Y Z                         Pieces: F L N P U V W Y Z
+
+
+
+         V    V   V W W       L   L   L   L                 V    V   V W W       L   L   L   L               V   V   V W W       L   L   L   L
+         V    N W W Y         Y   Y   Y   L                 V    N W W Y         Y   Y   Y   L               V   N W W Y         Y   Y   Y   L
+         V    N W Z       Z   F   Y   U   U                 V    N W Z       Z   F   Y   U   U               V   N W Z       Z   F   Y   U   U
+         N    N   P   P   Z   F   F   F   U                 N    N   P   P   Z   F   F   F   U               N   N   P   P   Z   F   F   F   U
+         N    P   P   P   Z   Z   F   U   U                 N    P   P   P   Z   Z   F   U   U               N   P   P   P   Z   Z   F   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-082-I                               PENTA 9    A09-082-L                               PENTA 9   A09-082-N                             PENTA 9
+
+  Pieces: I L N P U V W Y Z                          Pieces: I L N P U V W Y Z                         Pieces: I L N P U V W Y Z
+
+
+
+          I   V   V   V   Z   Z   P   P   P                  I   V   V   V   Z   Z   P   P   P               I   V   V   V   Z   Z   P   P   P
+          I   V   U   U   Z W P       P   Y                  I   V   U   U   Z W P       P   Y               I   V   U   U   Z W P       P   Y
+          I   V   U   Z   Z W W Y         Y                  I   V   U   Z   Z W W Y         Y               I   V   U   Z   Z W W Y         Y
+          I   L   U   U   N   N W W Y                        I   L   U   U   N   N W W Y                     I   L   U   U   N   N W W Y
+          I   L   L   L   L   N   N   N   Y                  I   L   L   L   L   N   N   N   Y               I   L   L   L   L   N   N   N   Y
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-083-F                               PENTA 9    A09-083-I                               PENTA 9   A09-083-L                             PENTA 9
+
+  Pieces: F I L T U V W Y Z                          Pieces: F I L T U V W Y Z                         Pieces: F I L T U V W Y Z
+
+
+
+          I   T   T   T W W V         V   V                  I   T   T   T W W V         V   V               I   T   T   T W W V         V   V
+          I   L   T W W U         U   U   V                  I   L   T W W U         U   U   V               I   L   T W W U         U   U   V
+          I   L   T W F       U   Z   U   V                  I   L   T W F       U   Z   U   V               I   L   T W F       U   Z   U   V
+          I   L   F   F   F   Y   Z   Z   Z                  I   L   F   F   F   Y   Z   Z   Z               I   L   F   F   F   Y   Z   Z   Z
+          I   L   L   F   Y   Y   Y   Y   Z                  I   L   L   F   Y   Y   Y   Y   Z               I   L   L   F   Y   Y   Y   Y   Z
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-084-F                               PENTA 9    A09-084-L                               PENTA 9   A09-084-N                             PENTA 9
+
+  Pieces: F L N T U V W Y Z                          Pieces: F L N T U V W Y Z                         Pieces: F L N T U V W Y Z
+
+
+
+         T    T   T   U   U   U   V   V   V                 T    T   T   U   U   U   V   V   V               T   T   T   U   U   U   V   V   V
+          L   T W U       F   U   Z   Z   V                 L    T W U       F   U   Z   Z   V               L   T W U       F   U   Z   Z   V
+          L   T W W F         F   F   Z   V                 L    T W W F         F   F   Z   V               L   T W W F         F   F   Z   V
+          L   N   N W W F         Y   Z   Z                 L    N   N W W F         Y   Z   Z               L   N   N W W F         Y   Z   Z
+          L   L   N   N   N   Y   Y   Y   Y                 L    L   N   N   N   Y   Y   Y   Y               L   L   N   N   N   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 211
+<PARSED TEXT FOR PAGE: 212 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-085-I                               PENTA 9    A09-085-L                               PENTA 9   A09-085-N                             PENTA 9
+
+  Pieces: I L N T U V W Y Z                          Pieces: I L N T U V W Y Z                         Pieces: I L N T U V W Y Z
+
+
+
+          I   T   L   L   L   L   V   V   V                  I   T   L   L   L   L   V   V   V               I   T   L   L   L   L   V   V   V
+          I   T   T   T   Z   L   W N     V                  I   T   T   T   Z   L   W N     V               I   T   T   T   Z   L   W N     V
+          I   T   Z   Z   Z W W N         V                  I   T   Z   Z   Z W W N         V               I   T   Z   Z   Z W W N         V
+          I   U   Z   U W W Y         N   N                  I   U   Z   U W W Y         N   N               I   U   Z   U W W Y         N   N
+          I   U   U   U   Y   Y   Y   Y   N                  I   U   U   U   Y   Y   Y   Y   N               I   U   U   U   Y   Y   Y   Y   N
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-086-F                               PENTA 9    A09-086-L                               PENTA 9   A09-086-P                             PENTA 9
+
+  Pieces: F L P T U V W Y Z                          Pieces: F L P T U V W Y Z                         Pieces: F L P T U V W Y Z
+
+
+
+         T    T   T W W       L   L   L   L                 T    T   T W W       L   L   L   L               T   T   T W W       L   L   L   L
+         Y    T W W F         L   V   V   V                 Y    T W W F         L   V   V   V               Y   T W W F         L   V   V   V
+         Y    T W F       F   F   Z   Z   V                 Y    T W F       F   F   Z   Z   V               Y   T W F       F   F   Z   Z   V
+         Y    Y   P   P   U   F   U   Z   V                 Y    Y   P   P   U   F   U   Z   V               Y   Y   P   P   U   F   U   Z   V
+         Y    P   P   P   U   U   U   Z   Z                 Y    P   P   P   U   U   U   Z   Z               Y   P   P   P   U   U   U   Z   Z
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-087-I                               PENTA 9    A09-087-L                               PENTA 9   A09-087-P                             PENTA 9
+
+  Pieces: I L P T U V W Y Z                          Pieces: I L P T U V W Y Z                         Pieces: I L P T U V W Y Z
+
+
+
+          I   T   T   T   P   P   V   V   V                  I   T   T   T   P   P   V   V   V               I   T   T   T   P   P   V   V   V
+          I   Y   T   P   P   P   U   U   V                  I   Y   T   P   P   P   U   U   V               I   Y   T   P   P   P   U   U   V
+          I   Y   T   Z   Z W W U         V                  I   Y   T   Z   Z W W U         V               I   Y   T   Z   Z W W U         V
+          I   Y   Y   Z W W U         U   L                  I   Y   Y   Z W W U         U   L               I   Y   Y   Z W W U         U   L
+          I   Y   Z   Z W     L   L   L   L                  I   Y   Z   Z W     L   L   L   L               I   Y   Z   Z W     L   L   L   L
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-088-F                               PENTA 9    A09-088-N                               PENTA 9   A09-088-P                             PENTA 9
+
+  Pieces: F N P T U V W Y Z                          Pieces: F N P T U V W Y Z                         Pieces: F N P T U V W Y Z
+
+
+
+         T    T   T W W V         V   V   Z                 T    T   T W W V         V   V   Z               T   T   T W W V         V   V   Z
+         Y    T W W F         V   Z   Z   Z                 Y    T W W F         V   Z   Z   Z               Y   T W W F         V   Z   Z   Z
+         Y    T W F       F   V   Z   U   U                 Y    T W F       F   V   Z   U   U               Y   T W F       F   V   Z   U   U
+         Y    Y   P   P   F   F   N   N   U                 Y    Y   P   P   F   F   N   N   U               Y   Y   P   P   F   F   N   N   U
+         Y    P   P   P   N   N   N   U   U                 Y    P   P   P   N   N   N   U   U               Y   P   P   P   N   N   N   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 212
+<PARSED TEXT FOR PAGE: 213 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-089-I                               PENTA 9    A09-089-N                               PENTA 9   A09-089-P                             PENTA 9
+
+  Pieces: I N P T U V W Y Z                          Pieces: I N P T U V W Y Z                         Pieces: I N P T U V W Y Z
+
+
+
+          I   V   V   V   T   T   T W W                      I   V   V   V   T   T   T W W                   I   V   V   V   T   T   T W W
+          I   V   U   U   U   T W W Y                        I   V   U   U   U   T W W Y                     I   V   U   U   U   T W W Y
+          I   V   U   Z   U   T W Y       Y                  I   V   U   Z   U   T W Y       Y               I   V   U   Z   U   T W Y       Y
+          I   Z   Z   Z   N   N   P   P   Y                  I   Z   Z   Z   N   N   P   P   Y               I   Z   Z   Z   N   N   P   P   Y
+          I   Z   N   N   N   P   P   P   Y                  I   Z   N   N   N   P   P   P   Y               I   Z   N   N   N   P   P   P   Y
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-090-L                               PENTA 9    A09-090-N                               PENTA 9   A09-090-P                             PENTA 9
+
+  Pieces: L N P T U V W Y Z                          Pieces: L N P T U V W Y Z                         Pieces: L N P T U V W Y Z
+
+
+
+         T    T   T W W Y         U   U   U                 T    T   T W W Y         U   U   U               T   T   T W W Y         U   U   U
+         V    T W W Y         Y   U   N   U                 V    T W W Y         Y   U   N   U               V   T W W Y         Y   U   N   U
+         V    T W Z       Z   Y   P   N   N                 V    T W Z       Z   Y   P   N   N               V   T W Z       Z   Y   P   N   N
+         V    V   V   L   Z   Y   P   P   N                 V    V   V   L   Z   Y   P   P   N               V   V   V   L   Z   Y   P   P   N
+          L   L   L   L   Z   Z   P   P   N                 L    L   L   L   Z   Z   P   P   N               L   L   L   L   Z   Z   P   P   N
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-091-F                               PENTA 9    A09-091-I                               PENTA 9   A09-091-L                             PENTA 9
+
+  Pieces: F I L N P U X Y Z                          Pieces: F I L N P U X Y Z                         Pieces: F I L N P U X Y Z
+
+
+
+          I   Z   Z   Y   Y   Y   Y   P   P                  I   Z   Z   Y   Y   Y   Y   P   P               I   Z   Z   Y   Y   Y   Y   P   P
+          I   L   Z   F   F   Y   P   P   P                  I   L   Z   F   F   Y   P   P   P               I   L   Z   F   F   Y   P   P   P
+          I   L   Z   Z   F   F   X   U   U                  I   L   Z   Z   F   F   X   U   U               I   L   Z   Z   F   F   X   U   U
+          I   L   N   N   F   X   X   X   U                  I   L   N   N   F   X   X   X   U               I   L   N   N   F   X   X   X   U
+          I   L   L   N   N   N   X   U   U                  I   L   L   N   N   N   X   U   U               I   L   L   N   N   N   X   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-092-F                               PENTA 9    A09-092-I                               PENTA 9   A09-092-L                             PENTA 9
+
+  Pieces: F I L P T U X Y Z                          Pieces: F I L P T U X Y Z                         Pieces: F I L P T U X Y Z
+
+
+
+          I   T   T   T   F   P   P   U   U                  I   T   T   T   F   P   P   U   U               I   T   T   T   F   P   P   U   U
+          I   L   T   F   F   P   P   P   U                  I   L   T   F   F   P   P   P   U               I   L   T   F   F   P   P   P   U
+          I   L   T   X   F   F   Z   U   U                  I   L   T   X   F   F   Z   U   U               I   L   T   X   F   F   Z   U   U
+          I   L   X   X   X   Y   Z   Z   Z                  I   L   X   X   X   Y   Z   Z   Z               I   L   X   X   X   Y   Z   Z   Z
+          I   L   L   X   Y   Y   Y   Y   Z                  I   L   L   X   Y   Y   Y   Y   Z               I   L   L   X   Y   Y   Y   Y   Z
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 213
+<PARSED TEXT FOR PAGE: 214 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-093-F                               PENTA 9    A09-093-I                               PENTA 9   A09-093-N                             PENTA 9
+
+  Pieces: F I N P T U X Y Z                          Pieces: F I N P T U X Y Z                         Pieces: F I N P T U X Y Z
+
+
+
+          I   T   T   T   X   P   P   P   N                  I   T   T   T   X   P   P   P   N               I   T   T   T   X   P   P   P   N
+          I   Y   T   X   X   X   P   P   N                  I   Y   T   X   X   X   P   P   N               I   Y   T   X   X   X   P   P   N
+          I   Y   T   F   X   Z   Z   N   N                  I   Y   T   F   X   Z   Z   N   N               I   Y   T   F   X   Z   Z   N   N
+          I   Y   Y   F   F   Z   U   N   U                  I   Y   Y   F   F   Z   U   N   U               I   Y   Y   F   F   Z   U   N   U
+          I   Y   F   F   Z   Z   U   U   U                  I   Y   F   F   Z   Z   U   U   U               I   Y   F   F   Z   Z   U   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-094-F                               PENTA 9    A09-094-L                               PENTA 9   A09-094-N                             PENTA 9
+
+  Pieces: F L N P T U X Y Z                          Pieces: F L N P T U X Y Z                         Pieces: F L N P T U X Y Z
+
+
+
+         T    T   T   X   Y   Y   Y   Y   Z                 T    T   T   X   Y   Y   Y   Y   Z               T   T   T   X   Y   Y   Y   Y   Z
+          L   T   X   X   X   Y   Z   Z   Z                 L    T   X   X   X   Y   Z   Z   Z               L   T   X   X   X   Y   Z   Z   Z
+          L   T   F   X   P   P   Z   U   U                 L    T   F   X   P   P   Z   U   U               L   T   F   X   P   P   Z   U   U
+          L   F   F   P   P   P   N   N   U                 L    F   F   P   P   P   N   N   U               L   F   F   P   P   P   N   N   U
+          L   L   F   F   N   N   N   U   U                 L    L   F   F   N   N   N   U   U               L   L   F   F   N   N   N   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-095-I                               PENTA 9    A09-095-L                               PENTA 9   A09-095-N                             PENTA 9
+
+  Pieces: I L N P T U X Y Z                          Pieces: I L N P T U X Y Z                         Pieces: I L N P T U X Y Z
+
+
+
+          I   T   T   T   N   N   N   U   U                  I   T   T   T   N   N   N   U   U               I   T   T   T   N   N   N   U   U
+          I   L   T   Z   Z   X   N   N   U                  I   L   T   Z   Z   X   N   N   U               I   L   T   Z   Z   X   N   N   U
+          I   L   T   Z   X   X   X   U   U                  I   L   T   Z   X   X   X   U   U               I   L   T   Z   X   X   X   U   U
+          I   L   Z   Z   Y   X   P   P   P                  I   L   Z   Z   Y   X   P   P   P               I   L   Z   Z   Y   X   P   P   P
+          I   L   L   Y   Y   Y   Y   P   P                  I   L   L   Y   Y   Y   Y   P   P               I   L   L   Y   Y   Y   Y   P   P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-096-F                               PENTA 9    A09-096-I                               PENTA 9   A09-096-L                             PENTA 9
+
+  Pieces: F I L N P V X Y Z                          Pieces: F I L N P V X Y Z                         Pieces: F I L N P V X Y Z
+
+
+
+          I   V   V   V   X   Y   Y   Y   Y                  I   V   V   V   X   Y   Y   Y   Y               I   V   V   V   X   Y   Y   Y   Y
+          I   V   N   X   X   X   Y   L   L                  I   V   N   X   X   X   Y   L   L               I   V   N   X   X   X   Y   L   L
+          I   V   N   F   X   Z   Z   P   L                  I   V   N   F   X   Z   Z   P   L               I   V   N   F   X   Z   Z   P   L
+          I   N   N   F   F   Z   P   P   L                  I   N   N   F   F   Z   P   P   L               I   N   N   F   F   Z   P   P   L
+          I   N   F   F   Z   Z   P   P   L                  I   N   F   F   Z   Z   P   P   L               I   N   F   F   Z   Z   P   P   L
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 214
+
+<PARSED TEXT FOR PAGE: 215 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-097-F                               PENTA 9    A09-097-L                               PENTA 9   A09-097-N                             PENTA 9
+
+  Pieces: F L N P T V X Y Z                          Pieces: F L N P T V X Y Z                         Pieces: F L N P T V X Y Z
+
+
+
+         T    T   T   X   N   N   V   V   V                 T    T   T   X   N   N   V   V   V               T   T   T   X   N   N   V   V   V
+         Y    T   X   X   X   N   N   N   V                 Y    T   X   X   X   N   N   N   V               Y   T   X   X   X   N   N   N   V
+         Y    T   F   X   Z   Z   P   P   V                 Y    T   F   X   Z   Z   P   P   V               Y   T   F   X   Z   Z   P   P   V
+         Y    Y   F   F   Z   L   P   P   P                 Y    Y   F   F   Z   L   P   P   P               Y   Y   F   F   Z   L   P   P   P
+         Y    F   F   Z   Z   L   L   L   L                 Y    F   F   Z   Z   L   L   L   L               Y   F   F   Z   Z   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-098-I                               PENTA 9    A09-098-L                               PENTA 9   A09-098-N                             PENTA 9
+
+  Pieces: I L N P T V X Y Z                          Pieces: I L N P T V X Y Z                         Pieces: I L N P T V X Y Z
+
+
+
+          I   V   V   V   X   Z   Z   P   P                  I   V   V   V   X   Z   Z   P   P               I   V   V   V   X   Z   Z   P   P
+          I   V   N   X   X   X   Z   P   P                  I   V   N   X   X   X   Z   P   P               I   V   N   X   X   X   Z   P   P
+          I   V   N   T   X   Y   Z   Z   P                  I   V   N   T   X   Y   Z   Z   P               I   V   N   T   X   Y   Z   Z   P
+          I   N   N   T   Y   Y   Y   Y   L                  I   N   N   T   Y   Y   Y   Y   L               I   N   N   T   Y   Y   Y   Y   L
+          I   N   T   T   T   L   L   L   L                  I   N   T   T   T   L   L   L   L               I   N   T   T   T   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-099-F                               PENTA 9    A09-099-I                               PENTA 9   A09-099-L                             PENTA 9
+
+  Pieces: F I L P U V X Y Z                          Pieces: F I L P U V X Y Z                         Pieces: F I L P U V X Y Z
+
+
+
+          I   V   V   V   U   U   X   L   L                  I   V   V   V   U   U   X   L   L               I   V   V   V   U   U   X   L   L
+          I   V   Z   Z   U   X   X   X   L                  I   V   Z   Z   U   X   X   X   L               I   V   Z   Z   U   X   X   X   L
+          I   V   P   Z   U   U   X   F   L                  I   V   P   Z   U   U   X   F   L               I   V   P   Z   U   U   X   F   L
+          I   P   P   Z   Z   Y   F   F   L                  I   P   P   Z   Z   Y   F   F   L               I   P   P   Z   Z   Y   F   F   L
+          I   P   P   Y   Y   Y   Y   F   F                  I   P   P   Y   Y   Y   Y   F   F               I   P   P   Y   Y   Y   Y   F   F
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-100-F                               PENTA 9    A09-100-I                               PENTA 9   A09-100-N                             PENTA 9
+
+  Pieces: F I N P U V X Y Z                          Pieces: F I N P U V X Y Z                         Pieces: F I N P U V X Y Z
+
+
+
+          I   V   V   V   X   Y   Y   Y   Y                  I   V   V   V   X   Y   Y   Y   Y               I   V   V   V   X   Y   Y   Y   Y
+          I   V   N   X   X   X   Y   P   P                  I   V   N   X   X   X   Y   P   P               I   V   N   X   X   X   Y   P   P
+          I   V   N   F   X   Z   Z   P   P                  I   V   N   F   X   Z   Z   P   P               I   V   N   F   X   Z   Z   P   P
+          I   N   N   F   F   Z   U   P   U                  I   N   N   F   F   Z   U   P   U               I   N   N   F   F   Z   U   P   U
+          I   N   F   F   Z   Z   U   U   U                  I   N   F   F   Z   Z   U   U   U               I   N   F   F   Z   Z   U   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 215
+<PARSED TEXT FOR PAGE: 216 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-101-F                               PENTA 9    A09-101-L                               PENTA 9   A09-101-N                             PENTA 9
+
+  Pieces: F L N P U V X Y Z                          Pieces: F L N P U V X Y Z                         Pieces: F L N P U V X Y Z
+
+
+
+         V    V   V   Z   F   L   L   L   L                 V    V   V   Z   F   L   L   L   L               V   V   V   Z   F   L   L   L   L
+         V    Z   Z   Z   F   F   F   X   L                 V    Z   Z   Z   F   F   F   X   L               V   Z   Z   Z   F   F   F   X   L
+         V    Z   N   N   N   F   X   X   X                 V    Z   N   N   N   F   X   X   X               V   Z   N   N   N   F   X   X   X
+         P    P   P   Y   N   N   U   X   U                 P    P   P   Y   N   N   U   X   U               P   P   P   Y   N   N   U   X   U
+         P    P   Y   Y   Y   Y   U   U   U                 P    P   Y   Y   Y   Y   U   U   U               P   P   Y   Y   Y   Y   U   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-102-I                               PENTA 9    A09-102-L                               PENTA 9   A09-102-N                             PENTA 9
+
+  Pieces: I L N P U V X Y Z                          Pieces: I L N P U V X Y Z                         Pieces: I L N P U V X Y Z
+
+
+
+          I   V   V   V   Y   L   L   L   L                  I   V   V   V   Y   L   L   L   L               I   V   V   V   Y   L   L   L   L
+          I   V   N   Y   Y   Y   Y   X   L                  I   V   N   Y   Y   Y   Y   X   L               I   V   N   Y   Y   Y   Y   X   L
+          I   V   N   Z   Z   P   X   X   X                  I   V   N   Z   Z   P   X   X   X               I   V   N   Z   Z   P   X   X   X
+          I   N   N   Z   P   P   U   X   U                  I   N   N   Z   P   P   U   X   U               I   N   N   Z   P   P   U   X   U
+          I   N   Z   Z   P   P   U   U   U                  I   N   Z   Z   P   P   U   U   U               I   N   Z   Z   P   P   U   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-103-F                               PENTA 9    A09-103-I                               PENTA 9   A09-103-L                             PENTA 9
+
+  Pieces: F I L T U V X Y Z                          Pieces: F I L T U V X Y Z                         Pieces: F I L T U V X Y Z
+
+
+
+          I   T   T   T   X   L   L   L   L                  I   T   T   T   X   L   L   L   L               I   T   T   T   X   L   L   L   L
+          I   Y   T   X   X   X   U   U   L                  I   Y   T   X   X   X   U   U   L               I   Y   T   X   X   X   U   U   L
+          I   Y   T   F   X   Z   Z   U   V                  I   Y   T   F   X   Z   Z   U   V               I   Y   T   F   X   Z   Z   U   V
+          I   Y   Y   F   F   Z   U   U   V                  I   Y   Y   F   F   Z   U   U   V               I   Y   Y   F   F   Z   U   U   V
+          I   Y   F   F   Z   Z   V   V   V                  I   Y   F   F   Z   Z   V   V   V               I   Y   F   F   Z   Z   V   V   V
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-104-F                               PENTA 9    A09-104-L                               PENTA 9   A09-104-N                             PENTA 9
+
+  Pieces: F L N T U V X Y Z                          Pieces: F L N T U V X Y Z                         Pieces: F L N T U V X Y Z
+
+
+
+         T    T   T   N   N   N   V   V   V                 T    T   T   N   N   N   V   V   V               T   T   T   N   N   N   V   V   V
+          L   T   N   N   F   F   Z   Z   V                 L    T   N   N   F   F   Z   Z   V               L   T   N   N   F   F   Z   Z   V
+          L   T   X   U   U   F   F   Z   V                 L    T   X   U   U   F   F   Z   V               L   T   X   U   U   F   F   Z   V
+          L   X   X   X   U   F   Y   Z   Z                 L    X   X   X   U   F   Y   Z   Z               L   X   X   X   U   F   Y   Z   Z
+          L   L   X   U   U   Y   Y   Y   Y                 L    L   X   U   U   Y   Y   Y   Y               L   L   X   U   U   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 216
+<PARSED TEXT FOR PAGE: 217 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-105-F                               PENTA 9    A09-105-L                               PENTA 9   A09-105-P                             PENTA 9
+
+  Pieces: F L P T U V X Y Z                          Pieces: F L P T U V X Y Z                         Pieces: F L P T U V X Y Z
+
+
+
+         V    V   V   T   F   L   L   L   L                 V    V   V   T   F   L   L   L   L               V   V   V   T   F   L   L   L   L
+         V    Z   Z   T   F   F   F   X   L                 V    Z   Z   T   F   F   F   X   L               V   Z   Z   T   F   F   F   X   L
+         V    Z   T   T   T   F   X   X   X                 V    Z   T   T   T   F   X   X   X               V   Z   T   T   T   F   X   X   X
+         Z    Z   Y   P   P   P   U   X   U                 Z    Z   Y   P   P   P   U   X   U               Z   Z   Y   P   P   P   U   X   U
+         Y    Y   Y   Y   P   P   U   U   U                 Y    Y   Y   Y   P   P   U   U   U               Y   Y   Y   Y   P   P   U   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-106-F                               PENTA 9    A09-106-N                               PENTA 9   A09-106-P                             PENTA 9
+
+  Pieces: F N P T U V X Y Z                          Pieces: F N P T U V X Y Z                         Pieces: F N P T U V X Y Z
+
+
+
+         V    V   V   X   Y   Y   Y   Y   Z                 V    V   V   X   Y   Y   Y   Y   Z               V   V   V   X   Y   Y   Y   Y   Z
+         V    N   X   X   X   Y   Z   Z   Z                 V    N   X   X   X   Y   Z   Z   Z               V   N   X   X   X   Y   Z   Z   Z
+         V    N   T   X   F   F   Z   U   U                 V    N   T   X   F   F   Z   U   U               V   N   T   X   F   F   Z   U   U
+         N    N   T   F   F   P   P   P   U                 N    N   T   F   F   P   P   P   U               N   N   T   F   F   P   P   P   U
+         N    T   T   T   F   P   P   U   U                 N    T   T   T   F   P   P   U   U               N   T   T   T   F   P   P   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-107-L                               PENTA 9    A09-107-N                               PENTA 9   A09-107-P                             PENTA 9
+
+  Pieces: L N P T U V X Y Z                          Pieces: L N P T U V X Y Z                         Pieces: L N P T U V X Y Z
+
+
+
+         T    T   T   N   N   N   V   V   V                 T    T   T   N   N   N   V   V   V               T   T   T   N   N   N   V   V   V
+          L   T   N   N   Z   Z   V   P   P                 L    T   N   N   Z   Z   V   P   P               L   T   N   N   Z   Z   V   P   P
+          L   T   X   U   U   Z   V   P   P                 L    T   X   U   U   Z   V   P   P               L   T   X   U   U   Z   V   P   P
+          L   X   X   X   U   Z   Z   Y   P                 L    X   X   X   U   Z   Z   Y   P               L   X   X   X   U   Z   Z   Y   P
+          L   L   X   U   U   Y   Y   Y   Y                 L    L   X   U   U   Y   Y   Y   Y               L   L   X   U   U   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-108-F                               PENTA 9    A09-108-I                               PENTA 9   A09-108-L                             PENTA 9
+
+  Pieces: F I L P T W X Y Z                          Pieces: F I L P T W X Y Z                         Pieces: F I L P T W X Y Z
+
+
+
+          I   T   T   T   X W W       L   L                  I   T   T   T   X W W       L   L               I   T   T   T   X W W       L   L
+          I   Y   T   X   X   X W W       L                  I   Y   T   X   X   X W W       L               I   Y   T   X   X   X W W       L
+          I   Y   T   F   X   Z   Z W     L                  I   Y   T   F   X   Z   Z W     L               I   Y   T   F   X   Z   Z W     L
+          I   Y   Y   F   F   Z   P   P   L                  I   Y   Y   F   F   Z   P   P   L               I   Y   Y   F   F   Z   P   P   L
+          I   Y   F   F   Z   Z   P   P   P                  I   Y   F   F   Z   Z   P   P   P               I   Y   F   F   Z   Z   P   P   P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 217
+<PARSED TEXT FOR PAGE: 218 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-109-F                               PENTA 9    A09-109-L                               PENTA 9   A09-109-N                             PENTA 9
+
+  Pieces: F L N P T W X Y Z                          Pieces: F L N P T W X Y Z                         Pieces: F L N P T W X Y Z
+
+
+
+         T    T   T   X W W P         P   P                 T    T   T   X W W P         P   P               T   T   T   X W W P         P   P
+         Y    T   X   X   X W W P         P                 Y    T   X   X   X W W P         P               Y   T   X   X   X W W P         P
+         Y    T   F   X   Z   Z W N       N                 Y    T   F   X   Z   Z W N       N               Y   T   F   X   Z   Z W N       N
+         Y    Y   F   F   Z   N   N   N   L                 Y    Y   F   F   Z   N   N   N   L               Y   Y   F   F   Z   N   N   N   L
+         Y    F   F   Z   Z   L   L   L   L                 Y    F   F   Z   Z   L   L   L   L               Y   F   F   Z   Z   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-110-F                               PENTA 9    A09-110-L                               PENTA 9   A09-110-N                             PENTA 9
+
+  Pieces: F L N P U W X Y Z                          Pieces: F L N P U W X Y Z                         Pieces: F L N P U W X Y Z
+
+
+
+         Z    Z   L   L   L   L   X   U   U                 Z    Z   L   L   L   L   X   U   U               Z   Z   L   L   L   L   X   U   U
+         Y    Z   L   F   F   X   X   X   U                 Y    Z   L   F   F   X   X   X   U               Y   Z   L   F   F   X   X   X   U
+         Y    Z   Z W F       F   X   U   U                 Y    Z   Z W F       F   X   U   U               Y   Z   Z W F       F   X   U   U
+         Y    Y W W F         N   N   P   P                 Y    Y W W F         N   N   P   P               Y   Y W W F         N   N   P   P
+         Y W W N          N   N   P   P   P                 Y W W N          N   N   P   P   P               Y W W N         N   N   P   P   P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-111-F                               PENTA 9    A09-111-L                               PENTA 9   A09-111-N                             PENTA 9
+
+  Pieces: F L N T U W X Y Z                          Pieces: F L N T U W X Y Z                         Pieces: F L N T U W X Y Z
+
+
+
+         T    T   T   X   N   N   N   U   U                 T    T   T   X   N   N   N   U   U               T   T   T   X   N   N   N   U   U
+          L   T   X   X   X W N       N   U                 L    T   X   X   X W N       N   U               L   T   X   X   X W N       N   U
+          L   T   F   X W W Z         U   U                 L    T   F   X W W Z         U   U               L   T   F   X W W Z         U   U
+          L   F   F W W Y         Z   Z   Z                 L    F   F W W Y         Z   Z   Z               L   F   F W W Y         Z   Z   Z
+          L   L   F   F   Y   Y   Y   Y   Z                 L    L   F   F   Y   Y   Y   Y   Z               L   L   F   F   Y   Y   Y   Y   Z
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-112-I                               PENTA 9    A09-112-L                               PENTA 9   A09-112-N                             PENTA 9
+
+  Pieces: I L N T U W X Y Z                          Pieces: I L N T U W X Y Z                         Pieces: I L N T U W X Y Z
+
+
+
+          I   T   T   T   Y   Y   Y   Y   Z                  I   T   T   T   Y   Y   Y   Y   Z               I   T   T   T   Y   Y   Y   Y   Z
+          I   L   T W W Y         Z   Z   Z                  I   L   T W W Y         Z   Z   Z               I   L   T W W Y         Z   Z   Z
+          I   L   T   X W W Z         U   U                  I   L   T   X W W Z         U   U               I   L   T   X W W Z         U   U
+          I   L   X   X   X W N       N   U                  I   L   X   X   X W N       N   U               I   L   X   X   X W N       N   U
+          I   L   L   X   N   N   N   U   U                  I   L   L   X   N   N   N   U   U               I   L   L   X   N   N   N   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 218
+<PARSED TEXT FOR PAGE: 219 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-113-L                               PENTA 9    A09-113-N                               PENTA 9   A09-113-P                             PENTA 9
+
+  Pieces: L N P T U W X Y Z                          Pieces: L N P T U W X Y Z                         Pieces: L N P T U W X Y Z
+
+
+
+         T    T   T W W X         U   U   L                 T    T   T W W X         U   U   L               T   T   T W W X         U   U   L
+         Y    T W W X         X   X   U   L                 Y    T W W X         X   X   U   L               Y   T W W X         X   X   U   L
+         Y    T W Z       Z   X   U   U   L                 Y    T W Z       Z   X   U   U   L               Y   T W Z       Z   X   U   U   L
+         Y    Y   P   P   Z   N   N   L   L                 Y    Y   P   P   Z   N   N   L   L               Y   Y   P   P   Z   N   N   L   L
+         Y    P   P   P   Z   Z   N   N   N                 Y    P   P   P   Z   Z   N   N   N               Y   P   P   P   Z   Z   N   N   N
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-114-F                               PENTA 9    A09-114-L                               PENTA 9   A09-114-N                             PENTA 9
+
+  Pieces: F L N P V W X Y Z                          Pieces: F L N P V W X Y Z                         Pieces: F L N P V W X Y Z
+
+
+
+         V    V   V   X   Z   Z   N   L   L                 V    V   V   X   Z   Z   N   L   L               V   V   V   X   Z   Z   N   L   L
+         V W X        X   X   Z   N   N   L                 V W X        X   X   Z   N   N   L               V W X       X   X   Z   N   N   L
+         V W W X          F   Z   Z   N   L                 V W W X          F   Z   Z   N   L               V W W X         F   Z   Z   N   L
+         P    P W W F         F   Y   N   L                 P    P W W F         F   Y   N   L               P   P W W F         F   Y   N   L
+         P    P   P   F   F   Y   Y   Y   Y                 P    P   P   F   F   Y   Y   Y   Y               P   P   P   F   F   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-115-I                               PENTA 9    A09-115-L                               PENTA 9   A09-115-N                             PENTA 9
+
+  Pieces: I L N P V W X Y Z                          Pieces: I L N P V W X Y Z                         Pieces: I L N P V W X Y Z
+
+
+
+          I   V   V   V   X   Y   Y   Y   Y                  I   V   V   V   X   Y   Y   Y   Y               I   V   V   V   X   Y   Y   Y   Y
+          I   V W X       X   X   Y   Z   L                  I   V W X       X   X   Y   Z   L               I   V W X       X   X   Y   Z   L
+          I   V W W X         Z   Z   Z   L                  I   V W W X         Z   Z   Z   L               I   V W W X         Z   Z   Z   L
+          I   P   P W W Z         N   N   L                  I   P   P W W Z         N   N   L               I   P   P W W Z         N   N   L
+          I   P   P   P   N   N   N   L   L                  I   P   P   P   N   N   N   L   L               I   P   P   P   N   N   N   L   L
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-116-F                               PENTA 9    A09-116-L                               PENTA 9   A09-116-P                             PENTA 9
+
+  Pieces: F L P T V W X Y Z                          Pieces: F L P T V W X Y Z                         Pieces: F L P T V W X Y Z
+
+
+
+         T    T   T   F   F W W P         P                 T    T   T   F   F W W P         P               T   T   T   F   F W W P         P
+          L   T   F   F W W P         P   P                 L    T   F   F W W P         P   P               L   T   F   F W W P         P   P
+          L   T   X   F W Z       V   V   V                 L    T   X   F W Z       V   V   V               L   T   X   F W Z       V   V   V
+          L   X   X   X   Y   Z   Z   Z   V                 L    X   X   X   Y   Z   Z   Z   V               L   X   X   X   Y   Z   Z   Z   V
+          L   L   X   Y   Y   Y   Y   Z   V                 L    L   X   Y   Y   Y   Y   Z   V               L   L   X   Y   Y   Y   Y   Z   V
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 219
+<PARSED TEXT FOR PAGE: 220 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-117-I                               PENTA 9    A09-117-L                               PENTA 9   A09-117-P                             PENTA 9
+
+  Pieces: I L P T V W X Y Z                          Pieces: I L P T V W X Y Z                         Pieces: I L P T V W X Y Z
+
+
+
+          I   T   T   T W W V         V   V                  I   T   T   T W W V         V   V               I   T   T   T W W V         V   V
+          I   L   T W W X         Z   Z   V                  I   L   T W W X         Z   Z   V               I   L   T W W X         Z   Z   V
+          I   L   T W X       X   X   Z   V                  I   L   T W X       X   X   Z   V               I   L   T W X       X   X   Z   V
+          I   L   P   P   P   X   Y   Z   Z                  I   L   P   P   P   X   Y   Z   Z               I   L   P   P   P   X   Y   Z   Z
+          I   L   L   P   P   Y   Y   Y   Y                  I   L   L   P   P   Y   Y   Y   Y               I   L   L   P   P   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-118-F                               PENTA 9    A09-118-N                               PENTA 9   A09-118-P                             PENTA 9
+
+  Pieces: F N P T V W X Y Z                          Pieces: F N P T V W X Y Z                         Pieces: F N P T V W X Y Z
+
+
+
+         T    T   T   X W W V         V   V                 T    T   T   X W W V         V   V               T   T   T   X W W V         V   V
+         Y    T   X   X   X W W N         V                 Y    T   X   X   X W W N         V               Y   T   X   X   X W W N         V
+         Y    T   F   X   Z   Z W N       V                 Y    T   F   X   Z   Z W N       V               Y   T   F   X   Z   Z W N       V
+         Y    Y   F   F   Z   P   P   N   N                 Y    Y   F   F   Z   P   P   N   N               Y   Y   F   F   Z   P   P   N   N
+         Y    F   F   Z   Z   P   P   P   N                 Y    F   F   Z   Z   P   P   P   N               Y   F   F   Z   Z   P   P   P   N
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-119-L                               PENTA 9    A09-119-N                               PENTA 9   A09-119-P                             PENTA 9
+
+  Pieces: L N P T V W X Y Z                          Pieces: L N P T V W X Y Z                         Pieces: L N P T V W X Y Z
+
+
+
+         T    T   T   N   N   N   V   V   V                 T    T   T   N   N   N   V   V   V               T   T   T   N   N   N   V   V   V
+          L   T   Z   Z   X   N   N W V                     L    T   Z   Z   X   N   N W V                   L   T   Z   Z   X   N   N W V
+          L   T   Z   X   X   X W W V                       L    T   Z   X   X   X W W V                     L   T   Z   X   X   X W W V
+          L   Z   Z   Y   X W W P         P                 L    Z   Z   Y   X W W P         P               L   Z   Z   Y   X W W P         P
+          L   L   Y   Y   Y   Y   P   P   P                 L    L   Y   Y   Y   Y   P   P   P               L   L   Y   Y   Y   Y   P   P   P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-120-F                               PENTA 9    A09-120-I                               PENTA 9   A09-120-L                             PENTA 9
+
+  Pieces: F I L U V W X Y Z                          Pieces: F I L U V W X Y Z                         Pieces: F I L U V W X Y Z
+
+
+
+          I   V   V   V   F   L   L   L   L                  I   V   V   V   F   L   L   L   L               I   V   V   V   F   L   L   L   L
+          I   V   Z   Z   F   F   F   X   L                  I   V   Z   Z   F   F   F   X   L               I   V   Z   Z   F   F   F   X   L
+          I   V   Z W W F         X   X   X                  I   V   Z W W F         X   X   X               I   V   Z W W F         X   X   X
+          I   Z   Z   Y W W U         X   U                  I   Z   Z   Y W W U         X   U               I   Z   Z   Y W W U         X   U
+          I   Y   Y   Y   Y W U       U   U                  I   Y   Y   Y   Y W U       U   U               I   Y   Y   Y   Y W U       U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 220
+<PARSED TEXT FOR PAGE: 221 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-121-F                               PENTA 9    A09-121-L                               PENTA 9   A09-121-N                             PENTA 9
+
+  Pieces: F L N U V W X Y Z                          Pieces: F L N U V W X Y Z                         Pieces: F L N U V W X Y Z
+
+
+
+         V    V   V   F   N   N   N   U   U                 V    V   V   F   N   N   N   U   U               V   V   V   F   N   N   N   U   U
+         V    Z   Z   F   F W N       N   U                 V    Z   Z   F   F W N       N   U               V   Z   Z   F   F W N       N   U
+         V    Z   F   F   X W W U         U                 V    Z   F   F   X W W U         U               V   Z   F   F   X W W U         U
+         Z    Z   Y   X   X   X W W       L                 Z    Z   Y   X   X   X W W       L               Z   Z   Y   X   X   X W W       L
+         Y    Y   Y   Y   X   L   L   L   L                 Y    Y   Y   Y   X   L   L   L   L               Y   Y   Y   Y   X   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-122-I                               PENTA 9    A09-122-L                               PENTA 9   A09-122-N                             PENTA 9
+
+  Pieces: I L N U V W X Y Z                          Pieces: I L N U V W X Y Z                         Pieces: I L N U V W X Y Z
+
+
+
+          I   W W N       N   L   L   L   L                  I   W W N       N   L   L   L   L               I   W W N       N   L   L   L   L
+          I   Y W W N         N   N   X   L                  I   Y W W N         N   N   X   L               I   Y W W N         N   N   X   L
+          I   Y   Y W Z       V   X   X   X                  I   Y   Y W Z       V   X   X   X               I   Y   Y W Z       V   X   X   X
+          I   Y   Z   Z   Z   V   U   X   U                  I   Y   Z   Z   Z   V   U   X   U               I   Y   Z   Z   Z   V   U   X   U
+          I   Y   Z   V   V   V   U   U   U                  I   Y   Z   V   V   V   U   U   U               I   Y   Z   V   V   V   U   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-123-F                               PENTA 9    A09-123-L                               PENTA 9   A09-123-P                             PENTA 9
+
+  Pieces: F L P U V W X Y Z                          Pieces: F L P U V W X Y Z                         Pieces: F L P U V W X Y Z
+
+
+
+         V    V   V   X   Y   Y   Y   Y   F                 V    V   V   X   Y   Y   Y   Y   F               V   V   V   X   Y   Y   Y   Y   F
+         V W X        X   X   Y   F   F   F                 V W X        X   X   Y   F   F   F               V W X       X   X   Y   F   F   F
+         V W W X          Z   Z   U   F   U                 V W W X          Z   Z   U   F   U               V W W X         Z   Z   U   F   U
+         P    P W W Z         L   U   U   U                 P    P W W Z         L   U   U   U               P   P W W Z         L   U   U   U
+         P    P   P   Z   Z   L   L   L   L                 P    P   P   Z   Z   L   L   L   L               P   P   P   Z   Z   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-124-L                               PENTA 9    A09-124-N                               PENTA 9   A09-124-P                             PENTA 9
+
+  Pieces: L N P U V W X Y Z                          Pieces: L N P U V W X Y Z                         Pieces: L N P U V W X Y Z
+
+
+
+         V    V   V   X   N   N   N   U   U                 V    V   V   X   N   N   N   U   U               V   V   V   X   N   N   N   U   U
+         V    P   X   X   X W N       N   U                 V    P   X   X   X W N       N   U               V   P   X   X   X W N       N   U
+         V    P   P   X W W Z         U   U                 V    P   P   X W W Z         U   U               V   P   P   X W W Z         U   U
+          L   P   P W W Y         Z   Z   Z                 L    P   P W W Y         Z   Z   Z               L   P   P W W Y         Z   Z   Z
+          L   L   L   L   Y   Y   Y   Y   Z                 L    L   L   L   Y   Y   Y   Y   Z               L   L   L   L   Y   Y   Y   Y   Z
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 221
+<PARSED TEXT FOR PAGE: 222 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  A09-125-I                               PENTA 9    A09-125-L                               PENTA 9   A09-125-T                             PENTA 9
+
+  Pieces: I L T U V W X Y Z                          Pieces: I L T U V W X Y Z                         Pieces: I L T U V W X Y Z
+
+
+
+          I   T   V   V   V   L   L   L   L                  I   T   V   V   V   L   L   L   L               I   T   V   V   V   L   L   L   L
+          I   T   T   T   V   Z   Z   X   L                  I   T   T   T   V   Z   Z   X   L               I   T   T   T   V   Z   Z   X   L
+          I   T W W V         Z   X   X   X                  I   T W W V         Z   X   X   X               I   T W W V         Z   X   X   X
+          I   W W Y       Z   Z   U   X   U                  I   W W Y       Z   Z   U   X   U               I   W W Y       Z   Z   U   X   U
+          I   W Y     Y   Y   Y   U   U   U                  I   W Y     Y   Y   Y   U   U   U               I   W Y     Y   Y   Y   U   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-126-F                               PENTA 9    A09-126-P                               PENTA 9   A09-126-T                             PENTA 9
+
+  Pieces: F P T U V W X Y Z                          Pieces: F P T U V W X Y Z                         Pieces: F P T U V W X Y Z
+
+
+
+         V    V   V   X   Y   Y   Y   Y   Z                 V    V   V   X   Y   Y   Y   Y   Z               V   V   V   X   Y   Y   Y   Y   Z
+         V W X        X   X   Y   Z   Z   Z                 V W X        X   X   Y   Z   Z   Z               V W X       X   X   Y   Z   Z   Z
+         V W W X          T   F   Z   U   U                 V W W X          T   F   Z   U   U               V W W X         T   F   Z   U   U
+         P    P W W T         F   F   F   U                 P    P W W T         F   F   F   U               P   P W W T         F   F   F   U
+         P    P   P   T   T   T   F   U   U                 P    P   P   T   T   T   F   U   U               P   P   P   T   T   T   F   U   U
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  A09-127-L                               PENTA 9    A09-127-P                               PENTA 9   A09-127-T                             PENTA 9
+
+  Pieces: L P T U V W X Y Z                          Pieces: L P T U V W X Y Z                         Pieces: L P T U V W X Y Z
+
+
+
+         T    T   T W W P         P   U   U                 T    T   T W W P         P   U   U               T   T   T W W P         P   U   U
+         V    T W W X         P   P   P   U                 V    T W W X         P   P   P   U               V   T W W X         P   P   P   U
+         V    T W X       X   X   Z   U   U                 V    T W X       X   X   Z   U   U               V   T W X       X   X   Z   U   U
+         V    V   V   L   X   Y   Z   Z   Z                 V    V   V   L   X   Y   Z   Z   Z               V   V   V   L   X   Y   Z   Z   Z
+          L   L   L   L   Y   Y   Y   Y   Z                 L    L   L   L   Y   Y   Y   Y   Z               L   L   L   L   Y   Y   Y   Y   Z
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  B09-001                                 PENTA 9    B09-002                                 PENTA 9   B09-003                               PENTA 9
+
+  Pieces: F I L N P T U V W                          Pieces: F I L N P T V W X                         Pieces: F I L N P U V W X
+
+
+
+          I   V   V   V   N   N   N   U   U                  I   T   T   T   F W P       P   P               I   V   V   V W W U         U   U
+          I   V   T   T   T W N       N   U                  I   L   T   F   F W W P         P               I   V   N W W X         U   F   U
+          I   V   P   T   F W W U         U                  I   L   T   X   F   F W W V                     I   V   N W X       X   X   F   F
+          I   P   P   T   F   F W W       L                  I   L   X   X   X   N   N   N   V               I   N   N   P   P   X   F   F   L
+          I   P   P   F   F   L   L   L   L                  I   L   L   X   N   N   V   V   V               I   N   P   P   P   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 222
+<PARSED TEXT FOR PAGE: 223 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  B09-004                                 PENTA 9    B09-005                                 PENTA 9   B09-006                               PENTA 9
+
+  Pieces: F I L P T U V W X                          Pieces: F L N P T U V W X                         Pieces: I L N P T U V W X
+
+
+
+          I   T   T   T W W X         U   U                 V    V   V   X   F   F   U   U   L               I   T   T   T W W U         U   U
+          I   V   T W W X         X   X   U                 V W X        X   X   F   F   U   L               I   V   T W W X         U   N   U
+          I   V   T W F       F   X   U   U                 V W W X          T   F   U   U   L               I   V   T W X       X   X   N   N
+          I   V   V   V   L   F   F   P   P                 P    P W W T         N   N   L   L               I   V   V   V   L   X   P   P   N
+          I   L   L   L   L   F   P   P   P                 P    P   P   T   T   T   N   N   N               I   L   L   L   L   P   P   P   N
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  B09-007                                 PENTA 9    B09-008                                 PENTA 9   B09-009                               PENTA 9
+
+  Pieces: F I L N P T U V Y                          Pieces: F I L N P T U W Y                         Pieces: F I L N P T V W Y
+
+
+
+          I   T   T   T   V   V   V   N   N                  I   T   T   T W W N         N   N               I   T   T   T W W V         V   V
+          I   L   T   Y   V   N   N   N   F                  I   Y   T W W N         N   L   L               I   L   T W W P         P   N   V
+          I   L   T   Y   V   P   F   F   F                  I   Y   T W F       F   U   U   L               I   L   T W F       P   P   N   V
+          I   L   Y   Y   P   P   U   F   U                  I   Y   Y   P   P   F   F   U   L               I   L   F   F   F   P   Y   N   N
+          I   L   L   Y   P   P   U   U   U                  I   Y   P   P   P   F   U   U   L               I   L   L   F   Y   Y   Y   Y   N
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  B09-010                                 PENTA 9    B09-011                                 PENTA 9   B09-012                               PENTA 9
+
+  Pieces: F I L N P U V W Y                          Pieces: F I L N T U V W Y                         Pieces: F I L P T U V W Y
+
+
+
+          I   V   V   V W W U         U   L                  I   T   T   T   Y   Y   Y   Y W                 I   T   T   T W W U         U   U
+          I   V   N W W F         F   U   L                  I   L   T   U   U   U   Y W W                   I   V   T W W Y         U   F   U
+          I   V   N W F       F   U   U   L                  I   L   T   U   F   U W W V                     I   V   T W Y       Y   F   F   F
+          I   N   N   P   P   F   Y   L   L                  I   L   F   F   F   N   N   N   V               I   V   V   V   L   Y   F   P   P
+          I   N   P   P   P   Y   Y   Y   Y                  I   L   L   F   N   N   V   V   V               I   L   L   L   L   Y   P   P   P
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  B09-013                                 PENTA 9    B09-014                                 PENTA 9   B09-015                               PENTA 9
+
+  Pieces: F I N P T U V W Y                          Pieces: F L N P T U V W Y                         Pieces: I L N P T U V W Y
+
+
+
+          I   T   T   T   F   U   U   P   P                 T    T   T   V   V   V   F   U   U               I   T   T   T W W U         U   U
+          I   Y   T   F   F   F   U   P   P                 L    T   Y   V   N   F   F   F   U               I   V   T W W Y         U   N   U
+          I   Y   T   F W U       U   P   V                 L    T   Y   V   N   F W U       U               I   V   T W Y       Y   P   N   N
+          I   Y   Y W W N         N   N   V                 L    Y   Y   N   N W W P         P               I   V   V   V   L   Y   P   P   N
+          I   Y W W N         N   V   V   V                 L    L   Y   N W W P         P   P               I   L   L   L   L   Y   P   P   N
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 223
+<PARSED TEXT FOR PAGE: 224 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  B09-016                                 PENTA 9    B09-017                                 PENTA 9   B09-018                               PENTA 9
+
+  Pieces: F I L N P T U X Y                          Pieces: F I L N P T V X Y                         Pieces: F I L N P U V X Y
+
+
+
+          I   T   T   T   N   N   N   F   Y                  I   T   T   T   X   L   L   L   L               I   V   V   V   N   N   X   L   L
+          I   L   T   N   N   F   F   F   Y                  I   Y   T   X   X   X   P   P   L               I   V   N   N   N   X   X   X   L
+          I   L   T   X   U   U   F   Y   Y                  I   Y   T   F   X   P   P   P   V               I   V   P   U   U   U   X   F   L
+          I   L   X   X   X   U   P   P   Y                  I   Y   Y   F   F   N   N   N   V               I   P   P   U   Y   U   F   F   L
+          I   L   L   X   U   U   P   P   P                  I   Y   F   F   N   N   V   V   V               I   P   P   Y   Y   Y   Y   F   F
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  B09-019                                 PENTA 9    B09-020                                 PENTA 9   B09-021                               PENTA 9
+
+  Pieces: F I L N T U V X Y                          Pieces: F I L P T U V X Y                         Pieces: F I N P T U V X Y
+
+
+
+          I   V   V   V   X   F   F   U   U                  I   T   T   T   X   U   U   P   P               I   T   T   T   X   U   U   P   P
+          I   V   N   X   X   X   F   F   U                  I   L   T   X   X   X   U   P   P               I   Y   T   X   X   X   U   P   P
+          I   V   N   T   X   Y   F   U   U                  I   L   T   F   X   U   U   P   V               I   Y   T   F   X   U   U   P   V
+          I   N   N   T   Y   Y   Y   Y   L                  I   L   F   F   Y   Y   Y   Y   V               I   Y   Y   F   F   N   N   N   V
+          I   N   T   T   T   L   L   L   L                  I   L   L   F   F   Y   V   V   V               I   Y   F   F   N   N   V   V   V
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  B09-022                                 PENTA 9    B09-023                                 PENTA 9   B09-024                               PENTA 9
+
+  Pieces: F L N P T U V X Y                          Pieces: I L N P T U V X Y                         Pieces: F I L N P T W X Y
+
+
+
+         T    T   T   X   U   U   V   V   V                  I   V   V   V   Y   L   L   L   L               I   T   T   T   N   N   N   P   P
+         Y    T   X   X   X   U   V   N   L                  I   V   N   Y   Y   Y   Y   X   L               I   L   T   N   N   F   F   P   P
+         Y    T   F   X   U   U   V   N   L                  I   V   N   T   P   P   X   X   X               I   L   T   X   F   F W W P
+         Y    Y   F   F   P   P   N   N   L                  I   N   N   T   P   P   U   X   U               I   L   X   X   X   F   Y W W
+         Y    F   F   P   P   P   N   L   L                  I   N   T   T   T   P   U   U   U               I   L   L   X   Y   Y   Y   Y W
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  B09-025                                 PENTA 9    B09-026                                 PENTA 9   B09-027                               PENTA 9
+
+  Pieces: F I L N P U W X Y                          Pieces: F I L N T U W X Y                         Pieces: F I L P T U W X Y
+
+
+
+          I   W W N       N   N   P   P   P                  I   T   T   T   X   L   L   L   L               I   T   T   T W W U         U   U
+          I   Y W W F         N   N   P   P                  I   Y   T   X   X   X W W       L               I   Y   T W W X         U   F   U
+          I   Y   Y W F       F   X   U   U                  I   Y   T   F   X W W U         U               I   Y   T W X       X   X   F   F
+          I   Y   L   F   F   X   X   X   U                  I   Y   Y   F   F W N       N   U               I   Y   Y   P   P   X   F   F   L
+          I   Y   L   L   L   L   X   U   U                  I   Y   F   F   N   N   N   U   U               I   Y   P   P   P   L   L   L   L
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 224
+<PARSED TEXT FOR PAGE: 225 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+ANSWERS | COMPLETE 3000 / PENTA 9
+
+
+
+
+  B09-028                                 PENTA 9    B09-029                                 PENTA 9   B09-030                               PENTA 9
+
+  Pieces: F L N P T U W X Y                          Pieces: I L N P T U W X Y                         Pieces: F I L N P V W X Y
+
+
+
+         T    T   T W W F         F   P   P                  I   T   T   T W W X         U   U               I   V   V   V   X   L   L   L   L
+          L   T W W F         F   P   P   P                  I   L   T W W X         X   X   U               I   V W X       X   X   F   N   L
+          L   T W N       N   F   X   U   U                  I   L   T W N       N   X   U   U               I   V W W X         F   F   N   N
+          L   N   N   N   Y   X   X   X   U                  I   L   N   N   N   Y   P   P   P               I   P   P W W Y         F   F   N
+          L   L   Y   Y   Y   Y   X   U   U                  I   L   L   Y   Y   Y   Y   P   P               I   P   P   P   Y   Y   Y   Y   N
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  B09-031                                 PENTA 9    B09-032                                 PENTA 9   B09-033                               PENTA 9
+
+  Pieces: F I L P T V W X Y                          Pieces: F I N P T V W X Y                         Pieces: F L N P T V W X Y
+
+
+
+          I   T   T   T   Y   Y   Y   Y   F                  I   V   V   V   X   Y   Y   Y   Y               T   T   T   X W W V         V   V
+          I   L   T W W Y         F   F   F                  I   V   N   X   X   X   Y W W                   L   T   X   X   X W W N         V
+          I   L   T   X W W V         F   P                  I   V   N   T   X   F W W P                     L   T   F   X   P   P W N       V
+          I   L   X   X   X W V       P   P                  I   N   N   T   F   F W P       P               L   F   F   P   P   P   Y   N   N
+          I   L   L   X   V   V   V   P   P                  I   N   T   T   T   F   F   P   P               L   L   F   F   Y   Y   Y   Y   N
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  B09-034                                 PENTA 9    B09-035                                 PENTA 9   B09-036                               PENTA 9
+
+  Pieces: I L N P T V W X Y                          Pieces: F I L N U V W X Y                         Pieces: F I L P U V W X Y
+
+
+
+          I   T   T   T   Y   Y   Y   Y W                    I   V   V   V   F   L   L   L   L               I   V   V   V   X   Y   Y   Y   Y
+          I   L   T   P   P   P   Y W W                      I   V   N W F       F   F   X   L               I   V W X       X   X   Y   L   L
+          I   L   T   X   P   P W W V                        I   V   N W W F         X   X   X               I   V W W X         F   U   U   L
+          I   L   X   X   X   N   N   N   V                  I   N   N   Y W W U         X   U               I   P   P W W F         F   U   L
+          I   L   L   X   N   N   V   V   V                  I   N   Y   Y   Y   Y   U   U   U               I   P   P   P   F   F   U   U   L
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+  B09-037                                 PENTA 9    B09-038                                 PENTA 9   B09-039                               PENTA 9
+
+  Pieces: F L N P U V W X Y                          Pieces: F L N T U V W X Y                         Pieces: F L P T U V W X Y
+
+
+
+         V    V   V   X   Y   Y   Y   Y   N                 T    T   T   N   N   L   L   L   L               T   T   T W W X         P   P   P
+         V    P   X   X   X   Y W W N                       Y    T W W N         N   N   X   L               V   T W W X         X   X   P   P
+         V    P   P   X   F W W N         N                 Y    T   F W W V         X   X   X               V   T W F       F   X   U   U   U
+          L   P   P   F   F W U       N   U                 Y    Y   F   F W V       U   X   U               V   V   V   L   F   F   U   Y   U
+          L   L   L   L   F   F   U   U   U                 Y    F   F   V   V   V   U   U   U               L   L   L   L   F   Y   Y   Y   Y
+
+
+
+  SOLUTION / LEVEL 4                                 SOLUTION / LEVEL 4                                SOLUTION / LEVEL 4
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                               ANSWERS • 225

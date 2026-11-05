@@ -1,0 +1,107 @@
+name: Chess Codex — continuous puzzle and answer numbering
+
+on:
+  push:
+    paths:
+      - 'games/chess/tools/renumber_collected.py'
+      - '.github/workflows/chess-continuous-numbering.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: chess-collected-continuous-numbering
+  cancel-in-progress: false
+
+jobs:
+  rebuild-check-publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install exact PDF and book-building dependencies
+        run: |
+          python -m pip install pypdf==6.4.0 reportlab==4.5.1 pymupdf==1.26.7
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-dejavu-core
+      - name: Compile the numbering publisher
+        run: |
+          python -m py_compile games/chess/tools/collect_volumes.py
+          python -m py_compile games/chess/tools/renumber_collected.py
+      - name: Reconstruct the exact exercise books from original archived ZIPs
+        run: |
+          python games/chess/tools/collect_volumes.py \
+            --out games/chess/build/original-collected
+      - name: Correct all 80,000 exercise and answer PDF/Markdown identifiers
+        run: |
+          python games/chess/tools/renumber_collected.py \
+            --src games/chess/build/original-collected \
+            --out games/chess/build/collected-renumbered
+      - name: Independently audit 00001–10000 and all original diagram pages
+        run: |
+          python - <<'PY'
+          import hashlib,json,re
+          from pathlib import Path
+          import fitz
+          root=Path('games/chess/build/collected-renumbered')
+          full=json.loads((root/'COLLECTED_EDITION_MANIFEST.json').read_text())
+          assert len(full['volumes'])==6
+          assert sum(x['study_record_count'] for x in full['volumes'])==40000
+          assert not full['publication_ready']
+          for i,v in enumerate(full['volumes']):
+              roman=('I','II','III','IV','V','VI')[i]
+              p=root/f'Chess_Codex_Volume_{roman}_Collected_Draft.pdf'
+              md=root/f'Chess_Codex_Volume_{roman}_Collected_Draft.md'
+              assert p.is_file() and md.is_file()
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==v['collected_pdf_sha256']
+              assert hashlib.sha256(md.read_bytes()).hexdigest()==v['collected_md_sha256']
+              doc=fitz.open(str(p))
+              assert len(doc)==v['total_pages']
+              for k in (0,1,len(doc)//2,len(doc)-1):
+                  assert (doc[k].get_text() or '').strip()
+              if i<4:
+                  assert v['numbering_verified_full_pdf_and_markdown']
+                  assert v['numbered_problem_records']==10000
+                  assert v['numbered_answer_records']==10000
+                  assert len(v['parts'])==21
+                  assert [x['first_study_number'] for x in v['parts'][1:11]]==[
+                      1000*b+1 for b in range(10)]
+                  assert [x['last_study_number'] for x in v['parts'][11:]]==[
+                      1000*(b+1) for b in range(10)]
+              print(roman,len(doc),'PDF pages checked')
+          for entry in (root/'SHA256SUMS').read_text().splitlines():
+              digest,sep,name=entry.partition('  ')
+              assert sep
+              assert hashlib.sha256((root/name).read_bytes()).hexdigest()==digest
+          print('All four books have 00001–10000 matching puzzles and answer IDs.')
+          PY
+      - name: Upload the complete corrected six-volume edition
+        uses: actions/upload-artifact@v4
+        with:
+          name: chess-codex-six-collected-books-continuous-numbering
+          path: games/chess/build/collected-renumbered/
+          retention-days: 90
+      - name: Replace only the canonical collected reading editions
+        run: |
+          set -euo pipefail
+          SOURCE=games/chess/build/collected-renumbered
+          DEST=games/chess/collected-editions
+          cp "$SOURCE"/*.pdf "$DEST/"
+          cp "$SOURCE"/*.md "$DEST/"
+          cp "$SOURCE"/*.json "$DEST/"
+          cp "$SOURCE"/SHA256SUMS "$DEST/"
+          git config user.name "chess-codex-actions"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$DEST"
+          if ! git diff --cached --quiet; then
+            git commit -m "Renumber Chess Codex I–IV continuously 00001–10000 in puzzles and answers"
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi

@@ -56,3 +56,22 @@ These results are reported by the recovered book. The source project's original 
 Printed IDs in the four originals were checked directly: 500 IDs in each starter PDF, 3,000 IDs in each complete PDF; complete edition includes 746 `B` IDs and 2,254 `A` IDs.
 
 Exact original binary copies remain accessible in the ChatGPT conversation where this recovery took place. Preserve them until the binary upload gap is closed.
+
+## Recovered page-ordered text exports in GitHub
+
+All four books have page-ordered UTF-8 text snapshots in GitHub, checked for distinct puzzle IDs and complete page ranges. These text files preserve textual labels, piece selections and the text extraction of printed solutions; they do **not** preserve the original PDF artwork exactly.
+
+- [Starter 500 — Challenges (50 pages)](data/Katamino_Starter_500_Challenges.extracted.txt)
+- [Starter 500 — Solutions (50 pages)](data/Katamino_Starter_500_Solutions.extracted.txt)
+- [Full 3,000 — Challenge text, parts 01–07](data/complete-3000/)
+- [Full 3,000 — Solution text, parts 01–08](data/complete-3000/)
+- [Audit program for the four original PDF files](source/audit_recovered_pdfs.py)
+
+**Checks on the committed text export:** starter challenge and solution records each contain exactly 500 unique IDs; extended challenge and solution records each contain exactly 3,000 unique IDs. All 50 or 257 original page numbers are covered, with no overlaps within either edition's export. The starter records are a subset of the extended edition.
+
+To audit original PDF bytes when you have downloaded them to one folder:
+
+```bash
+python -m pip install pymupdf
+python games/katamino/source/audit_recovered_pdfs.py /path/to/extracted/pdfs
+```

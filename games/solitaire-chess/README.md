@@ -28,9 +28,11 @@ Board: 4×4. Inventory: king ×1, queen ×1, rook ×2, bishop ×2, knight ×2, p
 - Across four to ten pieces, the inventory-constrained total is 6,684,306,720 raw arrangements, or 3,342,155,040 up to horizontal reflection. These are **not counts of solvable arrangements**.
 - No claim is made that the generated cards do not incidentally overlap official cards.
 
-## Distribution status
+## Download the GitHub edition
 
-The machine-readable text archives are committed here. Previously generated large **PDF and ZIP binaries have not been pushed to GitHub** using this connector. Their original filenames and available checksums are recorded in [DISTRIBUTION.md](DISTRIBUTION.md). The ChatGPT conversation contains downloadable copies. Do not mistake indexed/distributed files for committed GitHub blobs.
+**[Capture Atlas v3 — 20 downloadable release assets](https://github.com/SaridakisStamatisChristos/boardgames/releases/tag/capture-atlas-28000-v3)**. The release contains the complete 28,000-card deck, puzzle book, answer key, all seven individual 4–10-piece decks and solutions, the full puzzle CSV, and the exhaustive 380,390-position four-piece archive.
+
+A [successful verification-and-build workflow](https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42032236673) independently replayed every capture sequence and re-enumerated the four-piece universe. The full catalog is **byte-for-byte identical** to the original catalog (SHA-256 verified). These GitHub PDF files were freshly rendered from the archived positions; they are **not bitwise copies** of the original ChatGPT PDFs. Original large PDF/ZIP binary checksums and untransferred originals are documented in [DISTRIBUTION.md](DISTRIBUTION.md).
 
 ## Folders
 

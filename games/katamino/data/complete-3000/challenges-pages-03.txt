@@ -1,0 +1,3440 @@
+# Katamino_All_3000_Challenges.pdf — extracted text, part 3
+
+Page-order text export, NOT original PDF graphics or binary. Page markers preserved.
+
+<PARSED TEXT FOR PAGE: 83 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-065-F                         PENTA 7          A07-065-L                           PENTA 7   A07-065-P                           PENTA 7
+
+  Pieces: F L P T V W Y                              Pieces: F L P T V W Y                         Pieces: F L P T V W Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+
+
+                                                                L
+                     F   F                                      L
+                 F   F                                          L                                                      P   P
+                     F                                          L   L                                                  P   P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+  A07-066-F                         PENTA 7          A07-066-N                           PENTA 7   A07-066-P                           PENTA 7
+
+  Pieces: F N P T V W Y                              Pieces: F N P T V W Y                         Pieces: F N P T V W Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+                         F   F
+                     F   F                                          N
+                         F                                          N
+                                                                N   N                                                  P   P   P
+                                                                N                                                          P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+  A07-067-I                         PENTA 7          A07-067-N                           PENTA 7   A07-067-P                           PENTA 7
+
+  Pieces: I N P T V W Y                              Pieces: I N P T V W Y                         Pieces: I N P T V W Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+             I
+             I
+             I                                                           N   N
+             I                                                               N   N   N                         P   P
+             I                                                                                                 P   P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+  A07-068-L                         PENTA 7          A07-068-N                           PENTA 7   A07-068-P                           PENTA 7
+
+  Pieces: L N P T V W Y                              Pieces: L N P T V W Y                         Pieces: L N P T V W Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+                                                                             N
+                                                                         N   N
+                                                                         N                                                     P
+                             L                                           N                                                     P   P
+                 L   L   L   L                                                                                                 P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                     CHALLENGES • 83
+<PARSED TEXT FOR PAGE: 84 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-069-F                         PENTA 7          A07-069-L                               PENTA 7   A07-069-N                         PENTA 7
+
+  Pieces: F L N U V W Y                              Pieces: F L N U V W Y                             Pieces: F L N U V W Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                        F                                                                L
+                    F   F   F                                                            L                          N
+                    F                                                                    L                          N
+                                                                                     L   L                      N   N
+                                                                                                                N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-070-F                         PENTA 7          A07-070-L                               PENTA 7   A07-070-P                         PENTA 7
+
+  Pieces: F L P U V W Y                              Pieces: F L P U V W Y                             Pieces: F L P U V W Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                             L   L   L   L
+                                                                                         L
+                            F
+                            F   F                                                                               P   P
+                        F   F                                                                                   P   P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-071-I                         PENTA 7          A07-071-L                               PENTA 7   A07-071-P                         PENTA 7
+
+  Pieces: I L P U V W Y                              Pieces: I L P U V W Y                             Pieces: I L P U V W Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+             I                                                                                                              P    P   P
+             I                                                                                                              P    P
+             I
+             I                                                      L
+             I                                                      L    L   L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-072-F                         PENTA 7          A07-072-N                               PENTA 7   A07-072-P                         PENTA 7
+
+  Pieces: F N P U V W Y                              Pieces: F N P U V W Y                             Pieces: F N P U V W Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                        F                                                                                                   P    P   P
+                    F   F   F                                       N                                                            P   P
+                    F                                               N
+                                                                N   N
+                                                                N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                         CHALLENGES • 84
+<PARSED TEXT FOR PAGE: 85 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-073-L                            PENTA 7       A07-073-N                           PENTA 7   A07-073-P                            PENTA 7
+
+  Pieces: L N P U V W Y                              Pieces: L N P U V W Y                         Pieces: L N P U V W Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+                       L   L   L   L
+                       L                                            N
+                                                                    N                                                           P
+                                                                N   N                                                           P   P
+                                                                N                                                               P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+  A07-074-F                            PENTA 7       A07-074-N                           PENTA 7   A07-074-T                            PENTA 7
+
+  Pieces: F N T U V W Y                              Pieces: F N T U V W Y                         Pieces: F N T U V W Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+                                                                                                            T
+                                                                                 N                          T   T   T
+                           F                                                     N   N                      T
+                       F   F   F                                                     N
+                               F                                                     N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+  A07-075-F                            PENTA 7       A07-075-P                           PENTA 7   A07-075-T                            PENTA 7
+
+  Pieces: F P T U V W Y                              Pieces: F P T U V W Y                         Pieces: F P T U V W Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+                                                                                                                        T   T   T
+                                                                                                                            T
+                               F                                                                                            T
+                           F   F                                P   P
+                               F   F                            P   P    P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+  A07-076-I                            PENTA 7       A07-076-P                           PENTA 7   A07-076-T                            PENTA 7
+
+  Pieces: I P T U V W Y                              Pieces: I P T U V W Y                         Pieces: I P T U V W Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+             I                                                                                                  T   T   T
+             I                                                                                                      T
+             I                                                                                                      T
+             I                                                                   P   P
+             I                                                               P   P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                      CHALLENGES • 85
+<PARSED TEXT FOR PAGE: 86 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-077-L                          PENTA 7         A07-077-P                               PENTA 7   A07-077-T                            PENTA 7
+
+  Pieces: L P T U V W Y                              Pieces: L P T U V W Y                             Pieces: L P T U V W Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                                     P   P                      T   T   T
+                                                                                 P   P   P                          T
+                                                                                                                    T
+                         L
+             L   L   L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-078-F                          PENTA 7         A07-078-I                               PENTA 7   A07-078-L                            PENTA 7
+
+  Pieces: F I L P U X Y                              Pieces: F I L P U X Y                             Pieces: F I L P U X Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                I
+                                                                I
+                             F                                  I
+                         F   F   F                              I                                                   L
+                                 F                              I                                                   L   L   L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-079-F                          PENTA 7         A07-079-L                               PENTA 7   A07-079-N                            PENTA 7
+
+  Pieces: F L N P U X Y                              Pieces: F L N P U X Y                             Pieces: F L N P U X Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                             L   L   L   L
+                             F                                                           L                                          N
+                         F   F                                                                                                      N   N
+                             F   F                                                                                                      N
+                                                                                                                                        N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-080-I                          PENTA 7         A07-080-L                               PENTA 7   A07-080-N                            PENTA 7
+
+  Pieces: I L N P U X Y                              Pieces: I L N P U X Y                             Pieces: I L N P U X Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+             I
+             I
+             I
+             I                                                      L                                                       N   N   N
+             I                                                      L    L   L   L                                                  N   N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                          CHALLENGES • 86
+<PARSED TEXT FOR PAGE: 87 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-081-F                             PENTA 7      A07-081-I                               PENTA 7   A07-081-P                           PENTA 7
+
+  Pieces: F I P T U X Y                              Pieces: F I P T U X Y                             Pieces: F I P T U X Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                I
+                                                                I
+                        F                                       I
+                        F   F                                   I                                                                  P   P
+                    F   F                                       I                                                              P   P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-082-F                             PENTA 7      A07-082-L                               PENTA 7   A07-082-P                           PENTA 7
+
+  Pieces: F L P T U X Y                              Pieces: F L P T U X Y                             Pieces: F L P T U X Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                        F   F                                                                                                      P   P
+                    F   F                                       L                                                              P   P   P
+                        F                                       L
+                                                                L
+                                                                L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-083-L                             PENTA 7      A07-083-N                               PENTA 7   A07-083-P                           PENTA 7
+
+  Pieces: L N P T U X Y                              Pieces: L N P T U X Y                             Pieces: L N P T U X Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                                                                          P
+                                                                                                                      P   P
+                                                                                                                      P   P
+                                    L                                    N   N   N
+                        L   L   L   L                               N    N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-084-F                             PENTA 7      A07-084-L                               PENTA 7   A07-084-P                           PENTA 7
+
+  Pieces: F L P T V X Y                              Pieces: F L P T V X Y                             Pieces: F L P T V X Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+
+
+                                                                                                                                   P
+                    F                                                                                                          P   P
+                    F   F                                                                L                                     P   P
+                F   F                                                        L   L   L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                         CHALLENGES • 87
+<PARSED TEXT FOR PAGE: 88 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-085-F                         PENTA 7          A07-085-L                               PENTA 7   A07-085-N                           PENTA 7
+
+  Pieces: F L N U V X Y                              Pieces: F L N U V X Y                             Pieces: F L N U V X Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                                         L
+                                                                                         L                          N
+                     F                                                                   L                          N
+                     F   F                                                           L   L                      N   N
+                 F   F                                                                                          N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-086-F                         PENTA 7          A07-086-I                               PENTA 7   A07-086-P                           PENTA 7
+
+  Pieces: F I P U V X Y                              Pieces: F I P U V X Y                             Pieces: F I P U V X Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                I
+                     F                                          I
+                     F   F                                      I
+                 F   F                                          I                                                              P   P   P
+                                                                I                                                                  P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-087-F                         PENTA 7          A07-087-N                               PENTA 7   A07-087-P                           PENTA 7
+
+  Pieces: F N P U V X Y                              Pieces: F N P U V X Y                             Pieces: F N P U V X Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                                                                               P   P   P
+                                                                    N                                                              P   P
+                     F                                              N
+                     F   F                                      N   N
+                 F   F                                          N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-088-L                         PENTA 7          A07-088-N                               PENTA 7   A07-088-P                           PENTA 7
+
+  Pieces: L N P U V X Y                              Pieces: L N P U V X Y                             Pieces: L N P U V X Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                                                                               P   P   P
+                                                                                                                               P   P
+
+
+             L                                                           N   N   N
+             L   L   L   L                                                       N   N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                         CHALLENGES • 88
+<PARSED TEXT FOR PAGE: 89 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-089-F                              PENTA 7     A07-089-L                           PENTA 7   A07-089-T                        PENTA 7
+
+  Pieces: F L T U V X Y                              Pieces: F L T U V X Y                         Pieces: F L T U V X Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+                                                                         L   L   L   L
+                 F                                                                   L                              T   T   T
+                 F   F                                                                                                  T
+             F   F                                                                                                      T
+
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+  A07-090-L                              PENTA 7     A07-090-N                           PENTA 7   A07-090-T                        PENTA 7
+
+  Pieces: L N T U V X Y                              Pieces: L N T U V X Y                         Pieces: L N T U V X Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+                         L   L   L   L
+                                     L                              N
+                                                                    N                                               T
+                                                                N   N                                               T
+                                                                N                                               T   T   T
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+  A07-091-L                              PENTA 7     A07-091-P                           PENTA 7   A07-091-T                        PENTA 7
+
+  Pieces: L P T U V X Y                              Pieces: L P T U V X Y                         Pieces: L P T U V X Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+                                                                                                            T   T   T
+             L                                                                                                  T
+             L                                                                   P                              T
+             L                                                                   P   P
+             L   L                                                               P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+  A07-092-F                              PENTA 7     A07-092-L                           PENTA 7   A07-092-P                        PENTA 7
+
+  Pieces: F L P T W X Y                              Pieces: F L P T W X Y                         Pieces: F L P T W X Y
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+                         F   F
+                     F   F                                      L
+                         F                                      L
+                                                                L                                                           P   P
+                                                                L   L                                                   P   P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                      CHALLENGES • 89
+<PARSED TEXT FOR PAGE: 90 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-093-L                             PENTA 7      A07-093-P                      PENTA 7   A07-093-U                       PENTA 7
+
+  Pieces: L P U V W X Y                              Pieces: L P U V W X Y                    Pieces: L P U V W X Y
+  Keep the colored piece fixed                       Keep the colored piece fixed             Keep the colored piece fixed
+
+
+                                    L                                                                                 U   U
+                                    L                                                                                     U
+                                    L                                                                                 U   U
+                                L   L                           P   P
+                                                                P   P    P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                         GUIDED / LEVEL 3
+
+
+
+
+  A07-094-F                             PENTA 7      A07-094-I                      PENTA 7   A07-094-L                       PENTA 7
+
+  Pieces: F I L N T U Z                              Pieces: F I L N T U Z                    Pieces: F I L N T U Z
+  Keep the colored piece fixed                       Keep the colored piece fixed             Keep the colored piece fixed
+
+
+                            F                                   I
+                        F   F   F                               I                                         L
+                        F                                       I                                         L
+                                                                I                                         L
+                                                                I                                         L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                         GUIDED / LEVEL 3
+
+
+
+
+  A07-095-F                             PENTA 7      A07-095-I                      PENTA 7   A07-095-L                       PENTA 7
+
+  Pieces: F I L P T U Z                              Pieces: F I L P T U Z                    Pieces: F I L P T U Z
+  Keep the colored piece fixed                       Keep the colored piece fixed             Keep the colored piece fixed
+
+
+                                                                I
+                                                                I                                         L
+                        F                                       I                                         L
+                    F   F                                       I                                         L
+                        F   F                                   I                                         L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                         GUIDED / LEVEL 3
+
+
+
+
+  A07-096-F                             PENTA 7      A07-096-L                      PENTA 7   A07-096-N                       PENTA 7
+
+  Pieces: F L N P T U Z                              Pieces: F L N P T U Z                    Pieces: F L N P T U Z
+  Keep the colored piece fixed                       Keep the colored piece fixed             Keep the colored piece fixed
+
+
+                                                                                                                  N   N   N
+                                                                L                                             N   N
+                    F   F                                       L
+                F   F                                           L
+                    F                                           L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                         GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                CHALLENGES • 90
+<PARSED TEXT FOR PAGE: 91 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-097-F                         PENTA 7          A07-097-I                       PENTA 7   A07-097-L                           PENTA 7
+
+  Pieces: F I L N P V Z                              Pieces: F I L N P V Z                     Pieces: F I L N P V Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+                            F                                   I                                                          L   L
+                        F   F   F                               I                                                              L
+                        F                                       I                                                              L
+                                                                I                                                              L
+                                                                I
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                          GUIDED / LEVEL 3
+
+
+
+
+  A07-098-F                         PENTA 7          A07-098-I                       PENTA 7   A07-098-L                           PENTA 7
+
+  Pieces: F I L N T V Z                              Pieces: F I L N T V Z                     Pieces: F I L N T V Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+                                                                I
+                                                                I                                          L
+                        F   F                                   I                                          L
+                    F   F                                       I                                          L
+                        F                                       I                                          L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                          GUIDED / LEVEL 3
+
+
+
+
+  A07-099-F                         PENTA 7          A07-099-L                       PENTA 7   A07-099-N                           PENTA 7
+
+  Pieces: F L N P T V Z                              Pieces: F L N P T V Z                     Pieces: F L N P T V Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+
+
+                    F                                           L
+                    F   F   F                                   L
+                        F                                       L                                          N   N
+                                                                L   L                                          N   N   N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                          GUIDED / LEVEL 3
+
+
+
+
+  A07-100-I                         PENTA 7          A07-100-L                       PENTA 7   A07-100-N                           PENTA 7
+
+  Pieces: I L N P T V Z                              Pieces: I L N P T V Z                     Pieces: I L N P T V Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+             I                                                               L   L
+             I                                                                   L
+             I                                                                   L
+             I                                                                   L                                 N   N
+             I                                                                                                         N   N   N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                          GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                 CHALLENGES • 91
+<PARSED TEXT FOR PAGE: 92 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-101-F                              PENTA 7     A07-101-I                      PENTA 7   A07-101-N                        PENTA 7
+
+  Pieces: F I N P U V Z                              Pieces: F I N P U V Z                    Pieces: F I N P U V Z
+  Keep the colored piece fixed                       Keep the colored piece fixed             Keep the colored piece fixed
+
+
+                             F                                  I
+                             F   F                              I
+                         F   F                                  I
+                                                                I                                                  N   N
+                                                                I                                          N   N   N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                         GUIDED / LEVEL 3
+
+
+
+
+  A07-102-F                              PENTA 7     A07-102-L                      PENTA 7   A07-102-N                        PENTA 7
+
+  Pieces: F L N P U V Z                              Pieces: F L N P U V Z                    Pieces: F L N P U V Z
+  Keep the colored piece fixed                       Keep the colored piece fixed             Keep the colored piece fixed
+
+
+
+
+                                 F
+                             F   F   F                                                                         N   N
+                             F                                               L                         N   N   N
+                                                                L   L    L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                         GUIDED / LEVEL 3
+
+
+
+
+  A07-103-F                              PENTA 7     A07-103-L                      PENTA 7   A07-103-N                        PENTA 7
+
+  Pieces: F L N T U V Z                              Pieces: F L N T U V Z                    Pieces: F L N T U V Z
+  Keep the colored piece fixed                       Keep the colored piece fixed             Keep the colored piece fixed
+
+
+                                                                                                                   N   N   N
+                                                                L                                              N   N
+                     F                                          L
+                 F   F                                          L
+                     F   F                                      L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                         GUIDED / LEVEL 3
+
+
+
+
+  A07-104-I                              PENTA 7     A07-104-L                      PENTA 7   A07-104-N                        PENTA 7
+
+  Pieces: I L N T U V Z                              Pieces: I L N T U V Z                    Pieces: I L N T U V Z
+  Keep the colored piece fixed                       Keep the colored piece fixed             Keep the colored piece fixed
+
+
+             I
+             I                                                      L
+             I                                                      L
+             I                                                      L                                          N   N
+             I                                                      L    L                                         N   N   N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                         GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                 CHALLENGES • 92
+<PARSED TEXT FOR PAGE: 93 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-105-F                         PENTA 7          A07-105-L                           PENTA 7   A07-105-P                           PENTA 7
+
+  Pieces: F L P T U V Z                              Pieces: F L P T U V Z                         Pieces: F L P T U V Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+                                                                    L    L   L   L                                             P   P
+                                                                                 L                                             P   P
+                           F                                                                                                   P
+                       F   F   F
+                       F
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+  A07-106-F                         PENTA 7          A07-106-N                           PENTA 7   A07-106-P                           PENTA 7
+
+  Pieces: F N P T U V Z                              Pieces: F N P T U V Z                         Pieces: F N P T U V Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+                       F   F
+                           F   F                                    N
+                           F                                        N
+                                                                N   N                                                          P   P
+                                                                N                                                          P   P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+  A07-107-I                         PENTA 7          A07-107-N                           PENTA 7   A07-107-P                           PENTA 7
+
+  Pieces: I N P T U V Z                              Pieces: I N P T U V Z                         Pieces: I N P T U V Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+             I                                                           N   N   N
+             I                                                                   N   N
+             I                                                                                                     P
+             I                                                                                                 P   P
+             I                                                                                                 P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+  A07-108-L                         PENTA 7          A07-108-N                           PENTA 7   A07-108-P                           PENTA 7
+
+  Pieces: L N P T U V Z                              Pieces: L N P T U V Z                         Pieces: L N P T U V Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+                                                                                                                               P   P
+             L                                                                                                                 P   P
+             L                                                                                                                 P
+             L                                                               N   N   N
+             L   L                                                       N   N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                     CHALLENGES • 93
+
+<PARSED TEXT FOR PAGE: 94 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-109-F                         PENTA 7          A07-109-L                      PENTA 7   A07-109-N                          PENTA 7
+
+  Pieces: F L N P T W Z                              Pieces: F L N P T W Z                    Pieces: F L N P T W Z
+  Keep the colored piece fixed                       Keep the colored piece fixed             Keep the colored piece fixed
+
+
+                                                                                                                 N   N   N
+                                                                L                                            N   N
+                     F                                          L
+                 F   F                                          L
+                     F   F                                      L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                         GUIDED / LEVEL 3
+
+
+
+
+  A07-110-I                         PENTA 7          A07-110-L                      PENTA 7   A07-110-N                          PENTA 7
+
+  Pieces: I L N P T W Z                              Pieces: I L N P T W Z                    Pieces: I L N P T W Z
+  Keep the colored piece fixed                       Keep the colored piece fixed             Keep the colored piece fixed
+
+
+             I
+             I                                                      L
+             I                                                      L
+             I                                                      L                                        N   N
+             I                                                      L    L                                       N   N   N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                         GUIDED / LEVEL 3
+
+
+
+
+  A07-111-F                         PENTA 7          A07-111-L                      PENTA 7   A07-111-N                          PENTA 7
+
+  Pieces: F L N P U W Z                              Pieces: F L N P U W Z                    Pieces: F L N P U W Z
+  Keep the colored piece fixed                       Keep the colored piece fixed             Keep the colored piece fixed
+
+
+
+
+                                                                L                                                        N
+                 F                                              L                                                        N   N
+                 F   F   F                                      L                                                            N
+                     F                                          L   L                                                        N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                         GUIDED / LEVEL 3
+
+
+
+
+  A07-112-F                         PENTA 7          A07-112-L                      PENTA 7   A07-112-P                          PENTA 7
+
+  Pieces: F L P T V W Z                              Pieces: F L P T V W Z                    Pieces: F L P T V W Z
+  Keep the colored piece fixed                       Keep the colored piece fixed             Keep the colored piece fixed
+
+
+
+
+                     F                                          L
+                     F   F                                      L
+                 F   F                                          L                                                        P   P
+                                                                L   L                                                P   P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                         GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                CHALLENGES • 94
+<PARSED TEXT FOR PAGE: 95 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-113-L                              PENTA 7     A07-113-N                               PENTA 7   A07-113-P                           PENTA 7
+
+  Pieces: L N P T V W Z                              Pieces: L N P T V W Z                             Pieces: L N P T V W Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                                                                                   P   P
+             L                                                                                                                 P   P   P
+             L
+             L                                                     N     N
+             L   L                                                       N   N   N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-114-L                              PENTA 7     A07-114-N                               PENTA 7   A07-114-P                           PENTA 7
+
+  Pieces: L N P U V W Z                              Pieces: L N P U V W Z                             Pieces: L N P U V W Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+
+
+                                                                                                                                       P
+                                                                                                                                   P   P
+             L                                                               N   N                                                 P   P
+             L   L   L   L                                                       N   N   N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-115-F                              PENTA 7     A07-115-L                               PENTA 7   A07-115-N                           PENTA 7
+
+  Pieces: F L N P U X Z                              Pieces: F L N P U X Z                             Pieces: F L N P U X Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                 F   F
+                             F   F                                                       L                          N
+                                 F                                                       L                      N   N
+                                                                                         L                      N
+                                                                                     L   L                      N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-116-I                              PENTA 7     A07-116-L                               PENTA 7   A07-116-N                           PENTA 7
+
+  Pieces: I L N P U X Z                              Pieces: I L N P U X Z                             Pieces: I L N P U X Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+             I
+             I
+             I
+             I                                                     L                                                      N    N   N
+             I                                                     L     L   L   L                                                 N   N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                         CHALLENGES • 95
+<PARSED TEXT FOR PAGE: 96 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-117-I                             PENTA 7      A07-117-L                               PENTA 7   A07-117-P                            PENTA 7
+
+  Pieces: I L P U V X Z                              Pieces: I L P U V X Z                             Pieces: I L P U V X Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+             I
+             I
+             I                                                                                                          P
+             I                                                                           L                          P   P
+             I                                                               L   L   L   L                          P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-118-L                             PENTA 7      A07-118-N                               PENTA 7   A07-118-P                            PENTA 7
+
+  Pieces: L N P U V X Z                              Pieces: L N P U V X Z                             Pieces: L N P U V X Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+
+
+                                                                                                                P   P
+                                    L                                    N   N   N                              P   P
+                        L   L   L   L                               N    N                                      P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-119-F                             PENTA 7      A07-119-I                               PENTA 7   A07-119-L                            PENTA 7
+
+  Pieces: F I L P T Y Z                              Pieces: F I L P T Y Z                             Pieces: F I L P T Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                            F                                   I                                                                   L   L
+                        F   F   F                               I                                                                       L
+                        F                                       I                                                                       L
+                                                                I                                                                       L
+                                                                I
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-120-F                             PENTA 7      A07-120-L                               PENTA 7   A07-120-N                            PENTA 7
+
+  Pieces: F L N P T Y Z                              Pieces: F L N P T Y Z                             Pieces: F L N P T Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                        F
+                    F   F   F
+                            F                                                                                                       N   N
+                                                                                         L                                  N   N   N
+                                                                             L   L   L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                          CHALLENGES • 96
+<PARSED TEXT FOR PAGE: 97 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-121-I                            PENTA 7       A07-121-L                               PENTA 7   A07-121-N                            PENTA 7
+
+  Pieces: I L N P T Y Z                              Pieces: I L N P T Y Z                             Pieces: I L N P T Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+             I                                                                                                                  N   N   N
+             I                                                                       L   L                                  N   N
+             I                                                                           L
+             I                                                                           L
+             I                                                                           L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-122-F                            PENTA 7       A07-122-I                               PENTA 7   A07-122-N                            PENTA 7
+
+  Pieces: F I N P U Y Z                              Pieces: F I N P U Y Z                             Pieces: F I N P U Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                I
+                                                                I                                                       N
+                               F                                I                                                   N   N
+                           F   F                                I                                                   N
+                               F   F                            I                                                   N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-123-F                            PENTA 7       A07-123-L                               PENTA 7   A07-123-N                            PENTA 7
+
+  Pieces: F L N P U Y Z                              Pieces: F L N P U Y Z                             Pieces: F L N P U Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+
+
+                           F   F
+                       F   F                                                                                    N   N
+                           F                                    L                                                   N   N   N
+                                                                L   L    L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-124-I                            PENTA 7       A07-124-L                               PENTA 7   A07-124-N                            PENTA 7
+
+  Pieces: I L N P U Y Z                              Pieces: I L N P U Y Z                             Pieces: I L N P U Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+             I                                                      L    L   L   L                                                  N   N
+             I                                                      L                                                       N   N   N
+             I
+             I
+             I
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                          CHALLENGES • 97
+<PARSED TEXT FOR PAGE: 98 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-125-F                           PENTA 7        A07-125-L                               PENTA 7   A07-125-N                           PENTA 7
+
+  Pieces: F L N T U Y Z                              Pieces: F L N T U Y Z                             Pieces: F L N T U Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                  F                                                                                        N   N   N
+                          F   F   F                                                                                    N   N
+                              F
+                                                                             L
+                                                                             L   L   L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-126-F                           PENTA 7        A07-126-L                               PENTA 7   A07-126-P                           PENTA 7
+
+  Pieces: F L P T U Y Z                              Pieces: F L P T U Y Z                             Pieces: F L P T U Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                                                                                   P   P
+                                                                L                                                                  P   P
+                              F                                 L                                                                      P
+                          F   F   F                             L
+                                  F                             L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-127-I                           PENTA 7        A07-127-L                               PENTA 7   A07-127-P                           PENTA 7
+
+  Pieces: I L P T U Y Z                              Pieces: I L P T U Y Z                             Pieces: I L P T U Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+             I                                                                                                                 P   P   P
+             I                                                      L                                                              P   P
+             I                                                      L
+             I                                                      L
+             I                                                      L    L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-128-F                           PENTA 7        A07-128-N                               PENTA 7   A07-128-P                           PENTA 7
+
+  Pieces: F N P T U Y Z                              Pieces: F N P T U Y Z                             Pieces: F N P T U Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                              F   F
+                          F   F                                     N
+                              F                                 N   N
+                                                                N                                                  P   P   P
+                                                                N                                                  P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                         CHALLENGES • 98
+<PARSED TEXT FOR PAGE: 99 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-129-I                          PENTA 7         A07-129-N                               PENTA 7   A07-129-P                           PENTA 7
+
+  Pieces: I N P T U Y Z                              Pieces: I N P T U Y Z                             Pieces: I N P T U Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+             I                                                                   N   N   N
+             I                                                               N   N                                                 P   P
+             I                                                                                                                     P   P
+             I                                                                                                                     P
+             I
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-130-L                          PENTA 7         A07-130-N                               PENTA 7   A07-130-P                           PENTA 7
+
+  Pieces: L N P T U Y Z                              Pieces: L N P T U Y Z                             Pieces: L N P T U Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                             N
+                                                                         N   N
+                                                                         N                                                             P
+                             L                                           N                                                         P   P
+                 L   L   L   L                                                                                                     P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-131-F                          PENTA 7         A07-131-I                               PENTA 7   A07-131-L                           PENTA 7
+
+  Pieces: F I L P V Y Z                              Pieces: F I L P V Y Z                             Pieces: F I L P V Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                I                                                                  L   L
+                                 F                              I                                                                      L
+                         F   F   F                              I                                                                      L
+                             F                                  I                                                                      L
+                                                                I
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-132-F                          PENTA 7         A07-132-L                               PENTA 7   A07-132-N                           PENTA 7
+
+  Pieces: F L N P V Y Z                              Pieces: F L N P V Y Z                             Pieces: F L N P V Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                             L   L   L   L
+                                                                                         L                                N    N   N
+                             F   F                                                                                    N   N
+                         F   F
+                             F
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                         CHALLENGES • 99
+<PARSED TEXT FOR PAGE: 100 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-133-I                            PENTA 7       A07-133-L                       PENTA 7   A07-133-N                           PENTA 7
+
+  Pieces: I L N P V Y Z                              Pieces: I L N P V Y Z                     Pieces: I L N P V Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+             I                                                                   L                                     N   N
+             I                                                                   L                             N   N   N
+             I                                                                   L
+             I                                                               L   L
+             I
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                          GUIDED / LEVEL 3
+
+
+
+
+  A07-134-F                            PENTA 7       A07-134-I                       PENTA 7   A07-134-L                           PENTA 7
+
+  Pieces: F I L T V Y Z                              Pieces: F I L T V Y Z                     Pieces: F I L T V Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+                                                                I
+                               F                                I                                          L
+                           F   F                                I                                          L
+                               F   F                            I                                          L
+                                                                I                                          L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                          GUIDED / LEVEL 3
+
+
+
+
+  A07-135-F                            PENTA 7       A07-135-L                       PENTA 7   A07-135-P                           PENTA 7
+
+  Pieces: F L P T V Y Z                              Pieces: F L P T V Y Z                     Pieces: F L P T V Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+                                                                                                                       P   P   P
+                                                                                 L                                     P   P
+                               F                                                 L
+                       F   F   F                                                 L
+                           F                                                 L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                          GUIDED / LEVEL 3
+
+
+
+
+  A07-136-I                            PENTA 7       A07-136-L                       PENTA 7   A07-136-P                           PENTA 7
+
+  Pieces: I L P T V Y Z                              Pieces: I L P T V Y Z                     Pieces: I L P T V Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed              Keep the colored piece fixed
+
+
+             I                                                               L   L
+             I                                                                   L
+             I                                                                   L
+             I                                                                   L                         P   P   P
+             I                                                                                             P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                          GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                 CHALLENGES • 100
+<PARSED TEXT FOR PAGE: 101 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-137-F                             PENTA 7      A07-137-N                               PENTA 7   A07-137-P                           PENTA 7
+
+  Pieces: F N P T V Y Z                              Pieces: F N P T V Y Z                             Pieces: F N P T V Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                        F
+                    F   F   F                                                        N
+                    F                                                                N
+                                                                                     N   N                             P   P
+                                                                                         N                         P   P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-138-L                             PENTA 7      A07-138-N                               PENTA 7   A07-138-P                           PENTA 7
+
+  Pieces: L N P T V Y Z                              Pieces: L N P T V Y Z                             Pieces: L N P T V Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                             N   N   N                                                 P
+                                                                         N   N                                                     P   P
+                                                                                                                                   P   P
+                        L
+                        L   L   L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-139-F                             PENTA 7      A07-139-I                               PENTA 7   A07-139-L                           PENTA 7
+
+  Pieces: F I L U V Y Z                              Pieces: F I L U V Y Z                             Pieces: F I L U V Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                I
+                                                                I
+                                F                               I
+                            F   F                               I                                                  L
+                                F   F                           I                                                  L   L   L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-140-F                             PENTA 7      A07-140-I                               PENTA 7   A07-140-N                           PENTA 7
+
+  Pieces: F I N U V Y Z                              Pieces: F I N U V Y Z                             Pieces: F I N U V Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                            F                                   I
+                        F   F   F                               I                                                      N
+                        F                                       I                                                      N
+                                                                I                                                  N   N
+                                                                I                                                  N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                         CHALLENGES • 101
+<PARSED TEXT FOR PAGE: 102 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-141-F                             PENTA 7      A07-141-L                           PENTA 7   A07-141-N                            PENTA 7
+
+  Pieces: F L N U V Y Z                              Pieces: F L N U V Y Z                         Pieces: F L N U V Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+                        F                                                            L
+                        F   F                                                        L
+                    F   F                                                            L
+                                                                                 L   L                              N   N
+                                                                                                            N   N   N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+  A07-142-F                             PENTA 7      A07-142-I                           PENTA 7   A07-142-P                            PENTA 7
+
+  Pieces: F I P U V Y Z                              Pieces: F I P U V Y Z                         Pieces: F I P U V Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+                                                                I
+                                F                               I
+                            F   F   F                           I                                                   P
+                                    F                           I                                               P   P
+                                                                I                                               P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+  A07-143-F                             PENTA 7      A07-143-L                           PENTA 7   A07-143-P                            PENTA 7
+
+  Pieces: F L P U V Y Z                              Pieces: F L P U V Y Z                         Pieces: F L P U V Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+                            F
+                            F   F
+                        F   F
+                                                                L                                                               P   P
+                                                                L   L    L   L                                              P   P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+  A07-144-F                             PENTA 7      A07-144-N                           PENTA 7   A07-144-P                            PENTA 7
+
+  Pieces: F N P U V Y Z                              Pieces: F N P U V Y Z                         Pieces: F N P U V Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+                        F                                                                                                   P   P   P
+                        F   F                                                                                                   P   P
+                    F   F
+                                                                         N   N
+                                                                N   N    N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                      CHALLENGES • 102
+<PARSED TEXT FOR PAGE: 103 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-145-I                              PENTA 7     A07-145-N                               PENTA 7   A07-145-P                           PENTA 7
+
+  Pieces: I N P U V Y Z                              Pieces: I N P U V Y Z                             Pieces: I N P U V Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+             I
+             I
+             I
+             I                                                               N   N                                                 P   P
+             I                                                      N    N   N                                                 P   P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-146-L                              PENTA 7     A07-146-N                               PENTA 7   A07-146-P                           PENTA 7
+
+  Pieces: L N P U V Y Z                              Pieces: L N P U V Y Z                             Pieces: L N P U V Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+
+
+                                                                         N   N
+                         L                                      N   N    N                                                     P   P
+             L   L   L   L                                                                                                     P   P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-147-L                              PENTA 7     A07-147-N                               PENTA 7   A07-147-T                           PENTA 7
+
+  Pieces: L N T U V Y Z                              Pieces: L N T U V Y Z                             Pieces: L N T U V Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                         L   L   L   L                                                                          T   T   T
+                                     L                                               N                              T
+                                                                                     N   N                          T
+                                                                                         N
+                                                                                         N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-148-L                              PENTA 7     A07-148-P                               PENTA 7   A07-148-T                           PENTA 7
+
+  Pieces: L P T U V Y Z                              Pieces: L P T U V Y Z                             Pieces: L P T U V Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                                                                T   T   T
+             L                                                                                                      T
+             L                                                                                                      T
+             L                                                               P   P   P
+             L   L                                                           P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                      CHALLENGES • 103
+<PARSED TEXT FOR PAGE: 104 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-149-N                           PENTA 7        A07-149-P                               PENTA 7   A07-149-T                            PENTA 7
+
+  Pieces: N P T U V Y Z                              Pieces: N P T U V Y Z                             Pieces: N P T U V Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                                                                            T
+                              N                                                                                             T
+                              N   N                                                                                     T   T   T
+                                  N                                          P   P   P
+                                  N                                              P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-150-F                           PENTA 7        A07-150-I                               PENTA 7   A07-150-L                            PENTA 7
+
+  Pieces: F I L P W Y Z                              Pieces: F I L P W Y Z                             Pieces: F I L P W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                              F   F                             I                                                   L   L   L   L
+                          F   F                                 I                                                   L
+                              F                                 I
+                                                                I
+                                                                I
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-151-F                           PENTA 7        A07-151-L                               PENTA 7   A07-151-N                            PENTA 7
+
+  Pieces: F L N P W Y Z                              Pieces: F L N P W Y Z                             Pieces: F L N P W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                L   L    L   L
+                                                                L                                                   N   N   N
+                              F                                                                                 N   N
+                          F   F
+                              F   F
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-152-I                           PENTA 7        A07-152-L                               PENTA 7   A07-152-N                            PENTA 7
+
+  Pieces: I L N P W Y Z                              Pieces: I L N P W Y Z                             Pieces: I L N P W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+             I                                                                                                                          N
+             I                                                                                                                          N
+             I                                                                                                                      N   N
+             I                                                                           L                                          N
+             I                                                               L   L   L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                          CHALLENGES • 104
+
+<PARSED TEXT FOR PAGE: 105 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-153-F                           PENTA 7        A07-153-L                               PENTA 7   A07-153-P                       PENTA 7
+
+  Pieces: F L P T W Y Z                              Pieces: F L P T W Y Z                             Pieces: F L P T W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                              F   F
+                          F   F                                 L
+                              F                                 L
+                                                                L                                                  P   P   P
+                                                                L   L                                                  P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-154-I                           PENTA 7        A07-154-L                               PENTA 7   A07-154-P                       PENTA 7
+
+  Pieces: I L P T W Y Z                              Pieces: I L P T W Y Z                             Pieces: I L P T W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+             I
+             I                                                      L
+             I                                                      L
+             I                                                      L                                                  P   P   P
+             I                                                      L    L                                                 P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-155-L                           PENTA 7        A07-155-N                               PENTA 7   A07-155-P                       PENTA 7
+
+  Pieces: L N P T W Y Z                              Pieces: L N P T W Y Z                             Pieces: L N P T W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                                                                           P   P   P
+             L                                                                                                             P   P
+             L
+             L                                                      N    N
+             L   L                                                       N   N   N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-156-F                           PENTA 7        A07-156-L                               PENTA 7   A07-156-N                       PENTA 7
+
+  Pieces: F L N U W Y Z                              Pieces: F L N U W Y Z                             Pieces: F L N U W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                                     L   L
+                                                                                         L
+                              F                                                          L
+                          F   F                                                          L                         N   N
+                              F   F                                                                                    N   N   N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                         CHALLENGES • 105
+<PARSED TEXT FOR PAGE: 106 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-157-F                              PENTA 7     A07-157-L                               PENTA 7   A07-157-P                          PENTA 7
+
+  Pieces: F L P U W Y Z                              Pieces: F L P U W Y Z                             Pieces: F L P U W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+
+
+                                                                L                                                                 P
+                 F                                              L                                                                 P   P
+                 F   F   F                                      L                                                                 P   P
+                     F                                          L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-158-L                              PENTA 7     A07-158-N                               PENTA 7   A07-158-P                          PENTA 7
+
+  Pieces: L N P U W Y Z                              Pieces: L N P U W Y Z                             Pieces: L N P U W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                     L                              N    N   N
+                                     L                                       N   N
+                                     L                                                                          P   P
+                                 L   L                                                                          P   P
+                                                                                                                P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-159-I                              PENTA 7     A07-159-N                               PENTA 7   A07-159-T                          PENTA 7
+
+  Pieces: I N T U W Y Z                              Pieces: I N T U W Y Z                             Pieces: I N T U W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+             I                                                           N   N   N                                  T
+             I                                                                   N   N                              T   T   T
+             I                                                                                                      T
+             I
+             I
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-160-F                              PENTA 7     A07-160-L                               PENTA 7   A07-160-N                          PENTA 7
+
+  Pieces: F L N V W Y Z                              Pieces: F L N V W Y Z                             Pieces: F L N V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                                     L   L
+                         F                                                               L
+                     F   F   F                                                           L
+                             F                                                           L                              N   N
+                                                                                                                N   N   N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                          CHALLENGES • 106
+<PARSED TEXT FOR PAGE: 107 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-161-F                           PENTA 7        A07-161-L                               PENTA 7   A07-161-P                       PENTA 7
+
+  Pieces: F L P V W Y Z                              Pieces: F L P V W Y Z                             Pieces: F L P V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                                                                           P   P   P
+                                                                                                                           P   P
+                 F
+             F   F   F                                                           L
+             F                                                      L    L   L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-162-I                           PENTA 7        A07-162-L                               PENTA 7   A07-162-P                       PENTA 7
+
+  Pieces: I L P V W Y Z                              Pieces: I L P V W Y Z                             Pieces: I L P V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+             I                                                                       L   L
+             I                                                                           L
+             I                                                                           L
+             I                                                                           L                         P   P
+             I                                                                                                     P   P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-163-F                           PENTA 7        A07-163-N                               PENTA 7   A07-163-P                       PENTA 7
+
+  Pieces: F N P V W Y Z                              Pieces: F N P V W Y Z                             Pieces: F N P V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                              F   F
+                          F   F                                     N
+                              F                                     N
+                                                                N   N                                                  P   P
+                                                                N                                                  P   P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-164-I                           PENTA 7        A07-164-N                               PENTA 7   A07-164-P                       PENTA 7
+
+  Pieces: I N P V W Y Z                              Pieces: I N P V W Y Z                             Pieces: I N P V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+             I
+             I                                                           N
+             I                                                           N
+             I                                                      N    N                                                 P   P
+             I                                                      N                                                  P   P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                         CHALLENGES • 107
+<PARSED TEXT FOR PAGE: 108 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-165-L                              PENTA 7     A07-165-N                               PENTA 7   A07-165-P                            PENTA 7
+
+  Pieces: L N P V W Y Z                              Pieces: L N P V W Y Z                             Pieces: L N P V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+
+
+                                                                                                                            P   P
+                                                                                                                        P   P   P
+                                     L                                   N   N
+                         L   L   L   L                          N   N    N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-166-F                              PENTA 7     A07-166-L                               PENTA 7   A07-166-T                            PENTA 7
+
+  Pieces: F L T V W Y Z                              Pieces: F L T V W Y Z                             Pieces: F L T V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                 F   F                                                                          T   T   T
+                             F   F                                                                                  T
+                                 F                                                                                  T
+                                                                             L
+                                                                L   L    L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-167-I                              PENTA 7     A07-167-L                               PENTA 7   A07-167-T                            PENTA 7
+
+  Pieces: I L T V W Y Z                              Pieces: I L T V W Y Z                             Pieces: I L T V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+             I                                                                                                      T   T   T
+             I                                                                                                          T
+             I                                                                                                          T
+             I                                                                   L
+             I                                                      L    L   L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-168-L                              PENTA 7     A07-168-P                               PENTA 7   A07-168-T                            PENTA 7
+
+  Pieces: L P T V W Y Z                              Pieces: L P T V W Y Z                             Pieces: L P T V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+
+
+                                                                                                                                        T
+                                                                                                                                T   T   T
+                         L                                                       P   P                                                  T
+             L   L   L   L                                                       P   P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                          CHALLENGES • 108
+<PARSED TEXT FOR PAGE: 109 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-169-N                              PENTA 7     A07-169-P                               PENTA 7   A07-169-T                        PENTA 7
+
+  Pieces: N P T V W Y Z                              Pieces: N P T V W Y Z                             Pieces: N P T V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                                 P   P   P                      T
+                                                                                     P   P                      T   T   T
+                                                                                                                T
+                     N   N   N
+                 N   N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-170-F                              PENTA 7     A07-170-L                               PENTA 7   A07-170-U                        PENTA 7
+
+  Pieces: F L U V W Y Z                              Pieces: F L U V W Y Z                             Pieces: F L U V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+
+
+                                     F
+                             F   F   F
+                                 F                                           L                                              U       U
+                                                                L   L    L   L                                              U   U   U
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-171-I                              PENTA 7     A07-171-N                               PENTA 7   A07-171-U                        PENTA 7
+
+  Pieces: I N U V W Y Z                              Pieces: I N U V W Y Z                             Pieces: I N U V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+             I                                                                                                              U   U   U
+             I                                                                       N                                      U       U
+             I                                                                       N   N
+             I                                                                           N
+             I                                                                           N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-172-L                              PENTA 7     A07-172-P                               PENTA 7   A07-172-U                        PENTA 7
+
+  Pieces: L P U V W Y Z                              Pieces: L P U V W Y Z                             Pieces: L P U V W Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+
+
+                                                                                                                    U   U
+                                                                                                                    U
+             L                                                               P   P   P                              U   U
+             L   L   L   L                                                       P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                      CHALLENGES • 109
+<PARSED TEXT FOR PAGE: 110 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-173-F                              PENTA 7     A07-173-L                               PENTA 7   A07-173-P                            PENTA 7
+
+  Pieces: F L P U X Y Z                              Pieces: F L P U X Y Z                             Pieces: F L P U X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                     F                                                       L   L   L   L
+                     F   F   F                                                           L
+                         F
+                                                                                                                        P   P
+                                                                                                                    P   P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-174-L                              PENTA 7     A07-174-N                               PENTA 7   A07-174-P                            PENTA 7
+
+  Pieces: L N P U X Y Z                              Pieces: L N P U X Y Z                             Pieces: L N P U X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                                                                        P   P
+                                                                                                                        P   P
+                                                                                                                            P
+                                     L                                   N   N   N
+                         L   L   L   L                              N    N
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-175-L                              PENTA 7     A07-175-P                               PENTA 7   A07-175-T                            PENTA 7
+
+  Pieces: L P T U X Y Z                              Pieces: L P T U X Y Z                             Pieces: L P T U X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+
+
+                                                                                                                                        T
+                                                                                                                                T   T   T
+             L                                                                   P   P                                                  T
+             L   L   L   L                                                       P   P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-176-F                              PENTA 7     A07-176-L                               PENTA 7   A07-176-T                            PENTA 7
+
+  Pieces: F L T V X Y Z                              Pieces: F L T V X Y Z                             Pieces: F L T V X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                         F                                                                                      T   T   T
+                     F   F                                      L                                                   T
+                         F   F                                  L                                                   T
+                                                                L
+                                                                L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                          CHALLENGES • 110
+<PARSED TEXT FOR PAGE: 111 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-177-F                             PENTA 7      A07-177-L                               PENTA 7   A07-177-U                        PENTA 7
+
+  Pieces: F L U V X Y Z                              Pieces: F L U V X Y Z                             Pieces: F L U V X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                                                                             L   L   L   L
+                            F   F                                                        L
+                                F   F
+                                F                                                                                           U       U
+                                                                                                                            U   U   U
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-178-L                             PENTA 7      A07-178-N                               PENTA 7   A07-178-U                        PENTA 7
+
+  Pieces: L N U V X Y Z                              Pieces: L N U V X Y Z                             Pieces: L N U V X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                        L   L   L   L
+                                    L                                        N   N   N
+                                                                         N   N                                                  U   U
+                                                                                                                                    U
+                                                                                                                                U   U
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-179-F                             PENTA 7      A07-179-P                               PENTA 7   A07-179-U                        PENTA 7
+
+  Pieces: F P U V X Y Z                              Pieces: F P U V X Y Z                             Pieces: F P U V X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                        F                                                        P   P   P
+                        F   F                                                        P   P
+                    F   F                                                                                                       U   U
+                                                                                                                                    U
+                                                                                                                                U   U
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+  A07-180-L                             PENTA 7      A07-180-P                               PENTA 7   A07-180-U                        PENTA 7
+
+  Pieces: L P U V X Y Z                              Pieces: L P U V X Y Z                             Pieces: L P U V X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                      Keep the colored piece fixed
+
+
+                        L   L   L   L
+                                    L                           P   P
+                                                                P   P
+                                                                P                                                           U       U
+                                                                                                                            U   U   U
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                                  GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                      CHALLENGES • 111
+<PARSED TEXT FOR PAGE: 112 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  A07-181-N                           PENTA 7        A07-181-P                           PENTA 7   A07-181-U                           PENTA 7
+
+  Pieces: N P U V X Y Z                              Pieces: N P U V X Y Z                         Pieces: N P U V X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+                                  N                                      P   P   P
+                                  N                                          P   P
+                             N    N
+                             N                                                                                             U       U
+                                                                                                                           U   U   U
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+  A07-182-L                           PENTA 7        A07-182-P                           PENTA 7   A07-182-V                           PENTA 7
+
+  Pieces: L P V W X Y Z                              Pieces: L P V W X Y Z                         Pieces: L P V W X Y Z
+  Keep the colored piece fixed                       Keep the colored piece fixed                  Keep the colored piece fixed
+
+
+                              L   L                                                                         V   V   V
+                                  L                                                                         V
+                                  L                                                                         V
+                                  L                                          P   P
+                                                                             P   P   P
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                              GUIDED / LEVEL 3
+
+
+
+
+  B07-001                             PENTA 7        B07-002                             PENTA 7   B07-003                             PENTA 7
+
+  Pieces: F I L N P T U                              Pieces: F I L N P T V                         Pieces: F I L N P U V
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                                FREE / LEVEL 3
+
+
+
+
+  B07-004                             PENTA 7        B07-005                             PENTA 7   B07-006                             PENTA 7
+
+  Pieces: F I L P T U V                              Pieces: F L N P T U V                         Pieces: I L N P T U V
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                                FREE / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                                  CHALLENGES • 112
+<PARSED TEXT FOR PAGE: 113 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-007                           PENTA 7          B07-008                 PENTA 7   B07-009                    PENTA 7
+
+  Pieces: F I L N P T W                              Pieces: F I L N T V W             Pieces: F L N P T V W
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-010                           PENTA 7          B07-011                 PENTA 7   B07-012                    PENTA 7
+
+  Pieces: F I L N U V W                              Pieces: F I N P U V W             Pieces: F L N P U V W
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-013                           PENTA 7          B07-014                 PENTA 7   B07-015                    PENTA 7
+
+  Pieces: I L N P U V W                              Pieces: F L P T U V W             Pieces: L N P T U V W
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-016                           PENTA 7          B07-017                 PENTA 7   B07-018                    PENTA 7
+
+  Pieces: F I L P T U X                              Pieces: F L N P T U X             Pieces: I L N P T U X
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                     CHALLENGES • 113
+<PARSED TEXT FOR PAGE: 114 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-019                           PENTA 7          B07-020                 PENTA 7   B07-021                        PENTA 7
+
+  Pieces: F I L N T V X                              Pieces: F I N P U V X             Pieces: F L N P U V X
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-022                           PENTA 7          B07-023                 PENTA 7   B07-024                        PENTA 7
+
+  Pieces: I L N P U V X                              Pieces: F L P T U V X             Pieces: F N P T U V X
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-025                           PENTA 7          B07-026                 PENTA 7   B07-027                        PENTA 7
+
+  Pieces: I N P T U V X                              Pieces: L N P T U V X             Pieces: F L P T V W X
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-028                           PENTA 7          B07-029                 PENTA 7   B07-030                        PENTA 7
+
+  Pieces: I L P T V W X                              Pieces: L N T U V W X             Pieces: F I L N P T Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                         CHALLENGES • 114
+<PARSED TEXT FOR PAGE: 115 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-031                           PENTA 7          B07-032                 PENTA 7   B07-033                        PENTA 7
+
+  Pieces: F I L N P U Y                              Pieces: F I L N T U Y             Pieces: F I L P T U Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-034                           PENTA 7          B07-035                 PENTA 7   B07-036                        PENTA 7
+
+  Pieces: F I N P T U Y                              Pieces: F L N P T U Y             Pieces: I L N P T U Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-037                           PENTA 7          B07-038                 PENTA 7   B07-039                        PENTA 7
+
+  Pieces: F I L N P V Y                              Pieces: F L N P T V Y             Pieces: I L N P T V Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-040                           PENTA 7          B07-041                 PENTA 7   B07-042                        PENTA 7
+
+  Pieces: F I L P U V Y                              Pieces: F I N P U V Y             Pieces: F L N P U V Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                         CHALLENGES • 115
+<PARSED TEXT FOR PAGE: 116 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-043                           PENTA 7          B07-044                 PENTA 7   B07-045                    PENTA 7
+
+  Pieces: I L N P U V Y                              Pieces: F I L T U V Y             Pieces: F L N T U V Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-046                           PENTA 7          B07-047                 PENTA 7   B07-048                    PENTA 7
+
+  Pieces: F L P T U V Y                              Pieces: I L P T U V Y             Pieces: F N P T U V Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-049                           PENTA 7          B07-050                 PENTA 7   B07-051                    PENTA 7
+
+  Pieces: L N P T U V Y                              Pieces: F I L P T W Y             Pieces: F L N P T W Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-052                           PENTA 7          B07-053                 PENTA 7   B07-054                    PENTA 7
+
+  Pieces: I L N P T W Y                              Pieces: F I L N U W Y             Pieces: F I L P U W Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                     CHALLENGES • 116
+
+<PARSED TEXT FOR PAGE: 117 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-055                           PENTA 7          B07-056                 PENTA 7   B07-057                    PENTA 7
+
+  Pieces: F L N P U W Y                              Pieces: I L N P U W Y             Pieces: F I P T U W Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-058                           PENTA 7          B07-059                 PENTA 7   B07-060                    PENTA 7
+
+  Pieces: F L P T U W Y                              Pieces: L N P T U W Y             Pieces: F I L P V W Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-061                           PENTA 7          B07-062                 PENTA 7   B07-063                    PENTA 7
+
+  Pieces: F I N P V W Y                              Pieces: F L N P V W Y             Pieces: I L N P V W Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-064                           PENTA 7          B07-065                 PENTA 7   B07-066                    PENTA 7
+
+  Pieces: F I P T V W Y                              Pieces: F L P T V W Y             Pieces: F N P T V W Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                     CHALLENGES • 117
+<PARSED TEXT FOR PAGE: 118 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-067                           PENTA 7          B07-068                 PENTA 7   B07-069                        PENTA 7
+
+  Pieces: I N P T V W Y                              Pieces: L N P T V W Y             Pieces: F L N U V W Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-070                           PENTA 7          B07-071                 PENTA 7   B07-072                        PENTA 7
+
+  Pieces: F L P U V W Y                              Pieces: I L P U V W Y             Pieces: F N P U V W Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-073                           PENTA 7          B07-074                 PENTA 7   B07-075                        PENTA 7
+
+  Pieces: L N P U V W Y                              Pieces: F N T U V W Y             Pieces: F P T U V W Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-076                           PENTA 7          B07-077                 PENTA 7   B07-078                        PENTA 7
+
+  Pieces: I P T U V W Y                              Pieces: L P T U V W Y             Pieces: F I L P U X Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                         CHALLENGES • 118
+<PARSED TEXT FOR PAGE: 119 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-079                           PENTA 7          B07-080                 PENTA 7   B07-081                        PENTA 7
+
+  Pieces: F L N P U X Y                              Pieces: I L N P U X Y             Pieces: F I P T U X Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-082                           PENTA 7          B07-083                 PENTA 7   B07-084                        PENTA 7
+
+  Pieces: F L P T U X Y                              Pieces: L N P T U X Y             Pieces: F L P T V X Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-085                           PENTA 7          B07-086                 PENTA 7   B07-087                        PENTA 7
+
+  Pieces: F L N U V X Y                              Pieces: F I P U V X Y             Pieces: F N P U V X Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-088                           PENTA 7          B07-089                 PENTA 7   B07-090                        PENTA 7
+
+  Pieces: L N P U V X Y                              Pieces: F L T U V X Y             Pieces: L N T U V X Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                         CHALLENGES • 119
+<PARSED TEXT FOR PAGE: 120 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-091                           PENTA 7          B07-092                 PENTA 7   B07-093                    PENTA 7
+
+  Pieces: L P T U V X Y                              Pieces: F L P T W X Y             Pieces: L P U V W X Y
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-094                           PENTA 7          B07-095                 PENTA 7   B07-096                    PENTA 7
+
+  Pieces: F I L N T U Z                              Pieces: F I L P T U Z             Pieces: F L N P T U Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-097                           PENTA 7          B07-098                 PENTA 7   B07-099                    PENTA 7
+
+  Pieces: F I L N P V Z                              Pieces: F I L N T V Z             Pieces: F L N P T V Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-100                           PENTA 7          B07-101                 PENTA 7   B07-102                    PENTA 7
+
+  Pieces: I L N P T V Z                              Pieces: F I N P U V Z             Pieces: F L N P U V Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                     CHALLENGES • 120
+<PARSED TEXT FOR PAGE: 121 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-103                           PENTA 7          B07-104                 PENTA 7   B07-105                    PENTA 7
+
+  Pieces: F L N T U V Z                              Pieces: I L N T U V Z             Pieces: F L P T U V Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-106                           PENTA 7          B07-107                 PENTA 7   B07-108                    PENTA 7
+
+  Pieces: F N P T U V Z                              Pieces: I N P T U V Z             Pieces: L N P T U V Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-109                           PENTA 7          B07-110                 PENTA 7   B07-111                    PENTA 7
+
+  Pieces: F L N P T W Z                              Pieces: I L N P T W Z             Pieces: F L N P U W Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-112                           PENTA 7          B07-113                 PENTA 7   B07-114                    PENTA 7
+
+  Pieces: F L P T V W Z                              Pieces: L N P T V W Z             Pieces: L N P U V W Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                     CHALLENGES • 121
+<PARSED TEXT FOR PAGE: 122 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-115                           PENTA 7          B07-116                 PENTA 7   B07-117                    PENTA 7
+
+  Pieces: F L N P U X Z                              Pieces: I L N P U X Z             Pieces: I L P U V X Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-118                           PENTA 7          B07-119                 PENTA 7   B07-120                    PENTA 7
+
+  Pieces: L N P U V X Z                              Pieces: F I L P T Y Z             Pieces: F L N P T Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-121                           PENTA 7          B07-122                 PENTA 7   B07-123                    PENTA 7
+
+  Pieces: I L N P T Y Z                              Pieces: F I N P U Y Z             Pieces: F L N P U Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-124                           PENTA 7          B07-125                 PENTA 7   B07-126                    PENTA 7
+
+  Pieces: I L N P U Y Z                              Pieces: F L N T U Y Z             Pieces: F L P T U Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                     CHALLENGES • 122
+<PARSED TEXT FOR PAGE: 123 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-127                           PENTA 7          B07-128                 PENTA 7   B07-129                    PENTA 7
+
+  Pieces: I L P T U Y Z                              Pieces: F N P T U Y Z             Pieces: I N P T U Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-130                           PENTA 7          B07-131                 PENTA 7   B07-132                    PENTA 7
+
+  Pieces: L N P T U Y Z                              Pieces: F I L P V Y Z             Pieces: F L N P V Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-133                           PENTA 7          B07-134                 PENTA 7   B07-135                    PENTA 7
+
+  Pieces: I L N P V Y Z                              Pieces: F I L T V Y Z             Pieces: F L P T V Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-136                           PENTA 7          B07-137                 PENTA 7   B07-138                    PENTA 7
+
+  Pieces: I L P T V Y Z                              Pieces: F N P T V Y Z             Pieces: L N P T V Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                     CHALLENGES • 123
+<PARSED TEXT FOR PAGE: 124 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-139                           PENTA 7          B07-140                 PENTA 7   B07-141                    PENTA 7
+
+  Pieces: F I L U V Y Z                              Pieces: F I N U V Y Z             Pieces: F L N U V Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-142                           PENTA 7          B07-143                 PENTA 7   B07-144                    PENTA 7
+
+  Pieces: F I P U V Y Z                              Pieces: F L P U V Y Z             Pieces: F N P U V Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-145                           PENTA 7          B07-146                 PENTA 7   B07-147                    PENTA 7
+
+  Pieces: I N P U V Y Z                              Pieces: L N P U V Y Z             Pieces: L N T U V Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-148                           PENTA 7          B07-149                 PENTA 7   B07-150                    PENTA 7
+
+  Pieces: L P T U V Y Z                              Pieces: N P T U V Y Z             Pieces: F I L P W Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                     CHALLENGES • 124
+<PARSED TEXT FOR PAGE: 125 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-151                           PENTA 7          B07-152                 PENTA 7   B07-153                    PENTA 7
+
+  Pieces: F L N P W Y Z                              Pieces: I L N P W Y Z             Pieces: F L P T W Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-154                           PENTA 7          B07-155                 PENTA 7   B07-156                    PENTA 7
+
+  Pieces: I L P T W Y Z                              Pieces: L N P T W Y Z             Pieces: F L N U W Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-157                           PENTA 7          B07-158                 PENTA 7   B07-159                    PENTA 7
+
+  Pieces: F L P U W Y Z                              Pieces: L N P U W Y Z             Pieces: I N T U W Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-160                           PENTA 7          B07-161                 PENTA 7   B07-162                    PENTA 7
+
+  Pieces: F L N V W Y Z                              Pieces: F L P V W Y Z             Pieces: I L P V W Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                     CHALLENGES • 125
+<PARSED TEXT FOR PAGE: 126 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-163                           PENTA 7          B07-164                 PENTA 7   B07-165                    PENTA 7
+
+  Pieces: F N P V W Y Z                              Pieces: I N P V W Y Z             Pieces: L N P V W Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-166                           PENTA 7          B07-167                 PENTA 7   B07-168                    PENTA 7
+
+  Pieces: F L T V W Y Z                              Pieces: I L T V W Y Z             Pieces: L P T V W Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-169                           PENTA 7          B07-170                 PENTA 7   B07-171                    PENTA 7
+
+  Pieces: N P T V W Y Z                              Pieces: F L U V W Y Z             Pieces: I N U V W Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-172                           PENTA 7          B07-173                 PENTA 7   B07-174                    PENTA 7
+
+  Pieces: L P U V W Y Z                              Pieces: F L P U X Y Z             Pieces: L N P U X Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                     CHALLENGES • 126
+<PARSED TEXT FOR PAGE: 127 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 7
+
+
+
+
+  B07-175                           PENTA 7          B07-176                 PENTA 7   B07-177                    PENTA 7
+
+  Pieces: L P T U X Y Z                              Pieces: F L T V X Y Z             Pieces: F L U V X Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-178                           PENTA 7          B07-179                 PENTA 7   B07-180                    PENTA 7
+
+  Pieces: L N U V X Y Z                              Pieces: F P U V X Y Z             Pieces: L P U V X Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3                    FREE / LEVEL 3
+
+
+
+
+  B07-181                           PENTA 7          B07-182                 PENTA 7
+
+  Pieces: N P U V X Y Z                              Pieces: L P V W X Y Z
+
+
+
+
+  FREE / LEVEL 3                                     FREE / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                     CHALLENGES • 127
+<PARSED TEXT FOR PAGE: 128 / 257>
+KATAMINO POCKET / EXTENDED COLLECTION
+CHALLENGES | COMPLETE 3000 / PENTA 8
+
+
+
+
+  A08-001-F                           PENTA 8        A08-001-I                      PENTA 8   A08-001-L                          PENTA 8
+
+  Pieces: F I L N P T U V                            Pieces: F I L N P T U V                  Pieces: F I L N P T U V
+  Keep the colored piece fixed                       Keep the colored piece fixed             Keep the colored piece fixed
+
+
+                          F                                   I
+                      F   F   F                               I
+                              F                               I
+                                                              I                                                                  L
+                                                              I                                                      L   L   L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                         GUIDED / LEVEL 3
+
+
+
+
+  A08-002-F                           PENTA 8        A08-002-I                      PENTA 8   A08-002-L                          PENTA 8
+
+  Pieces: F I L N P T V W                            Pieces: F I L N P T V W                  Pieces: F I L N P T V W
+  Keep the colored piece fixed                       Keep the colored piece fixed             Keep the colored piece fixed
+
+
+                                                              I
+                      F                                       I                                          L
+                      F   F                                   I                                          L
+                  F   F                                       I                                          L
+                                                              I                                          L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                         GUIDED / LEVEL 3
+
+
+
+
+  A08-003-F                           PENTA 8        A08-003-I                      PENTA 8   A08-003-L                          PENTA 8
+
+  Pieces: F I L N P U V W                            Pieces: F I L N P U V W                  Pieces: F I L N P U V W
+  Keep the colored piece fixed                       Keep the colored piece fixed             Keep the colored piece fixed
+
+
+                                                              I                                                      L   L   L   L
+                              F   F                           I                                                                  L
+                                  F   F                       I
+                                  F                           I
+                                                              I
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                         GUIDED / LEVEL 3
+
+
+
+
+  A08-004-F                           PENTA 8        A08-004-I                      PENTA 8   A08-004-L                          PENTA 8
+
+  Pieces: F I L P T U V W                            Pieces: F I L P T U V W                  Pieces: F I L P T U V W
+  Keep the colored piece fixed                       Keep the colored piece fixed             Keep the colored piece fixed
+
+
+                                                              I
+                              F   F                           I
+                          F   F                               I
+                              F                               I                                                      L
+                                                              I                                          L   L   L   L
+
+
+
+  GUIDED / LEVEL 3                                   GUIDED / LEVEL 3                         GUIDED / LEVEL 3
+
+
+
+
+Independent pentomino collection | not an official Gigamic publication                                               CHALLENGES • 128

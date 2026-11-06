@@ -233,7 +233,11 @@ def run():
     args=ap.parse_args()
     source=args.archive
     with zipfile.ZipFile(source) as z:
-        original={name:z.read(name) for name in z.namelist() if name!="SHA256SUMS"}
+        # Preserve only regular member files. ZIP directory placeholders
+        # are not content and must never appear in CONTENT_SHA256SUMS.txt.
+        original={info.filename:z.read(info.filename)
+                  for info in z.infolist()
+                  if not info.is_dir() and info.filename!="SHA256SUMS"}
     puzzle_key=PREFIX+"puzzles.jsonl"
     rows=[json.loads(line) for line in original[puzzle_key].splitlines() if line.strip()]
     if len(rows)!=1000:raise ValueError("Book 1 must have exactly 1000 studies")

@@ -1,4 +1,12 @@
 {
+  "book_01_editorial_polish": {
+    "engine_comprehensive_review_complete": false,
+    "exercise_prompt_does_not_claim_proven_best_defense": true,
+    "human_editorial_review_complete": false,
+    "recorded_solution_line_unchanged": true,
+    "solution_keys_provide_specific_chess_observations": true,
+    "study_count": 1000
+  },
   "counts": [
     1000,
     1000,

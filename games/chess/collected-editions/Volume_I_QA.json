@@ -1,14 +1,14 @@
 {
   "book_type": "ten source-book exercises and answers plus original theory",
   "cards_pdfs_intentionally_excluded": 10,
-  "collected_md_sha256": "454c142d13a89c66c16f7ac68ef18ea1e6ae3cbb79becc91cab475c2028cd80f",
-  "collected_pdf_sha256": "853e736e0670cded9d9bf46485c19f01679cab8c4bd40f78b9cd2b202396d61b",
-  "expected_pages": 5183,
+  "collected_md_sha256": "83cdcbe3437357506375232eede510eb5310e71dac7adcaf367f8b08a9ffaf73",
+  "collected_pdf_sha256": "468b3eb116a34f1a9bbe90949f2d57e0d6c1942212181f80af4fec7b5d07d061",
+  "expected_pages": 5132,
   "original_pdf_files_included": 21,
   "original_problem_pdfs": 10,
   "original_solution_pdfs": 10,
   "original_source_archive": "Chess_Codex_Volume_I_10000_Legal_Draft.zip",
-  "original_source_archive_sha256": "84c00f993e4c7254d76bb62e88db4908f974d41752f63990162f57a1f17a2af0",
+  "original_source_archive_sha256": "6f6c9c62d0daa733e3b4ef042b4893e113524d9c806fb83f92fbb91754357fa2",
   "original_source_manifest_members_checked": 71,
   "parts": [
     {
@@ -99,7 +99,7 @@
     },
     {
       "category": "solutions",
-      "page_count": 176,
+      "page_count": 125,
       "start_page": 3354,
       "title": "Solutions · Book 01 — Forks Pins Skewers",
       "first_study_number": 1,
@@ -108,7 +108,7 @@
     {
       "category": "solutions",
       "page_count": 184,
-      "start_page": 3530,
+      "start_page": 3479,
       "title": "Solutions · Book 02 — Discovered Attacks",
       "first_study_number": 1001,
       "last_study_number": 2000
@@ -116,7 +116,7 @@
     {
       "category": "solutions",
       "page_count": 189,
-      "start_page": 3714,
+      "start_page": 3663,
       "title": "Solutions · Book 03 — Deflections Decoys",
       "first_study_number": 2001,
       "last_study_number": 3000
@@ -124,7 +124,7 @@
     {
       "category": "solutions",
       "page_count": 178,
-      "start_page": 3903,
+      "start_page": 3852,
       "title": "Solutions · Book 04 — Interference",
       "first_study_number": 3001,
       "last_study_number": 4000
@@ -132,7 +132,7 @@
     {
       "category": "solutions",
       "page_count": 180,
-      "start_page": 4081,
+      "start_page": 4030,
       "title": "Solutions · Book 05 — Clearance",
       "first_study_number": 4001,
       "last_study_number": 5000
@@ -140,7 +140,7 @@
     {
       "category": "solutions",
       "page_count": 175,
-      "start_page": 4261,
+      "start_page": 4210,
       "title": "Solutions · Book 06 — Mating Nets",
       "first_study_number": 5001,
       "last_study_number": 6000
@@ -148,7 +148,7 @@
     {
       "category": "solutions",
       "page_count": 188,
-      "start_page": 4436,
+      "start_page": 4385,
       "title": "Solutions · Book 07 — Pawn Tactics",
       "first_study_number": 6001,
       "last_study_number": 7000
@@ -156,7 +156,7 @@
     {
       "category": "solutions",
       "page_count": 192,
-      "start_page": 4624,
+      "start_page": 4573,
       "title": "Solutions · Book 08 — Sacrifices",
       "first_study_number": 7001,
       "last_study_number": 8000
@@ -164,7 +164,7 @@
     {
       "category": "solutions",
       "page_count": 173,
-      "start_page": 4816,
+      "start_page": 4765,
       "title": "Solutions · Book 09 — Defense",
       "first_study_number": 8001,
       "last_study_number": 9000
@@ -172,7 +172,7 @@
     {
       "category": "solutions",
       "page_count": 195,
-      "start_page": 4989,
+      "start_page": 4938,
       "title": "Solutions · Book 10 — Calculation",
       "first_study_number": 9001,
       "last_study_number": 10000
@@ -224,10 +224,10 @@
   ],
   "study_record_count": 10000,
   "title": "The Encyclopedia of Chess Tactics",
-  "total_pages": 5183,
+  "total_pages": 5132,
   "volume": 1,
-  "pre_renumbering_collected_pdf_sha256": "ac3b94d6ce4424fdd8a5e08df732ff0261d4718a391eadedcbcfac0c200571d0",
-  "pre_renumbering_collected_md_sha256": "320f5c5fc71cbacf1d6cbfc5793de36c0c1e85957021f3aa042eb111ec41ebb5",
+  "pre_renumbering_collected_pdf_sha256": "7a73e60119704b562e96b7853a96091f97958a4b498cb631423f83fbbe1ff072",
+  "pre_renumbering_collected_md_sha256": "ee27e2857cbfcc0208ab0bfc87e1136eb88f62a216c1cbed6d511dc0de35f531",
   "global_numbering": "00001 through 10000, both problems and solutions",
   "numbered_problem_records": 10000,
   "numbered_answer_records": 10000,

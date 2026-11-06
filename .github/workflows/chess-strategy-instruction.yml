@@ -1,0 +1,87 @@
+name: Chess Codex IV — publish ten authored instructional books
+
+on:
+  push:
+    paths:
+      - 'games/chess/volume-04/editorial/INSTRUCTIONAL_MANUSCRIPT.md'
+      - 'games/chess/volume-04/editorial/diagrams/**'
+      - 'games/chess/volume-04/tools/publish_instructional_books.py'
+      - '.github/workflows/chess-strategy-instruction.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: chess-strategy-instruction-books
+  cancel-in-progress: false
+
+jobs:
+  typeset-verify-archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install source-accurate manuscript renderer
+        run: |
+          python -m pip install weasyprint==66.0 pymupdf==1.26.7
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq pandoc fonts-dejavu-core
+      - name: Publish and check all ten book PDFs and the complete teaching manuscript
+        run: |
+          python -m py_compile games/chess/volume-04/tools/publish_instructional_books.py
+          python games/chess/volume-04/tools/publish_instructional_books.py
+      - name: Independent file/page/quantity/diagram audit
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json,hashlib,fitz
+          root=Path('games/chess/volume-04/build/authored-books')
+          qa=json.loads((root/'QA_MANIFEST.json').read_text())
+          assert qa['books']==10 and qa['engine_studies']==30 and qa['diagrams']==30
+          assert len(qa['books_detail'])==10 and qa['omnibus_pdf_pages']>=50
+          for r in qa['books_detail']:
+              pdf=root/('Book_'+r['book']+'.pdf')
+              md=root/('Book_'+r['book']+'.md')
+              assert hashlib.sha256(pdf.read_bytes()).hexdigest()==r['pdf_sha256']
+              assert hashlib.sha256(md.read_bytes()).hexdigest()==r['md_sha256']
+              with fitz.open(str(pdf)) as doc:
+                  assert len(doc)==r['pages'] and r['pages']>=5
+                  assert len(doc[0].get_text().strip())>30
+          all_pdf=root/'Chess_Codex_IV_Ten_Book_Instructional_Manuscript.pdf'
+          assert hashlib.sha256(all_pdf.read_bytes()).hexdigest()==qa['omnibus_pdf_sha256']
+          with fitz.open(str(all_pdf)) as doc:
+              assert len(doc)==qa['omnibus_pdf_pages']
+              for pg in [0,1,len(doc)//2,len(doc)-1]:
+                  assert len(doc[pg].get_text().strip())>30
+          print('PASS: ten teaching-book PDFs and full manuscript; 30 engine-backed diagrams')
+          PY
+      - name: Preserve ten books as reusable workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: chess-codex-iv-authored-instructional-books
+          path: games/chess/volume-04/build/authored-books/
+          retention-days: 90
+      - name: Archive source-built PDFs and ten individual books
+        run: |
+          set -euo pipefail
+          DEST=games/chess/volume-04/editions/instructional-books
+          SRC=games/chess/volume-04/build/authored-books
+          mkdir -p "$DEST"
+          cp "$SRC"/*.pdf "$DEST/"
+          cp "$SRC"/*.md "$DEST/"
+          cp "$SRC"/QA_MANIFEST.json "$DEST/"
+          git config user.name "chess-codex-actions"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$DEST"
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive authentic ten-book chess strategy instructional manuscript and PDFs"
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi

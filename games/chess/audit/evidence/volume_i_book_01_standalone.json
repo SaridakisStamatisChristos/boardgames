@@ -1,0 +1,19 @@
+{
+  "book": "Volume I, Book 1 \u2014 Forks, Pins & Skewers",
+  "output_file": "revised-books/Volume_I_Book_01_Forks_Pins_and_Skewers.pdf",
+  "output_sha256": "1b58ee025a9e25f1f742da6d2a8895778eb1cce0053d720c614ec098327dd17b",
+  "page_count": 462,
+  "frontmatter_pages": 3,
+  "exercise_pages": 334,
+  "answer_pages": 125,
+  "unique_study_count": 1000,
+  "puzzle_and_answer_ids_replayed_in_original_order": true,
+  "source_zip_sha256": "6f6c9c62d0daa733e3b4ef042b4893e113524d9c806fb83f92fbb91754357fa2",
+  "source_puzzle_records_sha256": "6d2d3ff25e785406859a514f5fbc3f8e654625ced1e44d490cf3729ec0af677e",
+  "unchanged_original_exercise_and_answer_pages": true,
+  "sample_raster_pages_identical": true,
+  "bidirectional_puzzle_answer_links": 2000,
+  "contains_complete_answer_key": true,
+  "comprehensive_independent_engine_adjudication": false,
+  "human_editorial_certification": false
+}

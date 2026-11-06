@@ -1,0 +1,39 @@
+name: Chess Codex IV — strategic model-game research
+
+on:
+  push:
+    paths:
+      - 'games/chess/volume-04/tools/editorial_model_analysis.py'
+      - '.github/workflows/chess-strategy-editorial.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  chess-editorial-analysis:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install reproducible chess rules and engine
+        run: |
+          python -m pip install chess==1.11.2
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq stockfish
+      - name: Independently analyze thirty classical-game model studies
+        run: |
+          python -m py_compile games/chess/volume-04/tools/editorial_model_analysis.py
+          python games/chess/volume-04/tools/editorial_model_analysis.py \
+            --archive games/chess/editions/volume-04/Chess_Codex_Volume_IV_10000_Strategy_Draft.zip \
+            --engine /usr/games/stockfish \
+            --output games/chess/build/strategy-editorial/ENGINE_MODEL_STUDIES.json
+      - name: Preserve study evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: chess-codex-iv-thirty-model-studies
+          path: games/chess/build/strategy-editorial/ENGINE_MODEL_STUDIES.json
+          retention-days: 90

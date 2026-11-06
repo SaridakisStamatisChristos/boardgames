@@ -1,0 +1,81 @@
+{
+  "books": 10,
+  "engine_studies": 30,
+  "diagrams": 30,
+  "omnibus_pdf_pages": 74,
+  "omnibus_pdf_sha256": "16806bbfa534821a12f26b20a6ac6510774c67a09b7f49d38bbfe3733c473153",
+  "source_md_sha256": "1cfbace171f753d2ee683131b2daab53664af5e1c534d386fe8afe40d60d0461",
+  "books_detail": [
+    {
+      "book": "01",
+      "name": "ISOLATED PAWNS AND THE LOGIC OF BLOCKADE",
+      "pages": 9,
+      "md_sha256": "61203b27e8f218768cd9d98abb1c4af0b45b433851267863a04f4e7b1a969a78",
+      "pdf_sha256": "42e5c0427e835700718cc7c6b7c2d31942bcc0ce35e9a9d887a49504c4610cb9"
+    },
+    {
+      "book": "02",
+      "name": "DOUBLED PAWNS, FILES, AND COMPENSATION",
+      "pages": 9,
+      "md_sha256": "59be5f49e42ff61b35a52131ed5bb98a113121f6bb1fac1f8df4ff1bb0fdb13e",
+      "pdf_sha256": "ed683b644788ac77eac196958ad05263eaeccaa2f675ddd34ce2b9ca93667096"
+    },
+    {
+      "book": "03",
+      "name": "PASSED PAWNS AND RESTRAINT",
+      "pages": 9,
+      "md_sha256": "3016c9817352cfc2431256a31c2db3a0e50b066d72bb581e00d159d5c00835a7",
+      "pdf_sha256": "af0c17c6ba722e5b6b03c0c2469a94849fa71ba6a741671505c7eb5522dccae8"
+    },
+    {
+      "book": "04",
+      "name": "WING MAJORITIES AND MINORITY PLAY",
+      "pages": 9,
+      "md_sha256": "774ea51c8bc6f37374ea1775fff5e4f5f9d9eea82b4455a3a85f39ab472d9355",
+      "pdf_sha256": "eef4ab10e22ed1e9a65e20b37603562fefaef3326d78f3d0fc93d6037ae19f2e"
+    },
+    {
+      "book": "05",
+      "name": "OPEN FILES, ENTRY SQUARES, AND ROOK ACTIVITY",
+      "pages": 9,
+      "md_sha256": "cf42c1633c04465486b034b4a83b5d1886a37312dd06b985409a0faeb0e8179d",
+      "pdf_sha256": "8ab16a5f76cf33fc79ba41992910c734b88828e68fa4ec2e455c9447c7f70dee"
+    },
+    {
+      "book": "06",
+      "name": "KNIGHT OUTPOSTS AND WEAK-SQUARE CONTROL",
+      "pages": 9,
+      "md_sha256": "4ddbbd423f33588474851200c8418da2e24a017e45ab1d84efec941d2038ca44",
+      "pdf_sha256": "1d502c32072fab3c33c42b1f6805fdd7efc1d110c2dc601aeb2cf366dae49093"
+    },
+    {
+      "book": "07",
+      "name": "THE BISHOP PAIR, COLOR COMPLEXES, AND EXCHANGES",
+      "pages": 9,
+      "md_sha256": "49022c9250cd10e8833a04094d640472ae51b0e6aa0644b7c0a9b66d979ff3b2",
+      "pdf_sha256": "e52af55114b8bf20078694df6388e9f983a1cb597293e147a3828ea5f6e86891"
+    },
+    {
+      "book": "08",
+      "name": "KING SHELTER, ATTACK, AND DEFENSIVE PRIORITIES",
+      "pages": 9,
+      "md_sha256": "5e6fb0a472f3b44bf28ca2efbff3ed31e46e9408a9f7e76eca507154cab97214",
+      "pdf_sha256": "69a40085362df410e7cc18834d4726c972901ad4dfb8099c0097278bf7d02793"
+    },
+    {
+      "book": "09",
+      "name": "CENTRAL PAWN TENSION, BREAKS, AND THE TIMING OF EXCHANGES",
+      "pages": 9,
+      "md_sha256": "fa32d6a205d0d7c190ef15ae204edba9f6b3922471c77c716e90abff3f4d088a",
+      "pdf_sha256": "b4cf225d6b26f719f30d1d23f9635635a489393870325f2b3576eb3ad52dcd2e"
+    },
+    {
+      "book": "10",
+      "name": "PAWN ISLANDS, FIXED WEAKNESSES, AND ENDGAME TRANSITIONS",
+      "pages": 9,
+      "md_sha256": "50f62210d1ce3961cb7ec10d68e801c5ddc2404b871ffe3ee01d1d67c5ed497b",
+      "pdf_sha256": "b2a0dd47865fbf84d536694772e46159270d2b7ee2ff9b15954b3a79caa7e50a"
+    }
+  ],
+  "NOT_VERIFIED": "full chess strategic correctness of all original 10000 source studies; human editor signoff"
+}

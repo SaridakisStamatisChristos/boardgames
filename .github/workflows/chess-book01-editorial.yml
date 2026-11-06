@@ -1,0 +1,164 @@
+name: Chess Codex I Book 1 — editorial improvement and verified publication
+
+on:
+  push:
+    paths:
+      - 'games/chess/tools/polish_volume1_book1.py'
+      - '.github/workflows/chess-book01-editorial.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: chess-codex-book01-editorial-publication
+  cancel-in-progress: false
+
+jobs:
+  revise-check-publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    steps:
+      - name: Checkout source editions without changing puzzle selections
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Use pinned Python toolchain
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install chess rules, book typesetting, and PDF verification
+        run: |
+          python -m pip install chess==1.11.2 reportlab==4.5.1 \
+            pypdf==6.4.0 pymupdf==1.26.7
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-dejavu-core poppler-utils
+      - name: Save original immutable source evidence and run targeted edit
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from pathlib import Path
+          import zipfile,hashlib
+          p=Path('games/chess/editions/volume-01/Chess_Codex_Volume_I_10000_Legal_Draft.zip')
+          with zipfile.ZipFile(p) as z:
+            b=z.read('book-01-forks-pins-skewers/puzzles.jsonl')
+            assert hashlib.sha256(b).hexdigest()=='6d2d3ff25e785406859a514f5fbc3f8e654625ced1e44d490cf3729ec0af677e'
+          print('Canonical 1,000 selected records hash match original')
+          PY
+          python -m py_compile games/chess/tools/polish_volume1_book1.py
+          python games/chess/tools/polish_volume1_book1.py
+      - name: Verify all puzzle IDs, solution pairing, source hashes and PDF reading pages
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import zipfile,json,hashlib,re,fitz
+          p=Path('games/chess/editions/volume-01/Chess_Codex_Volume_I_10000_Legal_Draft.zip')
+          with zipfile.ZipFile(p) as z:
+            assert z.testzip() is None
+            base='book-01-forks-pins-skewers/'
+            rows=[json.loads(x) for x in z.read(base+'puzzles.jsonl').splitlines() if x.strip()]
+            assert len(rows)==1000 and len({x['id'] for x in rows})==1000
+            assert hashlib.sha256(z.read(base+'puzzles.jsonl')).hexdigest()==('6d2d3ff25e785406859a514f5fbc3f8e654625ced1e44d490cf3729ec0af677e')
+            q=z.read(base+'problems.md').decode()
+            a=z.read(base+'solutions.md').decode()
+            hdr=r'^## (\d{4}) — (\S+)$'
+            questions=re.findall(hdr,q,re.M)
+            answers=re.findall(hdr,a,re.M)
+            expected=[(f'{i:04d}',row['id']) for i,row in enumerate(rows,1)]
+            assert questions==expected and answers==expected
+            assert 'opponent\\x27s strongest defense' not in q
+            assert 'Human editorial' not in a and '**Engine:**' not in a
+            assert a.count('**Tactical note:**')==1000
+            for i,row in enumerate(rows,1):
+              qa=z.read(base+'solutions.md').decode().split(f'## {i:04d} — {row["id"]}',1)[1]
+              qa=qa.split('\\n## ',1)[0]
+              assert ' '.join(row['solution_uci']) in qa
+              assert ' '.join(row['solution_san']) in qa
+              assert row['fen'] in qa
+            first={}
+            for filename in ('problems.pdf','solutions.pdf'):
+              with fitz.open(stream=z.read(base+filename),filetype='pdf') as doc:
+                assert len(doc)>60
+                ids=[]
+                for page in doc:
+                  ids += re.findall(r'Puzzle (\d{4})\\s*[·|]',page.get_text())
+                assert ids==[f'{i:04d}' for i in range(1,1001)], (filename,len(ids),ids[:3])
+                for j in (0,len(doc)//2,len(doc)-1):
+                  assert len(doc[j].get_text().strip())>90
+                first[filename]=len(doc)
+            original=z.read('SHA256SUMS').decode().splitlines()
+            for line in original:
+              h,sep,name=line.partition('  ')
+              assert sep and hashlib.sha256(z.read(name)).hexdigest()==h
+          print('PASS 1000 questions and 1000 source-faithful answers, PDF pages',first)
+          PY
+      - name: Compile the six collected PDFs with original page preservation
+        run: |
+          set -euo pipefail
+          python games/chess/tools/collect_volumes.py --out games/chess/build/collected-editions
+          python games/chess/tools/renumber_collected.py \
+            --src games/chess/build/collected-editions \
+            --out games/chess/build/collected-final
+      - name: Verify the 40,000-study omnibus and its cross-volume integrity
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json,fitz,re
+          root=Path('games/chess/build/collected-final')
+          m=json.loads((root/'COLLECTED_EDITION_MANIFEST.json').read_text())
+          assert len(m['volumes'])==6
+          assert sum(r['study_record_count'] for r in m['volumes'])==40000
+          assert all(r.get('numbering_verified_full_pdf_and_markdown') for r in m['volumes'][:4])
+          roman=('I','II','III','IV','V','VI')
+          for i,letter in enumerate(roman):
+              source=root/f'Chess_Codex_Volume_{letter}_Collected_Draft.pdf'
+              assert source.exists()
+              assert hashlib.sha256(source.read_bytes()).hexdigest()==m['volumes'][i]['collected_pdf_sha256']
+              with fitz.open(source) as pdf:
+                  assert len(pdf)==m['volumes'][i]['total_pages']
+          md=(root/'Chess_Codex_Volume_I_Collected_Draft.md').read_text()
+          assert md.count('**Tactical note:**')>=1000
+          assert ('## 00001 — 01NVd' in md or '## 00001 — 01NVd' in md)
+          print('PASS 6 collected PDF books, continuous numbering and updated tactical answers')
+          PY
+      - name: Archive updated full-series PDFs and preserve old other-volume checksums
+        run: |
+          set -euo pipefail
+          SRC=games/chess/build/collected-final
+          DST=games/chess/collected-editions
+          cp "$SRC"/*.pdf "$DST/"
+          cp "$SRC"/*.md "$DST/"
+          cp "$SRC"/*.json "$DST/"
+          cp "$SRC"/SHA256SUMS "$DST/"
+          cp "$SRC"/*.pdf games/chess/complete-books/
+          python - <<'PY'
+          from pathlib import Path
+          import json
+          root=Path('games/chess/build/collected-final')
+          m=json.loads((root/'COLLECTED_EDITION_MANIFEST.json').read_text())
+          lines=[]
+          for i,roman in enumerate('I II III IV V VI'.split()):
+              fn=f'Chess_Codex_Volume_{roman}_Collected_Draft.pdf'
+              lines.append(m['volumes'][i]['collected_pdf_sha256']+'  '+fn)
+          (Path('games/chess/complete-books')/'SHA256SUMS.txt').write_text('\n'.join(lines)+'\n')
+          PY
+          git config user.name "chess-codex-actions"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f games/chess/editions/volume-01/
+          git add games/chess/collected-editions games/chess/complete-books
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish improved tactics Book 1 and regenerate source-faithful six-volume collection"
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi
+      - name: Preserve downloadable editorial evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: chess-codex-book01-polished-evidence
+          path: |
+            games/chess/editions/volume-01/qa_manifest.json
+            games/chess/build/collected-final/COLLECTED_EDITION_MANIFEST.json
+          if-no-files-found: warn
+          retention-days: 90

@@ -1,0 +1,130 @@
+name: Chess Codex — standalone revised Book 1
+
+on:
+  push:
+    paths:
+      - 'games/chess/tools/assemble_standalone_book01.py'
+      - '.github/workflows/chess-standalone-book01.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: chess-standalone-book01-publication
+  cancel-in-progress: false
+
+jobs:
+  publish-complete-puzzle-book:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - name: Checkout original archived puzzle materials
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Python for PDF layout and validation
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install PDF and font dependencies
+        run: |
+          python -m pip install pymupdf==1.26.7 reportlab==4.5.1
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-dejavu-core
+      - name: Create complete standalone PDF from the published revised Book 1
+        run: |
+          python -m py_compile games/chess/tools/assemble_standalone_book01.py
+          python games/chess/tools/assemble_standalone_book01.py
+      - name: Independently validate complete book and render representative pages
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json,re
+          import fitz
+          root=Path('games/chess')
+          name='Volume_I_Book_01_Forks_Pins_and_Skewers.pdf'
+          path=root/'revised-books'/name
+          qa=json.loads((root/'audit/evidence/volume_i_book_01_standalone.json').read_text())
+          assert path.is_file() and path.stat().st_size>100000
+          assert hashlib.sha256(path.read_bytes()).hexdigest()==qa['output_sha256']
+          assert qa['unique_study_count']==1000
+          with fitz.open(path) as doc:
+              assert len(doc)==462 and qa['page_count']==462
+              assert len(doc.get_toc())>=10
+              exer=doc[3:337] if False else range(3,337)
+              sol=range(337,462)
+              def collect(pages):
+                  ids=[]
+                  for p in pages:
+                      ids.extend(int(v) for v in re.findall(r'\bPuzzle\s+(\d{4})\b',doc[p].get_text(sort=True)))
+                  return ids
+              assert collect(exer)==list(range(1,1001))
+              assert collect(sol)==list(range(1,1001))
+              links=sum(sum(l.get('kind')==fitz.LINK_GOTO for l in doc[i].get_links()) for i in range(len(doc)))
+              assert links>=2005, links
+              renders=root/'audit/evidence/book01-samples'
+              renders.mkdir(parents=True,exist_ok=True)
+              for p in (0,1,2,3,150,336,337,401,461):
+                  png=renders/f'page-{p+1:03d}.png'
+                  doc[p].get_pixmap(matrix=fitz.Matrix(1.1,1.1),alpha=False).save(png)
+                  assert png.stat().st_size>12000
+          print('PASS 462 pages, 1000 exercises, 1000 aligned answers, 2000+ internal links')
+          PY
+      - name: Describe the complete book in the revised-books catalogue
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json
+          root=Path('games/chess')
+          qa=json.loads((root/'audit/evidence/volume_i_book_01_standalone.json').read_text())
+          name='Volume_I_Book_01_Forks_Pins_and_Skewers.pdf'
+          doc=f'''# Revised Books
+
+          This shelf contains individually readable, revised Chess Codex books.
+          Complete books include their own exercise and answer sections.
+
+          ## Volume I — Encyclopedia of Chess Tactics
+
+          **Book 1 — Forks, Pins and Skewers**
+
+          [Read or download the standalone PDF]({name})
+
+          This single book contains **1,000 graded exercises and all 1,000 corresponding answers**, with a title page, reading guide, contents, chapter bookmarks and direct two-way puzzle/answer links. **{qa['page_count']} pages**.
+
+          The numbered exercises and answer variations come from the archived puzzle book; the original source record IDs, board diagrams and line sequences were not changed.
+
+          The recorded solutions are suitable for puzzle study, but not every alternative defense has undergone complete independent engine and human editorial adjudication.
+
+          **SHA-256:** {qa['output_sha256']}
+
+          Additional books will be added to this shelf when their independently readable editions are complete. The original source archives and collected six-volume PDFs remain unchanged.
+          '''
+          (root/'revised-books/README.md').write_text('\n'.join(line[10:] if line.startswith('          ') else line for line in doc.splitlines())+'\n')
+          PY
+      - name: Publish only the independently readable revised Book 1 and its audit
+        run: |
+          set -euo pipefail
+          git config user.name "chess-codex-actions"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f \
+            games/chess/revised-books/Volume_I_Book_01_Forks_Pins_and_Skewers.pdf \
+            games/chess/revised-books/README.md \
+            games/chess/audit/evidence/volume_i_book_01_standalone.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish complete standalone Volume I Book 1 with 1000 exercises, answers and navigation"
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi
+      - name: Preserve complete downloadable book and visual proof pages
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: chess-codex-standalone-volume-i-book-1
+          path: |
+            games/chess/revised-books/Volume_I_Book_01_Forks_Pins_and_Skewers.pdf
+            games/chess/audit/evidence/volume_i_book_01_standalone.json
+            games/chess/audit/evidence/book01-samples/*.png
+          retention-days: 90
+          if-no-files-found: warn

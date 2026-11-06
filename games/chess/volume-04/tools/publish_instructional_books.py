@@ -16,7 +16,7 @@ VOLUME=Path(__file__).resolve().parents[1]
 SOURCE=VOLUME/"editorial"
 OUTPUT=VOLUME/"build"/"authored-books"
 MARKDOWN=SOURCE/"INSTRUCTIONAL_MANUSCRIPT.md"
-CSS=r'''
+STYLESHEET=r'''
 @page {size:A4;margin:18mm 17.5mm 16.5mm 17.5mm;
     @bottom-center{content:"CHESS CODEX / STRATEGIC DECISIONS   " counter(page);
     font:7.5pt "DejaVu Sans";color:#687b75;}}
@@ -76,7 +76,7 @@ def compile_pdf(source,dest,title,cover_title,toc):
       '</section>')
     markup=markup.replace("<body>","<body>"+cover,1)
     HTML(string=markup,base_url=str(SOURCE)).write_pdf(str(dest),
-                         stylesheets=[CSS(string=CSS)])
+                         stylesheets=[CSS(string=STYLESHEET)])
     tmp.unlink()
     with fitz.open(str(dest)) as pdf:
         if not (pdf[0].get_text() or "").strip():raise ValueError("Cover text missing")

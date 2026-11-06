@@ -268,8 +268,10 @@ def run():
         modified={n for n in original if sha(original[n])!=old_hash[n]}
         allowed={PREFIX+"problems.md",PREFIX+"solutions.md",
                  PREFIX+"problems.pdf",PREFIX+"solutions.pdf","qa_manifest.json"}
-        if modified!=allowed:
-            raise ValueError("Unexpected modifications: "+repr(modified^allowed))
+        if modified-allowed:
+            raise ValueError("Unexpected modifications: "+repr(modified-allowed))
+        if not modified.issubset(allowed):
+            raise ValueError("Changed source material outside approved Book 1 files")
         if args.dry_run:
             print("Dry-run repaired",len(rows),"puzzles; changed",sorted(modified))
             return

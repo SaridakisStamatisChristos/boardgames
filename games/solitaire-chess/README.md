@@ -8,6 +8,8 @@ An unofficial independent challenge archive for the 4×4 **ThinkFun Solitaire Ch
 
 **Canonical complete edition (2026-11-12):** [28,000-puzzle preservation checkpoint](CANONICAL_28000_PRESERVATION.md) — independently replay-checked 28,000 puzzles and 168,000 winning captures, with seven source shard identities, 20 published assets and original-file exceptions. The 240-puzzle edition is an earlier subset, not the final collection.
 
+**Complete PDF books now stored directly in this repository:** [28,000-puzzle illustrated book](books/Capture_Atlas_all_Puzzle_Book.pdf), [28,000 printable cards](books/Capture_Atlas_all_Cards_A4.pdf), and [complete solutions](books/Capture_Atlas_all_Solutions.pdf). All three PDF files were imported unchanged from the verified v3 GitHub release and checked against their published SHA-256 digests. See [books/README.md](books/README.md) for file sizes and checksums.
+
 ## Archived puzzle editions
 
 | Edition | Challenges | GitHub materials |

@@ -1,0 +1,12 @@
+{
+  "accepted": 10,
+  "depth_plies": 1,
+  "mode": "all",
+  "nonterminal_unique": 22,
+  "proven_wins": 15,
+  "provenance": "random nonterminal layout-valid positions (conditional sphere sampling); reachability not checked",
+  "sampled": 22,
+  "samples_requested": 300,
+  "seed": 20261112,
+  "unique_first_move_required": true
+}

@@ -55,3 +55,26 @@ jobs:
           python generate_deep.py --samples 175 --target 8 --depth 3 --seed 10268 --output data/regenerated_three_ply.jsonl
           cmp data/three_ply.jsonl data/regenerated_three_ply.jsonl
           cmp data/three_ply.manifest.json data/regenerated_three_ply.manifest.json
+
+      - name: Reproduce census and bounded legal-play reachability
+        working-directory: games/knight-moves
+        shell: bash
+        run: |
+          python coverage.py --start 500000000000 --count 16 --output data/reproduced_coverage_demo.jsonl
+          python reachability.py --initial data/example.json --depth 2 --max-states 10000 --output data/reproduced_reachable_demo.jsonl
+          python - <<'PY'
+          import hashlib
+          import json
+          from pathlib import Path
+          for stem, replay in [('coverage_demo','reproduced_coverage_demo'),
+                               ('reachable_demo','reproduced_reachable_demo')]:
+              frozen=json.loads(Path(f'data/{stem}.manifest.json').read_text())
+              actual=json.loads(Path(f'data/{replay}.manifest.json').read_text())
+              # Filenames are intentionally different; every substantive field agrees.
+              frozen.pop('output_filename')
+              actual.pop('output_filename')
+              assert frozen == actual, (stem, frozen, actual)
+              content=Path(f'data/{replay}.jsonl').read_bytes()
+              assert hashlib.sha256(content).hexdigest() == frozen['sha256_jsonl']
+              print(f'{stem}: exact manifest and SHA256 checked')
+          PY

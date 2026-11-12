@@ -113,3 +113,9 @@ These are **exact counts of positions, not a count of reachable forced-win puzzl
 Reproduce in one command:
 
     python3 count_all_positions.py
+
+## KM-006 — independent sandbox solver implementation
+
+The independently written and executed Python solver is preserved in [independent_sandbox_km006/](independent_sandbox_km006/README.md). Fifteen sandbox tests passed. Both GitHub Actions jobs (Python 3.11 and 3.13) verified source-file hashes, all tests, 3,835 official-opening states through three plies, 6,606 edges, a 3-ply forced win against all 17 replies, and safe UNKNOWN handling at the node cap. The successful [CI run](https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/43206010481) is the verification evidence.
+
+This is not an all-game solvable-puzzle count.

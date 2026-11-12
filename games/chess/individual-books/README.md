@@ -55,6 +55,8 @@ The original four ZIP archives, six combined one-volume books, and all original 
 | 09 | E00 E49 | 502 | [Open PDF](volume-03-openings/Book_09_E00_E49.pdf) |
 | 10 | E50 E99 | 502 | [Open PDF](volume-03-openings/Book_10_E50_E99.pdf) |
 
+[**Volume IV, Book 9 scope-corrected**](volume-04-strategy/Book_09_Central_Tension.pdf): 243 pawn-on-piece cases relabeled in the reader guide; six mixed cases clarified. Source problems and solutions preserved; [crosswalk](volume-04-strategy/BOOK09_SCOPE_CORRECTIONS.json). This is not final independent strategic approval.
+
 ## Volume IV — The Encyclopedia of Chess Strategy
 
 [Open volume folder](volume-04-strategy/) · 10 individual PDF books

@@ -12,5 +12,9 @@ Ten **standalone PDFs**, one per book. Each contains the original 1,000-study pr
 | 06 | Knight Outposts | 462 | [Open PDF](Book_06_Knight_Outposts.pdf) |
 | 07 | Bishop Pair | 447 | [Open PDF](Book_07_Bishop_Pair.pdf) |
 | 08 | King Shelter | 477 | [Open PDF](Book_08_King_Shelter.pdf) |
-| 09 | Central Tension | 448 | [Open PDF](Book_09_Central_Tension.pdf) |
+| 09 | Central Tension (scope-revised) | 456 | [Open revised PDF](Book_09_Central_Tension.pdf) |
 | 10 | Pawn Islands | 447 | [Open PDF](Book_10_Pawn_Islands.pdf) |
+
+### Volume IV Book 9 corrective insert
+
+The [revised Book 9 PDF](Book_09_Central_Tension.pdf) now begins with a source-grounded corrective guide, then reproduces the same 1,000 archived problem positions and all original answer pages unchanged. The guide reclassifies 243 examples as pawn-on-piece tactical transformations and highlights six mixed cases with actual pawn contacts; 757 positions meet the chapter's narrow pawn-contact definition. Source IDs, FENs, per-item dispositions and checksum provenance: [BOOK09_SCOPE_CORRECTIONS.json](BOOK09_SCOPE_CORRECTIONS.json). This is thematic correction, not independent best-move or expert annotation clearance.

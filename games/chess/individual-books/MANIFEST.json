@@ -838,9 +838,9 @@
       "book": 9,
       "title": "Central Tension",
       "pdf": "volume-04-strategy/Book_09_Central_Tension.pdf",
-      "sha256": "9751a52ea8a1a976c8e53c6ab685e381bea8697130995b0b41049f2bf1453185",
-      "bytes": 968799,
-      "pages": 448,
+      "sha256": "82921a355751ec0ddc44ebc939d3b6b797b1b30fa03155e1db7a03b89c3c9a6e",
+      "bytes": 990988,
+      "pages": 456,
       "problem_pages": 334,
       "solution_pages": 113,
       "study_records": 1000,
@@ -851,7 +851,11 @@
       "source_solution_member": "book-09-central-tension/solutions.pdf",
       "source_solution_sha256": "8a7f480528fcc3b248a0290d15d455cd269605223862f1cd91341f6df1a4f1c2",
       "source_data_member": "book-09-central-tension/positions.jsonl",
-      "status": "computational / research draft, not publication-ready"
+      "status": "computational / research draft, not publication-ready",
+      "editorial_insert_pages": 8,
+      "original_standalone_pdf_sha256_before_repair": "9751a52ea8a1a976c8e53c6ab685e381bea8697130995b0b41049f2bf1453185",
+      "editorial_scope_status": "243 reclassified, six retained, all original pages preserved; not expert-approved",
+      "scope_review_data_sha256": "8e6cae82312aa6b37af109908e49935757a93d548f06b5117f1607be6e4ab4fb"
     },
     {
       "volume": 4,

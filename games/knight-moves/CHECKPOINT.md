@@ -47,3 +47,18 @@ KM-002: visually source-confirmed board geometry and opening, independently chec
 **Verification:** local test suite passed, independent sphere-path checker matched the production generator on the tested examples, and an independent shallow minimax oracle matched on the tested examples. GitHub Actions is configured to replay both datasets byte-for-byte and should be checked on the latest commit.
 
 **Next milestone unchanged:** confirm physical rules/setup from primary-source diagram before any official total-state or total-puzzle enumeration; then generate puzzle positions exclusively by certified legal playouts and record reachability witnesses. Preserve both KM-001 and KM-001b data without silent replacement.
+
+## Addendum KM-002 — exact bounded-coverage infrastructure, 12 November 2026
+
+**State preserved on main:**
+- coverage.py — exact combination ranking/unranking; interval-based partition of the 2,070,891,279,072 nominal five-block layouts (in the provisional 7×7 model); exhaustive 50 sphere-and-turn assignments per layout; one-ply classification and SHA-256 manifests.
+- audit_coverage.py — gap, overlap, source-byte verification; target scope completeness and explicit no-global-claim flag.
+- reachability.py — legal-play BFS from a provided JSON state, with parent move witnesses and explicit incomplete-depth handling on budgets.
+- tests/test_coverage.py and tests/test_audit.py — rank/unrank inverse, denominators, one-ply independent replay, reachability witness replay, budget stop, shard overlaps/gaps/missing-data rejection. Combined total: 21 local passing unit tests.
+- data/coverage_demo.manifest.json — 16 fully enumerated layouts, 800 nominal assignments: 160 terminal, 320 non-winning in one ply, 320 one-ply wins.
+- data/reachable_demo.manifest.json — 419 states through depth two from a synthetic initial state.
+- CI workflow runs regenerate the underlying JSONL and verify SHA-256, manifests, and bounded coverage. Do not infer global exhaustive solving.
+
+**Official-game correctness is BLOCKED by** independent confirmation of physical board dimensions, original opening layout (Figure 1), and the precise sphere-line-of-sight rule. The 7×7/5+5 model is provisional. Manufacturer: https://familygamesamerica.com/mainsite/web_cache/FGA/BOARD_GAMES/consumerPDF/3-164804287379.pdf . The manufacturer's product page contradicts itself by saying 10 total cubes and 'six' cubes per side; other sources differ on board geometry. Treat user-supplied photograph as definitive for the physical version.
+
+**Next:** after geometry is established, branch/version rules as KM-003 rather than silently changing past samples. From a *verified* opening, generate legal-play witnesses, deduplicate with care, and enumerate tactic classes by fixed ply. Design scalable distributed interval shards and verify coverage using audit_coverage.py. Preserve KM-001 and KM-001b samples even if they become deprecated. Each milestone must be committed with tests, manifests, and checkpoint.

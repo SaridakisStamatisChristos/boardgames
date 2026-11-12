@@ -1,10 +1,10 @@
 # Knight Moves — reproducible solver and puzzle research
 
-**Game:** *Knight Moves* (Donald Green, ©2005; manufactured by Family Games America). Independent, unofficial Python rule engine, bounded game-tree solver and puzzle generator. **Version: KM-001 / 12 November 2026.**
+**Game:** *Knight Moves* (Donald Green, ©2005; manufactured by Family Games America). Independent, unofficial Python rule engine, bounded game-tree solver and puzzle generator. **Current milestone: KM-002c / 12 November 2026.**
 
 ## Current capability
 
-- 7×7 working board, two players, five wooden blocks and one sphere each.
+- **Confirmed physical board: 7×7**, reported by the owner who has the Family Games America edition; two players, five wooden blocks and one sphere each remain the current piece-inventory model.
 - Unoccupied wooden blocks move by chess-knight jumps to empty squares; a sphere-carrying block cannot move.
 - Spheres pass between owned blocks in an unobstructed straight line, possibly visiting several blocks in a single turn without repeating a landing block. Goal edge arrival ends the game.
 - Legal move checks, text board display, validated JSON states, four goal-preserving symmetries, deterministic puzzle identifiers.
@@ -15,7 +15,7 @@
 
 Official [manufacturer's instructions](https://familygamesamerica.com/mainsite/web_cache/FGA/BOARD_GAMES/consumerPDF/3-164804287379.pdf) and [product page](https://www.familygamesamerica.com/mainsite/consumers/productview.php?pro_id=3) are the primary sources.
 
-**Important pending source gates:** The physical board size is provisionally 7×7 from product imagery, but the official setup illustration has not been visually checked. The exact official opening layout is unknown. The manual says passing is along an unobstructed line in any direction but does not unambiguously define occlusion by friendly blocks. The default CLI choice --mode all considers ALL intermediate blocks to be obstacles; --mode enemy considers only enemy blocks obstacles. Either mode allows straight segments of arbitrary rational slope (not just 8 chess-queen directions); this also requires checking against the original figure. The manual leaves repetitions and no-legal-move adjudication unspecified; the engine returns unresolved rather than inventing a rule.
+**Confirmed board geometry:** The owner of the physical Family Games America edition confirmed a **7×7 board** on 12 November 2026. The exact official opening layout remains unknown. The manual says passing is along an unobstructed line in any direction but does not unambiguously define occlusion by friendly blocks. The default CLI choice --mode all considers ALL intermediate blocks to be obstacles; --mode enemy considers only enemy blocks obstacles. Either mode allows straight segments of arbitrary rational slope (not just 8 chess-queen directions); this also requires checking against the original figure. The manual leaves repetitions and no-legal-move adjudication unspecified; the engine returns unresolved rather than inventing a rule.
 
 The solver intentionally emits one shortest sphere-passing path per destination, because multiple routes to the same final sphere square produce the same next game state. Unique winning first move therefore refers to one unique **resulting move**, not a unique physical route.
 
@@ -91,7 +91,7 @@ Commands, from games/knight-moves:
 
 The two evidence manifests (data/coverage_demo.manifest.json and data/reachable_demo.manifest.json) contain reproducible counts and SHA-256 hashes. GitHub Actions regenerates the complete row-level JSONL, compares all substantive manifest fields and hashes, and independently checks exact interval coverage. As the row-level outputs are reproducible from versioned code, bulky generated JSONL is not committed to GitHub by default.
 
-**Critical rules gate before claiming official coverage:** physical board dimensions and the arrangement shown in Figure 1 of the manufacturer's PDF must be confirmed. The game's product page lists 10 blocks but inconsistently describes six cubes per side; a secondary site reports 7×8, so our 7×7 choice remains a *model assumption*. The physical illustration also must resolve whether a pass can cross a friendly block. Do not elevate any current census to an official-game count without that validation.
+**Critical rules gate before claiming official coverage:** the board dimensions are confirmed as **7×7 by the owner of the physical copy**. The arrangement shown in Figure 1 of the manufacturer's PDF and the exact movement/occlusion geometry remain to be confirmed. The game's product page lists 10 blocks but inconsistently describes six cubes per side; a secondary site reports 7×8. Those listings do not override the user's direct measurement of their edition. The physical illustration must also resolve whether a pass can cross a friendly block. Do not elevate any current census to an official-game count without that validation.
 
 **Expansion plan:** first confirm exact rules/initial setup, then add reachable-game BFS and transposition database for increasing depths, distributed exact interval shards, symmetry orbit audits, stronger forced-win certificates, and eventually retrograde/attractor classification with an explicit repetition convention. Do not describe a depth-limited search as full game-theoretic solving.
 
@@ -104,3 +104,7 @@ Reproduce:
     python3 reachability.py --initial data/example.json --depth 3 --max-states 100000 --output data/reachable_depth3_demo.jsonl
 
 The result remains **independent of the official opening** and is not global complete-game coverage.
+
+## KM-002c — owner-confirmed board size (2026-11-12)
+
+The owner reports that their physical **Family Games America Knight Moves board has 7 rows and 7 columns**. This confirms the board dimensions already implemented by `SIZE = 7`; no code change or dataset regeneration is required on this fact alone. This is first-hand owner confirmation, not an independently captured photograph. The **initial piece placement, the exact sphere-passing and blocking rules, and any repetition/no-move convention are still unverified**. Earlier provisional data and reports must continue to be interpreted under their original modeling assumptions. The next priority is an official initial-state record and reachability witnesses before calling any puzzle census 'official'.

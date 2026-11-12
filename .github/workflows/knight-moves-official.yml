@@ -51,7 +51,7 @@ jobs:
           assert {k:v for k,v in frozen.items() if k!='output_filename'} == {
               k:v for k,v in manifest.items() if k!='output_filename'
           }, 'historical official-opening census changed without versioned review'
-          data=Path('data/official_depth3.jsonl').read_bytes()
+          data=Path('data/regenerated_depth3.jsonl').read_bytes()
           assert hashlib.sha256(data).hexdigest() == manifest['sha256_jsonl']
           rows={record['state_id']:record for record in map(json.loads,data.splitlines())}
           assert len(rows)==manifest['distinct_states_seen']

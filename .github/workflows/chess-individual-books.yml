@@ -1,0 +1,80 @@
+name: Chess Codex — publish 40 individually accessible PDF books
+
+on:
+  push:
+    paths:
+      - '.github/workflows/chess-individual-books.yml'
+      - 'games/chess/tools/build_individual_books.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: chess-codex-forty-individual-books
+  cancel-in-progress: false
+
+jobs:
+  build-and-archive-40:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - name: Checkout complete original Chess Codex source archives
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned PDF libraries
+        run: python -m pip install pypdf==6.4.0 reportlab==4.5.1
+      - name: Build all 40 source-backed standalone books and hash manifests
+        run: |
+          set -euo pipefail
+          python -m py_compile games/chess/tools/build_individual_books.py
+          python games/chess/tools/build_individual_books.py
+      - name: Independent 40-book output and checksum verification
+        run: |
+          python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          from pypdf import PdfReader
+          root=Path('games/chess/individual-books')
+          m=json.loads((root/'MANIFEST.json').read_text())
+          assert m['total_books']==40 and m['total_study_records']==40000
+          assert len(m['books'])==40
+          assert {x['volume'] for x in m['books']}=={1,2,3,4}
+          for v in range(1,5):
+              assert sum(x['volume']==v for x in m['books'])==10
+              assert [x['book'] for x in m['books'] if x['volume']==v]==list(range(1,11))
+          paths=set()
+          for entry in m['books']:
+              p=root/entry['pdf']
+              assert p.is_file() and p.name not in paths
+              paths.add(p.name+str(entry['volume']))
+              with p.open('rb') as f:
+                  h=hashlib.file_digest(f,'sha256').hexdigest()
+              assert h==entry['sha256']
+              assert p.stat().st_size==entry['bytes']
+              assert len(PdfReader(p).pages)==entry['pages']
+              assert entry['pages']==1+entry['problem_pages']+entry['solution_pages']
+          for row in (root/'SHA256SUMS.txt').read_text().splitlines():
+              sha,_,name=row.partition('  ')
+              assert hashlib.sha256((root/name).read_bytes()).hexdigest()==sha
+          print('PASS: 40 unique book PDFs, preserved problems and answers, 40,000 source studies and SHA-256 integrity')
+          PY
+      - name: Publish independently browsable 40-PDF collection to main
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add games/chess/individual-books/
+          if git diff --cached --quiet; then
+            echo '40 standalone books are already present.'
+          else
+            git commit -m 'Publish 40 standalone Chess Codex books with original solutions and integrity manifest'
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi

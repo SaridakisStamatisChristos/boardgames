@@ -1,6 +1,6 @@
 # Capture Atlas — Distribution and Integrity Ledger
 
-**Status (2026-11-05):** GitHub Actions **completed successfully** and published 20 reproducibly generated release assets. The combined 28,000-row CSV matches the original checksum **exactly** (SHA-256: `3ec49f8e53dbefd60bb3d8090546c42c05f06ee30f7715f83bbd165bcd585a85`). The original ChatGPT PDF/ZIP binary files below have *not* been copied byte-for-byte into this repository or its releases.
+**Status (2026-11-12):** GitHub Actions published 20 reproducibly regenerated release assets for the full 28,000-puzzle set. The combined 28,000-row CSV matches the original SHA-256 exactly (`3ec49f8e53dbefd60bb3d8090546c42c05f06ee30f7715f83bbd165bcd585a85`). On 2026-11-12, the four **original 240-puzzle** deliverables (one ZIP and three standalone PDFs) were also recovered from ChatGPT Library, checked against their recorded SHA-256 values and committed byte-for-byte in [`originals/`](originals/). See [`ORIGINAL_BINARY_RECOVERY_2026-11-12.md`](ORIGINAL_BINARY_RECOVERY_2026-11-12.md). Original 2,800- and 28,000-puzzle ZIP/PDF/JSON packages are still not present byte-for-byte on GitHub.
 
 ## Checkpoint of original files produced on 2026-11-05
 
@@ -41,5 +41,5 @@ The automated publication at [Capture Atlas v3 Releases](https://github.com/Sari
 ## Preservation notes
 
 - Standard GitHub Git blobs are unsuitable for the >100 MB complete ZIP (GitHub's hard per-file limit). Use Release assets or Git LFS for exact binary preservation.
-- The attached conversation's ZIPs remain original copies outside GitHub; retain them until every original SHA-256 can be checked against an uploaded Release asset.
+- Preserve any remaining original 2,800-/28,000-puzzle downloads locally until their SHA-256 checksums match uploaded GitHub assets. The original 240-puzzle ZIP and standalone PDFs are already archived under [`originals/`](originals/).
 - The release mechanism and verifier are stored alongside the catalog to make the archive robust across platforms.

@@ -94,7 +94,7 @@ class OfficialBoardTests(unittest.TestCase):
         self.assertNotIn(Move('block',(square('d1'),square('c3'))),legal_moves(start))
         with self.assertRaises(ValueError):
             apply_move(start,Move('block',(square('d1'),square('c3'))))
-        after=apply_move(start,Move('block',(square('b1'),square('c3')))
+        after=apply_move(start,Move('block',(square('b1'),square('c3'))))
         self.assertEqual(after.to_move,1)
         self.assertIn(square('c3'),after.blocks[0])
 

@@ -4,6 +4,8 @@ An unofficial independent challenge archive for the 4×4 **ThinkFun Solitaire Ch
 
 **Original-file recovery (2026-11-12):** The byte-exact Capture Lab 240 original ZIP and three standalone PDFs are now committed in [`originals/`](originals/), with SHA-256 checks and a [recovery ledger](ORIGINAL_BINARY_RECOVERY_2026-11-12.md). Original large Capture Atlas v2/v3 binaries remain unrecovered; their puzzles and solutions are retained as data and regenerated release PDFs.
 
+**Canonical full-collection ZIP now published (2026-11-12):** [Download the entire verified 28,000-puzzle preservation package](https://github.com/SaridakisStamatisChristos/boardgames/releases/tag/capture-atlas-28000-preservation-20261112) — 64,223,532 bytes, containing all seven source shards, original-match CSV, 20 published distribution assets, complete book and solutions, validation code and SHA-256 manifests. The published PDFs are reconstructed, not exact copies of the original 2026-11-05 files.
+
 **Canonical complete edition (2026-11-12):** [28,000-puzzle preservation checkpoint](CANONICAL_28000_PRESERVATION.md) — independently replay-checked 28,000 puzzles and 168,000 winning captures, with seven source shard identities, 20 published assets and original-file exceptions. The 240-puzzle edition is an earlier subset, not the final collection.
 
 ## Archived puzzle editions

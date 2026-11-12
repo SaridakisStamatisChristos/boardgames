@@ -82,6 +82,18 @@ The GitHub release API reports **20 non-draft assets** published on 2026-11-05T1
 
 The bundle is a **verified reconstruction**, **not** a claim that the original 2026-11-05 213 MB ZIP or original PDFs have been recovered. A separate release tag, `capture-atlas-28000-preservation-20261112`, avoids modifying the existing `capture-atlas-28000-v3` release.
 
+## Preservation release published successfully
+
+**Status: VERIFIED SUCCESS — 2026-11-12.** [GitHub Actions run #43170274715](https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/43170274715) finished successfully, including source replay checks, source CSV SHA-256 comparison with the original, release asset checksum verification, PDF/source bundling and ZIP self-test.
+
+- **Release:** [Capture Atlas 28,000 — Preservation ZIP](https://github.com/SaridakisStamatisChristos/boardgames/releases/tag/capture-atlas-28000-preservation-20261112)
+- **Archive:** [Capture_Atlas_28000_PRESERVED_RECONSTRUCTION.zip](https://github.com/SaridakisStamatisChristos/boardgames/releases/download/capture-atlas-28000-preservation-20261112/Capture_Atlas_28000_PRESERVED_RECONSTRUCTION.zip)
+- **Archive bytes:** 64,223,532
+- **Archive SHA-256:** `7d72d58654b695d47fbe13e7f26e3a45ff6b9880c41a3a306380ce31f99e9567`
+- **Integrity files:** [Bundle file checksums](https://github.com/SaridakisStamatisChristos/boardgames/releases/tag/capture-atlas-28000-preservation-20261112/download/SHA256SUMS_BUNDLE.txt) and [ZIP checksum](https://github.com/SaridakisStamatisChristos/boardgames/releases/tag/capture-atlas-28000-preservation-20261112/download/ZIP_SHA256SUMS.txt)
+
+The original full CSV checksum and the earlier v3 release's 20 binary asset checksums were checked by the published workflow. This preservation release is a distinct frozen **reconstructed distribution**, not a byte-identical copy of the original ChatGPT 213 MB ZIP.
+
 ## Original-file exceptions — do not conceal
 
 The following **original byte streams are still missing** from the accessible ChatGPT Library and GitHub:

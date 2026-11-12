@@ -4,12 +4,20 @@ on:
     paths:
       - 'games/knight-moves/official_7x8/claude_cpp_km007/**'
       - '.github/workflows/knight-moves-cpp-km007.yml'
+      - 'games/knight-moves/official_7x8/OFFICIAL_RULES.md'
+      - 'games/knight-moves/official_7x8/assets/knight_moves_instruction_sheet.png'
   workflow_dispatch:
 jobs:
   build_and_audit:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+      - name: Verify attached photographic rules and corrected-source-only layout
+        run: |
+          test -s games/knight-moves/official_7x8/OFFICIAL_RULES.md
+          test -s games/knight-moves/official_7x8/assets/knight_moves_instruction_sheet.png
+          test ! -e games/knight-moves/official_7x8/claude_cpp_km007/knight_moves_solver_claude_original.cpp
+          grep -q "Manufacturer's illustrated rules" games/knight-moves/official_7x8/OFFICIAL_RULES.md
       - name: Compile verified C++ solver
         run: |
           cd games/knight-moves/official_7x8/claude_cpp_km007

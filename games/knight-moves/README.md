@@ -71,3 +71,26 @@ Reproduce this second sample with:
     cmp data/three_ply.manifest.json data/regenerated_three_ply.manifest.json
 
 The GitHub Actions verification workflow now checks both puzzle samples and the full 13-test suite. Neither the one-ply nor three-ply collection is an exhaustive census.
+
+## KM-002 — audited bounded coverage census (12 November 2026)
+
+The code now supports **two independent definitions of exhaustive bounded coverage**, with tests that forbid claiming more than the evidence establishes.
+
+**Nominal layout census** in coverage.py visits *every* sphere-pair and turn combination for a deterministic half-open interval of ordered, disjoint five-block layouts. An interval of 16 layouts contains exactly 16 × 5 × 5 × 2 = 800 nominal assignments. All 800 were classified under the provisional 7×7 rules model: 160 already terminal, 320 without an immediate win, and 320 with at least one immediate win. All 320 winning assignments in this particular interval had exactly one winning resulting move. These are not independent representative samples and are not certified reachable from the official start. A full 7×7 nominal enumeration would involve 2,070,891,279,072 block layouts and 103,544,563,953,600 sphere-and-turn assignments **before** invalid/terminal/reachable filters.
+
+**Legal-play BFS** in reachability.py records parent move witnesses, hashes the full result, and reports coverage only through completely expanded depths. On the existing synthetic data/example.json position, all positions through two plies were enumerated: 1 at depth zero, 23 at depth one, and 395 at depth two (419 distinct positions). This example has **not** been established as the manufacturer opening. If the max-states cap interrupts exploration, the manifest marks the requested depth incomplete.
+
+**Completeness auditor:** audit_coverage.py validates a specified target range across multiple shard manifests, rejects overlaps, reports gaps, requires the original data bytes to match SHA-256, and distinguishes complete coverage of the requested interval from any global claim. It also never equates nominal coverage to official reachable-game coverage.
+
+Commands, from games/knight-moves:
+
+    python3 -m unittest discover -s tests -v
+    python3 coverage.py --start 500000000000 --count 16 --output data/coverage_demo.jsonl
+    python3 audit_coverage.py data/coverage_demo.manifest.json --start 500000000000 --count 16
+    python3 reachability.py --initial data/example.json --depth 2 --max-states 10000 --output data/reachable_demo.jsonl
+
+The two evidence manifests (data/coverage_demo.manifest.json and data/reachable_demo.manifest.json) contain reproducible counts and SHA-256 hashes. GitHub Actions regenerates the complete row-level JSONL, compares all substantive manifest fields and hashes, and independently checks exact interval coverage. As the row-level outputs are reproducible from versioned code, bulky generated JSONL is not committed to GitHub by default.
+
+**Critical rules gate before claiming official coverage:** physical board dimensions and the arrangement shown in Figure 1 of the manufacturer's PDF must be confirmed. The game's product page lists 10 blocks but inconsistently describes six cubes per side; a secondary site reports 7×8, so our 7×7 choice remains a *model assumption*. The physical illustration also must resolve whether a pass can cross a friendly block. Do not elevate any current census to an official-game count without that validation.
+
+**Expansion plan:** first confirm exact rules/initial setup, then add reachable-game BFS and transposition database for increasing depths, distributed exact interval shards, symmetry orbit audits, stronger forced-win certificates, and eventually retrograde/attractor classification with an explicit repetition convention. Do not describe a depth-limited search as full game-theoretic solving.

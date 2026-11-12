@@ -32,3 +32,49 @@ jobs:
           assert official_opening().to_dict()['blocks'][1] == ['b8','c8','d8','e8','f8']
           assert model_specification()['sphere_pass_blockers'] == 'opponent_blocks_only'
           PY
+
+      - name: Exhaust official Figure 1 opening through three plies
+        working-directory: games/knight-moves/official_7x8
+        shell: bash
+        run: |
+          python reachability.py --initial data/official_opening.json --depth 3 --max-states 100000 --output data/official_depth3.jsonl
+          python - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          from engine import Board, legal_moves, apply_move, official_opening
+          from reachability import state_key
+          manifest=json.loads(Path('data/official_depth3.manifest.json').read_text())
+          assert manifest['opening_confirmed_official']
+          assert manifest['requested_depth_completely_explored']
+          assert manifest['complete_through_depth']==3
+          data=Path('data/official_depth3.jsonl').read_bytes()
+          assert hashlib.sha256(data).hexdigest() == manifest['sha256_jsonl']
+          rows={record['state_id']:record for record in map(json.loads,data.splitlines())}
+          assert len(rows)==manifest['distinct_states_seen']
+          for id,rec in rows.items():
+              board=Board.from_dict(rec['board'])
+              assert state_key(board)==id
+              if rec['depth']==0:
+                  assert board==official_opening()
+                  continue
+              parent=Board.from_dict(rows[rec['parent_id']]['board'])
+              options={str(m):m for m in legal_moves(parent)}
+              assert rec['parent_move'] in options
+              assert apply_move(parent,options[rec['parent_move']])==board
+              assert rows[rec['parent_id']]['depth']+1 == rec['depth']
+          print('VERIFIED_OFFICIAL_DEPTH3_MANIFEST='+json.dumps(manifest,sort_keys=True))
+          PY
+      - name: Verify 100 indexed nominal assignments without claiming global coverage
+        working-directory: games/knight-moves/official_7x8
+        shell: bash
+        run: |
+          python coverage.py --start 3000 --count 2 --output data/official_small_shard.jsonl
+          python - <<'PY'
+          from pathlib import Path
+          from audit_coverage import audit
+          result=audit([Path('data/official_small_shard.manifest.json')],3000,2)
+          assert result['verified_complete_for_target_scope']
+          assert result['target_nominal_states']==100
+          assert not result['entire_nominal_state_space_covered']
+          print('VERIFIED_OFFICIAL_SHARD='+str(result))
+          PY

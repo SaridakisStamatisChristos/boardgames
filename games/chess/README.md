@@ -4,6 +4,19 @@ A six-volume, evidence-first library of chess instruction, positions, algorithms
 
 **Status (2026-11-05):** All **six planned volumes now have archived research/computational drafts**. Volumes I–IV contain 40,000 exercise records under four different computational contracts; Volume V is an 18,205-word original historical research draft; Volume VI is a 16,603-word mathematical/algorithmic textbook with 15 passing executable tests and 11 PDFs. **These are not six peer-reviewed, publication-ready critical editions.** See the [publication ledger](PUBLICATION_LEDGER.md).
 
+## Forty individual chess books — November 12, 2026
+
+**[Browse all 40 standalone PDFs individually](individual-books/README.md)**. Every one of the 40 original exercise books is now a separately downloadable PDF, combining its original 1,000 study problems and exact companion solutions in a single file with a clearly marked new cover. The original source ZIPs and six collected editions are unchanged.
+
+| Collection | Individual books |
+|---|---|
+| Tactics | [10 separately downloadable PDFs](individual-books/volume-01-tactics/) |
+| Endgames | [10 separately downloadable PDFs](individual-books/volume-02-endgames/) |
+| Openings | [10 separately downloadable PDFs](individual-books/volume-03-openings/) |
+| Strategy | [10 separately downloadable PDFs](individual-books/volume-04-strategy/) |
+
+The [40-book SHA-256 manifest](individual-books/SHA256SUMS.txt) and [source audit metadata](individual-books/MANIFEST.json) provide provenance, counts, and preserved page inventories. All 40 are research/computational drafts, pending specialist review. The original standalone PDFs retain their source-book numbering; use the six collected volumes for cross-book continuous 00001–10000 numbering.
+
 ## Volumes
 
 1. **[The Encyclopedia of Chess Tactics](volume-01/README.md)** — ten books of 1,000 exercises (target: 10,000); patterns, calculation, complete solutions, and independent card decks.

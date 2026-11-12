@@ -1,0 +1,42 @@
+{
+  "schema": "KNIGHT-MOVES-REACHABILITY-v1",
+  "initial_state": {
+    "blocks": [
+      [
+        "g2",
+        "b3",
+        "d4",
+        "e5",
+        "g7"
+      ],
+      [
+        "a2",
+        "b4",
+        "g4",
+        "d6",
+        "c7"
+      ]
+    ],
+    "spheres": [
+      "b3",
+      "d6"
+    ],
+    "to_move": 0
+  },
+  "opening_confirmed_official": false,
+  "model": "KM-001b provisional 7x7 all-block occlusion",
+  "depth_requested": 2,
+  "complete_through_depth": 2,
+  "requested_depth_completely_explored": true,
+  "max_states": 10000,
+  "distinct_states_seen": 419,
+  "generated_edges_explored": 418,
+  "distinct_by_depth": {
+    "0": 1,
+    "1": 23,
+    "2": 395
+  },
+  "sha256_jsonl": "9a188d83e5da01cf9b1e13da26d85abe9f504e572fb71aa12f0b0411a0041468",
+  "output_filename": "reachable_demo.jsonl",
+  "warning": "exact only through stated depth from supplied position, not an official-game census"
+}

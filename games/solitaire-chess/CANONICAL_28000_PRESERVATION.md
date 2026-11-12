@@ -90,7 +90,7 @@ The bundle is a **verified reconstruction**, **not** a claim that the original 2
 - **Archive:** [Capture_Atlas_28000_PRESERVED_RECONSTRUCTION.zip](https://github.com/SaridakisStamatisChristos/boardgames/releases/download/capture-atlas-28000-preservation-20261112/Capture_Atlas_28000_PRESERVED_RECONSTRUCTION.zip)
 - **Archive bytes:** 64,223,532
 - **Archive SHA-256:** `7d72d58654b695d47fbe13e7f26e3a45ff6b9880c41a3a306380ce31f99e9567`
-- **Integrity files:** [Bundle file checksums](https://github.com/SaridakisStamatisChristos/boardgames/releases/tag/capture-atlas-28000-preservation-20261112/download/SHA256SUMS_BUNDLE.txt) and [ZIP checksum](https://github.com/SaridakisStamatisChristos/boardgames/releases/tag/capture-atlas-28000-preservation-20261112/download/ZIP_SHA256SUMS.txt)
+- **Integrity files:** [Bundle file checksums](https://github.com/SaridakisStamatisChristos/boardgames/releases/download/capture-atlas-28000-preservation-20261112/SHA256SUMS_BUNDLE.txt) and [ZIP checksum](https://github.com/SaridakisStamatisChristos/boardgames/releases/download/capture-atlas-28000-preservation-20261112/ZIP_SHA256SUMS.txt)
 
 The original full CSV checksum and the earlier v3 release's 20 binary asset checksums were checked by the published workflow. This preservation release is a distinct frozen **reconstructed distribution**, not a byte-identical copy of the original ChatGPT 213 MB ZIP.
 

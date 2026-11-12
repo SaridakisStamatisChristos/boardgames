@@ -1,4 +1,7 @@
-# Knight Moves — reproducible solver and puzzle research
+# Knight Moves — historical archive and corrected official solver
+
+> **CORRECTION (2026-11-12): The original Family Games America board is 7×8, NOT 7×7. This directory's older 7×7 code and datasets are HISTORICAL ONLY. The source-correct model, Figure 1 opening and current solver are in [official_7x8/](official_7x8/README.md). The manual also clarifies that friendly blocks do not automatically obstruct sphere passes. Do not use older puzzle counts as official coverage.**
+
 
 **Game:** *Knight Moves* (Donald Green, ©2005; manufactured by Family Games America). Independent, unofficial Python rule engine, bounded game-tree solver and puzzle generator. **Current milestone: KM-002c / 12 November 2026.**
 

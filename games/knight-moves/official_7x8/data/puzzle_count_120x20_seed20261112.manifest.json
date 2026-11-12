@@ -1,0 +1,83 @@
+{
+  "claim_limit": "These are exact counts AMONG THE STATED SAMPLED REACHABLE POSITIONS, not total game puzzles.",
+  "counted_raw_winning_state_cases": {
+    "win_in_one": 57,
+    "win_in_three_no_immediate_win": 368
+  },
+  "distinct_symmetry_orbits_with_one_ply_win": 57,
+  "distinct_symmetry_orbits_with_three_ply_win_no_immediate_win": 368,
+  "distinct_symmetry_orbits_with_unique_first_win_in_one": 57,
+  "distinct_symmetry_orbits_with_unique_first_win_in_three": 163,
+  "distinct_visited_states": 2237,
+  "exported_puzzle_records": 425,
+  "finite_horizon_semantics": "1-ply win or 3-ply forced win (no earlier win); no-move stays unresolved",
+  "max_plies": 20,
+  "model": "FGA-KNIGHT-MOVES-7x8-2026-11-12",
+  "nonterminal_symmetry_orbits_visited": 2196,
+  "nonterminal_visited_states": 2229,
+  "output_filename": "puzzle_count_generated.jsonl",
+  "rollout_endings": {
+    "ply_limit": 112,
+    "terminal": 8
+  },
+  "rollouts": 120,
+  "sample_complete_analysis": true,
+  "sample_full_global_coverage": false,
+  "sampling_policy": "weighted seeded legal playout, forward knight-block moves favored; not uniform",
+  "schema": "KNIGHT-MOVES-TACTICAL-COUNT-v1",
+  "seed": 20261112,
+  "sha256_jsonl": "5338cdcd032e700bfab6a815ca6709ade15dddafef17df03f762ba80719ff20d",
+  "source_opening": {
+    "blocks": [
+      [
+        "b1",
+        "c1",
+        "d1",
+        "e1",
+        "f1"
+      ],
+      [
+        "b8",
+        "c8",
+        "d8",
+        "e8",
+        "f8"
+      ]
+    ],
+    "spheres": [
+      "d1",
+      "d8"
+    ],
+    "to_move": 0
+  },
+  "visited_depth_profile": {
+    "0": 1,
+    "1": 16,
+    "2": 93,
+    "3": 116,
+    "4": 120,
+    "5": 120,
+    "6": 120,
+    "7": 120,
+    "8": 120,
+    "9": 120,
+    "10": 120,
+    "11": 120,
+    "12": 119,
+    "13": 119,
+    "14": 120,
+    "15": 116,
+    "16": 116,
+    "17": 114,
+    "18": 114,
+    "19": 113,
+    "20": 112
+  },
+  "visits": 2493,
+  "verification": {
+    "workflow_run_id": 43202268089,
+    "workflow_run_url": "https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/43202268089",
+    "tests_passed": 20,
+    "puzzle_records_replayed": 425
+  }
+}

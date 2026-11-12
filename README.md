@@ -10,4 +10,6 @@ A long-term archive of independent board-game and logic-puzzle projects, includi
 - [Solitaire Chess — Capture Atlas](games/solitaire-chess/README.md): 4×4 capture puzzles, independently generated challenge collections, and a complete four-piece census.
 - [Katamino Pocket — Puzzle Archive](games/katamino/README.md): recovered 500- and 3,000-challenge independent editions, paired solution-book text exports, and original-PDF audit metadata.
 
+- [Knight Moves — Solver and Puzzle Laboratory](games/knight-moves/README.md): source-based move engine, verified bounded search, reproducible puzzles and checkpoint.
+
 Individual game projects belong under `games/<game-slug>/`. For large generated books, commit their source/data and keep the full-size distribution bundles separately when repository upload limits apply.

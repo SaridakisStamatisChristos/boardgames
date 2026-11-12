@@ -1,0 +1,13 @@
+{
+  "accepted": 8,
+  "depth_plies": 3,
+  "mode": "all",
+  "nonterminal_unique": 155,
+  "provenance": "random nonterminal layout-valid positions; opening reachability unknown",
+  "reachability_verified": false,
+  "sampled": 155,
+  "samples_requested": 175,
+  "seed": 10268,
+  "three_ply_proven_wins": 24,
+  "without_immediate_win": 61
+}

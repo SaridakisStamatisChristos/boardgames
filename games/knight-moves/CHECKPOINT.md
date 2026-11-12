@@ -36,3 +36,14 @@
 ## Next milestone
 
 KM-002: visually source-confirmed board geometry and opening, independently checked move generator, reachable-state samples with legal move witnesses, bounded three-ply tactical catalogue.
+
+
+## Addendum KM-001b — second preserved solver milestone (2026-11-12)
+
+**Added to main:** generate_deep.py, tests/test_reference.py, data/three_ply.jsonl, data/three_ply.manifest.json, plus expanded CI. The project now includes **13 executed local passing tests**. The first sample has ten one-ply layouts. The second sample has eight distinct three-ply wins with no one-ply win; an explicit response certificate covers every opponent reply after each selected unique first move.
+
+**Exact seed and sample:** 10268; 155 positions sampled; 61 candidates had no immediate win; 24 had a provable win within three plies; eight had a unique winning first resulting move and were accepted. These samples are NOT certified reachable from the official opening.
+
+**Verification:** local test suite passed, independent sphere-path checker matched the production generator on the tested examples, and an independent shallow minimax oracle matched on the tested examples. GitHub Actions is configured to replay both datasets byte-for-byte and should be checked on the latest commit.
+
+**Next milestone unchanged:** confirm physical rules/setup from primary-source diagram before any official total-state or total-puzzle enumeration; then generate puzzle positions exclusively by certified legal playouts and record reachability witnesses. Preserve both KM-001 and KM-001b data without silent replacement.

@@ -56,3 +56,18 @@ This project is exclusively under games/knight-moves in the boardgames repositor
 First confirm the official setup and movement geometry from the original printed Figure 1 and examples. Then add an independent path-enumerating reference oracle, legal-play-only position generation, provable three-ply tactics, calibrated search budgets, and a clearly defined large-scale census. Do not claim exhaustive counts until these gates are met.
 
 Original code is an independent project. Trademarks and game materials remain with their respective rights holders; no manual text or artwork is redistributed.
+
+
+## KM-001b — independent checks and nontrivial puzzles (2026-11-12)
+
+The additional independent reference tests are in tests/test_reference.py. **13 local unit tests passed.** The reference sphere-routing oracle uses an independent geometric predicate, and the bounded search is checked against a small reference minimax.
+
+New files: generate_deep.py, data/three_ply.jsonl, data/three_ply.manifest.json. This second provisional collection contains **8 distinct three-ply forced-win puzzles** with no immediate win at the initial position. Each first move is unique by resulting state; for every opposing reply, the archive includes a specific immediate winning response. All eight were found after sampling **155** layout-valid positions using seed 10268. As before, opening-position reachability and the marked rules ambiguities remain open.
+
+Reproduce this second sample with:
+
+    python3 generate_deep.py --samples 175 --target 8 --depth 3 --seed 10268 --output data/regenerated_three_ply.jsonl
+    cmp data/three_ply.jsonl data/regenerated_three_ply.jsonl
+    cmp data/three_ply.manifest.json data/regenerated_three_ply.manifest.json
+
+The GitHub Actions verification workflow now checks both puzzle samples and the full 13-test suite. Neither the one-ply nor three-ply collection is an exhaustive census.

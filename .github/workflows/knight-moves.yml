@@ -94,3 +94,36 @@ jobs:
           assert not result['official_game_coverage_claimed']
           print('Shards cover exactly 800/800 nominal states in declared interval')
           PY
+
+      - name: Reproduce 5,178-state three-ply legal-play census and every witness
+        working-directory: games/knight-moves
+        shell: bash
+        run: |
+          python reachability.py --initial data/example.json --depth 3 --max-states 100000 --output data/reproduced_reachable_depth3_demo.jsonl
+          python - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          from knight_moves import Board, apply_move, legal_moves
+          from reachability import state_key
+          original=json.loads(Path('data/reachable_depth3_demo.manifest.json').read_text())
+          generated=json.loads(Path('data/reproduced_reachable_depth3_demo.manifest.json').read_text())
+          original.pop('output_filename')
+          generated.pop('output_filename')
+          assert original == generated
+          data=Path('data/reproduced_reachable_depth3_demo.jsonl').read_bytes()
+          assert hashlib.sha256(data).hexdigest()==original['sha256_jsonl']
+          rows={r['state_id']:r for r in map(json.loads,data.splitlines())}
+          assert len(rows)==5178
+          assert original['requested_depth_completely_explored']
+          for state_id,record in rows.items():
+              board=Board.from_dict(record['board'])
+              assert state_key(board)==state_id
+              if record['depth'] == 0:
+                  assert record['parent_id'] is None
+                  continue
+              parent=Board.from_dict(rows[record['parent_id']]['board'])
+              legal={str(m):m for m in legal_moves(parent)}
+              assert record['parent_move'] in legal
+              assert apply_move(parent,legal[record['parent_move']])==board
+          print('5178/5178 state witnesses replayed successfully')
+          PY

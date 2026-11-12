@@ -104,3 +104,13 @@ All future substantive solver improvements must continue to be committed and tes
 **Claim boundary:** This milestone does **not** complete the game graph or enumerate every reachable winning puzzle. The fixed mathematical counts from KM-005 remain nominal-position totals; the global strategic-puzzle count is unresolved. C++ repetition-as-draw is an explicit, unverified rules convention. Future exact enumerations must declare their geometry, winning criterion, repetition convention, and coverage boundary.
 
 **Reproduce:** \`cd games/knight-moves/official_7x8/claude_cpp_km007\`; then follow README.md; do not overwrite historical source.
+
+## KM-008 — defective Claude original deleted; manufacturer rules image preserved (2026-11-12)
+
+**Owner request:** delete faulty Claude originals from the active repository and add a Markdown rules document illustrated with the owner's photographed instruction sheet. Executed by removing `claude_cpp_km007/knight_moves_solver_claude_original.cpp` from the active main branch; the independently repaired, playable C++ `claude_cpp_km007/knight_moves_solver_km007.cpp` remains. The current CI workflow no longer relies on the defective file. This was a normal Git file deletion, not an irreversible history rewrite, so older commits retain their historical snapshots.
+
+**Official rules documented:** `OFFICIAL_RULES.md` includes the manufacturer photo `assets/knight_moves_instruction_sheet.png`, a 7×8 Figure 1 opening diagram (White b1-f1/d1, Black b8-f8/d8), moves and passing rules, enemy-only sphere blocking, terminal victory, and explicit unresolved repetition/no-moves conventions. The attached image is an optimized crop of the owner-supplied screenshot, retaining all text and diagrams (Figures 1–4).
+
+**Corrected play engine:** KM-007 tested interactive human win, AI win and terminal loading. KM-008 retains and uses only that C++ version. Previous rule interpretations and historical findings are preserved as research records without claiming the defective source remains a current executable.
+
+**Continuation:** keep source fidelity anchored to OFFICIAL_RULES.md; maintain the C++ playable engine, Python cross-checks, and exact count claim boundaries. Do not restore the original defective file by routine generated bundle uploads. Check both code and documented rules as separate reproducibility gates.

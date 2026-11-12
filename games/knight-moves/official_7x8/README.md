@@ -44,3 +44,23 @@ This is **NOT** a count of reachable positions, unique games, or solvable puzzle
 GitHub Actions workflow: .github/workflows/knight-moves-official.yml. The official 7x8 regression tests have passed in CI; see the checkpoint and workflow history for evidence.
 
 See CHECKPOINT.md for the next steps toward exhaustive reachable-puzzle coverage.
+
+## Verified Figure 1 reachable-state census: KM-003b
+
+Source-verified Figure 1 opening, opponent-only blocking, exact bounded breadth-first search through **three plies**:
+
+| Ply depth | New distinct states |
+|---|---:|
+| 0 (opening) | 1 |
+| 1 | 18 |
+| 2 | 324 |
+| 3 | 3,492 |
+| **Total** | **3,835** |
+
+**6,606 legal move edges** were enumerated and all **3,835 parent witnesses** were replayed in GitHub CI. The complete three-ply horizon was reached, no state budget cap triggered. The reproducible manifest is archived in data/official_depth3.manifest.json; SHA-256 of the complete deterministically regenerated JSONL is **2f966287a94345ea427e361ea29ab9e85c1bcd62d52b0ab2634181d0d88aab3c**. The verified complete bounded search is not a global state graph or total puzzle count.
+
+Reproduce the same model and manifest using:
+
+    python3 reachability.py --initial data/official_opening.json --depth 3 --max-states 100000 --output data/regenerated_depth3.jsonl
+
+The official GitHub Actions job verifies these replayed states and compares the regenerated manifest to the committed one (excluding the intentionally different output filename).

@@ -1,0 +1,31 @@
+{
+  "claim": "EXHAUSTIVE_ONE_PLY_CLASSIFICATION_WITHIN_DECLARED_LAYOUT_INTERVAL",
+  "classifications": {
+    "already_terminal": 160,
+    "excluded_simultaneous_goals": 0,
+    "nominal_examined": 800,
+    "nonterminal_no_one_ply_win": 320,
+    "nonterminal_unique_winning_first_move": 320,
+    "nonterminal_win_in_one_ply": 320
+  },
+  "coverage_fraction_of_nominal_state_space": "16/2070891279072",
+  "full_coverage_of_declared_interval": true,
+  "global_game_census_complete": false,
+  "layout_interval_half_open": [
+    500000000000,
+    500000000016
+  ],
+  "layout_space_total": 2070891279072,
+  "layouts_examined": 16,
+  "model": "KM-001b PROVISIONAL 7x7, 5 blocks/player, straight-line all-block occlusion",
+  "no_one_ply_win_warning": "NO_WIN_IN_ONE_PLY is not a game-theoretic loss or draw",
+  "nominal_state_space_total": 103544563953600,
+  "nominal_states_per_layout": 50,
+  "official_rules_and_opening_confirmed": false,
+  "output_filename": "coverage_demo.jsonl",
+  "reachability_from_opening_verified": false,
+  "schema": "KNIGHT-MOVES-COVERAGE-v1",
+  "sha256_jsonl": "97201369aafbb46a28e7a74f42412a22d983b14105614c410778984d44595d99",
+  "symmetry_warning": "IDs are symmetry-invariant; this shard is not a global orbit census",
+  "winning_puzzle_ids_unique_within_shard": 320
+}

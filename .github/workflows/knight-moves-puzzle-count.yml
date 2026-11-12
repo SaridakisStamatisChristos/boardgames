@@ -1,0 +1,66 @@
+name: Knight Moves — reachable tactical puzzle count
+on:
+  push:
+    paths:
+      - 'games/knight-moves/official_7x8/puzzle_count.py'
+      - 'games/knight-moves/official_7x8/tests/test_puzzle_count.py'
+      - '.github/workflows/knight-moves-puzzle-count.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sampled-puzzle-count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: '3.11'
+      - name: Test exact 1-ply and 3-ply proof classifications
+        working-directory: games/knight-moves/official_7x8
+        run: python -m unittest discover -s tests -v
+      - name: Count bounded seeded reachable positions and verify every certificate
+        working-directory: games/knight-moves/official_7x8
+        shell: bash
+        run: |
+          python puzzle_count.py --rollouts 120 --max-plies 20 --seed 20261112 --output data/puzzle_count_generated.jsonl
+          python - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          from engine import Board, legal_moves, apply_move, official_opening
+          p=Path('data/puzzle_count_generated.jsonl')
+          manifest=json.loads(Path('data/puzzle_count_generated.manifest.json').read_text())
+          assert manifest['model']=='FGA-KNIGHT-MOVES-7x8-2026-11-12'
+          assert manifest['sample_complete_analysis']
+          assert not manifest['sample_full_global_coverage']
+          data=p.read_bytes()
+          assert hashlib.sha256(data).hexdigest()==manifest['sha256_jsonl']
+          rows=list(map(json.loads,data.splitlines()))
+          assert len(rows)==manifest['exported_puzzle_records']
+          assert len({r['puzzle_id'] for r in rows})==len(rows)
+          for item in rows:
+              state=official_opening()
+              for text in item['witness_from_official_opening']:
+                  move=next(m for m in legal_moves(state) if str(m)==text)
+                  state=apply_move(state,move)
+              assert state.to_dict()==item['board']
+              if item['category'].startswith('win_in_one'):
+                  for solution in item['solutions']:
+                      m=next(m for m in legal_moves(state) if str(m)==solution['first'])
+                      assert apply_move(state,m).winner()==state.to_move
+              else:
+                  for solution in item['solutions']:
+                      m=next(m for m in legal_moves(state) if str(m)==solution['first'])
+                      child=apply_move(state,m)
+                      replies=legal_moves(child)
+                      cert=solution['reply_certificates']
+                      assert len(replies)==len(cert)
+                      assert {str(x) for x in replies}=={x[0] for x in cert}
+                      for response,answer in cert:
+                          reply=next(m for m in replies if str(m)==response)
+                          after=apply_move(child,reply)
+                          finisher=next(m for m in legal_moves(after) if str(m)==answer)
+                          assert apply_move(after,finisher).winner()==state.to_move
+          print('TACTICAL_PUZZLE_COUNT_VERIFIED='+json.dumps(manifest,sort_keys=True))
+          PY

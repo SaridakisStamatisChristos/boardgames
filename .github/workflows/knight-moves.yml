@@ -47,3 +47,11 @@ jobs:
               assert [str(m) for m in winning_first_moves(b,1)]==entry['winning_first_moves']
           print('10/10 data records successfully rechecked')
           PY
+
+      - name: Reproduce nontrivial three-ply positions and all reply certificates
+        working-directory: games/knight-moves
+        shell: bash
+        run: |
+          python generate_deep.py --samples 175 --target 8 --depth 3 --seed 10268 --output data/regenerated_three_ply.jsonl
+          cmp data/three_ply.jsonl data/regenerated_three_ply.jsonl
+          cmp data/three_ply.manifest.json data/regenerated_three_ply.manifest.json

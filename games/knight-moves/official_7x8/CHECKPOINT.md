@@ -75,3 +75,17 @@ The user requested a full total without repeated messages. We computed and prese
 **Critical unresolved total:** an exact global count of legal-play-reachable, strategically solvable puzzles (with specified win predicate) has NOT been computed; the manufacturer's rules have not specified repetition/no-legal-move adjudication. It would be false to present the 85.9 trillion figure as a count of solvable puzzles. The requested no-iterative-messaging objective does not authorize claims without proof.
 
 **Preservation:** future software work must treat this count as a fixed combinatorial reference and must not conflate it with a census of reachable game-theoretic positions. Earlier 7×7 data remain historical and invalid for the real 7×8 edition.
+
+## KM-006 — independently SANDBOX-TESTED solver, 12 November 2026
+
+A separate independent Python 7x8 bounded adversarial solver was written and executed in an isolated Linux sandbox. Its precise source files, tests, validation harness and outcome report were committed to the repository under **independent_sandbox_km006/**. The earlier official solver and historical data were preserved without overwrite.
+
+**Measured sandbox results (Python 3.13.5):** 15/15 independent tests passed; exact legal-play BFS from official Figure 1 opening through 3 plies yielded 3,835 distinct states, with depth counts 1, 18, 324, 3492 and 6,606 legal transitions. The solver checked all 17 replies to a uniquely winning 3-ply move (block f6-g8); an independent geometry reference agreed on 250 legal-play sampled states. A 5-ply stress test exhausted its 10,000-node budget and correctly returned UNKNOWN rather than claiming a win/loss/draw.
+
+**GitHub:** independent source/test byte SHA256 checks and full replay passed on Python 3.11 and 3.13 in run https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/43206010481.
+
+**Preserved files:** independent_sandbox_km006/sandbox_solver.py; independent_sandbox_km006/sandbox_validation.py; independent_sandbox_km006/tests/test_solver.py; independent_sandbox_km006/data/official_opening.json; independent_sandbox_km006/data/sandbox_validation.json; independent_sandbox_km006/README.md; plus .github/workflows/knight-moves-sandbox-km006.yml.
+
+**Claim boundary:** This is a tested BOUNDED tactical solver, not a proof of the number of all reachable solvable puzzles. A global result requires the complete reachable game graph and an explicit no-move/repetition convention. The 85.9 trillion figure is a complete NOMINAL position-orbit count, not a solvable-puzzle count.
+
+All future substantive solver improvements must continue to be committed and tested, keeping KM-001 to KM-005 datasets and documentation intact.

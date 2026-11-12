@@ -78,3 +78,19 @@ jobs:
               assert hashlib.sha256(content).hexdigest() == frozen['sha256_jsonl']
               print(f'{stem}: exact manifest and SHA256 checked')
           PY
+
+      - name: Verify gap-free census interval audit
+        working-directory: games/knight-moves
+        shell: bash
+        run: |
+          python audit_coverage.py data/reproduced_coverage_demo.manifest.json --start 500000000000 --count 16 > data/reproduced_coverage_audit.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          result=json.loads(Path('data/reproduced_coverage_audit.json').read_text())
+          assert result['verified_complete_for_target_scope']
+          assert result['target_nominal_states']==800
+          assert not result['entire_nominal_state_space_covered']
+          assert not result['official_game_coverage_claimed']
+          print('Shards cover exactly 800/800 nominal states in declared interval')
+          PY

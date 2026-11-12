@@ -94,3 +94,13 @@ The two evidence manifests (data/coverage_demo.manifest.json and data/reachable_
 **Critical rules gate before claiming official coverage:** physical board dimensions and the arrangement shown in Figure 1 of the manufacturer's PDF must be confirmed. The game's product page lists 10 blocks but inconsistently describes six cubes per side; a secondary site reports 7×8, so our 7×7 choice remains a *model assumption*. The physical illustration also must resolve whether a pass can cross a friendly block. Do not elevate any current census to an official-game count without that validation.
 
 **Expansion plan:** first confirm exact rules/initial setup, then add reachable-game BFS and transposition database for increasing depths, distributed exact interval shards, symmetry orbit audits, stronger forced-win certificates, and eventually retrograde/attractor classification with an explicit repetition convention. Do not describe a depth-limited search as full game-theoretic solving.
+
+### KM-002b — verified three-ply reachability expansion
+
+An additional exact breadth-first traversal from the *synthetic* data/example.json starting position has enumerated 5,178 distinct states through three plies (1 + 23 + 395 + 4,759). The generation explored 8,841 legal transitions before deduplication, hit no resource cap, and produced parent move witnesses for every non-root state. The manifest in data/reachable_depth3_demo.manifest.json freezes the exact state count, depth histogram, and SHA-256 of the full regenerated JSONL. The GitHub Actions workflow now rebuilds that dataset and replays **all 5,178 witnesses**, not merely a sample.
+
+Reproduce:
+
+    python3 reachability.py --initial data/example.json --depth 3 --max-states 100000 --output data/reachable_depth3_demo.jsonl
+
+The result remains **independent of the official opening** and is not global complete-game coverage.

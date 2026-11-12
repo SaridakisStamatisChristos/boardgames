@@ -26,6 +26,10 @@ The [40-book SHA-256 manifest](individual-books/SHA256SUMS.txt) and [source audi
 5. **[The Evolution of Chess Thought](volume-05/README.md)** — intellectual history, primary texts, schools of play, historical evidence.
 6. **[The Mathematics and Algorithms of Chess](volume-06/README.md)** — game trees, combinatorics, evaluation, search, retrograde analysis, and reproducibility.
 
+## Completed independent audits and targeted editorial repairs (12 November 2026)
+
+The 40 individual books have already passed large-scale [independent chess legality and source-integrity audits](audit/VERIFICATION_REPORT_2026-11-05.md). The [editorial repair ledger](audit/EDITORIAL_EVIDENCE_AND_REPAIR_LEDGER_2026-11-12.md) distinguishes completed technical review, the now-published 243-case Book 9 thematic correction, and the remaining expert/editorial sign-off gates. The [revised standalone Strategy Book 9](individual-books/volume-04-strategy/Book_09_Central_Tension.pdf) includes its correction index without changing the original 1,000 exercise and answer pages. Do not describe the collection as unreviewed or as fully expert-approved.
+
 ## Editorial guarantees
 
 Every published position must have a reconstructable legal FEN, a precisely specified side to move, a replayable solution (UCI plus SAN/PGN), and provenance. Analyses must distinguish an engine's finite-depth result from a mathematical proof. Tactical motif labels from an external dataset are **hypotheses**, not human editorial verification. We publish the source reference, engine/version/depth, and all exceptions and QA status.

@@ -53,3 +53,17 @@ No original book PDF, original ZIP archive, study ID, or GitHub canonical collec
 - [Open editorial gate](https://github.com/SaridakisStamatisChristos/boardgames/issues/7)
 
 **Evidence label:** independently checked static board geometry and source provenance, *not* professional review of 243 individualized strategic plans.
+
+## Post-review correction checkpoint — 12 November 2026
+
+The original 5 November case-by-case review **has now been applied to the separately published reader** for Volume IV Book 9, not to its immutable source ZIP. A newly inserted 8-page corrective guide precedes all the original problems and solutions in [the 456-page revised reader](../../individual-books/volume-04-strategy/Book_09_Central_Tension.pdf).
+
+- All 249 reviewed immutable source IDs and FENs matched the original Book 9 JSONL archive.
+- The 243 unsupported cases have a published reader-facing reclassification as central pawn-on-piece capture/tactical-transformation examples.
+- The six mixed cases retain explicit legal opposing-pawn capture witnesses.
+- Independently measured qualifying legal pawn-on-pawn contact: 757 / 1,000 source positions.
+- All 448 pages from the immediately prior individual book are content-preserved; 8 correction-index pages were inserted.
+- The source predicate now excludes captures of knights/bishops/rooks/queens from the pawn-vs-pawn theme; regression tests passed.
+- GitHub Actions [40-book repair workflow](https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/43177648839) succeeded. [Machine-readable corrected crosswalk](../../individual-books/volume-04-strategy/BOOK09_SCOPE_CORRECTIONS.json) and [consolidated repair ledger](../EDITORIAL_EVIDENCE_AND_REPAIR_LEDGER_2026-11-12.md).
+
+**This does not constitute per-position expert strategic approval.** The original all-Black sampling bias, 243 human plan/counterplan adjudications and the need for a separately versioned correction to the *collected* Volume IV PDF remain open.

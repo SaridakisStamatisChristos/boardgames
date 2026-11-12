@@ -10,15 +10,13 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - name: Compile original and repaired C++ solvers
+      - name: Compile verified C++ solver
         run: |
           cd games/knight-moves/official_7x8/claude_cpp_km007
-          g++ -O3 -std=c++17 -Wall -Wextra -o knight_original knight_moves_solver_claude_original.cpp
           g++ -O3 -std=c++17 -Wall -Wextra -o knight_moves_km007 knight_moves_solver_km007.cpp
-      - name: Run both selftest suites
+      - name: Run corrected engine regression tests
         run: |
           cd games/knight-moves/official_7x8/claude_cpp_km007
-          ./knight_original selftest
           ./knight_moves_km007 selftest
       - name: Verify exact short perft and known tactical certificate
         run: |

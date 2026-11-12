@@ -74,3 +74,12 @@ Committed data/reachable_depth3_demo.manifest.json, SHA-256 ed2f6473d2d5c1abe127
 **Still blocked:** official starting piece arrangement, precise allowed sphere-pass orientations and obstruction by friendly blocks, and repetition/no-move conventions. Do not describe existing layout-valid sample puzzles as reachable from an official setup until a legal-play witness has been generated and checked from that setup.
 
 **Next step:** enter the original starting arrangement as a versioned JSON fixture after confirming it from the printed illustration or physical layout, then run certified reachability and exact puzzle-class coverage. Continue preserving each major code/data/evidence change in GitHub.
+
+## SUPERSEDING CHECKPOINT KM-003b — canonical 7x8 official model (2026-11-12)
+
+The user supplied original manufacturer rules showing **7 columns × 8 ranks**, initial blocks b1-f1 and b8-f8, spheres d1 and d8, and that ONLY opponent blocks obstruct sphere passes. The previous 7x7/all-block-obstruction experiment is hereby marked historical and not applicable to the actual purchased edition. All future continuation MUST begin in:
+
+**games/knight-moves/official_7x8/README.md**
+**games/knight-moves/official_7x8/CHECKPOINT.md**
+
+That folder contains a new independent source-correct engine, tests, indexed census, legal-play graph generator, official setup fixture, and CI. The first certified traversal from the official opening covers **3,835 distinct positions through 3 plies**, with all 6,606 move edges examined, 15 passing regression tests, and a committed SHA-256 manifest. This is NOT a full game-wide puzzle count. Preserve this old checkpoint and datasets solely as historical evidence; they must not be pooled into 7x8 results.

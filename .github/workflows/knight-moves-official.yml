@@ -37,16 +37,20 @@ jobs:
         working-directory: games/knight-moves/official_7x8
         shell: bash
         run: |
-          python reachability.py --initial data/official_opening.json --depth 3 --max-states 100000 --output data/official_depth3.jsonl
+          python reachability.py --initial data/official_opening.json --depth 3 --max-states 100000 --output data/regenerated_depth3.jsonl
           python - <<'PY'
           import hashlib, json
           from pathlib import Path
           from engine import Board, legal_moves, apply_move, official_opening
           from reachability import state_key
-          manifest=json.loads(Path('data/official_depth3.manifest.json').read_text())
+          manifest=json.loads(Path('data/regenerated_depth3.manifest.json').read_text())
           assert manifest['opening_confirmed_official']
           assert manifest['requested_depth_completely_explored']
           assert manifest['complete_through_depth']==3
+          frozen=json.loads(Path('data/official_depth3.manifest.json').read_text())
+          assert {k:v for k,v in frozen.items() if k!='output_filename'} == {
+              k:v for k,v in manifest.items() if k!='output_filename'
+          }, 'historical official-opening census changed without versioned review'
           data=Path('data/official_depth3.jsonl').read_bytes()
           assert hashlib.sha256(data).hexdigest() == manifest['sha256_jsonl']
           rows={record['state_id']:record for record in map(json.loads,data.splitlines())}

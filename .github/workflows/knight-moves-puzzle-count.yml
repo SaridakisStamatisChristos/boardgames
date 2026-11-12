@@ -7,7 +7,7 @@ on:
       - '.github/workflows/knight-moves-puzzle-count.yml'
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   sampled-puzzle-count:
     runs-on: ubuntu-latest
@@ -64,3 +64,32 @@ jobs:
                           assert apply_move(after,finisher).winner()==state.to_move
           print('TACTICAL_PUZZLE_COUNT_VERIFIED='+json.dumps(manifest,sort_keys=True))
           PY
+
+      - name: Check frozen count against verified reproducible manifest
+        working-directory: games/knight-moves/official_7x8
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          observed=json.loads(Path('data/puzzle_count_generated.manifest.json').read_text())
+          baseline=json.loads(Path('data/puzzle_count_120x20_seed20261112.manifest.json').read_text())
+          assert all(baseline[key]==value for key,value in observed.items()), 'sample census changed without versioning'
+          assert observed['exported_puzzle_records']==425
+          assert observed['distinct_symmetry_orbits_with_unique_first_win_in_one']==57
+          assert observed['distinct_symmetry_orbits_with_unique_first_win_in_three']==163
+          print('frozen count, sample definition and all evidence fields agree')
+          PY
+      - name: Preserve exact verified puzzle dataset in GitHub
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        working-directory: games/knight-moves/official_7x8
+        shell: bash
+        run: |
+          cp data/puzzle_count_generated.jsonl data/puzzle_count_120x20_seed20261112.jsonl
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/puzzle_count_120x20_seed20261112.jsonl
+          if ! git diff --cached --quiet; then
+            git commit -m "data(knight-moves): archive 425 proven sampled puzzles with opening witnesses"
+            git push origin HEAD:main
+          fi

@@ -1,0 +1,68 @@
+{
+  "bounded_depth5_stress": {
+    "elapsed_seconds": 0.09783,
+    "result": {
+      "best_move": "block:b1-d2",
+      "budget_exhausted": true,
+      "depth_plies": 5,
+      "illustrative_line": [
+        "block:b1-d2",
+        "block:b8-a6",
+        "block:c1-a2",
+        "block:a6-b4",
+        "block:e1-c2"
+      ],
+      "nodes": 10000,
+      "status": "UNKNOWN"
+    }
+  },
+  "claim_boundary": "No global puzzle count computed. UNKNOWN never means DRAW. This is verified bounded tactical search only.",
+  "environment": {
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "forced_three_ply_scenario": {
+    "first_winning_move": "block:f6-g8",
+    "number_of_winning_first_moves": 1,
+    "opponent_replies_checked": 17,
+    "result": {
+      "best_move": "block:f6-g8",
+      "budget_exhausted": false,
+      "depth_plies": 3,
+      "illustrative_line": [
+        "block:f6-g8",
+        "block:a8-b6",
+        "sphere:a1-g8"
+      ],
+      "nodes": 6417,
+      "status": "PROVEN_WIN"
+    }
+  },
+  "independent_geometry_oracle_positions_checked": 250,
+  "model": "FGA-KNIGHT-MOVES-7x8-2026-11-12",
+  "official_opening_depth3_solver": {
+    "best_move": "block:b1-d2",
+    "budget_exhausted": false,
+    "depth_plies": 3,
+    "illustrative_line": [
+      "block:b1-d2",
+      "block:b8-a6",
+      "block:c1-a2"
+    ],
+    "nodes": 3835,
+    "status": "UNKNOWN"
+  },
+  "official_opening_three_ply_bfs": {
+    "legal_edges_processed": 6606,
+    "max_depth": 3,
+    "new_distinct_states_per_depth": [
+      1,
+      18,
+      324,
+      3492
+    ],
+    "total_unique_states": 3835
+  },
+  "overall_elapsed_seconds": 0.318,
+  "solver": "independent standard-library negamax, complete-enumeration until a specified ply limit, explicit unknown on cap"
+}

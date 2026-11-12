@@ -1,0 +1,33 @@
+name: Knight Moves C++ KM-007 audited solver
+on:
+  push:
+    paths:
+      - 'games/knight-moves/official_7x8/claude_cpp_km007/**'
+      - '.github/workflows/knight-moves-cpp-km007.yml'
+  workflow_dispatch:
+jobs:
+  build_and_audit:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile original and repaired C++ solvers
+        run: |
+          cd games/knight-moves/official_7x8/claude_cpp_km007
+          g++ -O3 -std=c++17 -Wall -Wextra -o knight_original knight_moves_solver_claude_original.cpp
+          g++ -O3 -std=c++17 -Wall -Wextra -o knight_moves_km007 knight_moves_solver_km007.cpp
+      - name: Run both selftest suites
+        run: |
+          cd games/knight-moves/official_7x8/claude_cpp_km007
+          ./knight_original selftest
+          ./knight_moves_km007 selftest
+      - name: Verify exact short perft and known tactical certificate
+        run: |
+          cd games/knight-moves/official_7x8/claude_cpp_km007
+          ./knight_moves_km007 perft 4 --geometry any | tee perft.log
+          grep -q 'perft(4) = 121004' perft.log
+          ./knight_moves_km007 solve --pos 'bbbBb../......./.....w./....w../...w.../.w...../......./W...... w' --geometry any --depth 3 --time 5 --hash 16 | tee solve.log
+          grep -q 'PROVEN: White' solve.log
+      - name: Independently crosscheck all legal moves on reproducibly generated states
+        run: |
+          cd games/knight-moves/official_7x8/claude_cpp_km007
+          python3 knight_cpp_km007_differential.py --binary ./knight_moves_km007 --trials 175

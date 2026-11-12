@@ -1,0 +1,79 @@
+name: Freeze Capture Atlas 28,000 preservation bundle
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/capture-atlas-preservation.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: capture-atlas-28000-freeze
+  cancel-in-progress: false
+
+jobs:
+  freeze-verified-collection:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Checkout source records
+        uses: actions/checkout@v4
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Replay-check 28,000 solutions and reconstruct exact original CSV
+        run: |
+          mkdir -p "$RUNNER_TEMP/freeze/data"
+          python games/solitaire-chess/source/verify_archive.py --output "$RUNNER_TEMP/freeze/data/catalog_all_28000.csv"
+          echo "3ec49f8e53dbefd60bb3d8090546c42c05f06ee30f7715f83bbd165bcd585a85  $RUNNER_TEMP/freeze/data/catalog_all_28000.csv" | sha256sum --check --status
+      - name: Download complete existing verified publication
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/freeze/release-assets"
+          gh release download capture-atlas-28000-v3 --dir "$RUNNER_TEMP/freeze/release-assets"
+          test "$(find "$RUNNER_TEMP/freeze/release-assets" -maxdepth 1 -type f | wc -l)" -eq 20
+          cd "$RUNNER_TEMP/freeze/release-assets"
+          sha256sum --check SHA256SUMS.txt
+          cmp catalog_all_28000.csv "$RUNNER_TEMP/freeze/data/catalog_all_28000.csv"
+      - name: Bundle source, original catalog data, verification scripts and distributions
+        run: |
+          mkdir -p "$RUNNER_TEMP/freeze/source-shards" "$RUNNER_TEMP/freeze/source-code" "$RUNNER_TEMP/freeze/docs"
+          cp games/solitaire-chess/data/capture-atlas-28000/catalog-part-*.csv "$RUNNER_TEMP/freeze/source-shards/"
+          cp games/solitaire-chess/source/*.py "$RUNNER_TEMP/freeze/source-code/"
+          cp games/solitaire-chess/CANONICAL_28000_PRESERVATION.md games/solitaire-chess/DISTRIBUTION.md games/solitaire-chess/README.md "$RUNNER_TEMP/freeze/docs/"
+          cd "$RUNNER_TEMP/freeze"
+          find . -type f ! -name 'SHA256SUMS_BUNDLE.txt' -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS_BUNDLE.txt
+          cd "$GITHUB_WORKSPACE"
+          mkdir -p dist/preservation
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          from zipfile import ZipFile, ZIP_DEFLATED
+          root=Path(os.environ['RUNNER_TEMP'])/'freeze'
+          dest=Path('dist/preservation/Capture_Atlas_28000_PRESERVED_RECONSTRUCTION.zip')
+          with ZipFile(dest,'w',compression=ZIP_DEFLATED,compresslevel=6,allowZip64=True) as z:
+              for path in sorted(root.rglob('*')):
+                  if path.is_file(): z.write(path,path.relative_to(root))
+          with ZipFile(dest) as z:
+              assert z.testzip() is None
+          print(f'Verified ZIP: {dest.stat().st_size} bytes')
+          PY
+          cp "$RUNNER_TEMP/freeze/SHA256SUMS_BUNDLE.txt" dist/preservation/
+          cd dist/preservation
+          sha256sum Capture_Atlas_28000_PRESERVED_RECONSTRUCTION.zip > ZIP_SHA256SUMS.txt
+      - name: Publish separate immutable-named preservation release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          TAG='capture-atlas-28000-preservation-20261112'
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/preservation/Capture_Atlas_28000_PRESERVED_RECONSTRUCTION.zip dist/preservation/SHA256SUMS_BUNDLE.txt dist/preservation/ZIP_SHA256SUMS.txt --clobber
+          else
+            gh release create "$TAG" dist/preservation/Capture_Atlas_28000_PRESERVED_RECONSTRUCTION.zip dist/preservation/SHA256SUMS_BUNDLE.txt dist/preservation/ZIP_SHA256SUMS.txt --target "${GITHUB_SHA}" --title 'Capture Atlas: 28,000 Verified Puzzles — Preservation Bundle' --notes 'Complete reproducible preservation package: all 28,000 original puzzle positions and solution paths in canonical CSV, 20 published reconstructed assets including full puzzle book and answers, 7 source shards and validation code. The original large ChatGPT ZIP and original PDF bytes were not recovered. Checksums and source provenance are included.'
+          fi

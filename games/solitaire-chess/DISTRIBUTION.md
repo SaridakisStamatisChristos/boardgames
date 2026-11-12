@@ -38,6 +38,8 @@ The automated publication at [Capture Atlas v3 Releases](https://github.com/Sari
 
 **Verified publication:** [Successful GitHub Actions run #42032236673](https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/42032236673) produced [20 visible release assets](https://github.com/SaridakisStamatisChristos/boardgames/releases/tag/capture-atlas-28000-v3). All build steps passed. Regenerated PDFs have distinct hashes and typographic layouts from the original ChatGPT files. The regenerated four-piece CSV.gz contains the same 380,390 enumerated winning positions but is **not byte-identical** to the original compressed archive.
 
+**PDF mirror inside Git (2026-11-12):** The three regenerated complete-set PDFs from release v3 (puzzle book, printable A4 cards, and solutions) are now committed as normal Git files in [books/](books/). Their byte counts and SHA-256 hashes match the v3 Release assets, confirmed by the [PDF archiving workflow](https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/43171130094). This does not recover the original November 5 PDF binary streams.
+
 ## Preservation notes
 
 - Standard GitHub Git blobs are unsuitable for the >100 MB complete ZIP (GitHub's hard per-file limit). Use Release assets or Git LFS for exact binary preservation.

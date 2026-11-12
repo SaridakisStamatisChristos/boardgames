@@ -2,6 +2,8 @@
 
 An unofficial independent challenge archive for the 4×4 **ThinkFun Solitaire Chess** capture puzzle. Game creator: Vesa Timonen. Not affiliated with ThinkFun or Ravensburger.
 
+**Original-file recovery (2026-11-12):** The byte-exact Capture Lab 240 original ZIP and three standalone PDFs are now committed in [`originals/`](originals/), with SHA-256 checks and a [recovery ledger](ORIGINAL_BINARY_RECOVERY_2026-11-12.md). Original large Capture Atlas v2/v3 binaries remain unrecovered; their puzzles and solutions are retained as data and regenerated release PDFs.
+
 ## Archived puzzle editions
 
 | Edition | Challenges | GitHub materials |

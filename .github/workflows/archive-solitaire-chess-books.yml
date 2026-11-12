@@ -1,0 +1,70 @@
+name: Archive complete 28000 Solitaire Chess books in repository
+
+on:
+  push:
+    paths:
+      - '.github/workflows/archive-solitaire-chess-books.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: solitaire-chess-pdf-archive
+  cancel-in-progress: false
+
+jobs:
+  install-verified-books:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Download three release PDFs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          mkdir -p games/solitaire-chess/books
+          gh release download capture-atlas-28000-v3 \
+            --pattern 'Capture_Atlas_all_*.pdf' \
+            --dir games/solitaire-chess/books
+          cd games/solitaire-chess/books
+          test "$(find . -maxdepth 1 -type f -name 'Capture_Atlas_all_*.pdf' | wc -l)" -eq 3
+          printf '%s  %s\n' \
+            '79cc19b4a29561b4d22044b5b7ec8aed0d3655bca6c32563e25285a7cedffb65' 'Capture_Atlas_all_Puzzle_Book.pdf' \
+            'dfc75814fc9fa109d562c300017ed337a3c7fcaaac4ead4c463de4c1ea492a72' 'Capture_Atlas_all_Cards_A4.pdf' \
+            '036e75e51d21b5a2cfbb8f9e8af30aea48f60a31e5c4a92d7680a12e20ac8fb2' 'Capture_Atlas_all_Solutions.pdf' \
+            | sha256sum --check
+      - name: Document published PDF provenance
+        run: |
+          cat > games/solitaire-chess/books/README.md <<'EOF'
+          # Capture Atlas — complete 28,000-puzzle PDF books
+
+          These three complete PDF publications cover all 28,000 Solitaire Chess Capture Atlas puzzles.
+
+          | Book | Format | SHA-256 |
+          |---|---|---|
+          | [Complete illustrated puzzle book](Capture_Atlas_all_Puzzle_Book.pdf) | PDF, 24,970,061 bytes | 79cc19b4a29561b4d22044b5b7ec8aed0d3655bca6c32563e25285a7cedffb65 |
+          | [Complete printable cards](Capture_Atlas_all_Cards_A4.pdf) | PDF, 25,580,909 bytes | dfc75814fc9fa109d562c300017ed337a3c7fcaaac4ead4c463de4c1ea492a72 |
+          | [Complete solutions](Capture_Atlas_all_Solutions.pdf) | PDF, 2,619,212 bytes | 036e75e51d21b5a2cfbb8f9e8af30aea48f60a31e5c4a92d7680a12e20ac8fb2 |
+
+          These files are hash-identical to the regenerated PDFs in GitHub Release capture-atlas-28000-v3, NOT exact copies of the original ChatGPT-produced PDFs from November 5, 2026.
+
+          [Canonical 28,000-puzzle source catalog](../data/capture-atlas-28000/) | [Preservation checkpoint](../CANONICAL_28000_PRESERVATION.md)
+          EOF
+      - name: Commit verified PDFs directly into boardgames repository
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add games/solitaire-chess/books/
+          if git diff --cached --quiet; then
+            echo 'All three PDFs already match checked-in files.'
+          else
+            git commit -m 'Archive complete 28000 Solitaire Chess books, cards and answers as verified PDFs'
+            git push origin HEAD:main
+          fi

@@ -5,6 +5,10 @@ on:
     paths:
       - '.github/workflows/chess-individual-books.yml'
       - 'games/chess/tools/build_individual_books.py'
+      - 'games/chess/tools/apply_book9_scope_repair.py'
+      - 'games/chess/audit/reviews/STRATEGY_249_VERDICTS.json'
+      - 'games/chess/volume-04/tools/features.py'
+      - 'games/chess/volume-04/tests/test_strategy.py'
   workflow_dispatch:
 
 permissions:
@@ -34,6 +38,12 @@ jobs:
           set -euo pipefail
           python -m py_compile games/chess/tools/build_individual_books.py
           python games/chess/tools/build_individual_books.py
+      - name: Apply source-grounded Book 9 editorial scope correction
+        run: |
+          set -euo pipefail
+          python -m pip install chess==1.11.2 zstandard
+          python games/chess/tools/apply_book9_scope_repair.py
+          python -m unittest discover -s games/chess/volume-04/tests -p 'test_strategy.py' -v
       - name: Independent 40-book output and checksum verification
         run: |
           python - <<'PY'
@@ -58,7 +68,7 @@ jobs:
               assert h==entry['sha256']
               assert p.stat().st_size==entry['bytes']
               assert len(PdfReader(p).pages)==entry['pages']
-              assert entry['pages']==1+entry['problem_pages']+entry['solution_pages']
+              assert entry['pages']==1+entry['problem_pages']+entry['solution_pages']+entry.get('editorial_insert_pages',0)
           for row in (root/'SHA256SUMS.txt').read_text().splitlines():
               sha,_,name=row.partition('  ')
               assert hashlib.sha256((root/name).read_bytes()).hexdigest()==sha

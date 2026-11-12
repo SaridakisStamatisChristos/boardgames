@@ -174,13 +174,22 @@ def _shelter(board):
     return evidence
 
 def _central_tension(board):
+    """Only legal central pawn-on-pawn captures, including en passant.
+
+    Captures of enemy *pieces* were formerly misclassified here. The
+    2026-11-05 independent editorial review identified 243 unsupported
+    records in archived Book 9; archived original records remain immutable.
+    """
     evidence=[]
     for move in board.legal_moves:
         piece=board.piece_at(move.from_square)
         if (piece and piece.piece_type==chess.PAWN
                 and chess.square_file(move.from_square) in (2,3,4,5)
                 and chess.square_file(move.to_square) in (2,3,4,5)
-                and board.is_capture(move)):
+                and board.is_capture(move)
+                and (board.is_en_passant(move) or
+                     (board.piece_at(move.to_square) is not None
+                      and board.piece_at(move.to_square).piece_type == chess.PAWN))):
             evidence.append({"side":color_name(board.turn),
               "pawn_from":sqname(move.from_square),
               "capture_on":sqname(move.to_square),

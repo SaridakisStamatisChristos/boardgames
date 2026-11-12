@@ -70,6 +70,19 @@ class StrategyWitnesses(unittest.TestCase):
         self.assertTrue(any(w["legal_san"]=="dxe5"
                         for w in markers[8]["witnesses"]))
 
+
+    def test_central_tension_rejects_pawn_capture_of_knight(self):
+        # Pawn d4 can legally take a knight on e5, but that is NOT
+        # opposed-pawn structural tension.
+        b=self.board("4k3/8/8/4n3/3P4/8/8/4K3 w - - 0 1")
+        self.assertNotIn(8,features.evaluate(b))
+
+    def test_central_tension_includes_legal_en_passant_pawn_capture(self):
+        b=self.board("4k3/8/8/3pP3/8/8/8/4K3 w - d6 0 1")
+        markers=features.evaluate(b)
+        self.assertTrue(any(w["legal_uci"]=="e5d6"
+                        for w in markers[8]["witnesses"]))
+
     def test_pawn_islands_from_file_geometry(self):
         b=self.board("4k3/8/8/8/8/8/P1P5/4K3 w - - 0 1")
         markers=features.evaluate(b)

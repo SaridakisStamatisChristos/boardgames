@@ -62,3 +62,16 @@ The next task is to extend certified reachability to greater depth using scalabl
 **Reproduce:** cd games/knight-moves/official_7x8 && python3 puzzle_count.py --rollouts 120 --max-plies 20 --seed 20261112 --output data/replay_puzzle_count.jsonl ; cmp data/puzzle_count_120x20_seed20261112.jsonl data/replay_puzzle_count.jsonl.
 
 **Next KM-005:** scalable exact reachable-game prefix enumeration and puzzle filtering, with permanent source data, all-reply certificates, deduplication and an editorial difficulty audit. No promises about global total until completed.
+
+
+## KM-005 — final one-shot mathematical count and claim boundary (2026-11-12)
+
+The user requested a full total without repeated messages. We computed and preserved the exact mathematical **7×8 position space** rather than inventing a full forced-win puzzle count.
+
+**Exact arithmetic:** all nominal positions (pieces and turn): **448,648,848,648,000**. Nonterminal (neither sphere already won): **343,624,231,805,400**. After identifying four legal-goal-preserving symmetries (including player swaps and the side-to-move flag): **85,906,064,500,164** nonterminal symmetry orbits. Burnside calculation uses **26,195,256** left-right-fixed nonterminal states and zero fixed states for player-swapping reflections due to turn change.
+
+**Evidence:** count_all_positions.py, tests/test_all_positions.py, ALL_POSITION_COUNT_PROOF.md; 25 tests passing on GitHub Actions run 43203723010. This proof computes **all nominal placement classes**, not reachable states or tactical puzzle solutions. The 425 sampled winning puzzles found at KM-004 remain a separately verified, strict lower bound on a distinct tactical class under its exact seed/sample conditions.
+
+**Critical unresolved total:** an exact global count of legal-play-reachable, strategically solvable puzzles (with specified win predicate) has NOT been computed; the manufacturer's rules have not specified repetition/no-legal-move adjudication. It would be false to present the 85.9 trillion figure as a count of solvable puzzles. The requested no-iterative-messaging objective does not authorize claims without proof.
+
+**Preservation:** future software work must treat this count as a fixed combinatorial reference and must not conflate it with a census of reachable game-theoretic positions. Earlier 7×7 data remain historical and invalid for the real 7×8 edition.

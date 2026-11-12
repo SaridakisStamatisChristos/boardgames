@@ -119,3 +119,11 @@ Reproduce in one command:
 The independently written and executed Python solver is preserved in [independent_sandbox_km006/](independent_sandbox_km006/README.md). Fifteen sandbox tests passed. Both GitHub Actions jobs (Python 3.11 and 3.13) verified source-file hashes, all tests, 3,835 official-opening states through three plies, 6,606 edges, a 3-ply forced win against all 17 replies, and safe UNKNOWN handling at the node cap. The successful [CI run](https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/43206010481) is the verification evidence.
 
 This is not an all-game solvable-puzzle count.
+
+## KM-008 — photographic rules source and maintained C++ play engine (12 November 2026)
+
+- **[Read the illustrated official rules](OFFICIAL_RULES.md)** (includes the user-supplied manufacturer sheet, setup diagrams and engine-rule crosswalk).
+- **[See the instruction-sheet image](assets/knight_moves_instruction_sheet.png)**.
+- **[Build and play with the corrected C++ engine](claude_cpp_km007/README.md)**. Only the repaired source is retained in the working GitHub tree; the defective Claude original was removed at the owner's request. The CI workflow now compiles and tests the maintained engine only.
+
+The rules image is a legibility-optimized crop of the photo supplied by the owner. The 7×8 figure and piece arrangement remain the canonical source. Historical research editions (including the 7×7 experiments) remain separate and are not to be conflated with this model.

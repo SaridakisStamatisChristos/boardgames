@@ -89,3 +89,18 @@ A separate independent Python 7x8 bounded adversarial solver was written and exe
 **Claim boundary:** This is a tested BOUNDED tactical solver, not a proof of the number of all reachable solvable puzzles. A global result requires the complete reachable game graph and an explicit no-move/repetition convention. The 85.9 trillion figure is a complete NOMINAL position-orbit count, not a solvable-puzzle count.
 
 All future substantive solver improvements must continue to be committed and tested, keeping KM-001 to KM-005 datasets and documentation intact.
+
+
+## KM-007 — Claude C++ solver audit, correction and cross-model verification (2026-11-12)
+
+**Preserved on main:** [claude_cpp_km007/](claude_cpp_km007/README.md), containing the original user-supplied Claude C++ solver, a separately corrected engine, an independent Python geometric oracle, and a reproducible GitHub Actions workflow. All KM-001 through KM-006 source code, fixtures, provenance and published nominal-count mathematics remain untouched.
+
+**Bugs and modeling differences:** The original C++ search failed to terminate when a player won on the preceding move; an independently constructed 5+5-block terminal witness demonstrated 14 invalid post-win nodes. The repaired C++ returns the correct losing score immediately in one node. The original perft incorrectly pruned positions where an immediate win was available but not yet taken; this was repaired. The original C++ allows queen-direction sphere passes only; the corrected version supports both \`--geometry any\` (current official Python model) and \`--geometry queen\` (Claude comparison), with explicit caution that the manufacturer does not unambiguously settle off-axis passes. The repaired command-line interface requires five blocks per player; the historical figure diagnostic fixture with an extra white block must not be mistaken for an official physical state.
+
+**Evidence:** Locally compiled with GCC 14.2.0, original 8 tests and repaired 18 tests passed. An independently written cross-product geometric oracle compared every legal move on 1,690 distinct, legally reached states from the exact manufacturer Figure 1 opening, checking BOTH geometry variants; all 3,380 complete move-set comparisons agreed. C++ also reproduced the previously archived three-ply forced-win scenario with best first move \`f6-g8\`. This is strong finite experimental evidence, not a formal full-state proof.
+
+**Independent CI verification:** [Knight Moves C++ KM-007 audited solver run 43210860695](https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/43210860695) **completed successfully**: both source versions compiled, both selftests passed, short-depth perft and a known three-ply tactic passed, and the reproducible opening-reachable differential test passed.
+
+**Claim boundary:** This milestone does **not** complete the game graph or enumerate every reachable winning puzzle. The fixed mathematical counts from KM-005 remain nominal-position totals; the global strategic-puzzle count is unresolved. C++ repetition-as-draw is an explicit, unverified rules convention. Future exact enumerations must declare their geometry, winning criterion, repetition convention, and coverage boundary.
+
+**Reproduce:** \`cd games/knight-moves/official_7x8/claude_cpp_km007\`; then follow README.md; do not overwrite historical source.

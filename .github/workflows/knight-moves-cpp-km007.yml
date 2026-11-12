@@ -31,3 +31,12 @@ jobs:
         run: |
           cd games/knight-moves/official_7x8/claude_cpp_km007
           python3 knight_cpp_km007_differential.py --binary ./knight_moves_km007 --trials 175
+      - name: Verify interactive play mode, human wins, engine wins and terminal loading
+        run: |
+          cd games/knight-moves/official_7x8/claude_cpp_km007
+          printf 'S>a8\n' | ./knight_moves_km007 play --pos 'wbbBbb./w....../......./w....../......./w....../......./W...... w' --human w --geometry any --time 0.1 --hash 16 | tee human_play.log
+          grep -q 'You win!' human_play.log
+          ./knight_moves_km007 play --pos 'wbbBbb./w....../......./w....../......./w....../......./W...... w' --human b --geometry any --time 0.1 --hash 16 | tee engine_play.log
+          grep -q 'Engine wins.' engine_play.log
+          ./knight_moves_km007 play --pos 'WbbBbb./w....../......./w....../......./w....../......./w...... b' --human b --geometry any --time 0.1 --hash 16 | tee terminal_play.log
+          grep -q 'GAME OVER: White already won.' terminal_play.log

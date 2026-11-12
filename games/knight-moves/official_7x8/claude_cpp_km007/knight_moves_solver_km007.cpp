@@ -505,6 +505,15 @@ static void play(Pos p, int human, double secs, int hashMb) {
     Searcher se(hashMb);
     printPos(p);
     while (true) {
+        if (onGoal(p, WHITE) || onGoal(p, BLACK)) {
+            printf("\nGAME OVER: %s already won.\n", onGoal(p, WHITE) ? "White" : "Black");
+            return;
+        }
+        Move legal[512];
+        if (genMoves(p, legal, false, reach(p, p.stm)) == 0) {
+            printf("\nNo legal moves; manufacturer has not specified the outcome. Ending session.\n");
+            return;
+        }
         if (p.stm == human) {
             printf("\nyour move (e.g. c1-b3 or S>f8; 'moves', 'quit'): "); fflush(stdout);
             string line; if (!getline(cin, line)) return;

@@ -64,3 +64,37 @@ Reproduce the same model and manifest using:
     python3 reachability.py --initial data/official_opening.json --depth 3 --max-states 100000 --output data/regenerated_depth3.jsonl
 
 The official GitHub Actions job verifies these replayed states and compares the regenerated manifest to the committed one (excluding the intentionally different output filename).
+
+## KM-004 — verified reachable tactical puzzle count (12 November 2026)
+
+This project now includes a **reproducible, source-legal, symmetry-deduplicated puzzle census of a fixed sampled subspace**, not a census of all reachable game states.
+
+**Definition:** A puzzle is a nonterminal board position actually reached through legal play from the manufacturer's Figure 1 starting position, with the side to move able to force victory either immediately (1 ply) or on its next own turn regardless of every legal opposing reply (within 3 plies, but with no immediate win). Both owners' turn and piece locations are part of the state. Four goal-preserving board/player symmetries are identified as the same abstract puzzle. A "unique-first" puzzle has exactly one winning first resulting move (multiple physical routes producing the same next position are treated as one move).
+
+**Deterministic sampling configuration:** 120 independent legal playouts, maximum 20 plies per playout, random seed 20261112, with documented bias toward forward-moving blocks. 2,237 distinct visited positions, of which 2,229 were nonterminal; 2,196 nonterminal symmetry orbits were visited. This is a *deliberately nonuniform sample*, not an estimate of global frequencies.
+
+| Certified class within this sample | Symmetry-distinct puzzles | Unique winning first move |
+|---|---:|---:|
+| Win in 1 ply | **57** | **57** |
+| Forced win within 3 plies, but not 1 | **368** | **163** |
+| **Total** | **425** | **220** |
+
+Thus **425 tactical winning positions** were found, including **220 one-correct-first-move candidates**. Every winning move and, for 3-ply cases, the winning response to **every legal reply** is included in the preserved record and replayed by the automated verifier. These are source-valid and mathematically checked under the current engine rules; aesthetic difficulty and publication suitability have **not** been independently edited.
+
+**Permanent files:**
+- puzzle_count.py — seeded legal-play sampling, exact 1-ply checking, adversarial all-replies 3-ply certificates, and symmetry-orbit count
+- tests/test_puzzle_count.py — additional replay/condition/reproducibility tests; combined official suite now **20 passing tests**
+- data/puzzle_count_120x20_seed20261112.jsonl — **all 425 puzzle records**, permanently committed to the repository
+- data/puzzle_count_120x20_seed20261112.manifest.json — full experiment parameters, counts, SHA-256, verification run reference
+- .github/workflows/knight-moves-puzzle-count.yml — automatically reproduces and verifies every puzzle, compares the frozen manifest and preserves full results in the repository
+
+**SHA-256** of the archived JSONL: 5338cdcd032e700bfab6a815ca6709ade15dddafef17df03f762ba80719ff20d. Verification: [successful GitHub Actions job](https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/43202547301).
+
+**Reproduce from the official_7x8 directory:**
+
+    python3 -m unittest discover -s tests -v
+    python3 puzzle_count.py --rollouts 120 --max-plies 20 --seed 20261112 --output data/replay_puzzle_count.jsonl
+    sha256sum data/replay_puzzle_count.jsonl
+    cmp data/puzzle_count_120x20_seed20261112.jsonl data/replay_puzzle_count.jsonl
+
+**Claim boundary:** No global total is known. The sample is finite and explicitly biased, so neither 425 nor 220 is the total count of all potential Knight Moves puzzles. The earlier 448,648,848,648,000 is a nominal state arrangement denominator, not a puzzle count. Future broad coverage requires exact/full reachable-state enumeration or rigorously scoped additional samples, stronger independent move-rule reference tests, scalable checkpointing and separately tracked audit milestones.

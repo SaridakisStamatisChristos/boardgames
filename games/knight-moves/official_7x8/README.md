@@ -98,3 +98,18 @@ Thus **425 tactical winning positions** were found, including **220 one-correct-
     cmp data/puzzle_count_120x20_seed20261112.jsonl data/replay_puzzle_count.jsonl
 
 **Claim boundary:** No global total is known. The sample is finite and explicitly biased, so neither 425 nor 220 is the total count of all potential Knight Moves puzzles. The earlier 448,648,848,648,000 is a nominal state arrangement denominator, not a puzzle count. Future broad coverage requires exact/full reachable-state enumeration or rigorously scoped additional samples, stronger independent move-rule reference tests, scalable checkpointing and separately tracked audit milestones.
+
+
+## KM-005 — complete nominal-state count (one-shot mathematical result)
+
+A full **combinatorial** count is now available, without enumerating trillions of positions. See [ALL_POSITION_COUNT_PROOF.md](ALL_POSITION_COUNT_PROOF.md) and the executable [count_all_positions.py](count_all_positions.py) with five independent assertions in tests/test_all_positions.py.
+
+- **448,648,848,648,000** nominal assignments with both spheres and side-to-move included
+- **343,624,231,805,400** nominal nonterminal assignments where neither sphere has reached the opposite edge
+- **85,906,064,500,164** symmetry-distinct nonterminal position classes, including side to move, under the four rule-preserving board/player symmetries
+
+These are **exact counts of positions, not a count of reachable forced-win puzzles**. Some states are unreachable. The global exact number of solvable puzzles is *unknown* and is not implied by these figures. The latter requires full reachability and game solving under a defined repetition/no-move convention, beyond finite sample or ordinary single-job budgets.
+
+Reproduce in one command:
+
+    python3 count_all_positions.py

@@ -44,3 +44,9 @@ Reproduction commands:
     cd games/knight-moves/official_7x8
     python3 -m unittest discover -s tests -v
     python3 reachability.py --initial data/official_opening.json --depth 2 --max-states 30000 --output data/reachable_generated.jsonl
+
+## Addendum KM-003b — verified source-opening three-ply census
+
+Official GitHub workflow run 43200651624 succeeded. The exact state graph through depth 3 from the source-verified Figure 1 opening contains **3,835** distinct states (depth counts 1, 18, 324, 3492) reached by **6,606** generated legal move edges. Every node's parent move was replayed. Output digest SHA-256: 2f966287a94345ea427e361ea29ab9e85c1bcd62d52b0ab2634181d0d88aab3c. The exact result has been frozen in data/official_depth3.manifest.json and added to the GitHub Actions reproducibility gate. Search completed through the requested horizon without resource cap.
+
+The next task is to extend certified reachability to greater depth using scalable checkpoints. Once reachable candidates exist, produce unique forced-win puzzles from **verified reachable states**, with certificates covering all possible opponent replies and a separate symmetry audit. A full-game census has NOT been completed.

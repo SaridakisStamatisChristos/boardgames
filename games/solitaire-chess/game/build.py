@@ -7,6 +7,8 @@ import hashlib
 import io
 import subprocess
 import sys
+import os
+import tempfile
 from pathlib import Path
 import argparse
 ROOT = Path(__file__).resolve().parent
@@ -14,6 +16,16 @@ DATA = ROOT.parent / "data" / "capture-atlas-28000"
 ATLAS_SHA = "3ec49f8e53dbefd60bb3d8090546c42c05f06ee30f7715f83bbd165bcd585a85"
 CENSUS_SHA = "64ff7b9f3988f84b80acdb9c3a5eb550c5dd22b90a6a918b8e57cdb95f3480d8"
 FIELDS = ["card_id","piece_count","board_fen4","inventory","first_legal_captures","winning_solution","winner_piece","winner_square","edition"]
+
+def publish(output, files):
+    # Stage all generated outputs before replacing existing files. Each rename
+    # is atomic; the playable HTML is the final publication marker.
+    with tempfile.TemporaryDirectory(prefix=".capture-build-", dir=output) as temp:
+        staging = Path(temp)
+        for name, value in files.items():
+            (staging / name).write_text(value, encoding="utf-8")
+        for name in files:
+            os.replace(staging / name, output / name)
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -32,10 +44,11 @@ def main():
             reader = csv.DictReader(stream)
             if reader.fieldnames != FIELDS:
                 raise ValueError(f'Incorrect atlas header: {part}')
-            rows = list(reader)
-            if len(rows) != 4000:
-                raise ValueError(f"Incorrect shard length: {part}")
-            for row in rows:
+            row_count = 0
+            for row in reader:
+                row_count += 1
+                if row_count > 4000:
+                    raise ValueError(f"Incorrect shard length: {part}")
                 writer.writerow(row)
                 number = len(cards) + 1
                 if row["card_id"] not in (f"CA-{number:04d}", f"CA-{number:05d}"):
@@ -43,6 +56,8 @@ def main():
                 cards.append(dict(id=row["card_id"], n=int(row["piece_count"]), fen=row["board_fen4"],
                                   first=int(row["first_legal_captures"]), solution=row["winning_solution"],
                                   winner=row["winner_piece"], square=row["winner_square"]))
+            if row_count != 4000:
+                raise ValueError(f"Incorrect shard length: {part}")
     if len(cards) != 28000 or hashlib.sha256(canonical.getvalue().encode('utf-8')).hexdigest() != ATLAS_SHA:
         raise ValueError('Canonical Atlas digest mismatch')
     args.output.mkdir(parents=True, exist_ok=True)
@@ -54,7 +69,12 @@ def main():
         boards = []
         seen = set()
         with gzip.open(census_path, "rt", encoding="utf-8", newline="") as stream:
-            for i, row in enumerate(csv.DictReader(stream), 1):
+            reader = csv.DictReader(stream)
+            if reader.fieldnames != ["id", "fen4", "inventory", "solution", "final_piece"]:
+                raise ValueError("Invalid census header")
+            for i, row in enumerate(reader, 1):
+                if i > 380390:
+                    raise ValueError("Census exceeds expected record count")
                 if row["id"] != f"4-{i:06d}":
                     raise ValueError(f"Incorrect census ID at {i}")
                 ranks = row["fen4"].split("/")
@@ -71,7 +91,6 @@ def main():
         census = "".join(boards)
         if hashlib.sha256(census.encode("ascii")).hexdigest() != CENSUS_SHA:
             raise ValueError("Canonical census digest mismatch: content or ordering changed")
-    (args.output / "census.txt").write_text(census, encoding="ascii")
     payload = json.dumps(cards, separators=(",", ":"), ensure_ascii=True)
     template = (ROOT / "index.template.html").read_text(encoding="utf-8")
     for marker, value in (("/*ENGINE*/", (ROOT / "engine.js").read_text(encoding="utf-8")),
@@ -84,8 +103,7 @@ def main():
             raise ValueError(f"Missing or duplicated marker {marker}")
         template = template.replace(marker, value)
     args.output.mkdir(parents=True, exist_ok=True)
-    (args.output / "capture-atlas.html").write_text(template, encoding="utf-8")
-    (args.output / "catalog.json").write_text(payload, encoding="utf-8")
+    publish(args.output, {"census.txt": census, "catalog.json": payload, "capture-atlas.html": template})
     print(f"Built {len(cards):,} cards and {len(census)//16:,} census boards: {args.output / 'capture-atlas.html'}")
 
 if __name__ == "__main__":

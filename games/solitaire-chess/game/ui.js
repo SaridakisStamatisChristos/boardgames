@@ -6,7 +6,8 @@ const census=$("census").textContent, censusCount=census.length/16;
 if(!Number.isInteger(censusCount)||![0,380390].includes(censusCount))throw Error("Invalid census data");
 let library="atlas",custom=null,draft=null;
 const size=()=>library==="atlas"?cards.length:library==="census"?censusCount:0;
-const record=i=>library==="atlas"?cards[i]:library==="census"?{id:"4-"+String(i+1).padStart(6,"0"),n:4,fen:E.fen(census.slice(i*16,i*16+16))}:custom;
+const censusId=i=>"4-"+String(i+1).padStart(6,"0");
+const record=i=>library==="atlas"?cards[i]:library==="census"?{id:censusId(i),n:4,fen:E.fen(census.slice(i*16,i*16+16))}:custom;
 const clearAnalysis=()=>$("analysis").textContent="";
 $("library").querySelector('[value="census"]').disabled=!censusCount;
 const glyph={K:"♚",Q:"♛",R:"♜",B:"♝",N:"♞",P:"♟︎",".":""},names={K:"king",Q:"queen",R:"rook",B:"bishop",N:"knight",P:"pawn",".":"empty"};
@@ -31,7 +32,7 @@ function finish(b){try{E.validate(b);if(E.count(b)<2)throw Error("Place at least
 function load(i){if(!Number.isInteger(i)||i<0||(library!=="custom"&&i>=size())||!record(i))return;at=i;draft=null;clearAnalysis();frames=[{board:E.parse(record(i).fen),move:""}];cursor=0;selected=null;hintMove=null;assisted=false;notice="";render();}
 function play(a,t){const b=board();if(!E.legal(b,a,t,keep))return;frames=frames.slice(0,cursor+1);frames.push({board:E.apply(b,a,t,keep),move:b[a]+" "+E.sq(a)+" × "+E.sq(t)});cursor++;selected=null;hintMove=null;notice="";clearAnalysis();if(E.state(board(),keep)==="won"&&!assisted&&library!=="custom"){cleared[mode()].add(record(at).id);persist();}render();}
 function click(i){if(draft!==null){const b=[...draft];b[i]=$("piece").value;draft=b.join("");notice="Editing layout";render();return;}if(E.state(board(),keep)!=="playing")return;const b=board();notice="";hintMove=null;if(selected!==null&&E.legal(b,selected,i,keep)){play(selected,i);return;}selected=b[i]==="."||selected===i?null:i;render(); }
-function navigate(d){if(library==="custom")return;const p=pool(),pos=p.indexOf(at);if(pos===-1)load(d>0?p[0]:p[p.length-1]);else load(p[(pos+d+p.length)%p.length]);}
+function navigate(d){if(library==="custom")return;if(library==="census"){load((at+d+censusCount)%censusCount);return;}const p=pool(),pos=p.indexOf(at);if(pos===-1)load(d>0?p[0]:p[p.length-1]);else load(p[(pos+d+p.length)%p.length]);}
 function advise(step){if(E.state(board(),keep)!=="playing")return;assisted=true;const path=E.solve(board(),keep);if(!path){notice="No winning continuation from this position. Undo or restart.";hintMove=null;render();return;}if(step){play(...path[0]);}else{hintMove=path[0];selected=path[0][0];notice="Hint: "+E.sq(path[0][0])+" → "+E.sq(path[0][1]);render();}}
 function render(){
  const editing=draft!==null,b=editing?draft:board(),c=record(at),state=editing?"editing":E.state(b,keep),targets=editing||selected===null?[]:E.moves(b,keep).filter(m=>m[0]===selected).map(m=>m[1]);
@@ -47,8 +48,8 @@ function render(){
 }
 function travel(n){clearAnalysis();cursor+=n;selected=null;hintMove=null;notice="";render();}
 $("undo").onclick=()=>{if(cursor>0)travel(-1)};$("redo").onclick=()=>{if(cursor<frames.length-1)travel(1)};$("restart").onclick=()=>load(at);$("hint").onclick=()=>advise(false);$("step").onclick=()=>advise(true);
-$("prev").onclick=()=>navigate(-1);$("next").onclick=()=>navigate(1);$("random").onclick=()=>{const p=pool().filter(i=>i!==at);if(p.length)load(p[Math.floor(Math.random()*p.length)]);};
-$("unsolved").onclick=()=>{const p=pool(),start=p.indexOf(at);for(let n=1;n<=p.length;n++){const i=p[(start+n)%p.length];if(!cleared[mode()].has(record(i).id)){load(i);return;}}notice="All puzzles in this filter are cleared.";render();};
+$("prev").onclick=()=>navigate(-1);$("next").onclick=()=>navigate(1);$("random").onclick=()=>{if(library==="census"){if(censusCount>1)load((at+1+Math.floor(Math.random()*(censusCount-1)))%censusCount);return;}const p=pool().filter(i=>i!==at);if(p.length)load(p[Math.floor(Math.random()*p.length)]);};
+$("unsolved").onclick=()=>{if(library==="census"){for(let n=1;n<=censusCount;n++){const i=(at+n)%censusCount;if(!cleared[mode()].has(censusId(i))){load(i);return;}}notice="All census puzzles are cleared.";render();return;}const p=pool(),start=p.indexOf(at);for(let n=1;n<=p.length;n++){const i=p[(start+n)%p.length];if(!cleared[mode()].has(record(i).id)){load(i);return;}}notice="All puzzles in this filter are cleared.";render();};
 $("go").onclick=()=>{const n=$("jump").valueAsNumber;if(!Number.isInteger(n)||n<1||n>size()){notice="Enter a card number from 1 to "+size();render();return;}$("tier").value="0";load(n-1);};$("jump").addEventListener("keydown",e=>{if(e.key==="Enter")$("go").click();});
 $("tier").onchange=()=>{const p=pool();if(!p.includes(at))load(p[0]);else render();};$("keep").onchange=()=>{keep=$("keep").checked;load(at);};
 $("library").onchange=()=>switchLibrary($("library").value);
@@ -59,5 +60,6 @@ $("generate").onclick=()=>{const g=E.generate(Number($("generateN").value),keep)
 $("analyze").onclick=()=>{assisted=true;const a=E.analyze(board(),keep);$("analysis").textContent=a.complete?
  "Winning sequences: "+a.solutions+" · Winning first moves: "+a.winningFirst+"/"+a.legalFirst+" · Random-play win chance: "+(a.randomWinProbability*100).toPrecision(3)+"% · Structural difficulty: "+a.difficulty+" · States: "+a.visited:
  "Analysis budget reached ("+a.visited+" states). Exact count unavailable.";};
+$("library").value="atlas";$("tier").value="0";$("keep").checked=true;
 load(0);
 })();

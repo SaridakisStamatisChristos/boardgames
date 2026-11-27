@@ -61,7 +61,7 @@ function verify(E,P,{large=false}={}){
  for(const id of ["CA-0001","CA-28000","4-000001","4-380390"]){check(p.add(id),"add "+id);check(p.has(id),"has "+id);check(!p.add(id),"idempotence");}
  equal(p.count("atlas"),2,"atlas count");equal(p.count("census"),2,"census count");
  check(q.merge(p.encode()),"merge");equal(q.encode(),p.encode(),"roundtrip");check(!q.merge(p.encode()),"idempotent merge");
- for(const id of ["CA-0000","CA-28001","4-000000","4-380391","invalid",null])check(!q.add(id),"bad ID");
+ for(const id of ["CA-0000","CA-28001","4-000000","4-380391","invalid",null]){check(!q.add(id),"bad ID");equal(P.index(id),-1,"invalid index");}
  return {geometry,analyses,solvable,unsolvable};
 }
 if(typeof module==="object")module.exports=verify;

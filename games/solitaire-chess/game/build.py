@@ -2,6 +2,9 @@
 """Build a self-contained offline HTML edition from the canonical archive."""
 import csv
 import json
+import gzip
+import subprocess
+import sys
 from pathlib import Path
 import argparse
 ROOT = Path(__file__).resolve().parent
@@ -10,6 +13,8 @@ DATA = ROOT.parent / "data" / "capture-atlas-28000"
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=ROOT / "dist")
+    parser.add_argument('--census', type=Path, help='Existing canonical four-piece CSV.gz; otherwise regenerate locally')
+    parser.add_argument('--atlas-only', action='store_true', help='Skip census for a fast small build')
     args = parser.parse_args()
     cards = []
     for part in range(1, 8):
@@ -25,18 +30,44 @@ def main():
                                   first=int(row["first_legal_captures"]), solution=row["winning_solution"],
                                   winner=row["winner_piece"], square=row["winner_square"]))
     assert len(cards) == 28000
+    args.output.mkdir(parents=True, exist_ok=True)
+    census = ""
+    if not args.atlas_only:
+        census_path = args.census or args.output / "all_380390_solvable_four_piece_positions.csv.gz"
+        if args.census is None and not census_path.exists():
+            subprocess.run([sys.executable, str(ROOT.parent / "source" / "exhaustive_four_piece.py"), "--output", str(census_path)], check=True)
+        boards = []
+        seen = set()
+        with gzip.open(census_path, "rt", encoding="utf-8", newline="") as stream:
+            for i, row in enumerate(csv.DictReader(stream), 1):
+                if row["id"] != f"4-{i:06d}":
+                    raise ValueError(f"Incorrect census ID at {i}")
+                ranks = row["fen4"].split("/")
+                if len(ranks) != 4 or any(len(rank) != 4 for rank in ranks):
+                    raise ValueError(f"Invalid census layout at {i}")
+                board = "".join(reversed(ranks))
+                mirror = "".join(board[j:j+4][::-1] for j in range(0, 16, 4))
+                if board > mirror or board in seen or any(c not in ".KQRBNP" for c in board) or sum(c != "." for c in board) != 4:
+                    raise ValueError(f"Invalid or duplicate census board {i}")
+                seen.add(board)
+                boards.append(board)
+        if len(boards) != 380390:
+            raise ValueError(f"Incorrect census count: {len(boards)}")
+        census = "".join(boards)
+    (args.output / "census.txt").write_text(census, encoding="ascii")
     payload = json.dumps(cards, separators=(",", ":"), ensure_ascii=True)
     template = (ROOT / "index.template.html").read_text(encoding="utf-8")
     for marker, value in (("/*ENGINE*/", (ROOT / "engine.js").read_text(encoding="utf-8")),
                           ("/*UI*/", (ROOT / "ui.js").read_text(encoding="utf-8")),
-                          ("/*CATALOG*/", payload.replace("<", r"\u003c"))):
+                          ("/*CATALOG*/", payload.replace("<", r"\u003c")),
+                          ("/*CENSUS*/", census)):
         if template.count(marker) != 1:
             raise ValueError(f"Missing or duplicated marker {marker}")
         template = template.replace(marker, value)
     args.output.mkdir(parents=True, exist_ok=True)
     (args.output / "capture-atlas.html").write_text(template, encoding="utf-8")
     (args.output / "catalog.json").write_text(payload, encoding="utf-8")
-    print(f"Built {len(cards):,} cards: {args.output / 'capture-atlas.html'}")
+    print(f"Built {len(cards):,} cards and {len(census)//16:,} census boards: {args.output / 'capture-atlas.html'}")
 
 if __name__ == "__main__":
     main()

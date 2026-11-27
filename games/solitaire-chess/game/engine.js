@@ -5,17 +5,17 @@
   const validIndex=i=>Number.isInteger(i)&&i>=0&&i<16;
   const count=b=>[...b].filter(x=>x!==".").length;
   function validate(b){
-    if(typeof b!=="string"||! /^[.KQRBNP]{16}$/.test(b)||count(b)<1)throw Error("Invalid board");
+    if(typeof b!=="string"||b.length!==16||! /^[.KQRBNP]{16}$/.test(b)||count(b)<1)throw Error("Invalid board");
     for(const p of Object.keys(limits))if([...b].filter(x=>x===p).length>limits[p])throw Error("Inventory exceeded");
     return b;
   }
   function parse(fen){
-    if(typeof fen!=="string"||! /^[.KQRBNP]{4}(\/[.KQRBNP]{4}){3}$/.test(fen))throw Error("Invalid layout");
+    if(typeof fen!=="string"||fen.length!==19||! /^[.KQRBNP]{4}(\/[.KQRBNP]{4}){3}$/.test(fen))throw Error("Invalid layout");
     return validate(fen.split("/").reverse().join(""));
   }
   const sq=i=>{if(!validIndex(i))throw Error("Invalid square");return "abcd"[i%4]+(1+Math.floor(i/4));};
   const index=s=>{if(typeof s!=="string"||! /^[a-d][1-4]$/.test(s))throw Error("Invalid square");return (Number(s[1])-1)*4+"abcd".indexOf(s[0]);};
-  function legal(b,a,t,keepKing=false){
+  function legalRaw(b,a,t,keepKing=false){
     if(!validIndex(a)||!validIndex(t)||a===t||b[a]==="."||b[t]==="."||(keepKing&&b[t]==="K"))return false;
     const dx=t%4-a%4,dy=Math.floor(t/4)-Math.floor(a/4),x=Math.abs(dx),y=Math.abs(dy);
     const diag=x===y&&x>0,straight=(x===0)!==(y===0);
@@ -32,20 +32,22 @@
     for(let i=a+step;i!==t;i+=step)if(b[i]!==".")return false;
     return true;
   }
+  function legal(b,a,t,keepKing=false){try{validate(b);}catch{return false;}return legalRaw(b,a,t,keepKing);}
   function moves(b,keepKing=false){
     validate(b);const out=[];
-    for(let a=0;a<16;a++)if(b[a]!==".")for(let t=0;t<16;t++)if(legal(b,a,t,keepKing))out.push([a,t]);
+    for(let a=0;a<16;a++)if(b[a]!==".")for(let t=0;t<16;t++)if(legalRaw(b,a,t,keepKing))out.push([a,t]);
     return out;
   }
   function apply(b,a,t,keepKing=false){
-    validate(b);if(!legal(b,a,t,keepKing))throw Error("Illegal capture");
+    validate(b);if(!legalRaw(b,a,t,keepKing))throw Error("Illegal capture");
     const next=[...b];next[t]=next[a];next[a]=".";return next.join("");
   }
-  function solve(b,keepKing=false){
-    validate(b);const memo=new Map();
+  function solve(b,keepKing=false,budget=Infinity){
+    validate(b);if(budget!==Infinity&&(!Number.isInteger(budget)||budget<1))throw Error("Invalid search budget");const memo=new Map();let visited=0;
     function visit(s){
       if(count(s)===1)return [];
       if(memo.has(s))return memo.get(s);
+      if(++visited>budget)throw Error("Search budget reached; result unknown");
       for(const m of moves(s,keepKing)){const tail=visit(apply(s,...m,keepKing));if(tail!==null){const result=[m,...tail];memo.set(s,result);return result;}}
       memo.set(s,null);return null;
     }
@@ -54,6 +56,8 @@
   function state(b,keepKing=false){validate(b);return count(b)===1?"won":moves(b,keepKing).length?"playing":"stuck";}
   function replay(b,sequence,keepKing=false){
     validate(b);
+    if(typeof sequence!=="string")throw Error("Invalid solution");
+    if(count(b)===1&&sequence.trim()==="")return b;
     for(const step of sequence.split(/\s*;\s*/)){
       const match=/^([KQRBNP]) ([a-d][1-4])x([a-d][1-4])$/.exec(step);
       if(!match)throw Error("Bad solution syntax");
@@ -96,15 +100,17 @@
   // Reverse a legal capture, introducing exactly one inventory-valid victim.
   function generate(n,keepKing=false,rng=Math.random,attempts=200){
     if(!Number.isInteger(n)||n<2||n>10||!Number.isInteger(attempts)||attempts<1)throw Error("Invalid generator parameters");
-    const types=Object.keys(limits),pick=a=>a[Math.floor(rng()*a.length)];
+    if(typeof rng!=="function")throw Error("Invalid random source");
+    const random=()=>{const x=rng();if(typeof x!=="number"||!Number.isFinite(x)||x<0||x>=1)throw Error("Random source must return a number in [0,1)");return x;};
+    const types=Object.keys(limits),pick=a=>a[Math.floor(random()*a.length)];
     for(let trial=0;trial<attempts;trial++){
-      const initial=Array(16).fill(".");initial[Math.floor(rng()*16)]=pick(types);
+      const initial=Array(16).fill(".");initial[Math.floor(random()*16)]=pick(types);
       let b=initial.join(""),line=[];
       while(count(b)<n){
         const choices=[],available=types.filter(p=>(!keepKing||p!=="K")&&[...b].filter(x=>x===p).length<limits[p]);
         for(let t=0;t<16;t++)if(b[t]!==".")for(let a=0;a<16;a++)if(b[a]===".")for(const victim of available){
           const c=[...b];c[a]=c[t];c[t]=victim;const s=c.join("");
-          if(legal(s,a,t,keepKing))choices.push({board:s,move:[a,t]});
+          if(legalRaw(s,a,t,keepKing))choices.push({board:s,move:[a,t]});
         }
         if(!choices.length)break;
         const chosen=pick(choices);b=chosen.board;line.unshift(chosen.move);

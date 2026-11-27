@@ -41,14 +41,18 @@ const assert=require("node:assert/strict"),path=require("node:path"),{pathToFile
   await el("step").click();await waitIdle();assert.equal(await text("left"),"9");
   await el("library").selectOption("atlas");assert.equal(await text("card"),"CA-0001");assert.equal(await text("clears"),"1 / 28000");
   // A deliberately stalled worker lets us test cancellation without timing races.
-  await page.evaluate(()=>{window.RealWorker=window.Worker;window.Worker=class {
+  await page.evaluate(()=>{window.RealWorker=window.Worker;window.fakeWorkers=[];window.Worker=class {
+    constructor(){window.fakeWorkers.push(this);}
     postMessage(){} terminate(){window.terminated=(window.terminated||0)+1;}
   };});
   await el("hint").click();assert.equal(await el("cancelWork").isVisible(),true);
   await el("next").click();assert.equal(await text("card"),"CA-0002");
   assert.equal(await page.evaluate(()=>window.terminated),1);
+  await page.evaluate(()=>window.fakeWorkers[0].onmessage({data:{ok:true,result:[[13,10],[10,2],[1,2]]}}));
+  assert.equal(await text("card"),"CA-0002");assert.equal(await text("left"),"4");
   assert.equal(await el("cancelWork").isVisible(),false);
   await el("analyze").click();await el("cancelWork").click();assert.match(await text("status"),/cancelled/);
+  await el("hint").click();await page.evaluate(()=>window.fakeWorkers.at(-1).onerror({}));assert.match(await text("status"),/failed/);
   await page.evaluate(()=>{window.Worker=window.RealWorker;});
   // Legacy migration, corrupted record handling, and rule-specific persistence.
   await page.evaluate(()=>{localStorage.setItem("capture-atlas-v1-clears",JSON.stringify({classic:["CA-0002","4-380390","invalid"],king:["CA-0001"]}));});
@@ -57,6 +61,11 @@ const assert=require("node:assert/strict"),path=require("node:path"),{pathToFile
   await el("library").selectOption("atlas");
   await page.evaluate(()=>{localStorage.setItem("capture-atlas-v1-clears","{broken");});
   await page.reload();assert.equal(await text("card"),"CA-0001");
+  await el("keep").uncheck();assert.equal(await text("clears"),"1 / 28000");
+  await el("keep").check();await el("next").click();
+  await page.evaluate(()=>{Storage.prototype.setItem=function(){throw new DOMException("quota","QuotaExceededError")};});
+  await clickSquare("b1");await clickSquare("d2");await clickSquare("c3");await clickSquare("d2");await clickSquare("d2");await clickSquare("b4");
+  assert.match(await text("status"),/Solved!/);assert.equal(await text("clears"),"2 / 28000");assert.match(await text("storage"),/retained in this session/);
   assert.deepEqual(errors,[]);
   console.log("PASS: browser movement, repeated same-piece moves, undo/redo, hints, assisted completion, catalog navigation and persistent rule-separated progress");
  } finally {await browser.close();}

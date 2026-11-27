@@ -29,6 +29,15 @@ def main():
         result = run(root,"--census",bad,"--output",out)
         assert result.returncode != 0 and "Incorrect census count" in result.stderr
         assert (out / "capture-atlas.html").read_bytes() == html
+        # An interrupted generator may leave bytes behind, but not a final cache.
+        source = root / "source"
+        source.mkdir()
+        (source / "exhaustive_four_piece.py").write_text(
+            "import sys; from pathlib import Path; Path(sys.argv[-1]).write_bytes(b'partial'); sys.exit(7)", encoding="utf-8")
+        result = run(root,"--output",out)
+        assert result.returncode != 0
+        assert not (out / "all_380390_solvable_four_piece_positions.csv.gz").exists()
+        assert (out / "capture-atlas.html").read_bytes() == html
         data = root / "data/capture-atlas-28000/catalog-part-01.csv"
         original = data.read_bytes()
         # Edit a non-ID field without changing the row count.

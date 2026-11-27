@@ -7,11 +7,11 @@ class El{
  querySelector(){return new El()} contains(){return false} replaceChildren(){this.children=[]}
  append(...x){this.children.push(...x)} setAttribute(){} addEventListener(k,v){this.handlers[k]=v}
 }
-function harness(){
+function harness(initial=[],initialFailure=false){
  const els=new Map(),$=id=>{if(!els.has(id))els.set(id,new El());return els.get(id)};
  $("catalog").textContent=JSON.stringify([{id:"CA-0001",n:4,fen:".Q../..N./..../.KP."},{id:"CA-0002",n:4,fen:".B../..Q./...R/.N.."}]);
  $("census").textContent="";
- const values=new Map(),workers=[],timers=[];let event,fail=false,writes=0;
+ const values=new Map(initial),workers=[],timers=[];let event,fail=initialFailure,writes=0;
  class W{constructor(){workers.push(this)}postMessage(m){this.msg=m}terminate(){this.dead=true}}
  new Function("globalThis","document","localStorage","Worker","URL","Blob","setTimeout","clearTimeout",source)(
   {CaptureEngine:E,CaptureProgress:P,addEventListener:(k,fn)=>event=fn},
@@ -45,6 +45,13 @@ $("undo").onclick();assert.equal($("left").textContent,4);$("redo").onclick();as
 // Branching after undo must discard the future; toggling rules must reset the attempt.
 $("undo").onclick();h.click("b1");h.click("c1");assert.equal($("left").textContent,3);assert.equal($("redo").disabled,true);
 $("keep").checked=false;$("keep").onchange();assert.equal($("left").textContent,4);assert.equal($("undo").disabled,true);assert.equal($("redo").disabled,true);
+// A failed migration write in one rule mode must not hide the other mode.
+const legacyKey="capture-atlas-v1-clears",legacy=JSON.stringify({classic:["CA-0002"],king:["CA-0001"]});
+const migrated=harness([[legacyKey,legacy]],true),m=migrated.$;
+assert.equal(m("clears").textContent,"1 / 2");assert(migrated.values.has(legacyKey));
+m("keep").checked=false;m("keep").onchange();assert.equal(m("clears").textContent,"1 / 2");
+migrated.fail(false);m("keep").checked=true;m("keep").onchange();migrated.win();
+const restored=P.create();restored.merge(migrated.values.get("capture-atlas-v2-king"));assert(restored.has("CA-0001"));
 return true;
 }
 module.exports=verify;

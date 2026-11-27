@@ -66,3 +66,32 @@ for(const keep of [false,true])for(let n=2;n<=10;n++)for(let i=0;i<20;i++){
 assert.equal(E.analyze(b,true,1).complete,false);assert.equal(E.analyze(stuck).solutions,"0");assert.equal(E.analyze(single).solutions,"1");
 assert.throws(()=>E.generate(11));assert.throws(()=>E.analyze(b,true,0));assert.equal(E.parse(E.fen(b)),b);
 console.log("PASS: 360 generated puzzles and 160 differential count/probability checks, budget and invalid input tests.");
+
+// Independent coordinate-walking move oracle: every occupied target and ray obstruction.
+function oracle(board,keep){
+ const out=[];const rays={Q:[[-1,-1],[-1,0],[-1,1],[0,-1],[0,1],[1,-1],[1,0],[1,1]],R:[[-1,0],[0,-1],[0,1],[1,0]],B:[[-1,-1],[-1,1],[1,-1],[1,1]]};
+ const jumps={K:rays.Q,N:[[-2,-1],[-2,1],[-1,-2],[-1,2],[1,-2],[1,2],[2,-1],[2,1]],P:[[-1,1],[1,1]]};
+ for(let a=0;a<16;a++){const p=board[a];if(p===".")continue;for(const [dx,dy] of rays[p]||jumps[p]){
+  for(let x=a%4+dx,y=(a>>2)+dy;x>=0&&x<4&&y>=0&&y<4;x+=dx,y+=dy){
+   const t=y*4+x;if(board[t]!=="."){if(!keep||board[t]!=="K")out.push(a+":"+t);break;}if(!rays[p])break;
+  }
+ }}
+ return out.sort();
+}
+let geometry=0;
+for(const c of cards)for(const keep of [false,true]){
+ const b=E.parse(c.fen);assert.deepEqual(E.moves(b,keep).map(m=>m.join(":")).sort(),oracle(b,keep),c.id);geometry++;
+}
+for(const bad of [null,undefined,"R","R...............\n","ZZ..............","RRR.............",[]])assert.equal(E.legal(bad,0,1),false);
+assert.throws(()=>E.parse("..../..../..../K...\n"));
+assert.equal(E.replay(single,""),single);assert.throws(()=>E.replay(single,null));
+for(const bad of [()=>1,()=>-1,()=>NaN,()=>Infinity,null])assert.throws(()=>E.generate(2,false,bad,1));
+assert.throws(()=>E.solve(b,true,1),/budget/);
+const P=require("./progress.js"),p=P.create(),q=P.create();
+for(let i=1;i<=28000;i++)assert(p.add("CA-"+String(i).padStart(4,"0")));
+for(let i=1;i<=380390;i++)assert(p.add("4-"+String(i).padStart(6,"0")));
+assert.equal(p.count("atlas"),28000);assert.equal(p.count("census"),380390);assert(!p.add("4-380390"));
+assert.equal(p.encode().length,102098);assert(q.merge(p.encode()));assert.equal(q.count("atlas"),28000);assert.equal(q.count("census"),380390);
+assert(!q.merge(p.encode()));assert(!q.merge("bad"));assert(!q.add("4-380391"));assert(!q.has("CA-0000"));
+const a=P.create(),z=P.create();a.add("CA-0001");z.add("4-000001");a.merge(z.encode());z.merge(a.encode());assert.equal(a.encode(),z.encode());
+console.log("PASS: "+geometry+" independent geometry comparisons, malformed API inputs, solver budget and full-capacity compact progress roundtrip.");

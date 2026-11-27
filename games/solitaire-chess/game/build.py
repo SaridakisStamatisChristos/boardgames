@@ -65,7 +65,12 @@ def main():
     if not args.atlas_only:
         census_path = args.census or args.output / "all_380390_solvable_four_piece_positions.csv.gz"
         if args.census is None and not census_path.exists():
-            subprocess.run([sys.executable, str(ROOT.parent / "source" / "exhaustive_four_piece.py"), "--output", str(census_path)], check=True)
+            # A killed/failed enumeration must never leave a partial cache at
+            # the final path, otherwise all later builds reuse the broken file.
+            with tempfile.TemporaryDirectory(prefix=".capture-census-", dir=args.output) as tmp:
+                candidate = Path(tmp) / census_path.name
+                subprocess.run([sys.executable, str(ROOT.parent / "source" / "exhaustive_four_piece.py"), "--output", str(candidate)], check=True)
+                os.replace(candidate, census_path)
         boards = []
         seen = set()
         with gzip.open(census_path, "rt", encoding="utf-8", newline="") as stream:

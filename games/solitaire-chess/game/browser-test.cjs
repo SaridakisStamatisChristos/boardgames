@@ -85,7 +85,7 @@ const assert=require("node:assert/strict"),path=require("node:path"),{pathToFile
   await el("jump").fill("1");await el("go").click();
   await el("step").click();await page.evaluate(()=>window.badWorker.onmessage({data:{ok:true,result:[[13,10]]}}));
   assert.equal(await text("left"),"4");assert.match(await text("status"),/Invalid calculation result/);
-  await el("generate").click();await page.evaluate(()=>window.badWorker.onmessage({data:{ok:true,result:{board:"P..P........B..B",line:[]}}}));
+  await el("generateN").selectOption("4");await el("generate").click();await page.evaluate(()=>window.badWorker.onmessage({data:{ok:true,result:{board:"P..P........B..B",line:[]}}}));
   assert.equal(await text("card"),"CA-0001");assert.match(await text("status"),/Invalid calculation result/);
   await el("analyze").click();await page.evaluate(()=>window.badWorker.onmessage({data:{ok:true,result:{complete:true,visited:1,legalFirst:2,solutions:"999",terminalPaths:"1",winningFirst:2,randomWinProbability:1,difficulty:"Forgiving"}}}));
   assert.equal(await text("analysis"),"");assert.match(await text("status"),/Invalid calculation result/);

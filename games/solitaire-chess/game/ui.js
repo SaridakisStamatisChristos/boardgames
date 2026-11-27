@@ -17,7 +17,11 @@ const store="capture-atlas-v1-clears",key=k=>"capture-atlas-v2-"+k,cleared={clas
 try{
  for(const k of Object.keys(cleared))cleared[k].merge(localStorage.getItem(key(k)));
  const saved=JSON.parse(localStorage.getItem(store)||"{}");
- for(const k of Object.keys(cleared))if(Array.isArray(saved?.[k]))for(const id of saved[k])cleared[k].add(id);
+ for(const k of Object.keys(cleared))if(Array.isArray(saved?.[k])){
+  let changed=false;for(const id of saved[k])changed=cleared[k].add(id)||changed;
+  if(changed)localStorage.setItem(key(k),cleared[k].encode());
+ }
+ if(saved&&typeof saved==="object"&&(Array.isArray(saved.king)||Array.isArray(saved.classic)))localStorage.removeItem(store);
 }catch{$("storage").textContent="Progress storage unavailable or damaged; playing still works.";}
 const mode=()=>keep?"king":"classic";
 function persist(k=mode()){
@@ -46,7 +50,7 @@ function work(kind,callback,extra={}){
  };
  worker.onmessage=e=>finish(e.data);worker.onerror=()=>finish({ok:false,error:"Background calculation failed."});
  current.timer=setTimeout(()=>finish({ok:false,error:"Calculation time limit reached; result unknown."}),15000);
- notice="Calculating…";render();worker.postMessage({kind,board:board(),keep,...extra});
+ notice="Calculating…";render();try{worker.postMessage({kind,board:board(),keep,...extra});}catch{finish({ok:false,error:"Unable to send calculation request."});}
 }
 function board(){return frames[cursor].board;}
 function pool(){const tier=Number($("tier").value);return library==="atlas"?cards.map((c,i)=>i).filter(i=>!tier||cards[i].n===tier):Array.from({length:size()},(_,i)=>i);}
@@ -61,7 +65,7 @@ function edit(b){cancelTask();draft=b;$("fen").value=b.match(/.{4}/g).reverse().
 function finish(b){try{E.validate(b);if(E.count(b)<2)throw Error("Place at least two pieces");startCustom(b);}catch(e){notice=e.message;render();}}
 
 function load(i){if(!Number.isInteger(i)||i<0||(library!=="custom"&&i>=size())||!record(i))return;cancelTask();at=i;draft=null;clearAnalysis();frames=[{board:E.parse(record(i).fen),move:""}];cursor=0;selected=null;hintMove=null;assisted=false;notice="";render();}
-function play(a,t){cancelTask();const b=board();if(!E.legal(b,a,t,keep))return;frames=frames.slice(0,cursor+1);frames.push({board:E.apply(b,a,t,keep),move:b[a]+" "+E.sq(a)+" × "+E.sq(t)});cursor++;selected=null;hintMove=null;notice="";clearAnalysis();if(E.state(board(),keep)==="won"&&!assisted&&library!=="custom"){cleared[mode()].add(record(at).id);persist();}render();}
+function play(a,t){cancelTask();const b=board();if(!E.legal(b,a,t,keep))return;frames=frames.slice(0,cursor+1);frames.push({board:E.apply(b,a,t,keep),move:b[a]+" "+E.sq(a)+" × "+E.sq(t)});cursor++;selected=null;hintMove=null;notice="";clearAnalysis();if(E.state(board(),keep)==="won"&&!assisted&&library!=="custom"){if(cleared[mode()].add(record(at).id))persist();}render();}
 function click(i){cancelTask();if(draft!==null){const b=[...draft];b[i]=$("piece").value;draft=b.join("");$("fen").value=draft.match(/.{4}/g).reverse().join("/");notice="Editing layout";render();return;}if(E.state(board(),keep)!=="playing")return;const b=board();notice="";hintMove=null;if(selected!==null&&E.legal(b,selected,i,keep)){play(selected,i);return;}selected=b[i]==="."||selected===i?null:i;render(); }
 function navigate(d){if(library==="custom")return;if(library==="census"){load((at+d+censusCount)%censusCount);return;}const p=pool(),pos=p.indexOf(at);if(pos===-1)load(d>0?p[0]:p[p.length-1]);else load(p[(pos+d+p.length)%p.length]);}
 function advise(step){
@@ -78,7 +82,7 @@ function render(){
  $("clears").textContent=library==="custom"?"—":cleared[mode()].count(library)+" / "+size();
  $("editor").hidden=!editing;
  for(const id of ["prev","next","random","unsolved","go","jump"])$(id).disabled=editing||library==="custom";
- $("tier").disabled=editing||library!=="atlas";$("library").disabled=editing;$("keep").disabled=editing;$("restart").disabled=editing;$("edit").disabled=editing;$("blank").disabled=editing;$("generate").disabled=editing;$("analyze").disabled=editing||!!task;$("generate").disabled=editing||!!task;$("cancelWork").hidden=!task;
+ $("tier").disabled=editing||library!=="atlas";$("library").disabled=editing;$("keep").disabled=editing;$("restart").disabled=editing;$("edit").disabled=editing;$("blank").disabled=editing;$("analyze").disabled=editing||!!task;$("generate").disabled=editing||!!task;$("cancelWork").hidden=!task;
  const el=$("board"),focused=el.contains(document.activeElement)?document.activeElement.dataset.square:null;el.replaceChildren();for(let rank=3;rank>=0;rank--)for(let file=0;file<4;file++){const i=rank*4+file,btn=document.createElement("button");btn.type="button";btn.dataset.square=String(i);btn.className="square "+((rank+file)%2?"light":"dark")+(i===selected?" selected":"")+(targets.includes(i)?" target":"")+(hintMove?.includes(i)?" hint":"");btn.setAttribute("aria-label",E.sq(i)+", "+names[b[i]]+(targets.includes(i)?", legal capture":""));btn.setAttribute("aria-pressed",String(i===selected));btn.disabled=!editing&&state!=="playing";btn.append(document.createTextNode(glyph[b[i]]));const coord=document.createElement("span");coord.className="coord";coord.textContent=E.sq(i);btn.append(coord);btn.addEventListener("click",()=>click(i));el.append(btn);}
  if(focused!=null&&(editing||state==="playing"))el.querySelector('[data-square="'+focused+'"]')?.focus({preventScroll:true});
  $("status").textContent=notice||(state==="won"?(assisted?"Solved with assistance.":library==="custom"?"Solved!":"Solved! Unassisted clear recorded."):state==="stuck"?"No legal captures remain. Undo or restart.":selected!==null?targets.length+" legal capture"+(targets.length===1?"":"s"):"Select a piece to highlight its legal captures.");

@@ -30,3 +30,10 @@ Archive mode preserves a king if present, matching the published solution conven
 - test.cjs: independent JS replay of every archived winning path and initial move count; inventory, mirror uniqueness, tier totals, edge cases and sampled solver searches.
 
 The original archive remains unchanged. The difficulty filter describes piece count, not measured human difficulty. No affiliation with the original commercial game.
+
+## Adversarial hardening
+- Solver, generator, and analysis run in cancellable local Web Workers; navigation or board changes terminate stale work. Interactive solver search is bounded to 100,000 expanded nonterminal states and a 15-second worker deadline. Budget/timeout reports unknown rather than unsolvable. Browsers blocking blob workers can still play manually.
+- Progress uses two fixed-size bitmaps (one per rule mode), each 102,098 hexadecimal characters at full capacity, independent of how many puzzles are cleared. Legacy list progress migrates automatically. Open tabs merge monotonic progress best-effort; localStorage is not a transactional multi-tab database. Storage failures leave the current session playable and display a warning.
+- Build checks the original Atlas CSV SHA-256 and the ordered, compact census-board SHA-256. The latter was reproduced by independent local geometry enumeration of 797,328 mirror classes (380,390 winning). It protects stable census IDs against reordered or modified input.
+- Geometry regression uses a separate ray-walking oracle, not the engine's target-based implementation. Browser tests include repeated captures, undo/redo, malformed import retention, stale worker callbacks, worker failures and quota errors.
+- Cancelled or failed assistance requests conservatively mark the current attempt assisted; restart resets this. Human difficulty calibration and non-Chromium browser testing remain outside this pass.

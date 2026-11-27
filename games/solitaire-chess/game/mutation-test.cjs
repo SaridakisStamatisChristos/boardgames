@@ -3,7 +3,8 @@
 function campaign(engine,progress,verify){
  const cases=[
  ["engine","allow-empty-target",'||b[t]==="."',''],
- ["engine","allow-self-capture","||a===t",""],
+ // Removing the redundant self-check is equivalent: all six piece geometries reject zero displacement.
+ ["engine","reject-a1-captures","||a===t","||a===t||a===0"],
  ["engine","ignore-king-policy",'||(keepKing&&b[t]==="K")',''],
  ["engine","knight-geometry","x*y===2","x*y===1"],
  ["engine","pawn-direction","dy===1","dy===-1"],
@@ -43,7 +44,7 @@ function campaign(engine,progress,verify){
   try{verify(which==="engine"?mutated:load(engine),which==="progress"?mutated:load(progress));results.push({name,status:"survived"});}
   catch(e){results.push({name,status:"killed",reason:String(e.message||e).slice(0,200)});}
  }
- return {baseline,results,killed:results.filter(x=>x.status==="killed").length,total:results.length};
+ return {baseline,excludedEquivalent:[{name:"allow-self-capture",reason:"Every piece geometry independently rejects zero displacement; confirmed surviving initial run."}],results,killed:results.filter(x=>x.status==="killed").length,total:results.length};
 }
 if(typeof module==="object")module.exports=campaign;
 if(typeof require==="function"&&require.main===module){

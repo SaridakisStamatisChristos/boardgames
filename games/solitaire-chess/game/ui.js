@@ -24,14 +24,17 @@ try{
  if(saved&&typeof saved==="object"&&(Array.isArray(saved.king)||Array.isArray(saved.classic)))localStorage.removeItem(store);
 }catch{$("storage").textContent="Progress storage unavailable or damaged; playing still works.";}
 const mode=()=>keep?"king":"classic";
-const saveFailure=()=>$("storage").textContent="Progress could not be saved; retained in this session.";
+const dirty=new Set();
+const saveFailure=()=>{$("storage").textContent="Progress could not be saved; retained in this session.";};
 function renderClears(){ $("clears").textContent=library==="custom"?"—":cleared[mode()].count(library)+" / "+size(); }
 function persist(k=mode()){
+ dirty.add(k);
  const save=()=>{
   try{
    const previous=localStorage.getItem(key(k));
    if(cleared[k].merge(previous))renderClears();
    const encoded=cleared[k].encode();if(previous!==encoded)localStorage.setItem(key(k),encoded);
+   dirty.delete(k);if(!dirty.size&&$("storage").textContent.includes("retained in this session"))$("storage").textContent="Progress saved.";
   }catch{saveFailure();}
  };
  // Web Locks serialize read/merge/write among tabs in supporting origins.
@@ -43,7 +46,12 @@ function persist(k=mode()){
  }catch{save();}
 }
 globalThis.addEventListener("storage",e=>{
- for(const k of Object.keys(cleared))if(e.key===key(k)&&cleared[k].merge(e.newValue)){persist(k);renderClears();}
+ for(const k of Object.keys(cleared))if(e.key===key(k)&&typeof e.newValue==="string"){
+  const changed=cleared[k].merge(e.newValue);
+  if(changed)renderClears();
+  // Reconcile stale/subset writes too, not only events containing new bits.
+  if(cleared[k].encode()!==e.newValue)persist(k);
+ }
 });
 let task=null;
 function cancelTask(){
@@ -68,6 +76,22 @@ function work(kind,callback,extra={}){
  notice="Calculating…";render();try{worker.postMessage({kind,board:board(),keep,...extra});}catch{finish({ok:false,error:"Unable to send calculation request."});}
 }
 function board(){return frames[cursor].board;}
+function verifyWitness(start,line,rule){
+ E.validate(start);
+ if(!Array.isArray(line)||line.length!==E.count(start)-1)throw Error("Invalid witness length");
+ let b=start;
+ for(const m of line){
+  if(!Array.isArray(m)||m.length!==2)throw Error("Invalid witness move");
+  b=E.apply(b,m[0],m[1],rule);
+ }
+ if(E.count(b)!==1||(rule&&start.includes("K")&&!b.includes("K")))throw Error("Invalid witness terminal");
+}
+function verifyAnalysis(a){
+ if(!a||typeof a.complete!=="boolean"||!Number.isInteger(a.visited)||a.visited<1||a.visited>50000||a.legalFirst!==E.moves(board(),keep).length)throw Error("Invalid analysis result");
+ if(!a.complete)return;
+ if(typeof a.solutions!=="string"||!/^\d{1,40}$/.test(a.solutions)||typeof a.terminalPaths!=="string"||!/^\d{1,40}$/.test(a.terminalPaths)||BigInt(a.solutions)>BigInt(a.terminalPaths)||BigInt(a.terminalPaths)<1n||!Number.isInteger(a.winningFirst)||a.winningFirst<0||a.winningFirst>a.legalFirst||!Number.isFinite(a.randomWinProbability)||a.randomWinProbability<0||a.randomWinProbability>1+1e-12||!["Unsolvable","Forgiving","Moderate","Demanding","Severe"].includes(a.difficulty))throw Error("Invalid analysis result");
+ if((BigInt(a.solutions)===0n)!==(a.randomWinProbability===0)|| (BigInt(a.solutions)===0n)!==(a.difficulty==="Unsolvable"))throw Error("Inconsistent analysis result");
+}
 function pool(){const tier=Number($("tier").value);return library==="atlas"?cards.map((c,i)=>i).filter(i=>!tier||cards[i].n===tier):Array.from({length:size()},(_,i)=>i);}
 function switchLibrary(next){
  if(next==="census"&&!censusCount)return;
@@ -80,15 +104,15 @@ function edit(b){cancelTask();draft=b;$("fen").value=b.match(/.{4}/g).reverse().
 function finish(b){try{E.validate(b);if(E.count(b)<2)throw Error("Place at least two pieces");startCustom(b);}catch(e){notice=e.message;render();}}
 
 function load(i){if(!Number.isInteger(i)||i<0||(library!=="custom"&&i>=size())||!record(i))return;cancelTask();at=i;$("jump").value=at+1;draft=null;clearAnalysis();frames=[{board:E.parse(record(i).fen),move:""}];cursor=0;selected=null;hintMove=null;assisted=false;notice="";render();}
-function play(a,t){cancelTask();const b=board();if(!E.legal(b,a,t,keep))return;frames=frames.slice(0,cursor+1);frames.push({board:E.apply(b,a,t,keep),move:b[a]+" "+E.sq(a)+" × "+E.sq(t)});cursor++;selected=null;hintMove=null;notice="";clearAnalysis();if(E.state(board(),keep)==="won"&&!assisted&&library!=="custom"){if(cleared[mode()].add(record(at).id))persist();}render();}
+function play(a,t){cancelTask();const b=board();if(!E.legal(b,a,t,keep))return;frames=frames.slice(0,cursor+1);frames.push({board:E.apply(b,a,t,keep),move:b[a]+" "+E.sq(a)+" × "+E.sq(t)});cursor++;selected=null;hintMove=null;notice="";clearAnalysis();if(E.state(board(),keep)==="won"&&!assisted&&library!=="custom"){if(cleared[mode()].add(record(at).id)||dirty.has(mode()))persist();}render();}
 function click(i){cancelTask();if(draft!==null){const b=[...draft];b[i]=$("piece").value;draft=b.join("");$("fen").value=draft.match(/.{4}/g).reverse().join("/");notice="Editing layout";render();return;}if(E.state(board(),keep)!=="playing")return;const b=board();notice="";hintMove=null;if(selected!==null&&E.legal(b,selected,i,keep)){play(selected,i);return;}selected=b[i]==="."||selected===i?null:i;render(); }
 function navigate(d){if(library==="custom")return;if(library==="census"){load((at+d+censusCount)%censusCount);return;}const p=pool(),pos=p.indexOf(at);if(pos===-1)load(d>0?p[0]:p[p.length-1]);else load(p[(pos+d+p.length)%p.length]);}
 function advise(step){
  if(task||E.state(board(),keep)!=="playing")return;
  assisted=true;clearAnalysis();
  work("solve",path=>{
-  if(!path){notice="No winning continuation from this position. Undo or restart.";hintMove=null;render();return;}
-  if(!Array.isArray(path)||!Array.isArray(path[0])||!E.legal(board(),...path[0],keep))throw Error("Invalid solver witness");
+  if(path===null){notice="No winning continuation from this position. Undo or restart.";hintMove=null;render();return;}
+  verifyWitness(board(),path,keep);
   if(step)play(...path[0]);else{hintMove=path[0];selected=path[0][0];notice="Hint: "+E.sq(path[0][0])+" → "+E.sq(path[0][1]);render();}
  });
 }
@@ -114,8 +138,8 @@ $("library").onchange=()=>switchLibrary($("library").value);
 $("edit").onclick=()=>edit(board());$("blank").onclick=()=>edit(".".repeat(16));
 $("finishEdit").onclick=()=>finish(draft);$("cancelEdit").onclick=()=>{draft=null;notice="";render();};
 $("import").onclick=()=>{try{finish(E.parse($("fen").value.trim()));}catch(e){notice=e.message;render();}};
-$("generate").onclick=()=>{if(task)return;const n=Number($("generateN").value);clearAnalysis();work("generate",g=>{if(g){E.validate(g.board);if(E.count(g.board)!==n)throw Error("Invalid generated count");startCustom(g.board);}else{notice="No layout found within generation limit; try again.";render();}},{n});};
-$("analyze").onclick=()=>{if(task)return;assisted=true;clearAnalysis();work("analyze",a=>{$("analysis").textContent=a.complete?
+$("generate").onclick=()=>{if(task)return;const n=Number($("generateN").value);clearAnalysis();work("generate",g=>{if(g!==null){E.validate(g.board);if(E.count(g.board)!==n)throw Error("Invalid generated count");verifyWitness(g.board,g.line,keep);startCustom(g.board);}else{notice="No layout found within generation limit; try again.";render();}},{n});};
+$("analyze").onclick=()=>{if(task)return;assisted=true;clearAnalysis();work("analyze",a=>{verifyAnalysis(a);$("analysis").textContent=a.complete?
  "Winning sequences: "+a.solutions+" · Winning first moves: "+a.winningFirst+"/"+a.legalFirst+" · Random-play win chance: "+(a.randomWinProbability*100).toPrecision(3)+"% · Structural difficulty: "+a.difficulty+" · States: "+a.visited:
  "Analysis budget reached ("+a.visited+" states). Exact count unavailable.";render();});};
 $("cancelWork").onclick=()=>{cancelTask();notice="Calculation cancelled.";render();};

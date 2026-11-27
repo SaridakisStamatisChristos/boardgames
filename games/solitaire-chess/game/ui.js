@@ -14,17 +14,26 @@ const glyph={K:"♚",Q:"♛",R:"♜",B:"♝",N:"♞",P:"♟︎",".":""},names={K
 let at=0,frames=[],cursor=0,selected=null,hintMove=null,assisted=false,notice="",keep=true;
 const P=globalThis.CaptureProgress;
 const store="capture-atlas-v1-clears",key=k=>"capture-atlas-v2-"+k,cleared={classic:P.create(),king:P.create()};
-try{
- for(const k of Object.keys(cleared))cleared[k].merge(localStorage.getItem(key(k)));
- const saved=JSON.parse(localStorage.getItem(store)||"{}");
- for(const k of Object.keys(cleared))if(Array.isArray(saved?.[k])){
-  let changed=false;for(const id of saved[k])changed=cleared[k].add(id)||changed;
-  if(changed)localStorage.setItem(key(k),cleared[k].encode());
- }
- if(saved&&typeof saved==="object"&&(Array.isArray(saved.king)||Array.isArray(saved.classic)))localStorage.removeItem(store);
-}catch{$("storage").textContent="Progress storage unavailable or damaged; playing still works.";}
 const mode=()=>keep?"king":"classic";
 const dirty=new Set();
+let legacy=null;
+try{legacy=JSON.parse(localStorage.getItem(store)||"null");}
+catch{$("storage").textContent="Legacy progress could not be read; playing still works.";}
+let migrationOK=true;
+for(const k of Object.keys(cleared)){
+ try{cleared[k].merge(localStorage.getItem(key(k)));}
+ catch{migrationOK=false;$("storage").textContent="Progress storage unavailable or damaged; playing still works.";}
+ if(Array.isArray(legacy?.[k])){
+  for(const id of legacy[k])if(cleared[k].add(id))dirty.add(k);
+  if(dirty.has(k)){
+   try{localStorage.setItem(key(k),cleared[k].encode());dirty.delete(k);}
+   catch{migrationOK=false;$("storage").textContent="Progress could not be saved; retained in this session.";}
+  }
+ }
+}
+if(migrationOK&&legacy&&typeof legacy==="object"&&(Array.isArray(legacy.king)||Array.isArray(legacy.classic))){
+ try{localStorage.removeItem(store);}catch{$("storage").textContent="Legacy backup retained.";}
+}
 const saveFailure=()=>{$("storage").textContent="Progress could not be saved; retained in this session.";};
 function renderClears(){ $("clears").textContent=library==="custom"?"—":cleared[mode()].count(library)+" / "+size(); }
 function persist(k=mode()){

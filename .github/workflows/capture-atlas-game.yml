@@ -1,0 +1,32 @@
+name: Capture Atlas game
+on:
+  pull_request:
+    paths:
+      - 'games/solitaire-chess/game/**'
+      - 'games/solitaire-chess/data/capture-atlas-28000/**'
+      - '.github/workflows/capture-atlas-game.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python games/solitaire-chess/source/verify_archive.py
+      - run: python games/solitaire-chess/game/build.py
+      - run: node --check games/solitaire-chess/game/ui.js
+      - run: node games/solitaire-chess/game/test.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: capture-atlas-game
+          path: |
+            games/solitaire-chess/game/
+            games/solitaire-chess/data/capture-atlas-28000/
+          if-no-files-found: error

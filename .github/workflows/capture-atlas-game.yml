@@ -27,8 +27,9 @@ jobs:
       - run: python games/solitaire-chess/source/verify_archive.py
       - run: python games/solitaire-chess/game/build.py
       - run: node --check games/solitaire-chess/game/ui.js
-      - run: node games/solitaire-chess/game/test.cjs
+      - run: node --experimental-test-coverage --test-coverage-include='**/engine.js' --test-coverage-include='**/progress.js' --test games/solitaire-chess/game/test.cjs games/solitaire-chess/game/resource-test.cjs
       - run: node games/solitaire-chess/game/recovery-test.cjs
+      - run: node games/solitaire-chess/game/state-fuzz-test.cjs
       - run: node games/solitaire-chess/game/recovery-mutation-test.cjs
       - run: python games/solitaire-chess/game/build-test.py
       - run: node -e 'console.log(require("./games/solitaire-chess/game/property-suite.cjs")(require("./games/solitaire-chess/game/engine.js"),require("./games/solitaire-chess/game/progress.js"),{large:true}))'

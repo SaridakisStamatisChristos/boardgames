@@ -7,6 +7,8 @@ const assert=require("node:assert/strict"),path=require("node:path"),{pathToFile
   page.on("pageerror",e=>errors.push(String(e)));
   await page.goto(pathToFileURL(path.join(__dirname,"dist/capture-atlas.html")).href);
   const el=id=>page.locator("#"+id), text=id=>el(id).textContent();
+  const waitText=(id,pattern)=>page.waitForFunction(({id,pattern})=>new RegExp(pattern).test(document.getElementById(id).textContent),{id,pattern});
+  const waitIdle=()=>page.waitForFunction(()=>document.getElementById("cancelWork").hidden);
   const clickSquare=s=>page.getByRole("button",{name:new RegExp("^"+s+",")}).click();
   assert.equal(await text("card"),"CA-0001");assert.equal(await text("left"),"4");
   await clickSquare("b4");assert.match(await page.getByRole("button",{name:/^c3,/}).getAttribute("class"),/target/);
@@ -16,9 +18,9 @@ const assert=require("node:assert/strict"),path=require("node:path"),{pathToFile
   await el("redo").click();assert.equal(await text("left"),"2");
   await clickSquare("b1");await clickSquare("c1");assert.match(await text("status"),/Solved!/);
   assert.equal(await text("clears"),"1 / 28000");
-  await el("restart").click();await el("hint").click();assert.match(await text("status"),/Hint:/);
-  await el("step").click();assert.equal(await text("left"),"3");
-  await el("step").click();await el("step").click();assert.match(await text("status"),/assistance/);
+  await el("restart").click();await el("hint").click();await waitIdle();assert.match(await text("status"),/Hint:/);
+  await el("step").click();await waitIdle();assert.equal(await text("left"),"3");
+  await el("step").click();await waitIdle();await el("step").click();await waitIdle();assert.match(await text("status"),/assistance/);
   await el("next").click();assert.equal(await text("card"),"CA-0002");
   await el("jump").fill("28000");await el("go").click();assert.equal(await text("card"),"CA-28000");
   await el("tier").selectOption("4");assert.equal(await text("tierLabel"),"4 pieces");
@@ -27,17 +29,34 @@ const assert=require("node:assert/strict"),path=require("node:path"),{pathToFile
   await page.reload();assert.equal(await text("clears"),"1 / 28000");
   await el("library").selectOption("census");assert.equal(await text("card"),"4-000001");
   await el("jump").fill("380390");await el("go").click();assert.equal(await text("card"),"4-380390");
-  await el("analyze").click();assert.match(await text("analysis"),/Winning sequences: [1-9]/);
-  await el("step").click();assert.equal(await text("left"),"3");
+  await el("analyze").click();await waitIdle();assert.match(await text("analysis"),/Winning sequences: [1-9]/);
+  await el("step").click();await waitIdle();assert.equal(await text("left"),"3");
   await el("blank").click();assert.equal(await text("left"),"0");
   await el("piece").selectOption("R");await clickSquare("a1");await clickSquare("a2");
   await el("finishEdit").click();assert.equal(await text("card"),"Custom");
   await clickSquare("a1");await clickSquare("a2");assert.match(await text("status"),/Solved!/);
-  await el("blank").click();await el("fen").fill("KK../..../..../....");await el("import").click();assert.match(await text("status"),/Inventory exceeded/);
+  await el("blank").click();await el("fen").fill("KK../..../..../....");await el("import").click();assert.match(await text("status"),/Inventory exceeded/);assert.equal(await el("fen").inputValue(),"KK../..../..../....");
   await el("fen").fill("..../..../.R../P...");await el("import").click();assert.equal(await text("left"),"2");
-  await el("generateN").selectOption("10");await el("generate").click();assert.equal(await text("left"),"10");
-  await el("step").click();assert.equal(await text("left"),"9");
+  await el("generateN").selectOption("10");await el("generate").click();await waitIdle();assert.equal(await text("left"),"10");
+  await el("step").click();await waitIdle();assert.equal(await text("left"),"9");
   await el("library").selectOption("atlas");assert.equal(await text("card"),"CA-0001");assert.equal(await text("clears"),"1 / 28000");
+  // A deliberately stalled worker lets us test cancellation without timing races.
+  await page.evaluate(()=>{window.RealWorker=window.Worker;window.Worker=class {
+    postMessage(){} terminate(){window.terminated=(window.terminated||0)+1;}
+  };});
+  await el("hint").click();assert.equal(await el("cancelWork").isVisible(),true);
+  await el("next").click();assert.equal(await text("card"),"CA-0002");
+  assert.equal(await page.evaluate(()=>window.terminated),1);
+  assert.equal(await el("cancelWork").isVisible(),false);
+  await el("analyze").click();await el("cancelWork").click();assert.match(await text("status"),/cancelled/);
+  await page.evaluate(()=>{window.Worker=window.RealWorker;});
+  // Legacy migration, corrupted record handling, and rule-specific persistence.
+  await page.evaluate(()=>{localStorage.setItem("capture-atlas-v1-clears",JSON.stringify({classic:["CA-0002","4-380390","invalid"],king:["CA-0001"]}));});
+  await page.reload();await el("keep").uncheck();assert.equal(await text("clears"),"1 / 28000");
+  await el("library").selectOption("census");assert.equal(await text("clears"),"1 / 380390");
+  await el("library").selectOption("atlas");
+  await page.evaluate(()=>{localStorage.setItem("capture-atlas-v1-clears","{broken");});
+  await page.reload();assert.equal(await text("card"),"CA-0001");
   assert.deepEqual(errors,[]);
   console.log("PASS: browser movement, repeated same-piece moves, undo/redo, hints, assisted completion, catalog navigation and persistent rule-separated progress");
  } finally {await browser.close();}

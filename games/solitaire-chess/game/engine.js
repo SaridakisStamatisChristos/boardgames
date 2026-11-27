@@ -43,7 +43,7 @@
     const next=[...b];next[t]=next[a];next[a]=".";return next.join("");
   }
   function solve(b,keepKing=false,budget=Infinity){
-    validate(b);if(budget!==Infinity&&(!Number.isInteger(budget)||budget<1))throw Error("Invalid search budget");const memo=new Map();let visited=0;
+    validate(b);if(budget!==Infinity&&(!Number.isSafeInteger(budget)||budget<1))throw Error("Invalid search budget");const memo=new Map();let visited=0;
     function visit(s){
       if(count(s)===1)return [];
       if(memo.has(s))return memo.get(s);
@@ -70,7 +70,7 @@
   // Counts ordered capture sequences, not distinct terminal boards.
   // A state budget makes exhaustive analysis safe for interactive use.
   function analyze(b,keepKing=false,budget=50000){
-    validate(b);if(!Number.isInteger(budget)||budget<1)throw Error("Invalid analysis budget");
+    validate(b);if(!Number.isSafeInteger(budget)||budget<1)throw Error("Invalid analysis budget");
     const memo=new Map();let visited=0;const limit=Symbol("budget");
     function visit(s){
       if(memo.has(s))return memo.get(s);
@@ -99,7 +99,7 @@
   }
   // Reverse a legal capture, introducing exactly one inventory-valid victim.
   function generate(n,keepKing=false,rng=Math.random,attempts=200){
-    if(!Number.isInteger(n)||n<2||n>10||!Number.isInteger(attempts)||attempts<1)throw Error("Invalid generator parameters");
+    if(!Number.isInteger(n)||n<2||n>10||!Number.isSafeInteger(attempts)||attempts<1||attempts>10000)throw Error("Invalid generator parameters");
     if(typeof rng!=="function")throw Error("Invalid random source");
     const random=()=>{const x=rng();if(typeof x!=="number"||!Number.isFinite(x)||x<0||x>=1)throw Error("Random source must return a number in [0,1)");return x;};
     const types=Object.keys(limits),pick=a=>a[Math.floor(random()*a.length)];

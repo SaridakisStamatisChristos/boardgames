@@ -29,6 +29,7 @@ jobs:
       - run: node --check games/solitaire-chess/game/ui.js
       - run: node games/solitaire-chess/game/test.cjs
       - run: node games/solitaire-chess/game/recovery-test.cjs
+      - run: node games/solitaire-chess/game/recovery-mutation-test.cjs
       - run: python games/solitaire-chess/game/build-test.py
       - run: node -e 'console.log(require("./games/solitaire-chess/game/property-suite.cjs")(require("./games/solitaire-chess/game/engine.js"),require("./games/solitaire-chess/game/progress.js"),{large:true}))'
       - run: node games/solitaire-chess/game/mutation-test.cjs

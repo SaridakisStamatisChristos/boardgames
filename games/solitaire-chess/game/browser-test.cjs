@@ -25,6 +25,19 @@ const assert=require("node:assert/strict"),path=require("node:path"),{pathToFile
   await el("keep").uncheck();assert.equal(await text("clears"),"0 / 28000");
   await el("keep").check();assert.equal(await text("clears"),"1 / 28000");
   await page.reload();assert.equal(await text("clears"),"1 / 28000");
+  await el("library").selectOption("census");assert.equal(await text("card"),"4-000001");
+  await el("jump").fill("380390");await el("go").click();assert.equal(await text("card"),"4-380390");
+  await el("analyze").click();assert.match(await text("analysis"),/Winning sequences: [1-9]/);
+  await el("step").click();assert.equal(await text("left"),"3");
+  await el("blank").click();assert.equal(await text("left"),"0");
+  await el("piece").selectOption("R");await clickSquare("a1");await clickSquare("a2");
+  await el("finishEdit").click();assert.equal(await text("card"),"Custom");
+  await clickSquare("a1");await clickSquare("a2");assert.match(await text("status"),/Solved!/);
+  await el("blank").click();await el("fen").fill("KK../..../..../....");await el("import").click();assert.match(await text("status"),/Inventory exceeded/);
+  await el("fen").fill("..../..../.R../P...");await el("import").click();assert.equal(await text("left"),"2");
+  await el("generateN").selectOption("10");await el("generate").click();assert.equal(await text("left"),"10");
+  await el("step").click();assert.equal(await text("left"),"9");
+  await el("library").selectOption("atlas");assert.equal(await text("card"),"CA-0001");assert.equal(await text("clears"),"1 / 28000");
   assert.deepEqual(errors,[]);
   console.log("PASS: browser movement, repeated same-piece moves, undo/redo, hints, assisted completion, catalog navigation and persistent rule-separated progress");
  } finally {await browser.close();}

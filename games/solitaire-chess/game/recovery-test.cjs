@@ -1,0 +1,41 @@
+"use strict";
+// Deterministic UI boundary fault injection; real browser coverage remains separate.
+const assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path"),E=require("./engine.js"),P=require("./progress.js");
+const source=fs.readFileSync(path.join(__dirname,"ui.js"),"utf8");
+class El{
+ constructor(){this.value="";this.textContent="";this.dataset={};this.children=[];this.handlers={};}
+ querySelector(){return new El()} contains(){return false} replaceChildren(){this.children=[]}
+ append(...x){this.children.push(...x)} setAttribute(){} addEventListener(k,v){this.handlers[k]=v}
+}
+function harness(){
+ const els=new Map(),$=id=>{if(!els.has(id))els.set(id,new El());return els.get(id)};
+ $("catalog").textContent=JSON.stringify([{id:"CA-0001",n:4,fen:".Q../..N./..../.KP."},{id:"CA-0002",n:4,fen:".B../..Q./...R/.N.."}]);
+ $("census").textContent="";
+ const values=new Map(),workers=[],timers=[];let event,fail=false,writes=0;
+ class W{constructor(){workers.push(this)}postMessage(m){this.msg=m}terminate(){this.dead=true}}
+ new Function("globalThis","document","localStorage","Worker","URL","Blob","setTimeout","clearTimeout",source)(
+  {CaptureEngine:E,CaptureProgress:P,addEventListener:(k,fn)=>event=fn},
+  {getElementById:$,createElement:()=>new El(),createTextNode:x=>x,activeElement:null},
+  {getItem:k=>values.get(k)||null,setItem:(k,v)=>{writes++;if(fail)throw Error("quota");values.set(k,v)},removeItem:k=>values.delete(k)},
+  W,{createObjectURL:()=>"fake",revokeObjectURL(){}},class{},fn=>{timers.push(fn);return timers.length},()=>{});
+ return {$,values,workers,timers,fail:v=>{fail=v},writes:()=>writes,event:e=>event(e),
+  reply:result=>workers.at(-1).onmessage({data:{ok:true,result}}),
+  click:s=>$("board").children.find(x=>x.dataset.square===String(E.index(s))).handlers.click(),
+  win(){for(const s of ["b4","c3","c3","c1","b1","c1"])this.click(s)}};
+}
+const h=harness(),$=h.$,key="capture-atlas-v2-king";
+$("step").onclick();h.reply([[13,10]]);assert.equal($("left").textContent,4);assert.match($("status").textContent,/Invalid calculation result/);
+$("generateN").value="4";$("generate").onclick();h.reply({board:"P..P........B..B",line:[]});assert.equal($("card").textContent,"CA-0001");assert.match($("status").textContent,/Invalid calculation result/);
+$("analyze").onclick();h.reply({complete:true,visited:1,legalFirst:2,solutions:"999",terminalPaths:"1",winningFirst:2,randomWinProbability:1,difficulty:"Forgiving"});assert.equal($("analysis").textContent,"");assert.match($("status").textContent,/Invalid calculation result/);
+$("restart").onclick();h.fail(true);h.win();assert.equal(h.writes(),1);assert(!h.values.has(key));
+h.fail(false);$("restart").onclick();h.win();assert(h.values.has(key));assert.match($("storage").textContent,/Progress saved/);
+const before=h.writes(),empty=P.create().encode();h.values.set(key,empty);h.event({key,newValue:empty});assert.equal(h.writes(),before+1);const check=P.create();check.merge(h.values.get(key));assert(check.has("CA-0001"));
+// Identical storage events must not create feedback writes.
+h.event({key,newValue:h.values.get(key)});assert.equal(h.writes(),before+1);
+// Timeout is deterministic; a late response must not mutate the replacement board.
+$("restart").onclick();$("step").onclick();const late=h.workers.at(-1);h.timers.at(-1)();assert(late.dead);assert.match($("status").textContent,/unknown/);
+late.onmessage({data:{ok:true,result:[[13,10],[10,2],[1,2]]}});assert.equal($("left").textContent,4);
+// Correct complete response still applies one move.
+$("step").onclick();h.reply([[13,10],[10,2],[1,2]]);assert.equal($("left").textContent,3);
+$("undo").onclick();assert.equal($("left").textContent,4);$("redo").onclick();assert.equal($("left").textContent,3);
+console.log("PASS: complete witness validation, malformed analysis, quota recovery, stale snapshot repair, idempotent storage events, worker timeout, late response isolation, undo/redo");

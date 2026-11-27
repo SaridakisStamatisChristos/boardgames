@@ -24,12 +24,26 @@ try{
  if(saved&&typeof saved==="object"&&(Array.isArray(saved.king)||Array.isArray(saved.classic)))localStorage.removeItem(store);
 }catch{$("storage").textContent="Progress storage unavailable or damaged; playing still works.";}
 const mode=()=>keep?"king":"classic";
+const saveFailure=()=>$("storage").textContent="Progress could not be saved; retained in this session.";
+function renderClears(){ $("clears").textContent=library==="custom"?"—":cleared[mode()].count(library)+" / "+size(); }
 function persist(k=mode()){
- try{cleared[k].merge(localStorage.getItem(key(k)));localStorage.setItem(key(k),cleared[k].encode());}
- catch{$("storage").textContent="Progress could not be saved; retained in this session.";}
+ const save=()=>{
+  try{
+   const previous=localStorage.getItem(key(k));
+   if(cleared[k].merge(previous))renderClears();
+   const encoded=cleared[k].encode();if(previous!==encoded)localStorage.setItem(key(k),encoded);
+  }catch{saveFailure();}
+ };
+ // Web Locks serialize read/merge/write among tabs in supporting origins.
+ // File origins and older browsers may not support the API; retain best-effort saving.
+ try{
+  if(globalThis.navigator?.locks?.request){
+   globalThis.navigator.locks.request("capture-atlas-progress-"+k,save).catch(save);
+  }else save();
+ }catch{save();}
 }
 globalThis.addEventListener("storage",e=>{
- for(const k of Object.keys(cleared))if(e.key===key(k)&&cleared[k].merge(e.newValue)){persist(k);render();}
+ for(const k of Object.keys(cleared))if(e.key===key(k)&&cleared[k].merge(e.newValue)){persist(k);renderClears();}
 });
 let task=null;
 function cancelTask(){
@@ -46,9 +60,10 @@ function work(kind,callback,extra={}){
  const finish=(answer)=>{
   if(task!==current)return;
   cancelTask();notice="";
-  if(answer.ok)callback(answer.result);else{notice=answer.error||"Calculation failed";render();}
+  try{if(answer.ok)callback(answer.result);else{notice=answer.error||"Calculation failed";render();}}
+  catch{notice="Invalid calculation result.";render();}
  };
- worker.onmessage=e=>finish(e.data);worker.onerror=()=>finish({ok:false,error:"Background calculation failed."});
+ worker.onmessage=e=>finish(e.data&&typeof e.data.ok==="boolean"?e.data:{ok:false,error:"Malformed calculation result."});worker.onmessageerror=()=>finish({ok:false,error:"Calculation result could not be decoded."});worker.onerror=()=>finish({ok:false,error:"Background calculation failed."});
  current.timer=setTimeout(()=>finish({ok:false,error:"Calculation time limit reached; result unknown."}),15000);
  notice="Calculating…";render();try{worker.postMessage({kind,board:board(),keep,...extra});}catch{finish({ok:false,error:"Unable to send calculation request."});}
 }
@@ -64,7 +79,7 @@ function startCustom(b){E.validate(b);custom={id:"Custom",n:E.count(b),fen:E.fen
 function edit(b){cancelTask();draft=b;$("fen").value=b.match(/.{4}/g).reverse().join("/");selected=null;hintMove=null;notice="Place pieces on squares or import a layout.";clearAnalysis();render();}
 function finish(b){try{E.validate(b);if(E.count(b)<2)throw Error("Place at least two pieces");startCustom(b);}catch(e){notice=e.message;render();}}
 
-function load(i){if(!Number.isInteger(i)||i<0||(library!=="custom"&&i>=size())||!record(i))return;cancelTask();at=i;draft=null;clearAnalysis();frames=[{board:E.parse(record(i).fen),move:""}];cursor=0;selected=null;hintMove=null;assisted=false;notice="";render();}
+function load(i){if(!Number.isInteger(i)||i<0||(library!=="custom"&&i>=size())||!record(i))return;cancelTask();at=i;$("jump").value=at+1;draft=null;clearAnalysis();frames=[{board:E.parse(record(i).fen),move:""}];cursor=0;selected=null;hintMove=null;assisted=false;notice="";render();}
 function play(a,t){cancelTask();const b=board();if(!E.legal(b,a,t,keep))return;frames=frames.slice(0,cursor+1);frames.push({board:E.apply(b,a,t,keep),move:b[a]+" "+E.sq(a)+" × "+E.sq(t)});cursor++;selected=null;hintMove=null;notice="";clearAnalysis();if(E.state(board(),keep)==="won"&&!assisted&&library!=="custom"){if(cleared[mode()].add(record(at).id))persist();}render();}
 function click(i){cancelTask();if(draft!==null){const b=[...draft];b[i]=$("piece").value;draft=b.join("");$("fen").value=draft.match(/.{4}/g).reverse().join("/");notice="Editing layout";render();return;}if(E.state(board(),keep)!=="playing")return;const b=board();notice="";hintMove=null;if(selected!==null&&E.legal(b,selected,i,keep)){play(selected,i);return;}selected=b[i]==="."||selected===i?null:i;render(); }
 function navigate(d){if(library==="custom")return;if(library==="census"){load((at+d+censusCount)%censusCount);return;}const p=pool(),pos=p.indexOf(at);if(pos===-1)load(d>0?p[0]:p[p.length-1]);else load(p[(pos+d+p.length)%p.length]);}
@@ -73,16 +88,17 @@ function advise(step){
  assisted=true;clearAnalysis();
  work("solve",path=>{
   if(!path){notice="No winning continuation from this position. Undo or restart.";hintMove=null;render();return;}
+  if(!Array.isArray(path)||!Array.isArray(path[0])||!E.legal(board(),...path[0],keep))throw Error("Invalid solver witness");
   if(step)play(...path[0]);else{hintMove=path[0];selected=path[0][0];notice="Hint: "+E.sq(path[0][0])+" → "+E.sq(path[0][1]);render();}
  });
 }
 function render(){
  const editing=draft!==null,b=editing?draft:board(),c=record(at),state=editing?"editing":E.state(b,keep),targets=editing||selected===null?[]:E.moves(b,keep).filter(m=>m[0]===selected).map(m=>m[1]);
- $("card").textContent=editing?"Board editor":c.id;$("tierLabel").textContent=(editing?E.count(b):c.n)+" pieces";$("jump").value=at+1;$("jump").max=size();$("left").textContent=E.count(b);
- $("clears").textContent=library==="custom"?"—":cleared[mode()].count(library)+" / "+size();
+ $("card").textContent=editing?"Board editor":c.id;$("tierLabel").textContent=(editing?E.count(b):c.n)+" pieces";$("jump").max=size();$("left").textContent=E.count(b);
+ renderClears();
  $("editor").hidden=!editing;
  for(const id of ["prev","next","random","unsolved","go","jump"])$(id).disabled=editing||library==="custom";
- $("tier").disabled=editing||library!=="atlas";$("library").disabled=editing;$("keep").disabled=editing;$("restart").disabled=editing;$("edit").disabled=editing;$("blank").disabled=editing;$("analyze").disabled=editing||!!task;$("generate").disabled=editing||!!task;$("cancelWork").hidden=!task;
+ $("tier").disabled=editing||library!=="atlas";$("library").disabled=editing;$("keep").disabled=editing;$("restart").disabled=editing;$("edit").disabled=editing;$("blank").disabled=editing;$("analyze").disabled=editing||!!task;$("generate").disabled=editing||!!task;$("generateN").disabled=editing||!!task;$("cancelWork").hidden=!task;
  const el=$("board"),focused=el.contains(document.activeElement)?document.activeElement.dataset.square:null;el.replaceChildren();for(let rank=3;rank>=0;rank--)for(let file=0;file<4;file++){const i=rank*4+file,btn=document.createElement("button");btn.type="button";btn.dataset.square=String(i);btn.className="square "+((rank+file)%2?"light":"dark")+(i===selected?" selected":"")+(targets.includes(i)?" target":"")+(hintMove?.includes(i)?" hint":"");btn.setAttribute("aria-label",E.sq(i)+", "+names[b[i]]+(targets.includes(i)?", legal capture":""));btn.setAttribute("aria-pressed",String(i===selected));btn.disabled=!editing&&state!=="playing";btn.append(document.createTextNode(glyph[b[i]]));const coord=document.createElement("span");coord.className="coord";coord.textContent=E.sq(i);btn.append(coord);btn.addEventListener("click",()=>click(i));el.append(btn);}
  if(focused!=null&&(editing||state==="playing"))el.querySelector('[data-square="'+focused+'"]')?.focus({preventScroll:true});
  $("status").textContent=notice||(state==="won"?(assisted?"Solved with assistance.":library==="custom"?"Solved!":"Solved! Unassisted clear recorded."):state==="stuck"?"No legal captures remain. Undo or restart.":selected!==null?targets.length+" legal capture"+(targets.length===1?"":"s"):"Select a piece to highlight its legal captures.");
@@ -98,7 +114,7 @@ $("library").onchange=()=>switchLibrary($("library").value);
 $("edit").onclick=()=>edit(board());$("blank").onclick=()=>edit(".".repeat(16));
 $("finishEdit").onclick=()=>finish(draft);$("cancelEdit").onclick=()=>{draft=null;notice="";render();};
 $("import").onclick=()=>{try{finish(E.parse($("fen").value.trim()));}catch(e){notice=e.message;render();}};
-$("generate").onclick=()=>{if(task)return;clearAnalysis();work("generate",g=>{if(g)startCustom(g.board);else{notice="No layout found within generation limit; try again.";render();}},{n:Number($("generateN").value)});};
+$("generate").onclick=()=>{if(task)return;const n=Number($("generateN").value);clearAnalysis();work("generate",g=>{if(g){E.validate(g.board);if(E.count(g.board)!==n)throw Error("Invalid generated count");startCustom(g.board);}else{notice="No layout found within generation limit; try again.";render();}},{n});};
 $("analyze").onclick=()=>{if(task)return;assisted=true;clearAnalysis();work("analyze",a=>{$("analysis").textContent=a.complete?
  "Winning sequences: "+a.solutions+" · Winning first moves: "+a.winningFirst+"/"+a.legalFirst+" · Random-play win chance: "+(a.randomWinProbability*100).toPrecision(3)+"% · Structural difficulty: "+a.difficulty+" · States: "+a.visited:
  "Analysis budget reached ("+a.visited+" states). Exact count unavailable.";render();});};

@@ -59,6 +59,8 @@ def main():
     template = (ROOT / "index.template.html").read_text(encoding="utf-8")
     for marker, value in (("/*ENGINE*/", (ROOT / "engine.js").read_text(encoding="utf-8")),
                           ("/*UI*/", (ROOT / "ui.js").read_text(encoding="utf-8")),
+                          ("/*PROGRESS*/", (ROOT / "progress.js").read_text(encoding="utf-8")),
+                          ("/*WORKER*/", (ROOT / "worker.js").read_text(encoding="utf-8")),
                           ("/*CATALOG*/", payload.replace("<", r"\u003c")),
                           ("/*CENSUS*/", census)):
         if template.count(marker) != 1:

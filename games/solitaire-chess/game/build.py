@@ -27,6 +27,34 @@ def publish(output, files):
         for name in files:
             os.replace(staging / name, output / name)
 
+def read_census(census_path):
+    boards = []
+    seen = set()
+    with gzip.open(census_path, "rt", encoding="utf-8", newline="") as stream:
+        reader = csv.DictReader(stream)
+        if reader.fieldnames != ["id", "fen4", "inventory", "solution", "final_piece"]:
+            raise ValueError("Invalid census header")
+        for i, row in enumerate(reader, 1):
+            if i > 380390:
+                raise ValueError("Census exceeds expected record count")
+            if row["id"] != f"4-{i:06d}":
+                raise ValueError(f"Incorrect census ID at {i}")
+            ranks = row["fen4"].split("/")
+            if len(ranks) != 4 or any(len(rank) != 4 for rank in ranks):
+                raise ValueError(f"Invalid census layout at {i}")
+            board = "".join(reversed(ranks))
+            mirror = "".join(board[j:j+4][::-1] for j in range(0, 16, 4))
+            if board > mirror or board in seen or any(c not in ".KQRBNP" for c in board) or sum(c != "." for c in board) != 4:
+                raise ValueError(f"Invalid or duplicate census board {i}")
+            seen.add(board)
+            boards.append(board)
+    if len(boards) != 380390:
+        raise ValueError(f"Incorrect census count: {len(boards)}")
+    census = "".join(boards)
+    if hashlib.sha256(census.encode("ascii")).hexdigest() != CENSUS_SHA:
+        raise ValueError("Canonical census digest mismatch: content or ordering changed")
+    return census
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=ROOT / "dist")
@@ -70,32 +98,10 @@ def main():
             with tempfile.TemporaryDirectory(prefix=".capture-census-", dir=args.output) as tmp:
                 candidate = Path(tmp) / census_path.name
                 subprocess.run([sys.executable, str(ROOT.parent / "source" / "exhaustive_four_piece.py"), "--output", str(candidate)], check=True)
+                census = read_census(candidate)
                 os.replace(candidate, census_path)
-        boards = []
-        seen = set()
-        with gzip.open(census_path, "rt", encoding="utf-8", newline="") as stream:
-            reader = csv.DictReader(stream)
-            if reader.fieldnames != ["id", "fen4", "inventory", "solution", "final_piece"]:
-                raise ValueError("Invalid census header")
-            for i, row in enumerate(reader, 1):
-                if i > 380390:
-                    raise ValueError("Census exceeds expected record count")
-                if row["id"] != f"4-{i:06d}":
-                    raise ValueError(f"Incorrect census ID at {i}")
-                ranks = row["fen4"].split("/")
-                if len(ranks) != 4 or any(len(rank) != 4 for rank in ranks):
-                    raise ValueError(f"Invalid census layout at {i}")
-                board = "".join(reversed(ranks))
-                mirror = "".join(board[j:j+4][::-1] for j in range(0, 16, 4))
-                if board > mirror or board in seen or any(c not in ".KQRBNP" for c in board) or sum(c != "." for c in board) != 4:
-                    raise ValueError(f"Invalid or duplicate census board {i}")
-                seen.add(board)
-                boards.append(board)
-        if len(boards) != 380390:
-            raise ValueError(f"Incorrect census count: {len(boards)}")
-        census = "".join(boards)
-        if hashlib.sha256(census.encode("ascii")).hexdigest() != CENSUS_SHA:
-            raise ValueError("Canonical census digest mismatch: content or ordering changed")
+        else:
+            census = read_census(census_path)
     payload = json.dumps(cards, separators=(",", ":"), ensure_ascii=True)
     template = (ROOT / "index.template.html").read_text(encoding="utf-8")
     for marker, value in (("/*ENGINE*/", (ROOT / "engine.js").read_text(encoding="utf-8")),

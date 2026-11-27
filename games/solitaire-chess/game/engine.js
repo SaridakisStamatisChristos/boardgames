@@ -62,5 +62,56 @@
     }
     if(count(b)!==1)throw Error("Incomplete solution");return b;
   }
-  return Object.freeze({parse,validate,count,sq,index,legal,moves,apply,solve,state,replay});
+  const fen=b=>{validate(b);return b.match(/.{4}/g).reverse().join("/");};
+  // Counts ordered capture sequences, not distinct terminal boards.
+  // A state budget makes exhaustive analysis safe for interactive use.
+  function analyze(b,keepKing=false,budget=50000){
+    validate(b);if(!Number.isInteger(budget)||budget<1)throw Error("Invalid analysis budget");
+    const memo=new Map();let visited=0;const limit=Symbol("budget");
+    function visit(s){
+      if(memo.has(s))return memo.get(s);
+      if(++visited>budget)throw limit;
+      if(count(s)===1){memo.set(s,{wins:1n,leaves:1n});return memo.get(s);}
+      let wins=0n,leaves=0n;
+      const options=moves(s,keepKing);
+      for(const m of options){const child=visit(apply(s,...m,keepKing));wins+=child.wins;leaves+=child.leaves;}
+      const out={wins,leaves:options.length?leaves:1n};memo.set(s,out);return out;
+    }
+    const options=moves(b,keepKing);
+    try{
+      const root=visit(b),winning=options.filter(m=>memo.get(apply(b,...m,keepKing)).wins>0n).length;
+      // Exact probability of winning by choosing uniformly among legal moves.
+      const probabilities=new Map();
+      function probability(s){
+        if(probabilities.has(s))return probabilities.get(s);
+        const ms=moves(s,keepKing);
+        const p=count(s)===1?1:ms.length?ms.reduce((a,m)=>a+probability(apply(s,...m,keepKing)),0)/ms.length:0;
+        probabilities.set(s,p);return p;
+      }
+      const chance=probability(b);
+      return {complete:true,solutions:root.wins.toString(),terminalPaths:root.leaves.toString(),legalFirst:options.length,winningFirst:winning,visited,randomWinProbability:chance,
+        difficulty:root.wins===0n?"Unsolvable":chance>=0.5?"Forgiving":chance>=0.1?"Moderate":chance>=0.01?"Demanding":"Severe"};
+    }catch(e){if(e!==limit)throw e;return {complete:false,visited:budget,legalFirst:options.length};}
+  }
+  // Reverse a legal capture, introducing exactly one inventory-valid victim.
+  function generate(n,keepKing=false,rng=Math.random,attempts=200){
+    if(!Number.isInteger(n)||n<2||n>10||!Number.isInteger(attempts)||attempts<1)throw Error("Invalid generator parameters");
+    const types=Object.keys(limits),pick=a=>a[Math.floor(rng()*a.length)];
+    for(let trial=0;trial<attempts;trial++){
+      const initial=Array(16).fill(".");initial[Math.floor(rng()*16)]=pick(types);
+      let b=initial.join(""),line=[];
+      while(count(b)<n){
+        const choices=[],available=types.filter(p=>(!keepKing||p!=="K")&&[...b].filter(x=>x===p).length<limits[p]);
+        for(let t=0;t<16;t++)if(b[t]!==".")for(let a=0;a<16;a++)if(b[a]===".")for(const victim of available){
+          const c=[...b];c[a]=c[t];c[t]=victim;const s=c.join("");
+          if(legal(s,a,t,keepKing))choices.push({board:s,move:[a,t]});
+        }
+        if(!choices.length)break;
+        const chosen=pick(choices);b=chosen.board;line.unshift(chosen.move);
+      }
+      if(count(b)===n)return {board:b,line};
+    }
+    return null;
+  }
+  return Object.freeze({parse,validate,count,sq,index,legal,moves,apply,solve,state,replay,fen,analyze,generate});
 })();if(typeof module==='object'&&module.exports)module.exports=engine;else root.CaptureEngine=engine;})(globalThis);

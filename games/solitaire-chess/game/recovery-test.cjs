@@ -1,7 +1,7 @@
 "use strict";
 // Deterministic UI boundary fault injection; real browser coverage remains separate.
 const assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path"),E=require("./engine.js"),P=require("./progress.js");
-const source=fs.readFileSync(path.join(__dirname,"ui.js"),"utf8");
+function verify(source){
 class El{
  constructor(){this.value="";this.textContent="";this.dataset={};this.children=[];this.handlers={};}
  querySelector(){return new El()} contains(){return false} replaceChildren(){this.children=[]}
@@ -34,10 +34,21 @@ const before=h.writes(),empty=P.create().encode();h.values.set(key,empty);h.even
 $("analyze").onclick();h.reply(E.analyze("..K.............",true));assert.match($("status").textContent,/Solved!/);assert(!$("status").textContent.includes("assistance"));
 // Identical storage events must not create feedback writes.
 h.event({key,newValue:h.values.get(key)});assert.equal(h.writes(),before+1);
+// An obsolete event may arrive after storage is already reconciled.
+h.event({key,newValue:empty});assert.equal(h.writes(),before+1);
 // Timeout is deterministic; a late response must not mutate the replacement board.
 $("restart").onclick();$("step").onclick();const late=h.workers.at(-1);h.timers.at(-1)();assert(late.dead);assert.match($("status").textContent,/unknown/);
 late.onmessage({data:{ok:true,result:[[13,10],[10,2],[1,2]]}});assert.equal($("left").textContent,4);
 // Correct complete response still applies one move.
 $("step").onclick();h.reply([[13,10],[10,2],[1,2]]);assert.equal($("left").textContent,3);
 $("undo").onclick();assert.equal($("left").textContent,4);$("redo").onclick();assert.equal($("left").textContent,3);
-console.log("PASS: complete witness validation, malformed analysis, quota recovery, stale snapshot repair, idempotent storage events, worker timeout, late response isolation, undo/redo");
+// Branching after undo must discard the future; toggling rules must reset the attempt.
+$("undo").onclick();h.click("b1");h.click("c1");assert.equal($("left").textContent,3);assert.equal($("redo").disabled,true);
+$("keep").checked=false;$("keep").onchange();assert.equal($("left").textContent,4);assert.equal($("undo").disabled,true);assert.equal($("redo").disabled,true);
+return true;
+}
+module.exports=verify;
+if(require.main===module){
+ verify(fs.readFileSync(path.join(__dirname,"ui.js"),"utf8"));
+ console.log("PASS: complete witness validation, malformed analysis, quota recovery, stale snapshot repair, idempotent storage events, worker timeout, late response isolation, undo/redo, branching, rule reset");
+}

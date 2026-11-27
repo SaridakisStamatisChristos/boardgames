@@ -38,3 +38,31 @@ for(const c of cards.filter((_,i)=>i%1000===0)){
  assert.equal(E.count(s),1);
 }
 console.log("PASS: 28,000 boards, 168,000 archived captures, all tiers, 28 independent searches, and adversarial engine cases.");
+
+const census=fs.readFileSync(path.join(__dirname,"dist/census.txt"),"ascii");
+if(census.length){
+ assert.equal(census.length,380390*16);
+ const censusSeen=new Set();let overlap=0;
+ for(let i=0;i<census.length;i+=16){
+  const b=census.slice(i,i+16),mirror=b.match(/.{4}/g).map(r=>[...r].reverse().join("")).join("");
+  assert(b<=mirror&&!censusSeen.has(b));censusSeen.add(b);assert.equal(E.count(b),4);
+  const witness=E.solve(b,true);assert(witness&&witness.length===3,"Census "+(i/16+1));
+  let end=b;for(const m of witness)end=E.apply(end,...m,true);
+  assert.equal(E.count(end),1);if(b.includes("K"))assert(end.includes("K"));
+  if(seen.has(b))overlap++;
+ }
+ assert.equal(overlap,4000,"All original four-piece cards should occur in census");
+ console.log("PASS: 380,390 independent census solutions, 4,000 overlapping originals, 404,390 unique mirror classes total.");
+}
+// Independent un-memoized sequence enumeration for small positions.
+function brute(b,keep){if(E.count(b)===1)return {wins:1n,leaves:1n,p:1};const ms=E.moves(b,keep);if(!ms.length)return {wins:0n,leaves:1n,p:0};let wins=0n,leaves=0n,p=0;for(const m of ms){const c=brute(E.apply(b,...m,keep),keep);wins+=c.wins;leaves+=c.leaves;p+=c.p/ms.length;}return {wins,leaves,p};}
+let seed=123456;const rng=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};
+for(const keep of [false,true])for(let n=2;n<=10;n++)for(let i=0;i<20;i++){
+ const g=E.generate(n,keep,rng);assert(g);assert.equal(E.count(g.board),n);assert.equal(g.line.length,n-1);
+ let end=g.board;for(const m of g.line)end=E.apply(end,...m,keep);assert.equal(E.count(end),1);
+ if(keep&&g.board.includes("K"))assert(end.includes("K"));
+ if(n<=5){const x=brute(g.board,keep),a=E.analyze(g.board,keep);assert(a.complete);assert.equal(a.solutions,x.wins.toString());assert.equal(a.terminalPaths,x.leaves.toString());assert(Math.abs(a.randomWinProbability-x.p)<1e-12);}
+}
+assert.equal(E.analyze(b,true,1).complete,false);assert.equal(E.analyze(stuck).solutions,"0");assert.equal(E.analyze(single).solutions,"1");
+assert.throws(()=>E.generate(11));assert.throws(()=>E.analyze(b,true,0));assert.equal(E.parse(E.fen(b)),b);
+console.log("PASS: 360 generated puzzles and 160 differential count/probability checks, budget and invalid input tests.");

@@ -139,7 +139,7 @@ $("edit").onclick=()=>edit(board());$("blank").onclick=()=>edit(".".repeat(16));
 $("finishEdit").onclick=()=>finish(draft);$("cancelEdit").onclick=()=>{draft=null;notice="";render();};
 $("import").onclick=()=>{try{finish(E.parse($("fen").value.trim()));}catch(e){notice=e.message;render();}};
 $("generate").onclick=()=>{if(task)return;const n=Number($("generateN").value);clearAnalysis();work("generate",g=>{if(g!==null){E.validate(g.board);if(E.count(g.board)!==n)throw Error("Invalid generated count");verifyWitness(g.board,g.line,keep);startCustom(g.board);}else{notice="No layout found within generation limit; try again.";render();}},{n});};
-$("analyze").onclick=()=>{if(task)return;assisted=true;clearAnalysis();work("analyze",a=>{verifyAnalysis(a);$("analysis").textContent=a.complete?
+$("analyze").onclick=()=>{if(task)return;if(E.state(board(),keep)!=="won")assisted=true;clearAnalysis();work("analyze",a=>{verifyAnalysis(a);$("analysis").textContent=a.complete?
  "Winning sequences: "+a.solutions+" · Winning first moves: "+a.winningFirst+"/"+a.legalFirst+" · Random-play win chance: "+(a.randomWinProbability*100).toPrecision(3)+"% · Structural difficulty: "+a.difficulty+" · States: "+a.visited:
  "Analysis budget reached ("+a.visited+" states). Exact count unavailable.";render();});};
 $("cancelWork").onclick=()=>{cancelTask();notice="Calculation cancelled.";render();};

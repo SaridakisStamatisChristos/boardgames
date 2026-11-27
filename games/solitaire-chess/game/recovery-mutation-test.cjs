@@ -1,0 +1,32 @@
+"use strict";
+const fs=require("node:fs"),path=require("node:path"),verify=require("./recovery-test.cjs");
+function campaign(source){
+ const cases=[
+ ["truncated-solver-witness","verifyWitness(board(),path,keep);",""],
+ ["unproven-generation","verifyWitness(g.board,g.line,keep);",""],
+ ["invalid-analysis","verifyAnalysis(a);",""],
+ ["no-save-retry","||dirty.has(mode())",""],
+ ["ignore-stale-snapshot","if(cleared[k].encode()!==e.newValue)persist(k);","if(changed)persist(k);"],
+ ["redundant-write","if(previous!==encoded)localStorage.setItem","localStorage.setItem"],
+ ["accept-stale-worker","if(task!==current)return;",""],
+ ["retroactive-assistance",'if(E.state(board(),keep)!=="won")assisted=true;',"assisted=true;"],
+ ["retain-obsolete-redo","frames=frames.slice(0,cursor+1);",""],
+ ["ignore-rule-reset",'keep=$("keep").checked;load(at);','keep=$("keep").checked;render();']
+ ];
+ verify(source);
+ const results=[];
+ for(const [name,from,to] of cases){
+  if(!source.includes(from))throw Error("Missing mutation anchor "+name);
+  const changed=source.replace(from,to);
+  // A syntax error is not a successful behavioral kill.
+  try{new Function(changed);}catch(e){results.push({name,status:"invalid",reason:e.message});continue;}
+  try{verify(changed);results.push({name,status:"survived"});}
+  catch(e){results.push({name,status:"killed",reason:String(e.message||e).slice(0,200)});}
+ }
+ return {results,killed:results.filter(x=>x.status==="killed").length,total:results.length};
+}
+module.exports=campaign;
+if(require.main===module){
+ const result=campaign(fs.readFileSync(path.join(__dirname,"ui.js"),"utf8"));
+ console.log(JSON.stringify(result,null,2));if(result.killed!==result.total)process.exitCode=1;
+}

@@ -30,6 +30,8 @@ $("analyze").onclick();h.reply({complete:true,visited:1,legalFirst:2,solutions:"
 $("restart").onclick();h.fail(true);h.win();assert.equal(h.writes(),1);assert(!h.values.has(key));
 h.fail(false);$("restart").onclick();h.win();assert(h.values.has(key));assert.match($("storage").textContent,/Progress saved/);
 const before=h.writes(),empty=P.create().encode();h.values.set(key,empty);h.event({key,newValue:empty});assert.equal(h.writes(),before+1);const check=P.create();check.merge(h.values.get(key));assert(check.has("CA-0001"));
+// Analysis of a completed puzzle must not retroactively change its clear status.
+$("analyze").onclick();h.reply(E.analyze("..K.............",true));assert.match($("status").textContent,/Solved!/);assert(!$("status").textContent.includes("assistance"));
 // Identical storage events must not create feedback writes.
 h.event({key,newValue:h.values.get(key)});assert.equal(h.writes(),before+1);
 // Timeout is deterministic; a late response must not mutate the replacement board.

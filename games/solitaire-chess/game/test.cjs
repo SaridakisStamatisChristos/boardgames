@@ -32,12 +32,12 @@ const stuck=E.parse("...P/..../..../P...");
 assert.equal(E.state(stuck),"stuck");assert.equal(E.solve(stuck),null);
 const single=E.parse("..../..../..../K...");
 assert.deepEqual(E.solve(single),[]);assert.equal(E.state(single),"won");
-for(const c of cards.filter((_,i)=>i%1000===0)){
- let s=E.parse(c.fen);const line=E.solve(s,true);assert(line,c.id);assert.equal(line.length,c.n-1);
- for(const [a,t] of line)s=E.apply(s,a,t,true);
- assert.equal(E.count(s),1);
+for(const c of cards)for(const keep of [false,true]){
+ let s=E.parse(c.fen);const start=s,line=E.solve(s,keep,100000);assert(line,c.id);assert.equal(line.length,c.n-1);
+ for(const [a,t] of line)s=E.apply(s,a,t,keep);
+ assert.equal(E.count(s),1);if(keep&&start.includes("K"))assert(s.includes("K"));
 }
-console.log("PASS: 28,000 boards, 168,000 archived captures, all tiers, 28 independent searches, and adversarial engine cases.");
+console.log("PASS: 28,000 boards, 168,000 archived captures, all tiers, 56,000 budgeted interactive solver searches, and adversarial engine cases.");
 
 const census=fs.readFileSync(path.join(__dirname,"dist/census.txt"),"ascii");
 if(census.length){

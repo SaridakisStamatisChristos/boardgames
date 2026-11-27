@@ -18,6 +18,7 @@ const assert=require("node:assert/strict"),path=require("node:path"),{pathToFile
   await el("redo").click();assert.equal(await text("left"),"2");
   await clickSquare("b1");await clickSquare("c1");assert.match(await text("status"),/Solved!/);
   assert.equal(await text("clears"),"1 / 28000");
+  await page.waitForFunction(()=>!!localStorage.getItem("capture-atlas-v2-king"));
   await el("restart").click();await el("hint").click();await waitIdle();assert.match(await text("status"),/Hint:/);
   await el("step").click();await waitIdle();assert.equal(await text("left"),"3");
   await el("step").click();await waitIdle();await el("step").click();await waitIdle();assert.match(await text("status"),/assistance/);
@@ -65,7 +66,21 @@ const assert=require("node:assert/strict"),path=require("node:path"),{pathToFile
   await el("keep").check();await el("next").click();
   await page.evaluate(()=>{Storage.prototype.setItem=function(){throw new DOMException("quota","QuotaExceededError")};});
   await clickSquare("b1");await clickSquare("d2");await clickSquare("c3");await clickSquare("d2");await clickSquare("d2");await clickSquare("b4");
-  assert.match(await text("status"),/Solved!/);assert.equal(await text("clears"),"2 / 28000");assert.match(await text("storage"),/retained in this session/);
+  assert.match(await text("status"),/Solved!/);assert.equal(await text("clears"),"2 / 28000");await waitText("storage","retained in this session");
+  // A progress update must not overwrite an in-progress card-number edit.
+  await el("jump").fill("28000");
+  await page.evaluate(()=>{
+    const other=CaptureProgress.create();other.add("CA-0003");
+    window.dispatchEvent(new StorageEvent("storage",{key:"capture-atlas-v2-king",newValue:other.encode()}));
+  });
+  assert.equal(await el("jump").inputValue(),"28000");
+  await el("go").click();assert.equal(await text("card"),"CA-28000");
+  await el("jump").fill("28001");await el("go").click();assert.match(await text("status"),/Enter a card number/);
+  assert.equal(await el("jump").inputValue(),"28001");
+  // Unknown worker messages must not crash or apply a move.
+  await page.evaluate(()=>{window.Worker=class{constructor(){window.badWorker=this;}postMessage(){}terminate(){}};});
+  await el("hint").click();await page.evaluate(()=>window.badWorker.onmessage({data:null}));
+  assert.match(await text("status"),/Malformed calculation result/);
   assert.deepEqual(errors,[]);
   console.log("PASS: browser movement, repeated same-piece moves, undo/redo, hints, assisted completion, catalog navigation and persistent rule-separated progress");
  } finally {await browser.close();}

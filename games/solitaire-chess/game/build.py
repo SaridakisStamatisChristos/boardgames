@@ -3,12 +3,17 @@
 import csv
 import json
 import gzip
+import hashlib
+import io
 import subprocess
 import sys
 from pathlib import Path
 import argparse
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT.parent / "data" / "capture-atlas-28000"
+ATLAS_SHA = "3ec49f8e53dbefd60bb3d8090546c42c05f06ee30f7715f83bbd165bcd585a85"
+CENSUS_SHA = "64ff7b9f3988f84b80acdb9c3a5eb550c5dd22b90a6a918b8e57cdb95f3480d8"
+FIELDS = ["card_id","piece_count","board_fen4","inventory","first_legal_captures","winning_solution","winner_piece","winner_square","edition"]
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -16,20 +21,30 @@ def main():
     parser.add_argument('--census', type=Path, help='Existing canonical four-piece CSV.gz; otherwise regenerate locally')
     parser.add_argument('--atlas-only', action='store_true', help='Skip census for a fast small build')
     args = parser.parse_args()
+    if args.atlas_only and args.census is not None:
+        parser.error("--atlas-only and --census cannot be combined")
     cards = []
+    canonical = io.StringIO(newline='')
+    writer = csv.DictWriter(canonical, fieldnames=FIELDS)
+    writer.writeheader()
     for part in range(1, 8):
         with (DATA / f"catalog-part-{part:02}.csv").open(encoding="utf-8", newline="") as stream:
-            rows = list(csv.DictReader(stream))
+            reader = csv.DictReader(stream)
+            if reader.fieldnames != FIELDS:
+                raise ValueError(f'Incorrect atlas header: {part}')
+            rows = list(reader)
             if len(rows) != 4000:
                 raise ValueError(f"Incorrect shard length: {part}")
             for row in rows:
+                writer.writerow(row)
                 number = len(cards) + 1
                 if row["card_id"] not in (f"CA-{number:04d}", f"CA-{number:05d}"):
                     raise ValueError(f"Invalid ID at {number}")
                 cards.append(dict(id=row["card_id"], n=int(row["piece_count"]), fen=row["board_fen4"],
                                   first=int(row["first_legal_captures"]), solution=row["winning_solution"],
                                   winner=row["winner_piece"], square=row["winner_square"]))
-    assert len(cards) == 28000
+    if len(cards) != 28000 or hashlib.sha256(canonical.getvalue().encode('utf-8')).hexdigest() != ATLAS_SHA:
+        raise ValueError('Canonical Atlas digest mismatch')
     args.output.mkdir(parents=True, exist_ok=True)
     census = ""
     if not args.atlas_only:
@@ -54,6 +69,8 @@ def main():
         if len(boards) != 380390:
             raise ValueError(f"Incorrect census count: {len(boards)}")
         census = "".join(boards)
+        if hashlib.sha256(census.encode("ascii")).hexdigest() != CENSUS_SHA:
+            raise ValueError("Canonical census digest mismatch: content or ordering changed")
     (args.output / "census.txt").write_text(census, encoding="ascii")
     payload = json.dumps(cards, separators=(",", ":"), ensure_ascii=True)
     template = (ROOT / "index.template.html").read_text(encoding="utf-8")

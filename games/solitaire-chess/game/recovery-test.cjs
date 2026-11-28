@@ -10,11 +10,11 @@ class El{
 function harness(initial=[],initialFailure=false,readFailure=null,afterRead=null,options={}){
  const els=new Map(),$=id=>{if(!els.has(id))els.set(id,new El());return els.get(id)};
  $("catalog").textContent=JSON.stringify([{id:"CA-0001",n:4,fen:".Q../..N./..../.KP."},{id:"CA-0002",n:4,fen:".B../..Q./...R/.N.."}]);
- $("census").textContent="";
+ $("census").textContent=options.census||"";
  const values=new Map(initial),workers=[],timers=[];let event,fail=initialFailure,writes=0;
  class W{constructor(){workers.push(this)}postMessage(m){this.msg=m}terminate(){this.dead=true;if(options.terminateFailure)throw Error('terminate failed');}}
  new Function("globalThis","document","localStorage","Worker","URL","Blob","setTimeout","clearTimeout",source)(
-  {CaptureEngine:E,CaptureProgress:P,navigator:options.navigator,addEventListener:(k,fn)=>event=fn},
+  {CaptureEngine:E,CaptureProgress:options.progress||P,navigator:options.navigator,addEventListener:(k,fn)=>event=fn},
   {getElementById:$,createElement:()=>new El(),createTextNode:x=>x,activeElement:null},
   {getItem:k=>{if(k===readFailure){readFailure=null;throw Error('read failure');}const result=values.get(k)||null;if(afterRead)afterRead(k,values);return result;},setItem:(k,v)=>{writes++;if(fail)throw Error("quota");values.set(k,v)},removeItem:k=>values.delete(k)},
   W,{createObjectURL:()=>"fake",revokeObjectURL(){if(options.revokeFailure)throw Error("revoke failed");}},class{},fn=>{timers.push(fn);return timers.length},()=>{});
@@ -91,12 +91,18 @@ c("step").onclick();cleanup.reply([[13,10],[10,2],[1,2]]);assert.equal(c("left")
 c("restart").onclick();c("hint").onclick();cleanup.workers.at(-1).onmessage({data:{ok:false,error:{unexpected:true}}});assert.match(c("status").textContent,/Malformed/);
 // Hold a lock while a burst of stale storage events arrives.
 const queue=[],navigator={locks:{request:(name,fn)=>{queue.push(fn);return {catch(){}};}}};
-const burst=harness([],false,null,null,{navigator});burst.win();assert.equal(queue.length,1);
+const burst=harness([],false,null,null,{navigator});burst.win();assert.equal(queue.length,1);assert.match(burst.$("storage").textContent,/Saving progress/);
 for(let j=0;j<20;j++)burst.event({key,newValue:empty});
 assert.equal(queue.length,1,"only one pending lock per mode");
-queue.shift()();assert.equal(burst.writes(),1);
+queue.shift()();assert.equal(burst.writes(),1);assert.match(burst.$("storage").textContent,/Progress saved/);
 const saved=P.create();saved.merge(burst.values.get(key));assert(saved.has("CA-0001"));
 burst.event({key,newValue:empty});assert.equal(queue.length,1);queue.shift()();assert.equal(burst.writes(),1);
+// When the entire census is cleared, navigation must not probe 380,390 IDs.
+let probes=0;const tracked={create(){const p=P.create();return {...p,has(id){probes++;return p.has(id);}};}};
+const full=P.create();full.merge("f".repeat(full.encode().length));
+const census=harness([[key,full.encode()]],false,null,null,{progress:tracked,census:"RK..............".repeat(380390)});
+census.$("library").value="census";census.$("library").onchange();census.$("unsolved").onclick();
+assert.equal(probes,0,"fully cleared census must short-circuit");assert.match(census.$("status").textContent,/All census puzzles/);
 return true;
 }
 module.exports=verify;

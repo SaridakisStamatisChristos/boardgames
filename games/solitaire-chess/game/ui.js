@@ -16,24 +16,26 @@ const P=globalThis.CaptureProgress;
 const store="capture-atlas-v1-clears",key=k=>"capture-atlas-v2-"+k,cleared={classic:P.create(),king:P.create()};
 const mode=()=>keep?"king":"classic";
 const dirty=new Set();
-let legacy=null;
-try{legacy=JSON.parse(localStorage.getItem(store)||"null");}
+let legacy=null,legacyRaw=null;
+try{legacyRaw=localStorage.getItem(store);legacy=JSON.parse(legacyRaw||"null");}
 catch{$("storage").textContent="Legacy progress could not be read; playing still works.";}
-let migrationOK=true;
+let migrationOK=true;const migrationWrites=[];
 for(const k of Object.keys(cleared)){
  let readOK=true;
  try{cleared[k].merge(localStorage.getItem(key(k)));}
  catch{readOK=false;migrationOK=false;$("storage").textContent="Progress storage unavailable or damaged; playing still works.";}
  if(Array.isArray(legacy?.[k])){
   for(const id of legacy[k])if(cleared[k].add(id))dirty.add(k);
-  if(dirty.has(k)&&readOK){
-   try{localStorage.setItem(key(k),cleared[k].encode());dirty.delete(k);}
-   catch{migrationOK=false;$("storage").textContent="Progress could not be saved; retained in this session.";}
-  }
+  if(dirty.has(k)&&readOK)migrationWrites.push(k);
  }
 }
-if(migrationOK&&legacy&&typeof legacy==="object"&&(Array.isArray(legacy.king)||Array.isArray(legacy.classic))){
- try{localStorage.removeItem(store);}catch{$("storage").textContent="Legacy backup retained.";}
+function finishMigration(){
+ if(!migrationOK||dirty.size||!legacy||typeof legacy!=="object"||(!Array.isArray(legacy.king)&&!Array.isArray(legacy.classic)))return;
+ try{
+  // Do not remove a changed legacy record from an older tab.
+  if(localStorage.getItem(store)===legacyRaw)localStorage.removeItem(store);
+  legacy=null;
+ }catch{$("storage").textContent="Legacy backup retained.";}
 }
 const saveFailure=()=>{$("storage").textContent="Progress could not be saved; retained in this session.";};
 function renderClears(){ $("clears").textContent=library==="custom"?"—":cleared[mode()].count(library)+" / "+size(); }
@@ -45,6 +47,7 @@ function persist(k=mode()){
    if(cleared[k].merge(previous))renderClears();
    const encoded=cleared[k].encode();if(previous!==encoded)localStorage.setItem(key(k),encoded);
    dirty.delete(k);if(!dirty.size&&$("storage").textContent.includes("retained in this session"))$("storage").textContent="Progress saved.";
+   finishMigration();
   }catch{saveFailure();}
  };
  // Web Locks serialize read/merge/write among tabs in supporting origins.
@@ -158,4 +161,7 @@ $("analyze").onclick=()=>{if(task)return;if(E.state(board(),keep)!=="won")assist
 $("cancelWork").onclick=()=>{cancelTask();notice="Calculation cancelled.";render();};
 $("library").value="atlas";$("tier").value="0";$("keep").checked=true;
 load(0);
+// Reuse the serialized read/merge/write path for startup migration as well.
+for(const k of migrationWrites)persist(k);
+finishMigration();
 })();

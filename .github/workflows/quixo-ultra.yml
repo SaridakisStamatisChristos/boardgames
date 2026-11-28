@@ -75,6 +75,7 @@ jobs:
       - run: python ui_protocol_test.py --output evidence/ui-protocol-final.json
       - run: python ui_double_fault.py
       - run: python ui_mutation.py
+      - run: python ui_ast_snapshot_test.py
       - run: python ui_ast_mutation.py --per-file 4 --strict
       - run: python browser_heap_test.py
       - run: python browser_process_test.py
@@ -173,14 +174,14 @@ jobs:
           rows = []
           for r in reports:
               assert r['complete']
-              for k in ('manifest', 'sourceHashes', 'bundleHash', 'testHash'):
+              for k in ('manifest', 'sourceHashes', 'bundleHash', 'testHash', 'inputHashes'):
                   assert r[k] == first[k], k
               i = int(r['shard'].split('/')[0])
               assert [x['id'] for x in r['rows']] == [x['id'] for x in expected[i::8]]
               rows.extend(r['rows'])
           assert len(rows) == len(expected) == len({x['id'] for x in rows})
           counts = dict(collections.Counter(x['status'] for x in rows))
-          report = {'scope': 'Complete inventory execution; not mutation closure', 'total': len(rows), 'counts': counts, 'rows': rows, 'sourceHashes': first['sourceHashes'], 'bundleHash': first['bundleHash'], 'testHash': first['testHash']}
+          report = {'scope': 'Complete inventory execution; not mutation closure', 'total': len(rows), 'counts': counts, 'rows': rows, 'sourceHashes': first['sourceHashes'], 'bundleHash': first['bundleHash'], 'testHash': first['testHash'], 'inputHashes': first['inputHashes']}
           pathlib.Path('ui-inventory-summary.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')
           print(json.dumps({'total': len(rows), 'counts': counts}, indent=2))
           PY

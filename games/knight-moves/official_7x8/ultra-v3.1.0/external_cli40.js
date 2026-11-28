@@ -13,5 +13,7 @@ if(fs.existsSync(target)){
  audit(target);
 }
 const g=new Graph(target,rs,{depth:Number(depth),limit:Number(limit),maxPages:Number(pages)});
-try{console.log(JSON.stringify(g.run({maxExpansions:Number(budget)})));}finally{g.close();}
+let result;
+try{result=g.run({maxExpansions:Number(budget)});}finally{g.close();}
 audit(target);
+console.log(JSON.stringify(result));

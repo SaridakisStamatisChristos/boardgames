@@ -76,6 +76,7 @@ jobs:
       - run: python ui_double_fault.py
       - run: python ui_mutation.py
       - run: python ui_ast_snapshot_test.py
+      - run: python ui_ast_regression_test.py
       - run: python ui_ast_mutation.py --per-file 4 --strict
       - run: python browser_heap_test.py
       - run: python browser_process_test.py
@@ -151,11 +152,12 @@ jobs:
           path: Quixo-Ultra/evidence/ui-inventory-${{ matrix.shard }}.json
           if-no-files-found: error
   ui-ast-inventory-summary:
-    name: Full UI AST inventory reconciliation (not a closure gate)
+    name: Full UI AST inventory reconciliation and prior-detection regression
     needs: ui-ast-inventory
     if: ${{ needs.ui-ast-inventory.result == 'success' }}
     runs-on: ubuntu-24.04
     steps:
+      - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
           pattern: quixo-ui-inventory-*
@@ -185,7 +187,13 @@ jobs:
           pathlib.Path('ui-inventory-summary.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')
           print(json.dumps({'total': len(rows), 'counts': counts}, indent=2))
           PY
+      - name: Reject lost prior detections on the identical mutation inventory
+        run: python Quixo-Ultra/ui_ast_regression.py Quixo-Ultra/evidence/ui-inventory-round2-baseline.json ui-inventory-summary.json --output ui-regression-summary.json
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: quixo-ui-inventory-summary
-          path: ui-inventory-summary.json
+          path: |
+            ui-inventory-summary.json
+            ui-regression-summary.json
+          if-no-files-found: error

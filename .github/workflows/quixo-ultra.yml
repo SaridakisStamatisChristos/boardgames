@@ -73,6 +73,7 @@ jobs:
       - run: python build.py --check
       - run: python browser_regression.py
       - run: node ui_equivalence_lemmas.js
+      - run: python ui_survivor_browser.py
       - run: python ui_edge_context_test.py
       - run: python ui_protocol_test.py --output evidence/ui-protocol-final.json
       - run: python ui_double_fault.py

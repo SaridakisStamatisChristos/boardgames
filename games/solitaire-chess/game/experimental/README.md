@@ -1,7 +1,7 @@
 # Packed bitboard experiment
 Baseline: `d9a1096fd9b3f621397c9c291bc0eddf592e107a` (green Capture Atlas game).
 
-This is a research-only alternative to the existing search backend. The default standalone game and canonical archive remain unchanged. An explicit experimental build flag enables browser integration on this branch. The adapter overrides only moves, solve and analyze; parsing, validation, public capture/replay, and generation continue to use the baseline engine.
+This directory preserves the research history and the packed-bitboard backend. The integration branch now selects it by default; the string reference is retained for comparison and explicit fallback. The canonical archive remains unchanged. The adapter overrides only moves, solve and analyze; parsing, validation, public capture/replay, and generation continue to use the baseline engine.
 
 ## Representation and invariants
 - Six nonzero 3-bit piece codes and zero for empty, packed into two unsigned 24-bit lanes. The memo key `lo + hi * 2^24` is injective over these lanes and fits exactly within the 53-bit integer precision of JavaScript Number.
@@ -33,4 +33,7 @@ Direct execution enumerated all 797,328 inventory-valid four-piece mirror classe
 
 The 11 deliberately selected bitboard mutants (lane encoding, memo key, occupancy, geometry, analysis, budget) were all detected by the independent property suite. This is not a whole-codebase mutation score. Existing boundary and resource tests also passed directly against the adapter.
 
-Use `python games/solitaire-chess/game/build.py --bitboard` to build the explicitly labeled experimental HTML. The default build still uses the string-based reference engine. Both UI and worker load the selected backend from the embedded engine source. CI exercises the opt-in build on Chromium, Firefox and WebKit and checks the actual backend identity. The draft experiment PR targets the game feature branch, not main. No promotion or merge is implied by these additions.
+The default build now selects bitboard on the integration branch, with `--reference` selecting the original engine. Both UI and worker load the selected backend from the embedded source. The draft integration PR targets the game feature branch, not main. No merge is implied.
+
+## Verified promotion baseline
+At commit 560c1d198e9f67fcd0c5a46ae04bbefae36546c9, GitHub Actions run 46116427452 passed exhaustive comparisons, 11/11 bitboard mutants and all three browser engines. On Node v22.23.5, Linux x64, AMD EPYC 7763, five alternating benchmark rounds gave median solver 918.908 vs 168.028 ms (5.469x), analysis 126.444 vs 23.136 ms (5.465x). This justified changing the default on the integration branch. The newly added bitboard-only coverage gate and fallback/default build checks require fresh CI confirmation; no coverage number is inferred from the previous reference-engine report.

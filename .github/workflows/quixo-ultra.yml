@@ -157,13 +157,20 @@ jobs:
     name: Full UI AST inventory reconciliation and prior-detection regression
     needs: ui-ast-inventory
     if: ${{ needs.ui-ast-inventory.result == 'success' }}
-    runs-on: ubuntu-24.04
+    # Reconciliation is pure Python; it does not require the pinned browser image.
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
       - uses: actions/download-artifact@v4
         with:
           pattern: quixo-ui-inventory-*
           path: inventory
+      - name: List downloaded shard reports for failure diagnosis
+        run: python -c "from pathlib import Path; print('\n'.join(str(p) for p in sorted(Path('inventory').rglob('ui-inventory-*.json'))))"
       - name: Reconcile all eight shards without crediting survivors or timeouts
         run: |
           python - <<'PY'

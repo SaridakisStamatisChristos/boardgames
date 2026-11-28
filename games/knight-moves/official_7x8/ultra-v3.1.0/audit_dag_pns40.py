@@ -4,7 +4,8 @@ import json
 import sys
 from pathlib import Path
 from audit_tablebase29 import LIVE_RULE, key, parse, moves, step, term, need
-from audit_proof_number40 import integer, history, bounded
+from audit_proof_number40 import integer, history, bounded, audit as audit_tree
+from audit_reduction40 import audit as audit_dfs
 from audit_reduction40 import context
 
 def normalize(s,counts,d):
@@ -76,23 +77,56 @@ def audit(c):
 
 def campaign(file):
     rows=json.loads(Path(file).read_text())
+    groups={}
+    thresholds=certified=checks=0
     for row in rows:
         c=row['proof']
-        verified=audit(c)
+        engine=row['engine']
+        if engine=='dag-pns':
+            verified=audit(c)
+            thresholds+=verified['thresholds']
+            interval=verified['bounds']
+        elif engine=='tree-pns':
+            verified=audit_tree(c)
+            interval=None
+        elif engine=='reduced-dfs':
+            verified=audit_dfs(c)
+            interval=None
+        else:
+            raise ValueError('unknown campaign engine')
         need(verified['result']==row['result'],'campaign mismatch')
+        if interval is None:
+            v=verified['result']
+            interval=[-1,1] if v=='unknown' else [{'loss':-1,'draw':0,'win':1}[v]]*2
+        certified+=verified['result']!='unknown'
+        group=(row['id'],c['depth'],c['budget'])
+        if group not in groups:
+            groups[group]=([-1,1],set())
+        old,seen=groups[group]
+        identity=(engine,row['order'])
+        need(identity not in seen,'duplicate campaign case')
+        seen.add(identity)
+        merged=[max(old[0],interval[0]),min(old[1],interval[1])]
+        need(merged[0]<=merged[1],'cross-engine threshold contradiction')
+        groups[group]=(merged,seen)
         if c['depth']<=2:
             s,h=history(c)
             w,n=bounded(s,h,c['depth'])
             exact={'win':w,'nonloss':n}
-            for cert in c['certificates']:
-                need(exact[cert['goal']] is cert['truth'],'oracle threshold disagreement')
-            if row.get('completeBudget'):
-                for goal,t in exact.items():
-                    if t is not None:
-                        # A full outcome may stop search before proving a redundant threshold.
-                        need(any(z['goal']==goal and z['truth'] is t for z in c['certificates']) or verified['result']!='unknown','missing complete threshold')
-    return dict(queries=len(rows),certificates=sum(r['proof']['result']!='unknown' for r in rows),
-                thresholds=sum(len(r['proof']['certificates']) for r in rows),oracleChecks=sum(r['proof']['depth']<=2 for r in rows))
+            expected='win' if w is True else 'loss' if n is False else 'draw' if w is False and n is True else 'unknown'
+            need(c['result']==expected or (not row.get('completeBudget') and c['result']=='unknown'),'oracle result disagreement')
+            if engine=='dag-pns':
+                for cert in c['certificates']:
+                    need(exact[cert['goal']] is cert['truth'],'oracle threshold disagreement')
+                if row.get('completeBudget'):
+                    for goal,t in exact.items():
+                        if t is not None:
+                            need(any(z['goal']==goal and z['truth'] is t for z in c['certificates']) or verified['result']!='unknown','missing complete threshold')
+            checks+=1
+    expected_set={('tree-pns',None),('reduced-dfs',None),('dag-pns','natural'),('dag-pns','progress')}
+    need(all(seen==expected_set for _,seen in groups.values()),'missing comparative configuration')
+    return dict(queries=len(rows),groups=len(groups),certificates=certified,
+                thresholds=thresholds,oracleChecks=checks)
 
 if __name__=='__main__':
     if len(sys.argv)==3 and sys.argv[1]=='campaign':

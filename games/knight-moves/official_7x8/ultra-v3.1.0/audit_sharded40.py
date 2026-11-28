@@ -60,7 +60,12 @@ def audit(graph,root):
                 require(v==terminal and r==0 and remaining==0 and witness is None and not children,'terminal proof')
             elif v==1:
                 require(losses and r==1+min(k for _,k in losses) and (witness,r-1) in losses,'winning witness/rank')
-                require(0<remaining<=degree,'invalid frozen obligations')
+                # Apply order is rank, source owner, then child ID.
+                order=lambda d,k:(k,d//2%n,d)
+                first=min((order(d,k),d) for d,k in losses)
+                require(witness==first[1],'noncanonical winning witness order')
+                prior=sum(1 for d,x in children if x is not None and x[0]==1 and order(d,x[1])<first[0])
+                require(remaining==degree-prior,'invalid frozen obligations')
             elif v==2:
                 require(degree>0 and len(wins)==degree and r==1+max(wins) and remaining==0 and witness is None,'universal losing proof')
             else:

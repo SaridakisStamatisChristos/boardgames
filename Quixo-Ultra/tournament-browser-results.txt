@@ -1,0 +1,1 @@
+Tournament browser suite: match, export, tactics, malformed inputs, cancellation, tab isolation, blocked worker, mobile passed

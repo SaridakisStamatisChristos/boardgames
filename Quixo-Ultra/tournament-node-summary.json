@@ -1,0 +1,32 @@
+{
+  "games": 24,
+  "aWins": 3,
+  "bWins": 4,
+  "unresolved": 17,
+  "score": 0.4791666666666667,
+  "elo": -14.484869061777864,
+  "pairedBootstrap95": [
+    0.4166666666666667,
+    0.5416666666666666
+  ],
+  "completePairs": 12,
+  "resolvedScore": 0.42857142857142855,
+  "stats": {
+    "a": {
+      "moves": 892,
+      "nodes": 2208596,
+      "elapsed": 3178.474673999997,
+      "depth": 3369,
+      "overruns": 0,
+      "maxOverrun": 0
+    },
+    "b": {
+      "moves": 893,
+      "nodes": 2216221,
+      "elapsed": 2951.164735999999,
+      "depth": 3327,
+      "overruns": 0,
+      "maxOverrun": 0
+    }
+  }
+}

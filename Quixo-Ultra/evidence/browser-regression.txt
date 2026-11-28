@@ -1,0 +1,9 @@
+browser_test.py PASS
+browser_adversarial_test.py PASS
+browser_puzzle_test.py PASS
+browser_studio_test.py PASS
+browser_visual_test.py PASS
+browser_tournament_test.py PASS
+browser_repair_test.py PASS
+browser_release_test.py PASS
+browser_pass2_test.py PASS

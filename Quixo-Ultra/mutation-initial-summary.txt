@@ -1,0 +1,23 @@
+rules-simultaneous killed
+rules-diagonal killed
+rules-enemy-selection killed
+rules-shift killed
+rules-turn killed
+bits-diagonal killed
+bits-insert killed
+bits-key killed
+bits-enemy killed
+advanced-budget killed
+advanced-tt-bound killed
+advanced-symmetry killed
+advanced-cache-cap killed
+tactics-defender killed
+tactics-budget killed
+tactics-root-and killed
+studio-codec killed
+studio-budget killed
+academy-version survived
+tournament-color killed
+tournament-scoring killed
+visual-shift killed
+{'killed': 21, 'survived': 1}

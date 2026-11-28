@@ -1,0 +1,190 @@
+TAP version 13
+# Subtest: engine.js: frozen expanded behavior contracts
+ok 1 - engine.js: frozen expanded behavior contracts
+  ---
+  duration_ms: 1144.518997
+  type: 'test'
+  ...
+# Subtest: bitboard.js: frozen expanded behavior contracts
+ok 2 - bitboard.js: frozen expanded behavior contracts
+  ---
+  duration_ms: 484.756829
+  type: 'test'
+  ...
+# Subtest: advanced.js: frozen expanded behavior contracts
+ok 3 - advanced.js: frozen expanded behavior contracts
+  ---
+  duration_ms: 2967.850229
+  type: 'test'
+  ...
+# Subtest: tactical.js: frozen expanded behavior contracts
+ok 4 - tactical.js: frozen expanded behavior contracts
+  ---
+  duration_ms: 214.679947
+  type: 'test'
+  ...
+# Subtest: studio.js: frozen expanded behavior contracts
+ok 5 - studio.js: frozen expanded behavior contracts
+  ---
+  duration_ms: 1222.288164
+  type: 'test'
+  ...
+# Subtest: academy.js: frozen expanded behavior contracts
+ok 6 - academy.js: frozen expanded behavior contracts
+  ---
+  duration_ms: 109.3485
+  type: 'test'
+  ...
+# Subtest: tournament.js: frozen expanded behavior contracts
+ok 7 - tournament.js: frozen expanded behavior contracts
+  ---
+  duration_ms: 341.52331
+  type: 'test'
+  ...
+# Subtest: visual.js: frozen expanded behavior contracts
+ok 8 - visual.js: frozen expanded behavior contracts
+  ---
+  duration_ms: 104.927774
+  type: 'test'
+  ...
+# Subtest: engine.js: finite browser initialization and public API smoke contract
+ok 9 - engine.js: finite browser initialization and public API smoke contract
+  ---
+  duration_ms: 14.523597
+  type: 'test'
+  ...
+# Subtest: bitboard.js: finite browser initialization and public API smoke contract
+ok 10 - bitboard.js: finite browser initialization and public API smoke contract
+  ---
+  duration_ms: 8.326858
+  type: 'test'
+  ...
+# Subtest: advanced.js: finite browser initialization and public API smoke contract
+ok 11 - advanced.js: finite browser initialization and public API smoke contract
+  ---
+  duration_ms: 53.735562
+  type: 'test'
+  ...
+# Subtest: tactical.js: finite browser initialization and public API smoke contract
+ok 12 - tactical.js: finite browser initialization and public API smoke contract
+  ---
+  duration_ms: 26.319438
+  type: 'test'
+  ...
+# Subtest: studio.js: finite browser initialization and public API smoke contract
+ok 13 - studio.js: finite browser initialization and public API smoke contract
+  ---
+  duration_ms: 50.930301
+  type: 'test'
+  ...
+# Subtest: academy.js: finite browser initialization and public API smoke contract
+ok 14 - academy.js: finite browser initialization and public API smoke contract
+  ---
+  duration_ms: 22.096616
+  type: 'test'
+  ...
+# Subtest: tournament.js: finite browser initialization and public API smoke contract
+ok 15 - tournament.js: finite browser initialization and public API smoke contract
+  ---
+  duration_ms: 140.027074
+  type: 'test'
+  ...
+# Subtest: visual.js: finite browser initialization and public API smoke contract
+ok 16 - visual.js: finite browser initialization and public API smoke contract
+  ---
+  duration_ms: 78.753413
+  type: 'test'
+  ...
+# Subtest: rules: all winning lines and exact-depth budget endpoints, both colors
+ok 17 - rules: all winning lines and exact-depth budget endpoints, both colors
+  ---
+  duration_ms: 56.356791
+  type: 'test'
+  ...
+# Subtest: advanced: maximum table size, depth-eight budget and forced mate scores
+ok 18 - advanced: maximum table size, depth-eight budget and forced mate scores
+  ---
+  duration_ms: 240.331779
+  type: 'test'
+  ...
+# Subtest: tactical: exact defensive distances, highest horizon and both sides
+ok 19 - tactical: exact defensive distances, highest horizon and both sides
+  ---
+  duration_ms: 1504.671658
+  type: 'test'
+  ...
+# Subtest: studio: codec exact size, option caps, forged puzzle metadata and worker source
+ok 20 - studio: codec exact size, option caps, forged puzzle metadata and worker source
+  ---
+  duration_ms: 4.001617
+  type: 'test'
+  ...
+# Subtest: academy: exact storage limit, successful empty storage and retry persistence
+ok 21 - academy: exact storage limit, successful empty storage and retry persistence
+  ---
+  duration_ms: 7.821489
+  type: 'test'
+  ...
+# Subtest: tournament: zero/all win Elo, real clock deltas, tactic labels, bounds and seeded openings
+ok 22 - tournament: zero/all win Elo, real clock deltas, tactic labels, bounds and seeded openings
+  ---
+  duration_ms: 18.894335
+  type: 'test'
+  ...
+# Subtest: visual exact animation timer and audio envelope contract
+ok 23 - visual exact animation timer and audio envelope contract
+  ---
+  duration_ms: 25.737538
+  type: 'test'
+  ...
+# Subtest: visual preview and sound fallback exact entry conditions
+ok 24 - visual preview and sound fallback exact entry conditions
+  ---
+  duration_ms: 2.042079
+  type: 'test'
+  ...
+# Subtest: visual visible no-animation fallback and no-audio safety
+ok 25 - visual visible no-animation fallback and no-audio safety
+  ---
+  duration_ms: 1.175901
+  type: 'test'
+  ...
+# Subtest: advanced internal mate encoding, exact-bound retention and terminal-child score contracts
+ok 26 - advanced internal mate encoding, exact-bound retention and terminal-child score contracts
+  ---
+  duration_ms: 59.77535
+  type: 'test'
+  ...
+# Subtest: tactical internal defender distances are max-plus-one across every legal unique defense
+ok 27 - tactical internal defender distances are max-plus-one across every legal unique defense
+  ---
+  duration_ms: 414.32796
+  type: 'test'
+  ...
+# Subtest: studio rejects excessive depth even with tiny budget
+ok 28 - studio rejects excessive depth even with tiny budget
+  ---
+  duration_ms: 24.953292
+  type: 'test'
+  ...
+# Subtest: tournament exact time-boundary decisions, nonzero clock origin, progress totals and invalid reports
+ok 29 - tournament exact time-boundary decisions, nonzero clock origin, progress totals and invalid reports
+  ---
+  duration_ms: 156.385967
+  type: 'test'
+  ...
+# Subtest: tournament bounded constant-clock search, opening generation and complete worker dependencies
+ok 30 - tournament bounded constant-clock search, opening generation and complete worker dependencies
+  ---
+  duration_ms: 143.752815
+  type: 'test'
+  ...
+1..30
+# tests 30
+# suites 0
+# pass 30
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 6745.596278

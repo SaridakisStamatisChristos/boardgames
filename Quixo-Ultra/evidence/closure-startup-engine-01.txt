@@ -1,0 +1,43 @@
+TAP version 13
+# Subtest: rules module initializes its finite geometry within the startup bound
+not ok 1 - rules module initializes its finite geometry within the startup bound
+  ---
+  duration_ms: 647.908003
+  type: 'test'
+  location: '/tmp/tmpowph6suk/mutation-startup.test.js:4:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Got unwanted exception.
+    Actual message: "Script execution timed out after 500ms"
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  actual:
+  error: 'Script execution timed out after 500ms'
+  stack: |-
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    /tmp/tmpowph6suk/mutation-startup.test.js:6:24
+    getActual (node:assert:531:5)
+    Function.doesNotThrow (node:assert:697:32)
+    TestContext.<anonymous> (/tmp/tmpowph6suk/mutation-startup.test.js:6:4)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  operator: 'doesNotThrow'
+  stack: |-
+    TestContext.<anonymous> (/tmp/tmpowph6suk/mutation-startup.test.js:6:4)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 0
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 771.246756

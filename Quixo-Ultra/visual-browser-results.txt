@@ -1,0 +1,1 @@
+Visual Chromium: hover/focus preview, exact push overlay, input lock, undo/reset, speed/resize, AI sequencing, puzzle defense interruption, workspace switch, reduced motion, sound activation and disabled previews passed.

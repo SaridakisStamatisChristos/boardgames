@@ -1,0 +1,32 @@
+.FFF
+======================================================================
+FAIL: test_fail_closed (__main__.Packaging.test_fail_closed) (fault='inline-script')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/Quixo-Ultra-v1.0.1/packaging_test.py", line 24, in test_fail_closed
+    with self.assertRaises((ValueError,FileNotFoundError)): bundle(root)
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (<class 'ValueError'>, <class 'FileNotFoundError'>) not raised
+
+======================================================================
+FAIL: test_fail_closed (__main__.Packaging.test_fail_closed) (fault='remote-image')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/Quixo-Ultra-v1.0.1/packaging_test.py", line 24, in test_fail_closed
+    with self.assertRaises((ValueError,FileNotFoundError)): bundle(root)
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (<class 'ValueError'>, <class 'FileNotFoundError'>) not raised
+
+======================================================================
+FAIL: test_fail_closed (__main__.Packaging.test_fail_closed) (fault='remote-css')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/Quixo-Ultra-v1.0.1/packaging_test.py", line 24, in test_fail_closed
+    with self.assertRaises((ValueError,FileNotFoundError)): bundle(root)
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (<class 'ValueError'>, <class 'FileNotFoundError'>) not raised
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.033s
+
+FAILED (failures=3)

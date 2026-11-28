@@ -1,0 +1,31 @@
+app.js:1 corner arrows detected
+app.js:2 undo side detected
+app.js:3 stale callback survived
+app.js:4 worker response closed survived
+app.js:5 worker score detected
+app.js:6 worker node cap detected
+app.js:7 dispose worker detected
+app.js:8 dispose URL detected
+studio-ui.js:1 rank duplicate action detected
+studio-ui.js:2 proof count detected
+studio-ui.js:3 shorter distance detected
+studio-ui.js:4 false terminal detected
+studio-ui.js:5 valid proof refused detected
+studio-ui.js:6 export proof detected
+studio-ui.js:7 stale rank callback survived
+studio-ui.js:8 studio release URL detected
+tournament-ui.js:1 wrong color detected
+tournament-ui.js:2 missing timeout detected
+tournament-ui.js:3 wrong timeout duration detected
+tournament-ui.js:4 watchdog refresh detected
+tournament-ui.js:5 watchdog cleanup detected
+tournament-ui.js:6 watchdog previous timer detected
+tournament-ui.js:7 forged timing detected
+tournament-ui.js:8 tactics node cap detected
+tournament-ui.js:9 stale progress detected
+tournament-ui.js:10 valid progress refused detected
+tournament-ui.js:11 cancel release detected
+tournament-ui.js:12 cancel guard detected
+tournament-ui.js:13 valid report refused detected
+tournament-ui.js:14 final game list missing detected
+{'detected': 27, 'survived': 3}

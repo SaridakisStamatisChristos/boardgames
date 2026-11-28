@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: immediate win must precede ordinary moves even with one node
+ok 1 - immediate win must precede ordinary moves even with one node
+  ---
+  duration_ms: 6.25145
+  type: 'test'
+  ...
+# Subtest: first ply completes without recursing past the requested horizon
+ok 2 - first ply completes without recursing past the requested horizon
+  ---
+  duration_ms: 2.542892
+  type: 'test'
+  ...
+# Subtest: root terminal loss is scored negatively, not as a win
+ok 3 - root terminal loss is scored negatively, not as a win
+  ---
+  duration_ms: 3.209351
+  type: 'test'
+  ...
+# Subtest: engine.js initializes finite geometry within the startup bound
+ok 4 - engine.js initializes finite geometry within the startup bound
+  ---
+  duration_ms: 3.461214
+  type: 'test'
+  ...
+# Subtest: bitboard.js initializes finite geometry within the startup bound
+ok 5 - bitboard.js initializes finite geometry within the startup bound
+  ---
+  duration_ms: 1.954223
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 110.220038

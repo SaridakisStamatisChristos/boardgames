@@ -1,0 +1,76 @@
+TAP version 13
+# Subtest: terminal starting positions are adjudicated by previous mover, not reported unresolved
+ok 1 - terminal starting positions are adjudicated by previous mover, not reported unresolved
+  ---
+  duration_ms: 1.824138
+  type: 'test'
+  ...
+# Subtest: summary rejects duplicate colors, missing colors and invalid outcomes instead of fabricating pairs
+ok 2 - summary rejects duplicate colors, missing colors and invalid outcomes instead of fabricating pairs
+  ---
+  duration_ms: 6.428484
+  type: 'test'
+  ...
+# Subtest: all public AI search backends reject unsafe integer budgets
+ok 3 - all public AI search backends reject unsafe integer budgets
+  ---
+  duration_ms: 0.812824
+  type: 'test'
+  ...
+# Subtest: seeded openings replay, nonterminal, unique under symmetry, no immediate wins for either player
+ok 4 - seeded openings replay, nonterminal, unique under symmetry, no immediate wins for either player
+  ---
+  duration_ms: 11.021544
+  type: 'test'
+  ...
+# Subtest: paired match replay, budget and final state, deterministic outcomes excluding time
+ok 5 - paired match replay, budget and final state, deterministic outcomes excluding time
+  ---
+  duration_ms: 187.762233
+  type: 'test'
+  ...
+# Subtest: self-play color pairing and unresolved classification
+ok 6 - self-play color pairing and unresolved classification
+  ---
+  duration_ms: 3.490358
+  type: 'test'
+  ...
+# Subtest: summary accounting, paired bootstrap and Elo boundaries
+ok 7 - summary accounting, paired bootstrap and Elo boundaries
+  ---
+  duration_ms: 1.539369
+  type: 'test'
+  ...
+# Subtest: invalid configurations refused
+ok 8 - invalid configurations refused
+  ---
+  duration_ms: 0.409978
+  type: 'test'
+  ...
+# Subtest: time mode reports overshoot and depth mode retains legal moves
+ok 9 - time mode reports overshoot and depth mode retains legal moves
+  ---
+  duration_ms: 0.820796
+  type: 'test'
+  ...
+# Subtest: all ablations agree with independent array engine at fixed depth
+ok 10 - all ablations agree with independent array engine at fixed depth
+  ---
+  duration_ms: 83.300173
+  type: 'test'
+  ...
+# Subtest: tactical benchmark reports correct exact first action and total per catalog
+ok 11 - tactical benchmark reports correct exact first action and total per catalog
+  ---
+  duration_ms: 12.75075
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 373.388705

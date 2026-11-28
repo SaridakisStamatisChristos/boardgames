@@ -1,0 +1,2 @@
+# Preserve source-pinned evidence and standalone bundle bytes.
+* -text -filter -ident

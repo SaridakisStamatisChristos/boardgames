@@ -1,0 +1,403 @@
+>>> /opt/pyvenv/bin/python build.py --check
+Standalone bundle matches source byte-for-byte
+>>> /opt/pyvenv/bin/python packaging_test.py
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.021s
+
+OK
+>>> node --test --experimental-test-coverage --test-coverage-include=engine.js --test-coverage-include=bitboard.js --test-coverage-include=advanced.js --test-coverage-include=tactical.js --test-coverage-include=studio.js --test-coverage-include=academy.js --test-coverage-include=tournament.js --test-coverage-lines=95 --test-coverage-branches=95 --test-coverage-functions=95 academy.test.js advanced.test.js audit.test.js bitboard.test.js engine.test.js release.test.js studio.test.js tactical.test.js tournament.test.js visual.test.js
+TAP version 13
+# Verified defense edges: 1429
+# { defenseSearches: 1962, maxNodes: 24770 }
+# Subtest: all 132 puzzles: reachable, unique action, shortest forced win, independent array proof
+ok 1 - all 132 puzzles: reachable, unique action, shortest forced win, independent array proof
+  ---
+  duration_ms: 3628.114089
+  type: 'test'
+  ...
+# Subtest: all defenses of every accepted winning move preserve a proof within remaining horizon
+ok 2 - all defenses of every accepted winning move preserve a proof within remaining horizon
+  ---
+  duration_ms: 361.095161
+  type: 'test'
+  ...
+# Subtest: canonical keys invariant under every rotation, reflection and color inversion
+ok 3 - canonical keys invariant under every rotation, reflection and color inversion
+  ---
+  duration_ms: 50.57051
+  type: 'test'
+  ...
+# Subtest: persistent completion, duplicate marking, foreign catalog keys and merged sequential writers
+ok 4 - persistent completion, duplicate marking, foreign catalog keys and merged sequential writers
+  ---
+  duration_ms: 0.762779
+  type: 'test'
+  ...
+# Subtest: malformed, unsupported and blocked storage never prevent play
+ok 5 - malformed, unsupported and blocked storage never prevent play
+  ---
+  duration_ms: 0.331539
+  type: 'test'
+  ...
+# Subtest: all first moves of multi-turn puzzles have a conclusive interactive defense within UI budget
+ok 6 - all first moves of multi-turn puzzles have a conclusive interactive defense within UI budget
+  ---
+  duration_ms: 4283.93063
+  type: 'test'
+  ...
+# { unprunedComparisons: 72 }
+# { ablationComparisons: 216 }
+# { symmetryChecks: 1920 }
+# Subtest: advanced scores and selected moves match independent unpruned minimax
+ok 7 - advanced scores and selected moves match independent unpruned minimax
+  ---
+  duration_ms: 4999.61196
+  type: 'test'
+  ...
+# Subtest: exact depth scores match v0.3 across cache sizes, PVS, symmetry and ordering ablations
+ok 8 - exact depth scores match v0.3 across cache sizes, PVS, symmetry and ordering ablations
+  ---
+  duration_ms: 9129.718467
+  type: 'test'
+  ...
+# Subtest: canonical state invariant across D4 and color exchange
+ok 9 - canonical state invariant across D4 and color exchange
+  ---
+  duration_ms: 16.492158
+  type: 'test'
+  ...
+# Subtest: tiny budgets, malformed options, terminal board, deterministic output
+ok 10 - tiny budgets, malformed options, terminal board, deterministic output
+  ---
+  duration_ms: 20.074755
+  type: 'test'
+  ...
+# Subtest: worker code exactly matches Node search
+ok 11 - worker code exactly matches Node search
+  ---
+  duration_ms: 1248.533932
+  type: 'test'
+  ...
+# { boards: 4096, edges: 109236, symmetries: 13640 }
+# { cacheComparisons: 240 }
+# { tacticalRootActions: 1772 }
+# Subtest: adversarial property: 4096 ternary positions, complete transitions, symmetry and conservation
+ok 12 - adversarial property: 4096 ternary positions, complete transitions, symmetry and conservation
+  ---
+  duration_ms: 2798.387932
+  type: 'test'
+  ...
+# Subtest: adversarial property: budgets, forced loss and cache replacement on sampled independent positions
+ok 13 - adversarial property: budgets, forced loss and cache replacement on sampled independent positions
+  ---
+  duration_ms: 22780.041917
+  type: 'test'
+  ...
+# Subtest: adversarial property: exact tactical outcomes, both roles, bounded unknown
+ok 14 - adversarial property: exact tactical outcomes, both roles, bounded unknown
+  ---
+  duration_ms: 902.971316
+  type: 'test'
+  ...
+# Subtest: adversarial boundaries: input types, sparse boards, terminal ordering, catalog and frozen geometry
+ok 15 - adversarial boundaries: input types, sparse boards, terminal ordering, catalog and frozen geometry
+  ---
+  duration_ms: 7.388993
+  type: 'test'
+  ...
+# Subtest: additional service boundaries: worker exports, terminal proofs and defensive selectors
+ok 16 - additional service boundaries: worker exports, terminal proofs and defensive selectors
+  ---
+  duration_ms: 2.735831
+  type: 'test'
+  ...
+# Subtest: tournament service boundaries: terminal input, no games, partial pairs, time cap and deterministic clock
+ok 17 - tournament service boundaries: terminal input, no games, partial pairs, time cap and deterministic clock
+  ---
+  duration_ms: 7.957659
+  type: 'test'
+  ...
+# { reachableStates: 9825, legalTransitions: 275607 }
+# { aiComparisons: 192 }
+# { tacticalComparisons: 360 }
+# Subtest: all transitions, winners and evaluations over 200 reachable games
+ok 18 - all transitions, winners and evaluations over 200 reachable games
+  ---
+  duration_ms: 3424.633023
+  type: 'test'
+  ...
+# Subtest: arbitrary ternary boards, both colors, terminal boards and high bit
+ok 19 - arbitrary ternary boards, both colors, terminal boards and high bit
+  ---
+  duration_ms: 1250.203579
+  type: 'test'
+  ...
+# Subtest: exact integer keys are injective on sampled disjoint masks
+ok 20 - exact integer keys are injective on sampled disjoint masks
+  ---
+  duration_ms: 104.721183
+  type: 'test'
+  ...
+# Subtest: bitboard AI matches complete reference result including node budget and tie-breaking
+ok 21 - bitboard AI matches complete reference result including node budget and tie-breaking
+  ---
+  duration_ms: 5520.394108
+  type: 'test'
+  ...
+# Subtest: tactical parity across attacker roles, horizons and budget limits
+ok 22 - tactical parity across attacker roles, horizons and budget limits
+  ---
+  duration_ms: 1047.338922
+  type: 'test'
+  ...
+# Subtest: bad inputs rejected; path geometry cannot be mutated
+ok 23 - bad inputs rejected; path geometry cannot be mutated
+  ---
+  duration_ms: 0.822899
+  type: 'test'
+  ...
+# Subtest: worker implementation exactly matches Node optimized implementation
+ok 24 - worker implementation exactly matches Node optimized implementation
+  ---
+  duration_ms: 39.574434
+  type: 'test'
+  ...
+# Subtest: 44 opening moves, no duplicates, 2 at corners and 3 at other edge cells
+ok 25 - 44 opening moves, no duplicates, 2 at corners and 3 at other edge cells
+  ---
+  duration_ms: 1.653491
+  type: 'test'
+  ...
+# Subtest: invalid inputs and illegal choices are rejected
+ok 26 - invalid inputs and illegal choices are rejected
+  ---
+  duration_ms: 0.472723
+  type: 'test'
+  ...
+# Subtest: partial row shift preserves all untouched cells
+ok 27 - partial row shift preserves all untouched cells
+  ---
+  duration_ms: 0.790791
+  type: 'test'
+  ...
+# Subtest: all 12 winning lines and simultaneous lines
+ok 28 - all 12 winning lines and simultaneous lines
+  ---
+  duration_ms: 0.886105
+  type: 'test'
+  ...
+# Subtest: simultaneous lines produced by an actual legal push
+ok 29 - simultaneous lines produced by an actual legal push
+  ---
+  duration_ms: 0.135554
+  type: 'test'
+  ...
+# Subtest: seeded differential: all legal moves across 100 games
+ok 30 - seeded differential: all legal moves across 100 games
+  ---
+  duration_ms: 1627.454541
+  type: 'test'
+  ...
+# Subtest: AI takes immediate win, obeys budget, and returns legal move
+ok 31 - AI takes immediate win, obeys budget, and returns legal move
+  ---
+  duration_ms: 36.677179
+  type: 'test'
+  ...
+# Subtest: alpha-beta agrees with unpruned minimax on seeded positions
+ok 32 - alpha-beta agrees with unpruned minimax on seeded positions
+  ---
+  duration_ms: 127.717856
+  type: 'test'
+  ...
+# Subtest: worker engine is identical to Node engine
+ok 33 - worker engine is identical to Node engine
+  ---
+  duration_ms: 28.629544
+  type: 'test'
+  ...
+# Subtest: public option boundaries and terminal rejection across backends
+ok 34 - public option boundaries and terminal rejection across backends
+  ---
+  duration_ms: 2.780249
+  type: 'test'
+  ...
+# Subtest: exact optimal attack and delay actions agree with exhaustive root records
+ok 35 - exact optimal attack and delay actions agree with exhaustive root records
+  ---
+  duration_ms: 639.982441
+  type: 'test'
+  ...
+# Subtest: tournament browser worker export, zero seed, short and terminal time searches
+ok 36 - tournament browser worker export, zero seed, short and terminal time searches
+  ---
+  duration_ms: 20.715341
+  type: 'test'
+  ...
+# Subtest: opening generator survives rejected and duplicate openings with a deep seed
+ok 37 - opening generator survives rejected and duplicate openings with a deep seed
+  ---
+  duration_ms: 45.554625
+  type: 'test'
+  ...
+# Subtest: terminal child scoring and time-control stopping conditions
+ok 38 - terminal child scoring and time-control stopping conditions
+  ---
+  duration_ms: 4.757788
+  type: 'test'
+  ...
+# Subtest: exhausted opening space refuses to publish a partial catalog
+ok 39 - exhausted opening space refuses to publish a partial catalog
+  ---
+  duration_ms: 12038.959217
+  type: 'test'
+  ...
+(node:24527) ExperimentalWarning: glob is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+# root-score/PV comparisons: 1023
+# Subtest: strict position codec, sparse arrays, no mutation
+ok 40 - strict position codec, sparse arrays, no mutation
+  ---
+  duration_ms: 3.61754
+  type: 'test'
+  ...
+# Subtest: every root action has exact common-depth score and legal minimax PV
+ok 41 - every root action has exact common-depth score and legal minimax PV
+  ---
+  duration_ms: 4611.230684
+  type: 'test'
+  ...
+# Subtest: budgets, invalid options and terminal positions
+ok 42 - budgets, invalid options and terminal positions
+  ---
+  duration_ms: 1.032426
+  type: 'test'
+  ...
+# Subtest: all 132 custom puzzles verified, shorter and ambiguous refused, forged metadata ignored
+ok 43 - all 132 custom puzzles verified, shorter and ambiguous refused, forged metadata ignored
+  ---
+  duration_ms: 498.59521
+  type: 'test'
+  ...
+# Subtest: worker source and main service agree
+ok 44 - worker source and main service agree
+  ---
+  duration_ms: 7.980383
+  type: 'test'
+  ...
+# Subtest: all 12 puzzles are reachable and unique; all first moves checked independently
+ok 45 - all 12 puzzles are reachable and unique; all first moves checked independently
+  ---
+  duration_ms: 296.530527
+  type: 'test'
+  ...
+# Subtest: all eight board symmetries and both colors preserve puzzle proofs
+ok 46 - all eight board symmetries and both colors preserve puzzle proofs
+  ---
+  duration_ms: 90.001016
+  type: 'test'
+  ...
+# Subtest: every defense of a three-ply puzzle retains a proven immediate win
+ok 47 - every defense of a three-ply puzzle retains a proven immediate win
+  ---
+  duration_ms: 6.858934
+  type: 'test'
+  ...
+# Subtest: budget exhaustion is unknown, not false; horizon and terminal semantics
+ok 48 - budget exhaustion is unknown, not false; horizon and terminal semantics
+  ---
+  duration_ms: 0.490519
+  type: 'test'
+  ...
+# Subtest: seeded arbitrary legal positions and both attacker roles agree with reference
+ok 49 - seeded arbitrary legal positions and both attacker roles agree with reference
+  ---
+  duration_ms: 4452.23784
+  type: 'test'
+  ...
+# Subtest: seeded openings replay, nonterminal, unique under symmetry, no immediate wins for either player
+ok 50 - seeded openings replay, nonterminal, unique under symmetry, no immediate wins for either player
+  ---
+  duration_ms: 12.435224
+  type: 'test'
+  ...
+# Subtest: paired match replay, budget and final state, deterministic outcomes excluding time
+ok 51 - paired match replay, budget and final state, deterministic outcomes excluding time
+  ---
+  duration_ms: 755.538132
+  type: 'test'
+  ...
+# Subtest: self-play color pairing and unresolved classification
+ok 52 - self-play color pairing and unresolved classification
+  ---
+  duration_ms: 15.419379
+  type: 'test'
+  ...
+# Subtest: summary accounting, paired bootstrap and Elo boundaries
+ok 53 - summary accounting, paired bootstrap and Elo boundaries
+  ---
+  duration_ms: 1.882656
+  type: 'test'
+  ...
+# Subtest: invalid configurations refused
+ok 54 - invalid configurations refused
+  ---
+  duration_ms: 0.508986
+  type: 'test'
+  ...
+# Subtest: time mode reports overshoot and depth mode retains legal moves
+ok 55 - time mode reports overshoot and depth mode retains legal moves
+  ---
+  duration_ms: 3.124407
+  type: 'test'
+  ...
+# Subtest: all ablations agree with independent array engine at fixed depth
+ok 56 - all ablations agree with independent array engine at fixed depth
+  ---
+  duration_ms: 246.3643
+  type: 'test'
+  ...
+# Subtest: tactical benchmark reports correct exact first action and total per catalog
+ok 57 - tactical benchmark reports correct exact first action and total per catalog
+  ---
+  duration_ms: 43.083126
+  type: 'test'
+  ...
+# Subtest: visual motion describes all 44 geometric moves without mutating state
+ok 58 - visual motion describes all 44 geometric moves without mutating state
+  ---
+  duration_ms: 3.718943
+  type: 'test'
+  ...
+# Subtest: invalid empty or singleton visual path is refused
+ok 59 - invalid empty or singleton visual path is refused
+  ---
+  duration_ms: 0.250087
+  type: 'test'
+  ...
+1..59
+# tests 59
+# suites 0
+# pass 59
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 30216.442639
+# start of coverage report
+# --------------------------------------------------------------
+# file          | line % | branch % | funcs % | uncovered lines
+# --------------------------------------------------------------
+# academy.js    | 100.00 |    97.44 |  100.00 | 
+# advanced.js   | 100.00 |    95.10 |  100.00 | 
+# bitboard.js   | 100.00 |    97.28 |  100.00 | 
+# engine.js     | 100.00 |    97.37 |  100.00 | 
+# studio.js     | 100.00 |    94.00 |  100.00 | 
+# tactical.js   | 100.00 |    96.34 |  100.00 | 
+# tournament.js | 100.00 |    93.16 |  100.00 | 
+# --------------------------------------------------------------
+# all files     | 100.00 |    95.69 |  100.00 | 
+# --------------------------------------------------------------
+# end of coverage report
+Requested verification gates passed.

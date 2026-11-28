@@ -1,0 +1,96 @@
+name: Quixo Ultra CI
+on:
+  push:
+    branches: [main, 'feature/quixo-ultra-*']
+    paths: ['Quixo-Ultra/**', '.github/workflows/quixo-ultra.yml']
+  pull_request:
+    paths: ['Quixo-Ultra/**', '.github/workflows/quixo-ultra.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: quixo-ultra-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  core:
+    name: Core and process cleanup (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: Quixo-Ultra
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python verify_release.py --mutations
+      - run: python verify_inherited_mutation.py
+      - run: python bounded_process_test.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quixo-core-${{ matrix.os }}
+          path: |
+            Quixo-Ultra/evidence/final-core.txt
+            Quixo-Ultra/evidence/final-coverage.json
+            Quixo-Ultra/mutation-results.json
+  chromium:
+    name: Chromium regression, protocol and heap
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: Quixo-Ultra
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install playwright==1.57.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python build.py --check
+      - run: python browser_regression.py
+      - run: python ui_protocol_test.py --output evidence/ui-protocol-final.json
+      - run: python ui_double_fault.py
+      - run: python browser_heap_test.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quixo-chromium
+          path: |
+            Quixo-Ultra/evidence/browser-regression-chromium.json
+            Quixo-Ultra/evidence/ui-protocol-final.json
+            Quixo-Ultra/evidence/ui-double-fault.json
+            Quixo-Ultra/evidence/heap.json
+            Quixo-Ultra/screenshots/
+  native-matrix:
+    name: Three browser engines and native persistence
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: Quixo-Ultra
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install playwright==1.57.0
+      - run: python -m playwright install --with-deps chromium firefox webkit
+      - run: python build.py --check
+      - run: python browser_matrix_test.py
+        env:
+          QUIXO_REQUIRE_ALL_BROWSERS: '1'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quixo-native-matrix
+          path: Quixo-Ultra/evidence/browser-matrix.json

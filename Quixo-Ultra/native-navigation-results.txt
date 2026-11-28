@@ -1,0 +1,3 @@
+Chromium direct file navigation: net::ERR_BLOCKED_BY_ADMINISTRATOR.
+Chromium loopback HTTP navigation: net::ERR_BLOCKED_BY_ADMINISTRATOR.
+Native origin storage reload not certified. Loaded HTML and injected storage-compatible tests are not equivalent to real-origin persistence.

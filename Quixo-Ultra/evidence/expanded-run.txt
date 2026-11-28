@@ -1,0 +1,29 @@
+25 {'killed': 19, 'survived': 3, 'runtime-error': 3}
+50 {'killed': 34, 'survived': 6, 'runtime-error': 8, 'timeout': 2}
+75 {'killed': 49, 'survived': 7, 'runtime-error': 15, 'timeout': 4}
+100 {'killed': 64, 'survived': 7, 'runtime-error': 21, 'timeout': 8}
+125 {'killed': 85, 'survived': 9, 'runtime-error': 22, 'timeout': 9}
+150 {'killed': 109, 'survived': 10, 'runtime-error': 22, 'timeout': 9}
+175 {'killed': 131, 'survived': 11, 'runtime-error': 22, 'timeout': 11}
+200 {'killed': 154, 'survived': 11, 'runtime-error': 22, 'timeout': 13}
+225 {'killed': 176, 'survived': 11, 'runtime-error': 22, 'timeout': 16}
+250 {'killed': 196, 'survived': 14, 'runtime-error': 22, 'timeout': 18}
+275 {'killed': 213, 'survived': 19, 'runtime-error': 25, 'timeout': 18}
+300 {'killed': 237, 'survived': 19, 'runtime-error': 26, 'timeout': 18}
+325 {'killed': 260, 'survived': 21, 'runtime-error': 26, 'timeout': 18}
+350 {'killed': 282, 'survived': 23, 'runtime-error': 27, 'timeout': 18}
+375 {'killed': 304, 'survived': 26, 'runtime-error': 27, 'timeout': 18}
+400 {'killed': 325, 'survived': 29, 'runtime-error': 28, 'timeout': 18}
+425 {'killed': 348, 'survived': 29, 'runtime-error': 30, 'timeout': 18}
+450 {'killed': 368, 'survived': 33, 'runtime-error': 31, 'timeout': 18}
+475 {'killed': 387, 'survived': 36, 'runtime-error': 33, 'timeout': 19}
+500 {'killed': 408, 'survived': 39, 'runtime-error': 34, 'timeout': 19}
+525 {'killed': 423, 'survived': 47, 'runtime-error': 36, 'timeout': 19}
+550 {'killed': 439, 'survived': 53, 'runtime-error': 37, 'timeout': 21}
+575 {'killed': 454, 'survived': 59, 'runtime-error': 39, 'timeout': 23}
+600 {'killed': 473, 'survived': 63, 'runtime-error': 41, 'timeout': 23}
+625 {'killed': 490, 'survived': 70, 'runtime-error': 41, 'timeout': 24}
+650 {'killed': 504, 'survived': 79, 'runtime-error': 41, 'timeout': 26}
+675 {'killed': 524, 'survived': 83, 'runtime-error': 41, 'timeout': 27}
+700 {'killed': 527, 'survived': 103, 'runtime-error': 42, 'timeout': 28}
+{'killed': 528, 'survived': 111, 'runtime-error': 43, 'timeout': 28}

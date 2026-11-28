@@ -1,0 +1,131 @@
+{
+  "selected": 128,
+  "killed": 119,
+  "rawSurvivors": 9,
+  "equivalenceReviewed": 9,
+  "unresolved": 0,
+  "rawKillRate": 0.9296875,
+  "adjustedKillRate": 1.0,
+  "isolatedTimeoutReplays": 6,
+  "equivalentIds": [
+    "academy-01",
+    "academy-14",
+    "advanced-13",
+    "bitboard-10",
+    "bitboard-16",
+    "engine-02",
+    "tactical-01",
+    "tactical-15",
+    "tactical-16"
+  ],
+  "scope": "fixed 128-mutant sample; proof scope pinned to source hashes"
+}
+{
+  "total": 838,
+  "detected": 811,
+  "equivalent": 27,
+  "unresolved": 0,
+  "rawRate": 0.9677804295942721,
+  "adjustedRate": 1.0,
+  "original": {
+    "selected": 128,
+    "killed": 119,
+    "rawSurvivors": 9,
+    "equivalenceReviewed": 9,
+    "unresolved": 0,
+    "rawKillRate": 0.9296875,
+    "adjustedKillRate": 1.0,
+    "isolatedTimeoutReplays": 6,
+    "equivalentIds": [
+      "academy-01",
+      "academy-14",
+      "advanced-13",
+      "bitboard-10",
+      "bitboard-16",
+      "engine-02",
+      "tactical-01",
+      "tactical-15",
+      "tactical-16"
+    ],
+    "scope": "fixed 128-mutant sample; proof scope pinned to source hashes"
+  },
+  "expandedStages": [
+    {
+      "killed": 528,
+      "survived": 111,
+      "runtime-error": 43,
+      "timeout": 28
+    },
+    {
+      "killed": 632,
+      "inconclusive": 19,
+      "survived": 53,
+      "timeout": 6
+    },
+    {
+      "killed": 682,
+      "survived": 25,
+      "inconclusive": 1,
+      "timeout": 2
+    },
+    {
+      "killed": 692,
+      "survived": 18
+    }
+  ],
+  "byModule": {
+    "engine.js": {
+      "detected": 105,
+      "equivalent": 4
+    },
+    "bitboard.js": {
+      "detected": 143,
+      "equivalent": 4
+    },
+    "advanced.js": {
+      "detected": 160,
+      "equivalent": 8
+    },
+    "tactical.js": {
+      "detected": 69,
+      "equivalent": 4
+    },
+    "studio.js": {
+      "detected": 84
+    },
+    "academy.js": {
+      "detected": 28,
+      "equivalent": 3
+    },
+    "tournament.js": {
+      "detected": 174,
+      "equivalent": 4
+    },
+    "visual.js": {
+      "detected": 48
+    }
+  },
+  "expandedEquivalentIds": [
+    "expanded-academy-24",
+    "expanded-advanced-111",
+    "expanded-advanced-131",
+    "expanded-advanced-138",
+    "expanded-advanced-153",
+    "expanded-advanced-27",
+    "expanded-advanced-48",
+    "expanded-advanced-54",
+    "expanded-bitboard-27",
+    "expanded-bitboard-88",
+    "expanded-engine-59",
+    "expanded-engine-60",
+    "expanded-engine-68",
+    "expanded-tactical-67",
+    "expanded-tournament-106",
+    "expanded-tournament-171",
+    "expanded-tournament-27",
+    "expanded-tournament-57"
+  ],
+  "scope": "exact generated inventory across eight modules; analytical equivalence under source-pinned documented domain; not arbitrary mutant classes or all application JS"
+}
+
+Historical 838-candidate evidence validated; current measured production sources unchanged. Changed controllers require separate current evidence.

@@ -1,0 +1,98 @@
+[
+  {
+    "file": "engine.js",
+    "previous_sha256": "58b3295cbb913d614b3e3148db802166f16a7b852b999ff81b7c843ba58a2653",
+    "current_sha256": "15db700f00dd9264a7c295c265287fb89771145177bffd9ed05979e6d55c04ee",
+    "changed": true
+  },
+  {
+    "file": "bitboard.js",
+    "previous_sha256": "4b681305a9dcefb677b06dfc870953d53349502d2711e72d5503107b4a7bc585",
+    "current_sha256": "1f3ea5a9b13c8369e721e3d70d5bb3beb999e9853913fed0cb17a3a4d26477a9",
+    "changed": true
+  },
+  {
+    "file": "advanced.js",
+    "previous_sha256": "15bea82a294c70cef74adad27916866ef2f632278687871647586276f1489401",
+    "current_sha256": "111f2a5229ef60f42d675108d5f7cfe862378b6c4581d687f80eeea4c5180ac0",
+    "changed": true
+  },
+  {
+    "file": "tactical.js",
+    "previous_sha256": "a16eff111fbe6605e511ed9d015513f2baad6e7b78ff0bd5a90c929f85d35875",
+    "current_sha256": "a16eff111fbe6605e511ed9d015513f2baad6e7b78ff0bd5a90c929f85d35875",
+    "changed": false
+  },
+  {
+    "file": "studio.js",
+    "previous_sha256": "4b7c0d1cb20da6a141c4c6e5551b896dd8b1ee47594dfac4875d532dd5eebefa",
+    "current_sha256": "4b7c0d1cb20da6a141c4c6e5551b896dd8b1ee47594dfac4875d532dd5eebefa",
+    "changed": false
+  },
+  {
+    "file": "academy.js",
+    "previous_sha256": "f0909ac54614ebafb7b073adc8237fbef137666f47f550d77649b5a020234358",
+    "current_sha256": "f0909ac54614ebafb7b073adc8237fbef137666f47f550d77649b5a020234358",
+    "changed": false
+  },
+  {
+    "file": "puzzles.js",
+    "previous_sha256": "e8c570ccdb45246a02a5d898080be5ab48649dd066a8461638740330622b3ee4",
+    "current_sha256": "e8c570ccdb45246a02a5d898080be5ab48649dd066a8461638740330622b3ee4",
+    "changed": false
+  },
+  {
+    "file": "visual.js",
+    "previous_sha256": "6bc2d918ab427cb14a38b37cd8795667fbe385b1e3ac36cc2e3771df19627814",
+    "current_sha256": "6bc2d918ab427cb14a38b37cd8795667fbe385b1e3ac36cc2e3771df19627814",
+    "changed": false
+  },
+  {
+    "file": "app.js",
+    "previous_sha256": "6862410c2501fe8c4301b01e7780947d27bd9c59108063ea8297cdc9cdd9faa7",
+    "current_sha256": "6862410c2501fe8c4301b01e7780947d27bd9c59108063ea8297cdc9cdd9faa7",
+    "changed": false
+  },
+  {
+    "file": "studio-ui.js",
+    "previous_sha256": "99f080e907d74c6e101227c38c2aa868682ba516ab07f9261681807af77d591b",
+    "current_sha256": "d18e453b255f4b458622ca2f10fe4be243dffc999f762d85c1417c0abae5ec3a",
+    "changed": true
+  },
+  {
+    "file": "tournament.js",
+    "previous_sha256": "5511c25c82c0a177e1cd2c64ed50ec8fef1ac5cf7d21797a40435f966112cb88",
+    "current_sha256": "993fba488bacc2a8014e2968a93aec09652f17e4a41de735460597e0583c33e9",
+    "changed": true
+  },
+  {
+    "file": "tournament-ui.js",
+    "previous_sha256": "74e23b10d9c3dbdf0f3ee9e89923af7a2a6be4d4d4654235d54d24c45dbe0148",
+    "current_sha256": "e3ba73f19e54d26d660c9e5e6865b3dd1d42a11110090d83a0dbf5f51ef5a352",
+    "changed": true
+  },
+  {
+    "file": "build.py",
+    "previous_sha256": "db10276fd615273572c83c0363aa38e4dbda84af7b4df214c4a3b52490e82039",
+    "current_sha256": "c0ce1c6ae3c9661027039e6643ebdb3995084d500ce4df11fecfcfbfa4d93b62",
+    "changed": true
+  },
+  {
+    "file": "index.html",
+    "previous_sha256": "881c7b31377e471662a94c3c7340796926d4539bef392b6877b2ea5dcb29c45e",
+    "current_sha256": "23def9585f6bca528df21aea620fef8750cdec54a912da01a56be32d777426b5",
+    "changed": true
+  },
+  {
+    "file": "mutation-audit.py",
+    "previous_sha256": "8721cdbddce0276f98b4bfebc1093a28bcd452906402e7d4447a4d7191759285",
+    "current_sha256": "04121c12b0761bd29a9eb98b9ef30785f56537f0d98faa10d72dee9c498ebe7c",
+    "changed": true
+  },
+  {
+    "file": "verify_release.py",
+    "previous_sha256": "ad935b6ff1048c1e17bf671fc52499669c69ca6aacff7b62a5a91a4aae2b68d7",
+    "current_sha256": "41a59e2583404ffbea7a629fa877ef788db33761b4e5cdf4884c89933dd64d0f",
+    "changed": true
+  }
+]

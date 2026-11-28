@@ -1,0 +1,219 @@
+>>> /opt/pyvenv/bin/python build.py --check
+Standalone bundle matches source byte-for-byte
+>>> /opt/pyvenv/bin/python packaging_test.py
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.029s
+
+OK
+>>> node --test --experimental-test-coverage --test-coverage-include=engine.js --test-coverage-include=bitboard.js --test-coverage-include=advanced.js --test-coverage-include=tactical.js --test-coverage-include=studio.js --test-coverage-include=academy.js --test-coverage-include=tournament.js --test-coverage-lines=95 --test-coverage-branches=95 --test-coverage-functions=95 academy.test.js advanced.test.js audit.test.js bitboard.test.js engine.test.js release.test.js repair-pass1.test.js studio.test.js tactical.test.js tournament.test.js visual.test.js
+TAP version 13
+# Verified defense edges: 1429
+# { defenseSearches: 1962, maxNodes: 24770 }
+# Subtest: all 132 puzzles: reachable, unique action, shortest forced win, independent array proof
+ok 1 - all 132 puzzles: reachable, unique action, shortest forced win, independent array proof
+  ---
+  duration_ms: 4392.078299
+  type: 'test'
+  ...
+# Subtest: all defenses of every accepted winning move preserve a proof within remaining horizon
+ok 2 - all defenses of every accepted winning move preserve a proof within remaining horizon
+  ---
+  duration_ms: 459.820035
+  type: 'test'
+  ...
+# Subtest: canonical keys invariant under every rotation, reflection and color inversion
+ok 3 - canonical keys invariant under every rotation, reflection and color inversion
+  ---
+  duration_ms: 58.423733
+  type: 'test'
+  ...
+# Subtest: persistent completion, duplicate marking, foreign catalog keys and merged sequential writers
+ok 4 - persistent completion, duplicate marking, foreign catalog keys and merged sequential writers
+  ---
+  duration_ms: 0.933395
+  type: 'test'
+  ...
+# Subtest: malformed, unsupported and blocked storage never prevent play
+ok 5 - malformed, unsupported and blocked storage never prevent play
+  ---
+  duration_ms: 0.42469
+  type: 'test'
+  ...
+# Subtest: all first moves of multi-turn puzzles have a conclusive interactive defense within UI budget
+ok 6 - all first moves of multi-turn puzzles have a conclusive interactive defense within UI budget
+  ---
+  duration_ms: 4955.379415
+  type: 'test'
+  ...
+# { unprunedComparisons: 72 }
+# { ablationComparisons: 216 }
+# { symmetryChecks: 1920 }
+# Subtest: advanced scores and selected moves match independent unpruned minimax
+ok 7 - advanced scores and selected moves match independent unpruned minimax
+  ---
+  duration_ms: 6280.617255
+  type: 'test'
+  ...
+# Subtest: exact depth scores match v0.3 across cache sizes, PVS, symmetry and ordering ablations
+ok 8 - exact depth scores match v0.3 across cache sizes, PVS, symmetry and ordering ablations
+  ---
+  duration_ms: 10074.417394
+  type: 'test'
+  ...
+# Subtest: canonical state invariant across D4 and color exchange
+ok 9 - canonical state invariant across D4 and color exchange
+  ---
+  duration_ms: 16.58949
+  type: 'test'
+  ...
+# Subtest: tiny budgets, malformed options, terminal board, deterministic output
+ok 10 - tiny budgets, malformed options, terminal board, deterministic output
+  ---
+  duration_ms: 19.117318
+  type: 'test'
+  ...
+# Subtest: worker code exactly matches Node search
+ok 11 - worker code exactly matches Node search
+  ---
+  duration_ms: 1254.656589
+  type: 'test'
+  ...
+# { boards: 4096, edges: 109236, symmetries: 13640 }
+# { cacheComparisons: 240 }
+# { tacticalRootActions: 1772 }
+# Subtest: adversarial property: 4096 ternary positions, complete transitions, symmetry and conservation
+ok 12 - adversarial property: 4096 ternary positions, complete transitions, symmetry and conservation
+  ---
+  duration_ms: 3452.78202
+  type: 'test'
+  ...
+# Subtest: adversarial property: budgets, forced loss and cache replacement on sampled independent positions
+ok 13 - adversarial property: budgets, forced loss and cache replacement on sampled independent positions
+  ---
+  duration_ms: 24152.586339
+  type: 'test'
+  ...
+# Subtest: adversarial property: exact tactical outcomes, both roles, bounded unknown
+ok 14 - adversarial property: exact tactical outcomes, both roles, bounded unknown
+  ---
+  duration_ms: 872.959496
+  type: 'test'
+  ...
+# Subtest: adversarial boundaries: input types, sparse boards, terminal ordering, catalog and frozen geometry
+ok 15 - adversarial boundaries: input types, sparse boards, terminal ordering, catalog and frozen geometry
+  ---
+  duration_ms: 7.445567
+  type: 'test'
+  ...
+# Subtest: additional service boundaries: worker exports, terminal proofs and defensive selectors
+ok 16 - additional service boundaries: worker exports, terminal proofs and defensive selectors
+  ---
+  duration_ms: 2.675741
+  type: 'test'
+  ...
+# Subtest: tournament service boundaries: terminal input, no games, partial pairs, time cap and deterministic clock
+ok 17 - tournament service boundaries: terminal input, no games, partial pairs, time cap and deterministic clock
+  ---
+  duration_ms: 7.744196
+  type: 'test'
+  ...
+# { reachableStates: 9825, legalTransitions: 275607 }
+# { aiComparisons: 192 }
+# { tacticalComparisons: 360 }
+# Subtest: all transitions, winners and evaluations over 200 reachable games
+ok 18 - all transitions, winners and evaluations over 200 reachable games
+  ---
+  duration_ms: 3525.393908
+  type: 'test'
+  ...
+# Subtest: arbitrary ternary boards, both colors, terminal boards and high bit
+ok 19 - arbitrary ternary boards, both colors, terminal boards and high bit
+  ---
+  duration_ms: 1289.85128
+  type: 'test'
+  ...
+# Subtest: exact integer keys are injective on sampled disjoint masks
+ok 20 - exact integer keys are injective on sampled disjoint masks
+  ---
+  duration_ms: 107.798391
+  type: 'test'
+  ...
+# Subtest: bitboard AI matches complete reference result including node budget and tie-breaking
+ok 21 - bitboard AI matches complete reference result including node budget and tie-breaking
+  ---
+  duration_ms: 5556.629643
+  type: 'test'
+  ...
+# Subtest: tactical parity across attacker roles, horizons and budget limits
+ok 22 - tactical parity across attacker roles, horizons and budget limits
+  ---
+  duration_ms: 1007.231836
+  type: 'test'
+  ...
+# Subtest: bad inputs rejected; path geometry cannot be mutated
+ok 23 - bad inputs rejected; path geometry cannot be mutated
+  ---
+  duration_ms: 0.800566
+  type: 'test'
+  ...
+# Subtest: worker implementation exactly matches Node optimized implementation
+ok 24 - worker implementation exactly matches Node optimized implementation
+  ---
+  duration_ms: 39.055472
+  type: 'test'
+  ...
+# Subtest: 44 opening moves, no duplicates, 2 at corners and 3 at other edge cells
+ok 25 - 44 opening moves, no duplicates, 2 at corners and 3 at other edge cells
+  ---
+  duration_ms: 1.69308
+  type: 'test'
+  ...
+# Subtest: invalid inputs and illegal choices are rejected
+ok 26 - invalid inputs and illegal choices are rejected
+  ---
+  duration_ms: 0.450639
+  type: 'test'
+  ...
+# Subtest: partial row shift preserves all untouched cells
+ok 27 - partial row shift preserves all untouched cells
+  ---
+  duration_ms: 0.744942
+  type: 'test'
+  ...
+# Subtest: all 12 winning lines and simultaneous lines
+ok 28 - all 12 winning lines and simultaneous lines
+  ---
+  duration_ms: 0.868658
+  type: 'test'
+  ...
+# Subtest: simultaneous lines produced by an actual legal push
+ok 29 - simultaneous lines produced by an actual legal push
+  ---
+  duration_ms: 0.134773
+  type: 'test'
+  ...
+# Subtest: seeded differential: all legal moves across 100 games
+ok 30 - seeded differential: all legal moves across 100 games
+  ---
+  duration_ms: 1605.811568
+  type: 'test'
+  ...
+# Subtest: AI takes immediate win, obeys budget, and returns legal move
+ok 31 - AI takes immediate win, obeys budget, and returns legal move
+  ---
+  duration_ms: 37.429164
+  type: 'test'
+  ...
+# Subtest: alpha-beta agrees with unpruned minimax on seeded positions
+ok 32 - alpha-beta agrees with unpruned minimax on seeded positions
+  ---
+  duration_ms: 127.212054
+  type: 'test'
+  ...
+# Subtest: worker engine is identical to Node engine
+ok 33 - worker engine is identical to Node engine
+  ---
+  duration_ms: 30.207074
+  type: 'test'
+  ...

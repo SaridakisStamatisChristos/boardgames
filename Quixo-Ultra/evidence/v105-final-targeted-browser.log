@@ -1,0 +1,8 @@
+=== browser_tournament_test.py
+Tournament browser suite: match, export, tactics, malformed inputs, cancellation, tab isolation, blocked worker, mobile passed
+=== browser_pass2_test.py
+Pass 2: malformed result, corrupted replay, malformed progress, valid report, truncated and misordered PV recovery passed.
+=== browser_release_test.py
+750 injected cancellations across game, studio and tournament: no outstanding resources or duplicate releases; 10 real AI jobs completed after stress.
+=== browser_repair_test.py
+Repair cases: invalid AI/studio results, null message and silent-worker watchdog recovery, tournament message rejection and 50 resource-lifecycle cycles passed.

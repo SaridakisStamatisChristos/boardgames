@@ -1,0 +1,22 @@
+{
+  "selected": 128,
+  "killed": 119,
+  "rawSurvivors": 9,
+  "equivalenceReviewed": 9,
+  "unresolved": 0,
+  "rawKillRate": 0.9296875,
+  "adjustedKillRate": 1.0,
+  "isolatedTimeoutReplays": 6,
+  "equivalentIds": [
+    "academy-01",
+    "academy-14",
+    "advanced-13",
+    "bitboard-10",
+    "bitboard-16",
+    "engine-02",
+    "tactical-01",
+    "tactical-15",
+    "tactical-16"
+  ],
+  "scope": "fixed 128-mutant sample; proof scope pinned to source hashes"
+}

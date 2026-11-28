@@ -1,0 +1,21 @@
+=== browser_test.py ===
+Chromium: local turns, AI, undo, hint, reset, symbol switch, mobile width and error checks passed.
+exit=0
+=== browser_adversarial_test.py ===
+Adversarial Chromium: keyboard, hint, real worker lifecycle, stale completion after undo/reset/difficulty switch, construction/runtime fallback passed.
+exit=0
+=== browser_puzzle_test.py ===
+Puzzle Chromium: 32 challenges solved, failed, undone and reset; 12 advanced, all original; serialized progress re-open (storage stub), duplicate completion, tier filtering, next unsolved and blocked storage passed.
+exit=0
+=== browser_studio_test.py ===
+Chromium studio: editor, import/export, ranked PV, board exploration/back, custom proof, stale worker, cancellation, fallback, game preservation, mobile width passed.
+exit=0
+=== browser_visual_test.py ===
+Visual Chromium: hover/focus preview, exact push overlay, input lock, undo/reset, speed/resize, AI sequencing, puzzle defense interruption, workspace switch, reduced motion, sound activation and disabled previews passed.
+exit=0
+=== browser_tournament_test.py ===
+Tournament browser suite: match, export, tactics, malformed inputs, cancellation, tab isolation, blocked worker, mobile passed
+exit=0
+=== browser_repair_test.py ===
+Repair cases: invalid AI/studio results, null message and silent-worker watchdog recovery, tournament message rejection and 50 resource-lifecycle cycles passed.
+exit=0

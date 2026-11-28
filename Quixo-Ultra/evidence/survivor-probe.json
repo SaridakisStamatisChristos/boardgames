@@ -1,0 +1,170 @@
+[
+  {
+    "id": "engine-02",
+    "file": "engine.js",
+    "baseline": "dd15938f59cf31099210baa8c80a3018d130410685e5c3f6db780b1f979267d4",
+    "mutant": "dd15938f59cf31099210baa8c80a3018d130410685e5c3f6db780b1f979267d4",
+    "status": "same-on-probe"
+  },
+  {
+    "id": "bitboard-10",
+    "file": "bitboard.js",
+    "baseline": "dd15938f59cf31099210baa8c80a3018d130410685e5c3f6db780b1f979267d4",
+    "mutant": "dd15938f59cf31099210baa8c80a3018d130410685e5c3f6db780b1f979267d4",
+    "status": "same-on-probe"
+  },
+  {
+    "id": "bitboard-15",
+    "file": "bitboard.js",
+    "baseline": "dd15938f59cf31099210baa8c80a3018d130410685e5c3f6db780b1f979267d4",
+    "mutant": "dd15938f59cf31099210baa8c80a3018d130410685e5c3f6db780b1f979267d4",
+    "status": "same-on-probe"
+  },
+  {
+    "id": "bitboard-16",
+    "file": "bitboard.js",
+    "baseline": "dd15938f59cf31099210baa8c80a3018d130410685e5c3f6db780b1f979267d4",
+    "mutant": "dd15938f59cf31099210baa8c80a3018d130410685e5c3f6db780b1f979267d4",
+    "status": "same-on-probe"
+  },
+  {
+    "id": "advanced-03",
+    "file": "advanced.js",
+    "baseline": "2206f7e63663dc8031e7292fe4f88566f7f697e12f2702907baaba4994c92ded",
+    "mutant": "52a4d7e36487f9e1f4bd8bf1ece626354ba7f9be0e88070c620ad64d544d1fcf",
+    "status": "different"
+  },
+  {
+    "id": "advanced-04",
+    "file": "advanced.js",
+    "baseline": "2206f7e63663dc8031e7292fe4f88566f7f697e12f2702907baaba4994c92ded",
+    "mutant": "680b62fe8522842105d3805b25c5f1a561bc1aac196d432fe2bb91536365d7c9",
+    "status": "different"
+  },
+  {
+    "id": "advanced-08",
+    "file": "advanced.js",
+    "baseline": "2206f7e63663dc8031e7292fe4f88566f7f697e12f2702907baaba4994c92ded",
+    "mutant": "ec844d1205a95138d0f67236898bb305b709f73edfbca7f60f9b8035efec0967",
+    "status": "different"
+  },
+  {
+    "id": "advanced-09",
+    "file": "advanced.js",
+    "baseline": "2206f7e63663dc8031e7292fe4f88566f7f697e12f2702907baaba4994c92ded",
+    "mutant": "ff3e698e88209b6f19445e6eb4abe5a32e5e32975727ce3970b1fc5d49186969",
+    "status": "different"
+  },
+  {
+    "id": "advanced-10",
+    "file": "advanced.js",
+    "baseline": "2206f7e63663dc8031e7292fe4f88566f7f697e12f2702907baaba4994c92ded",
+    "mutant": "8e5a3013eaf5f217f6a2697515023fcaf86dcaf8a96277027805eac12988b24a",
+    "status": "different"
+  },
+  {
+    "id": "advanced-13",
+    "file": "advanced.js",
+    "baseline": "2206f7e63663dc8031e7292fe4f88566f7f697e12f2702907baaba4994c92ded",
+    "mutant": "2206f7e63663dc8031e7292fe4f88566f7f697e12f2702907baaba4994c92ded",
+    "status": "same-on-probe"
+  },
+  {
+    "id": "advanced-16",
+    "file": "advanced.js",
+    "baseline": "2206f7e63663dc8031e7292fe4f88566f7f697e12f2702907baaba4994c92ded",
+    "mutant": "54127daaf3b51cdf4d3d513593f9024e5f30669cbbbe6d515d45d8896a0a0caf",
+    "status": "different"
+  },
+  {
+    "id": "tactical-01",
+    "file": "tactical.js",
+    "baseline": "a3dbfe33f9141e016c812aefc530d0ad207b169feda77822b025cce258c909e1",
+    "mutant": "a3dbfe33f9141e016c812aefc530d0ad207b169feda77822b025cce258c909e1",
+    "status": "same-on-probe"
+  },
+  {
+    "id": "tactical-05",
+    "file": "tactical.js",
+    "baseline": "a3dbfe33f9141e016c812aefc530d0ad207b169feda77822b025cce258c909e1",
+    "mutant": "5789147beb340384cad7685551be0da23e15fa2dd5dcc82e8b3a1d575ed30e1c",
+    "status": "different"
+  },
+  {
+    "id": "tactical-15",
+    "file": "tactical.js",
+    "baseline": "a3dbfe33f9141e016c812aefc530d0ad207b169feda77822b025cce258c909e1",
+    "mutant": "a3dbfe33f9141e016c812aefc530d0ad207b169feda77822b025cce258c909e1",
+    "status": "same-on-probe"
+  },
+  {
+    "id": "tactical-16",
+    "file": "tactical.js",
+    "baseline": "a3dbfe33f9141e016c812aefc530d0ad207b169feda77822b025cce258c909e1",
+    "mutant": "a3dbfe33f9141e016c812aefc530d0ad207b169feda77822b025cce258c909e1",
+    "status": "same-on-probe"
+  },
+  {
+    "id": "studio-03",
+    "file": "studio.js",
+    "baseline": "01e0e3bdf7d3075815e4a6399face1cf2b457267b1b00d60d76bca2f002b7b68",
+    "mutant": "5453f1cb465f0d3ca705e6d8d230ae165eb31883137beacfa0edb6848bc71c9a",
+    "status": "different"
+  },
+  {
+    "id": "studio-05",
+    "file": "studio.js",
+    "baseline": "01e0e3bdf7d3075815e4a6399face1cf2b457267b1b00d60d76bca2f002b7b68",
+    "mutant": "802d6acf90ab77ab056a96a1f911c265e8668e0846ace9df4bc3b245b52f461b",
+    "status": "different"
+  },
+  {
+    "id": "studio-08",
+    "file": "studio.js",
+    "baseline": "01e0e3bdf7d3075815e4a6399face1cf2b457267b1b00d60d76bca2f002b7b68",
+    "mutant": "46cb655864dc302baa6f9c5e31ed489d7ac6f79818968719be8298cb3e9b72b6",
+    "status": "different"
+  },
+  {
+    "id": "studio-12",
+    "file": "studio.js",
+    "baseline": "01e0e3bdf7d3075815e4a6399face1cf2b457267b1b00d60d76bca2f002b7b68",
+    "mutant": "46cb655864dc302baa6f9c5e31ed489d7ac6f79818968719be8298cb3e9b72b6",
+    "status": "different"
+  },
+  {
+    "id": "academy-01",
+    "file": "academy.js",
+    "baseline": "1e3386318f664258da0a9bad38a1baf1854ccbf294204a18523aff37e6f54ee0",
+    "mutant": "1e3386318f664258da0a9bad38a1baf1854ccbf294204a18523aff37e6f54ee0",
+    "status": "same-on-probe"
+  },
+  {
+    "id": "academy-14",
+    "file": "academy.js",
+    "baseline": "1e3386318f664258da0a9bad38a1baf1854ccbf294204a18523aff37e6f54ee0",
+    "mutant": "1e3386318f664258da0a9bad38a1baf1854ccbf294204a18523aff37e6f54ee0",
+    "status": "same-on-probe"
+  },
+  {
+    "id": "tournament-05",
+    "file": "tournament.js",
+    "baseline": "a35cd2b507c41431c6cb0dc78ff62fe6a034b32e1f470f7473ae1785538016b4",
+    "mutant": "5869276b5616c72d5c4e493a2d0e29af6c3edfb63dd04914c191951868a847e1",
+    "status": "different"
+  },
+  {
+    "id": "tournament-11",
+    "file": "tournament.js",
+    "baseline": "a35cd2b507c41431c6cb0dc78ff62fe6a034b32e1f470f7473ae1785538016b4",
+    "mutant": "629891cce0d25cc82ad01c99b98a15afc8706854af286cb919ab4b342a3d1d61",
+    "status": "different"
+  },
+  {
+    "id": "tournament-13",
+    "file": "tournament.js",
+    "baseline": "a35cd2b507c41431c6cb0dc78ff62fe6a034b32e1f470f7473ae1785538016b4",
+    "mutant": "f8e25ea49e67c59f9989f0d3f9f145de11382c3ca02c1fffaa4e4b75269044cd",
+    "status": "different"
+  }
+]

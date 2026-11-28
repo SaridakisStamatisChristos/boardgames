@@ -1,0 +1,9 @@
+=== browser_studio_test.py ===
+Chromium studio: editor, import/export, ranked PV, board exploration/back, custom proof, stale worker, cancellation, fallback, game preservation, mobile width passed.
+EXIT=0
+=== browser_visual_test.py ===
+Visual Chromium: hover/focus preview, exact push overlay, input lock, undo/reset, speed/resize, AI sequencing, puzzle defense interruption, workspace switch, reduced motion, sound activation and disabled previews passed.
+EXIT=0
+=== browser_tournament_test.py ===
+Tournament browser suite: match, export, tactics, malformed inputs, cancellation, tab isolation, blocked worker, mobile passed
+EXIT=0

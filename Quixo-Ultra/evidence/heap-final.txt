@@ -1,0 +1,70 @@
+{
+  "baseline": {
+    "usedSize": 1277592,
+    "totalSize": 1835008,
+    "embedderHeapUsedSize": 1224664,
+    "backingStorageSize": 68333,
+    "documents": 1,
+    "nodes": 1582,
+    "jsEventListeners": 79
+  },
+  "samples": [
+    {
+      "usedSize": 1310820,
+      "totalSize": 2097152,
+      "embedderHeapUsedSize": 1230536,
+      "backingStorageSize": 68333,
+      "documents": 1,
+      "nodes": 1582,
+      "jsEventListeners": 79
+    },
+    {
+      "usedSize": 1312640,
+      "totalSize": 2097152,
+      "embedderHeapUsedSize": 1233464,
+      "backingStorageSize": 68333,
+      "documents": 1,
+      "nodes": 1582,
+      "jsEventListeners": 79
+    },
+    {
+      "usedSize": 1313036,
+      "totalSize": 2097152,
+      "embedderHeapUsedSize": 1236888,
+      "backingStorageSize": 68333,
+      "documents": 1,
+      "nodes": 1582,
+      "jsEventListeners": 79
+    },
+    {
+      "usedSize": 1318540,
+      "totalSize": 2097152,
+      "embedderHeapUsedSize": 1240312,
+      "backingStorageSize": 68333,
+      "documents": 1,
+      "nodes": 1582,
+      "jsEventListeners": 79
+    },
+    {
+      "usedSize": 1318628,
+      "totalSize": 2097152,
+      "embedderHeapUsedSize": 1245760,
+      "backingStorageSize": 68333,
+      "documents": 1,
+      "nodes": 1582,
+      "jsEventListeners": 79
+    }
+  ],
+  "delta": 41036,
+  "peakDelta": 41036,
+  "limit": 1048576,
+  "cycles": 180,
+  "warmup": 24,
+  "resources": {
+    "created": 215,
+    "revoked": 215,
+    "live": 0
+  },
+  "browser": "144.0.7559.96",
+  "scope": "renderer isolate after explicit GC; not total browser RSS or individual worker heaps"
+}

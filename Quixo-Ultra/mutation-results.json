@@ -1,0 +1,178 @@
+[
+  {
+    "id": "rules-simultaneous",
+    "source": "engine.js",
+    "pattern": "all 12 winning lines",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: all 12 winning lines and simultaneous lines\nnot ok 1 - all 12 winning lines and simultaneous lines\n  ---\n  duration_ms: 7.342505\n  type: 'test'\n  location: '/tmp/quixo-mut-1mbry_xe/engine.test.js:9:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly equal:\n    \n    1 !== 2\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: 2\n  actual: 1\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/quixo-mut-1mbry_xe/engine.test.js:9:501)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 136.890723\n"
+  },
+  {
+    "id": "rules-diagonal",
+    "source": "engine.js",
+    "pattern": "all 12 winning lines",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: all 12 winning lines and simultaneous lines\nnot ok 1 - all 12 winning lines and simultaneous lines\n  ---\n  duration_ms: 7.045453\n  type: 'test'\n  location: '/tmp/quixo-mut-zt6owxt1/engine.test.js:9:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly equal:\n    \n    0 !== 1\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: 1\n  actual: 0\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/quixo-mut-zt6owxt1/engine.test.js:9:311)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 133.577041\n"
+  },
+  {
+    "id": "rules-enemy-selection",
+    "source": "engine.js",
+    "pattern": "invalid inputs",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: invalid inputs and illegal choices are rejected\nnot ok 1 - invalid inputs and illegal choices are rejected\n  ---\n  duration_ms: 2.79358\n  type: 'test'\n  location: '/tmp/quixo-mut-hpq44kmf/engine.test.js:7:1'\n  failureType: 'testCodeFailure'\n  error: 'Missing expected exception.'\n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  operator: 'throws'\n  stack: |-\n    TestContext.<anonymous> (/tmp/quixo-mut-hpq44kmf/engine.test.js:7:175)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 90.260158\n"
+  },
+  {
+    "id": "rules-shift",
+    "source": "engine.js",
+    "pattern": "partial row shift",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: partial row shift preserves all untouched cells\nnot ok 1 - partial row shift preserves all untouched cells\n  ---\n  duration_ms: 4.391825\n  type: 'test'\n  location: '/tmp/quixo-mut-6g1dt_tf/engine.test.js:8:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly deep-equal:\n    + actual - expected\n    \n      [\n        1,\n    -   1,\n        2,\n    +   0,\n        1,\n        2\n      ]\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected:\n    0: 1\n    1: 1\n    2: 2\n    3: 1\n    4: 2\n  actual:\n    0: 1\n    1: 2\n    2: 0\n    3: 1\n    4: 2\n  operator: 'deepStrictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/quixo-mut-6g1dt_tf/engine.test.js:8:134)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 96.348964\n"
+  },
+  {
+    "id": "rules-turn",
+    "source": "engine.js",
+    "pattern": "partial row shift",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: partial row shift preserves all untouched cells\nnot ok 1 - partial row shift preserves all untouched cells\n  ---\n  duration_ms: 3.974441\n  type: 'test'\n  location: '/tmp/quixo-mut-5zejar5a/engine.test.js:8:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly equal:\n    \n    1 !== 2\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: 2\n  actual: 1\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/quixo-mut-5zejar5a/engine.test.js:8:216)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 115.232396\n"
+  },
+  {
+    "id": "bits-diagonal",
+    "source": "bitboard.js",
+    "pattern": "4096 ternary",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: adversarial property: 4096 ternary positions, complete transitions, symmetry and conservation\nnot ok 1 - adversarial property: 4096 ternary positions, complete transitions, symmetry and conservation\n  ---\n  duration_ms: 40.866758\n  type: 'test'\n  location: '/tmp/quixo-mut-lpbeopig/audit.test.js:11:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly deep-equal:\n    + actual - expected\n    ... Skipped lines\n    \n      {\n        board: [\n          0,\n          0,\n          2,\n    ...\n        turn: 2,\n    +   winner: 2\n    -   winner: 0\n      }\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected:\n    board:\n      0: 0\n      1: 0\n      2: 2\n      3: 0\n      4: 0\n      5: 0\n      6: 1\n      7: 0\n      8: 2\n      9: 0\n      10: 0\n      11: 0\n      12: 2\n      13: 1\n      14: 1\n      15: 1\n      16: 2\n      17: 1\n      18: 0\n      19: 2\n      20: 2\n      21: 2\n      22: 1\n      23: 1\n      24: 1\n    winner: 0\n    turn: 2\n    path:\n      0: 10\n      1: 11\n      2: 12\n      3: 13\n      4: 14\n  actual:\n    board:\n      0: 0\n      1: 0\n      2: 2\n      3: 0\n      4: 0\n      5: 0\n      6: 1\n      7: 0\n      8: 2\n      9: 0\n      10: 0\n      11: 0\n      12: 2\n      13: 1\n      14: 1\n      15: 1\n      16: 2\n      17: 1\n      18: 0\n      19: 2\n      20: 2\n      21: 2\n      22: 1\n      23: 1\n      24: 1\n    winner: 2\n    turn: 2\n    path:\n      0: 10\n      1: 11\n      2: 12\n      3: 13\n      4: 14\n  operator: 'deepStrictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/quixo-mut-lpbeopig/audit.test.js:11:585)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 177.761696\n"
+  },
+  {
+    "id": "bits-insert",
+    "source": "bitboard.js",
+    "pattern": "4096 ternary",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: adversarial property: 4096 ternary positions, complete transitions, symmetry and conservation\nnot ok 1 - adversarial property: 4096 ternary positions, complete transitions, symmetry and conservation\n  ---\n  duration_ms: 6.133018\n  type: 'test'\n  location: '/tmp/quixo-mut-oqsn586i/audit.test.js:11:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly deep-equal:\n    + actual - expected\n    \n      {\n        board: [\n          0,\n          1,\n          1,\n          2,\n    +     0,\n    -     1,\n          2,\n          0,\n          0,\n          1,\n          0,\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected:\n    board:\n      0: 0\n      1: 1\n      2: 1\n      3: 2\n      4: 1\n      5: 2\n      6: 0\n      7: 0\n      8: 1\n      9: 0\n      10: 0\n      11: 1\n      12: 1\n      13: 0\n      14: 1\n      15: 2\n      16: 0\n      17: 2\n      18: 0\n      19: 0\n      20: 2\n      21: 0\n      22: 1\n      23: 2\n      24: 2\n    winner: 0\n    turn: 2\n    path:\n      0: 0\n      1: 1\n      2: 2\n      3: 3\n      4: 4\n  actual:\n    board:\n      0: 0\n      1: 1\n      2: 1\n      3: 2\n      4: 0\n      5: 2\n      6: 0\n      7: 0\n      8: 1\n      9: 0\n      10: 0\n      11: 1\n      12: 1\n      13: 0\n      14: 1\n      15: 2\n      16: 0\n      17: 2\n      18: 0\n      19: 0\n      20: 2\n      21: 0\n      22: 1\n      23: 2\n      24: 2\n    winner: 0\n    turn: 2\n    path:\n      0: 0\n      1: 1\n      2: 2\n      3: 3\n      4: 4\n  operator: 'deepStrictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/quixo-mut-oqsn586i/audit.test.js:11:585)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 131.991422\n"
+  },
+  {
+    "id": "bits-key",
+    "source": "bitboard.js",
+    "pattern": "key",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: exact integer keys are injective on sampled disjoint masks\nnot ok 1 - exact integer keys are injective on sampled disjoint masks\n  ---\n  duration_ms: 24.654748\n  type: 'test'\n  location: '/tmp/quixo-mut-u9xcom9n/bitboard.test.js:6:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly equal:\n    + actual - expected\n    \n    + '1111210222220111201012222'\n    - '1121220222220221201022212'\n         ^\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: '1121220222220221201022212'\n  actual: '1111210222220111201012222'\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/quixo-mut-u9xcom9n/bitboard.test.js:6:242)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 155.034226\n"
+  },
+  {
+    "id": "bits-enemy",
+    "source": "bitboard.js",
+    "pattern": "4096 ternary",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: adversarial property: 4096 ternary positions, complete transitions, symmetry and conservation\nnot ok 1 - adversarial property: 4096 ternary positions, complete transitions, symmetry and conservation\n  ---\n  duration_ms: 6.544194\n  type: 'test'\n  location: '/tmp/quixo-mut-a8bzqz_9/audit.test.js:11:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly deep-equal:\n    + actual - expected\n    ... Skipped lines\n    \n      [\n        '0:20',\n        '0:4',\n        '10:0',\n        '10:14',\n    ...\n        '14:4',\n    +   '15:0',\n    +   '15:19',\n    +   '15:20',\n        '19:15',\n        '19:24',\n        '19:4',\n        '1:0',\n        '1:21',\n        '1:4',\n    +   '20:0',\n    +   '20:24',\n        '21:1',\n        '21:20',\n        '21:24',\n        '22:2',\n        '22:20',\n        '22:24',\n    +   '23:20',\n    +   '23:24',\n    +   '23:3',\n    +   '24:20',\n    +   '24:4',\n        '2:0',\n        '2:22',\n        '2:4',\n        '3:0',\n        '3:23',\n        '3:4',\n    +   '4:0',\n    +   '4:24',\n    +   '5:0',\n    +   '5:20',\n    +   '5:9',\n        '9:24',\n        '9:4',\n        '9:5'\n      ]\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected:\n    0: '0:20'\n    1: '0:4'\n    2: '10:0'\n    3: '10:14'\n    4: '10:20'\n    5: '14:10'\n    6: '14:24'\n    7: '14:4'\n    8: '19:15'\n    9: '19:24'\n    10: '19:4'\n    11: '1:0'\n    12: '1:21'\n    13: '1:4'\n    14: '21:1'\n    15: '21:20'\n    16: '21:24'\n    17: '22:2'\n    18: '22:20'\n    19: '22:24'\n    20: '2:0'\n    21: '2:22'\n    22: '2:4'\n    23: '3:0'\n    24: '3:23'\n    25: '3:4'\n    26: '9:24'\n    27: '9:4'\n    28: '9:5'\n  actual:\n    0: '0:20'\n    1: '0:4'\n    2: '10:0'\n    3: '10:14'\n    4: '10:20'\n    5: '14:10'\n    6: '14:24'\n    7: '14:4'\n    8: '15:0'\n    9: '15:19'\n    10: '15:20'\n    11: '19:15'\n    12: '19:24'\n    13: '19:4'\n    14: '1:0'\n    15: '1:21'\n    16: '1:4'\n    17: '20:0'\n    18: '20:24'\n    19: '21:1'\n    20: '21:20'\n    21: '21:24'\n    22: '22:2'\n    23: '22:20'\n    24: '22:24'\n    25: '23:20'\n    26: '23:24'\n    27: '23:3'\n    28: '24:20'\n    29: '24:4'\n    30: '2:0'\n    31: '2:22'\n    32: '2:4'\n    33: '3:0'\n    34: '3:23'\n    35: '3:4'\n    36: '4:0'\n    37: '4:24'\n    38: '5:0'\n    39: '5:20'\n    40: '5:9'\n    41: '9:24'\n    42: '9:4'\n    43: '9:5'\n  operator: 'deepStrictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/quixo-mut-a8bzqz_9/audit.test.js:11:345)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 116.641286\n"
+  },
+  {
+    "id": "advanced-budget",
+    "source": "advanced.js",
+    "pattern": "tiny budgets",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: tiny budgets, malformed options, terminal board, deterministic output\nnot ok 1 - tiny budgets, malformed options, terminal board, deterministic output\n  ---\n  duration_ms: 36.287083\n  type: 'test'\n  location: '/tmp/quixo-mut-k8era2u0/advanced.test.js:10:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    The expression evaluated to a falsy value:\n    \n      a.ok(r.nodes<=budget)\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: true\n  actual: false\n  operator: '=='\n  stack: |-\n    TestContext.<anonymous> (/tmp/quixo-mut-k8era2u0/advanced.test.js:10:215)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 151.907237\n"
+  },
+  {
+    "id": "advanced-tt-bound",
+    "source": "advanced.js",
+    "pattern": "exact depth scores",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: exact depth scores match v0.3 across cache sizes, PVS, symmetry and ordering ablations\nnot ok 1 - exact depth scores match v0.3 across cache sizes, PVS, symmetry and ordering ablations\n  ---\n  duration_ms: 227.507972\n  type: 'test'\n  location: '/tmp/quixo-mut-oj1ajuo3/advanced.test.js:8:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly equal:\n    \n    -14 !== -16\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: -16\n  actual: -14\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/quixo-mut-oj1ajuo3/advanced.test.js:8:389)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 324.250265\n"
+  },
+  {
+    "id": "advanced-symmetry",
+    "source": "advanced.js",
+    "pattern": "canonical state",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: canonical state invariant across D4 and color exchange\nnot ok 1 - canonical state invariant across D4 and color exchange\n  ---\n  duration_ms: 61.27439\n  type: 'test'\n  location: '/tmp/quixo-mut-9klolp5a/advanced.test.js:9:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly equal:\n    \n    134217728 !== 4\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: 4\n  actual: 134217728\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/quixo-mut-9klolp5a/advanced.test.js:9:278)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 184.761235\n"
+  },
+  {
+    "id": "advanced-cache-cap",
+    "source": "advanced.js",
+    "pattern": "exact depth scores",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: exact depth scores match v0.3 across cache sizes, PVS, symmetry and ordering ablations\nnot ok 1 - exact depth scores match v0.3 across cache sizes, PVS, symmetry and ordering ablations\n  ---\n  duration_ms: 132.769176\n  type: 'test'\n  location: '/tmp/quixo-mut-w3ptkoql/advanced.test.js:8:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    The expression evaluated to a falsy value:\n    \n      a.ok(r.stats.entries<=(opts.tableSize??32768))\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: true\n  actual: false\n  operator: '=='\n  stack: |-\n    TestContext.<anonymous> (/tmp/quixo-mut-w3ptkoql/advanced.test.js:8:443)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 211.233643\n"
+  },
+  {
+    "id": "tactics-defender",
+    "source": "tactical.js",
+    "pattern": "exact tactical outcomes",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: adversarial property: exact tactical outcomes, both roles, bounded unknown\nnot ok 1 - adversarial property: exact tactical outcomes, both roles, bounded unknown\n  ---\n  duration_ms: 56.573362\n  type: 'test'\n  location: '/tmp/quixo-mut-aadtg_vm/audit.test.js:15:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly equal:\n    \n    3 !== null\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: ~\n  actual: 3\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/quixo-mut-aadtg_vm/audit.test.js:15:440)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 258.348901\n"
+  },
+  {
+    "id": "tactics-budget",
+    "source": "tactical.js",
+    "pattern": "exact tactical outcomes",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: adversarial property: exact tactical outcomes, both roles, bounded unknown\nnot ok 1 - adversarial property: exact tactical outcomes, both roles, bounded unknown\n  ---\n  duration_ms: 444.964357\n  type: 'test'\n  location: '/tmp/quixo-mut-u00vg8oo/audit.test.js:15:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly equal:\n    + actual - expected\n    \n    + 'disproven'\n    - 'unknown'\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: 'unknown'\n  actual: 'disproven'\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/quixo-mut-u00vg8oo/audit.test.js:15:735)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 550.447466\n"
+  },
+  {
+    "id": "tactics-root-and",
+    "source": "tactical.js",
+    "pattern": "exact tactical outcomes",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: adversarial property: exact tactical outcomes, both roles, bounded unknown\nnot ok 1 - adversarial property: exact tactical outcomes, both roles, bounded unknown\n  ---\n  duration_ms: 104.688226\n  type: 'test'\n  location: '/tmp/quixo-mut-fs74xzat/audit.test.js:15:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly equal:\n    \n    2 !== null\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: ~\n  actual: 2\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/quixo-mut-fs74xzat/audit.test.js:15:440)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 248.581034\n"
+  },
+  {
+    "id": "studio-codec",
+    "source": "studio.js",
+    "pattern": "strict position codec",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: strict position codec, sparse arrays, no mutation\nnot ok 1 - strict position codec, sparse arrays, no mutation\n  ---\n  duration_ms: 7.063454\n  type: 'test'\n  location: '/tmp/quixo-mut-li1rlie2/studio.test.js:6:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly deep-equal:\n    + actual - expected\n    ... Skipped lines\n    \n      {\n        board: [\n          2,\n          1,\n          2,\n    ...\n        ],\n    +   turn: 1\n    -   turn: 2\n      }\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected:\n    board:\n      0: 2\n      1: 1\n      2: 2\n      3: 2\n      4: 2\n      5: 1\n      6: 0\n      7: 2\n      8: 0\n      9: 1\n      10: 1\n      11: 2\n      12: 1\n      13: 0\n      14: 1\n      15: 2\n      16: 0\n      17: 0\n      18: 1\n      19: 1\n      20: 1\n      21: 2\n      22: 2\n      23: 1\n      24: 1\n    turn: 2\n  actual:\n    board:\n      0: 2\n      1: 1\n      2: 2\n      3: 2\n      4: 2\n      5: 1\n      6: 0\n      7: 2\n      8: 0\n      9: 1\n      10: 1\n      11: 2\n      12: 1\n      13: 0\n      14: 1\n      15: 2\n      16: 0\n      17: 0\n      18: 1\n      19: 1\n      20: 1\n      21: 2\n      22: 2\n      23: 1\n      24: 1\n    turn: 1\n  operator: 'deepStrictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/quixo-mut-li1rlie2/studio.test.js:6:119)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 182.824517\n"
+  },
+  {
+    "id": "studio-budget",
+    "source": "studio.js",
+    "pattern": "budgets, invalid",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: budgets, invalid options and terminal positions\nnot ok 1 - budgets, invalid options and terminal positions\n  ---\n  duration_ms: 5.166781\n  type: 'test'\n  location: '/tmp/quixo-mut-z5ogt7rv/studio.test.js:8:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly equal:\n    + actual - expected\n    \n    + 'partial'\n    - 'unknown'\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: 'unknown'\n  actual: 'partial'\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/quixo-mut-z5ogt7rv/studio.test.js:8:79)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 80.638505\n"
+  },
+  {
+    "id": "academy-version",
+    "source": "academy.js",
+    "pattern": "malformed, unsupported",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: malformed, unsupported and blocked storage never prevent play\nnot ok 1 - malformed, unsupported and blocked storage never prevent play\n  ---\n  duration_ms: 2.615982\n  type: 'test'\n  location: '/tmp/quixo-mut-qqf9krpm/academy.test.js:6:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly equal:\n    \n    1 !== 0\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: 0\n  actual: 1\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/quixo-mut-qqf9krpm/academy.test.js:6:365)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 87.518759\n"
+  },
+  {
+    "id": "tournament-color",
+    "source": "tournament.js",
+    "pattern": "paired match replay",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: paired match replay, budget and final state, deterministic outcomes excluding time\nnot ok 1 - paired match replay, budget and final state, deterministic outcomes excluding time\n  ---\n  duration_ms: 260.67958\n  type: 'test'\n  location: '/tmp/quixo-mut-75rj060p/tournament.test.js:4:1'\n  failureType: 'testCodeFailure'\n  error: 'Duplicate tournament color'\n  code: 'ERR_TEST_FAILURE'\n  stack: |-\n    summarize (/tmp/quixo-mut-75rj060p/tournament.js:18:618)\n    Object.run (/tmp/quixo-mut-75rj060p/tournament.js:19:294)\n    TestContext.<anonymous> (/tmp/quixo-mut-75rj060p/tournament.test.js:4:106)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 375.103473\n"
+  },
+  {
+    "id": "tournament-scoring",
+    "source": "tournament.js",
+    "pattern": "summary accounting",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: summary accounting, paired bootstrap and Elo boundaries\nnot ok 1 - summary accounting, paired bootstrap and Elo boundaries\n  ---\n  duration_ms: 7.06851\n  type: 'test'\n  location: '/tmp/quixo-mut-ssiahg37/tournament.test.js:6:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly equal:\n    \n    0.5 !== 0.625\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: 0.625\n  actual: 0.5\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/quixo-mut-ssiahg37/tournament.test.js:6:220)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 165.207302\n"
+  },
+  {
+    "id": "visual-shift",
+    "source": "visual.js",
+    "pattern": "all 44 geometric",
+    "status": "killed",
+    "exit": 1,
+    "output": "TAP version 13\n# Subtest: visual motion describes all 44 geometric moves without mutating state\nnot ok 1 - visual motion describes all 44 geometric moves without mutating state\n  ---\n  duration_ms: 5.62918\n  type: 'test'\n  location: '/tmp/quixo-mut-kq8bet3v/visual.test.js:2:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly equal:\n    \n    0 !== 1\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: 1\n  actual: 0\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/quixo-mut-kq8bet3v/visual.test.js:2:478)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 137.04394\n"
+  }
+]

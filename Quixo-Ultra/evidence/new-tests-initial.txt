@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: browser module entry points load the actual source and agree with CommonJS exports
+ok 1 - browser module entry points load the actual source and agree with CommonJS exports
+  ---
+  duration_ms: 30.305065
+  type: 'test'
+  ...
+# Subtest: mutation rules and bitboard: independent geometry, evaluation, legal boundaries and integer packing
+ok 2 - mutation rules and bitboard: independent geometry, evaluation, legal boundaries and integer packing
+  ---
+  duration_ms: 53.765064
+  type: 'test'
+  ...
+# Subtest: mutation search: unpruned score, selected move, budget, terminal and symmetry
+ok 3 - mutation search: unpruned score, selected move, budget, terminal and symmetry
+  ---
+  duration_ms: 123.707479
+  type: 'test'
+  ...
+# Subtest: mutation tactics and studio: independent bounded proofs and every ranked action
+ok 4 - mutation tactics and studio: independent bounded proofs and every ranked action
+  ---
+  duration_ms: 47.125707
+  type: 'test'
+  ...
+# Subtest: mutation academy and visual: canonical metadata, storage recovery, geometry
+ok 5 - mutation academy and visual: canonical metadata, storage recovery, geometry
+  ---
+  duration_ms: 6.288143
+  type: 'test'
+  ...
+# Subtest: mutation tournament: reproducible fair pairings, limits, replay and summaries
+ok 6 - mutation tournament: reproducible fair pairings, limits, replay and summaries
+  ---
+  duration_ms: 3.971093
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 358.817484

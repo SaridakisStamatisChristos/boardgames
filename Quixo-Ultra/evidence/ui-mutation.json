@@ -1,0 +1,626 @@
+{
+  "scope": "curated single-location UI controller mutations; not full AST inventory",
+  "sourceHashes": {
+    "app.js": "6862410c2501fe8c4301b01e7780947d27bd9c59108063ea8297cdc9cdd9faa7",
+    "studio-ui.js": "2144d8d5cf8f563c59762aebeff09b95851769788eb5ea8ed240a5e5bb1fbddd",
+    "tournament-ui.js": "ab56296e2c5032a8f0d213af16bbc3cdd5caf203b531e278603d75d180ffb8d3"
+  },
+  "baseline": [
+    {
+      "name": "game legal turn and undo",
+      "status": "PASS"
+    },
+    {
+      "name": "game stale response after reset",
+      "status": "PASS"
+    },
+    {
+      "name": "game invalid worker score and budget fallback",
+      "status": "PASS"
+    },
+    {
+      "name": "studio duplicate root and stale result",
+      "status": "PASS"
+    },
+    {
+      "name": "studio false multiple and shorter proof metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "studio valid proof and export",
+      "status": "PASS"
+    },
+    {
+      "name": "tournament wrong progress pair order",
+      "status": "PASS"
+    },
+    {
+      "name": "tournament silent worker watchdog",
+      "status": "PASS"
+    },
+    {
+      "name": "tournament valid report and forged timing",
+      "status": "PASS"
+    },
+    {
+      "name": "tournament progress refresh and cancellation timer",
+      "status": "PASS"
+    },
+    {
+      "name": "tournament tactics rejects excessive nodes",
+      "status": "PASS"
+    },
+    {
+      "name": "tournament stale message after cancellation",
+      "status": "PASS"
+    }
+  ],
+  "counts": {
+    "detected": 27,
+    "survived": 3
+  },
+  "rows": [
+    {
+      "file": "app.js",
+      "id": "app.js:1",
+      "name": "corner arrows",
+      "old": "ready&&aligned&&dests.has(to)",
+      "replacement": "ready&&dests.has(to)",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "game legal turn and undo",
+          "status": "FAIL",
+          "error": "Error: ASSERT: corner arrows"
+        }
+      ]
+    },
+    {
+      "file": "app.js",
+      "id": "app.js:2",
+      "name": "undo side",
+      "old": "board=h.board;turn=h.turn;last=h.last;win=0;selected=null;$('hintText').textContent='';render();schedule();",
+      "replacement": "board=h.board;turn=3-h.turn;last=h.last;win=0;selected=null;$('hintText').textContent='';render();schedule();",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "game legal turn and undo",
+          "status": "FAIL",
+          "error": "Error: ASSERT: undo"
+        }
+      ]
+    },
+    {
+      "file": "app.js",
+      "id": "app.js:3",
+      "name": "stale callback",
+      "old": "if(closed||e!==epoch)return;",
+      "replacement": "if(false)return;",
+      "status": "survived",
+      "failures": []
+    },
+    {
+      "file": "app.js",
+      "id": "app.js:4",
+      "name": "worker response closed",
+      "old": "if(closed||timer!==null)return;const r=data?.result;",
+      "replacement": "if(timer!==null)return;const r=data?.result;",
+      "status": "survived",
+      "failures": []
+    },
+    {
+      "file": "app.js",
+      "id": "app.js:5",
+      "name": "worker score",
+      "old": "!Number.isFinite(r.score)||",
+      "replacement": "false||",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "game invalid worker score and budget fallback",
+          "status": "FAIL",
+          "error": "Error: ASSERT: invalid score accepted"
+        }
+      ]
+    },
+    {
+      "file": "app.js",
+      "id": "app.js:6",
+      "name": "worker node cap",
+      "old": "r.nodes>opts.budget",
+      "replacement": "false",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "game invalid worker score and budget fallback",
+          "status": "FAIL",
+          "error": "Error: ASSERT: invalid budget accepted"
+        }
+      ]
+    },
+    {
+      "file": "app.js",
+      "id": "app.js:7",
+      "name": "dispose worker",
+      "old": "if(worker)worker.terminate();if(url)URL.revokeObjectURL(url);",
+      "replacement": "if(url)URL.revokeObjectURL(url);",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "game stale response after reset",
+          "status": "FAIL",
+          "error": "Error: ASSERT: wrong worker ownership"
+        }
+      ]
+    },
+    {
+      "file": "app.js",
+      "id": "app.js:8",
+      "name": "dispose URL",
+      "old": "if(worker)worker.terminate();if(url)URL.revokeObjectURL(url);",
+      "replacement": "if(worker)worker.terminate();",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "game stale response after reset",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "game invalid worker score and budget fallback",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "studio duplicate root and stale result",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "studio false multiple and shorter proof metadata",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "studio valid proof and export",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "tournament wrong progress pair order",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "tournament silent worker watchdog",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "tournament valid report and forged timing",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "tournament progress refresh and cancellation timer",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "tournament tactics rejects excessive nodes",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "tournament stale message after cancellation",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        }
+      ]
+    },
+    {
+      "file": "studio-ui.js",
+      "id": "studio-ui.js:1",
+      "name": "rank duplicate action",
+      "old": "!legal.delete(`${v.move?.from}:${v.move?.to}`)",
+      "replacement": "!legal.has(`${v.move?.from}:${v.move?.to}`)",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "studio duplicate root and stale result",
+          "status": "FAIL",
+          "error": "Error: ASSERT: duplicate rank accepted"
+        }
+      ]
+    },
+    {
+      "file": "studio-ui.js",
+      "id": "studio-ui.js:2",
+      "name": "proof count",
+      "old": "r.distance===opts.plies&&r.count>=2",
+      "replacement": "r.distance===opts.plies&&r.count>=1",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "studio false multiple and shorter proof metadata",
+          "status": "FAIL",
+          "error": "Error: ASSERT: invalid proof metadata accepted: multiple"
+        }
+      ]
+    },
+    {
+      "file": "studio-ui.js",
+      "id": "studio-ui.js:3",
+      "name": "shorter distance",
+      "old": "r.distance<opts.plies&&r.count>=1",
+      "replacement": "r.distance<=opts.plies&&r.count>=1",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "studio false multiple and shorter proof metadata",
+          "status": "FAIL",
+          "error": "Error: ASSERT: invalid proof metadata accepted: shorter"
+        }
+      ]
+    },
+    {
+      "file": "studio-ui.js",
+      "id": "studio-ui.js:4",
+      "name": "false terminal",
+      "old": "r.nodes===0&&!!S.terminal(b,p)",
+      "replacement": "r.nodes===0",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "studio false multiple and shorter proof metadata",
+          "status": "FAIL",
+          "error": "Error: ASSERT: invalid proof metadata accepted: terminal"
+        }
+      ]
+    },
+    {
+      "file": "studio-ui.js",
+      "id": "studio-ui.js:5",
+      "name": "valid proof refused",
+      "old": "r.distance===opts.plies&&r.count===1",
+      "replacement": "r.distance!==opts.plies&&r.count===1",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "studio valid proof and export",
+          "status": "FAIL",
+          "error": "Error: ASSERT: valid proof rejected"
+        }
+      ]
+    },
+    {
+      "file": "studio-ui.js",
+      "id": "studio-ui.js:6",
+      "name": "export proof",
+      "old": "if(proof?.status==='verified')",
+      "replacement": "if(false)",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "studio valid proof and export",
+          "status": "FAIL",
+          "error": "Error: ASSERT: export did not publish JSON"
+        }
+      ]
+    },
+    {
+      "file": "studio-ui.js",
+      "id": "studio-ui.js:7",
+      "name": "stale rank callback",
+      "old": "if(closed||epoch!==e)return;dispose();",
+      "replacement": "if(false)return;dispose();",
+      "status": "survived",
+      "failures": []
+    },
+    {
+      "file": "studio-ui.js",
+      "id": "studio-ui.js:8",
+      "name": "studio release URL",
+      "old": "worker?.terminate();if(url)URL.revokeObjectURL(url);};job={dispose};",
+      "replacement": "worker?.terminate();};job={dispose};",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "studio duplicate root and stale result",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "studio false multiple and shorter proof metadata",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "studio valid proof and export",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "tournament wrong progress pair order",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "tournament silent worker watchdog",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "tournament valid report and forged timing",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "tournament progress refresh and cancellation timer",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "tournament tactics rejects excessive nodes",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "tournament stale message after cancellation",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        }
+      ]
+    },
+    {
+      "file": "tournament-ui.js",
+      "id": "tournament-ui.js:1",
+      "name": "wrong color",
+      "old": "g.aColor!==(p.completed-1)%2+1",
+      "replacement": "false",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "tournament wrong progress pair order",
+          "status": "FAIL",
+          "error": "Error: ASSERT: wrong pair order accepted"
+        }
+      ]
+    },
+    {
+      "file": "tournament-ui.js",
+      "id": "tournament-ui.js:2",
+      "name": "missing timeout",
+      "old": "armWatchdog();worker.postMessage({kind,config:c});",
+      "replacement": "worker.postMessage({kind,config:c});",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "tournament silent worker watchdog",
+          "status": "FAIL",
+          "error": "Error: ASSERT: silent worker not recovered"
+        },
+        {
+          "name": "tournament progress refresh and cancellation timer",
+          "status": "FAIL",
+          "error": "Error: ASSERT: no watchdog"
+        }
+      ]
+    },
+    {
+      "file": "tournament-ui.js",
+      "id": "tournament-ui.js:3",
+      "name": "wrong timeout duration",
+      "old": "300000);",
+      "replacement": "300001);",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "tournament silent worker watchdog",
+          "status": "FAIL",
+          "error": "Error: ASSERT: silent worker not recovered"
+        },
+        {
+          "name": "tournament progress refresh and cancellation timer",
+          "status": "FAIL",
+          "error": "Error: ASSERT: no watchdog"
+        }
+      ]
+    },
+    {
+      "file": "tournament-ui.js",
+      "id": "tournament-ui.js:4",
+      "name": "watchdog refresh",
+      "old": "armWatchdog();$('tournamentMeter').value=p.completed;",
+      "replacement": "$('tournamentMeter').value=p.completed;",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "tournament progress refresh and cancellation timer",
+          "status": "FAIL",
+          "error": "Error: ASSERT: watchdog not refreshed"
+        }
+      ]
+    },
+    {
+      "file": "tournament-ui.js",
+      "id": "tournament-ui.js:5",
+      "name": "watchdog cleanup",
+      "old": "clearTimeout(watchdog);watchdog=null;",
+      "replacement": "watchdog=null;",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "tournament progress refresh and cancellation timer",
+          "status": "FAIL",
+          "error": "Error: ASSERT: watchdog not refreshed"
+        }
+      ]
+    },
+    {
+      "file": "tournament-ui.js",
+      "id": "tournament-ui.js:6",
+      "name": "watchdog previous timer",
+      "old": "function armWatchdog(){clearTimeout(watchdog);",
+      "replacement": "function armWatchdog(){",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "tournament progress refresh and cancellation timer",
+          "status": "FAIL",
+          "error": "Error: ASSERT: watchdog not refreshed"
+        }
+      ]
+    },
+    {
+      "file": "tournament-ui.js",
+      "id": "tournament-ui.js:7",
+      "name": "forged timing",
+      "old": "m.overrun!==(c.mode==='time'?Math.max(0,m.elapsed-c.ms):0)",
+      "replacement": "false",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "tournament valid report and forged timing",
+          "status": "FAIL",
+          "error": "Error: ASSERT: non-time overrun accepted"
+        }
+      ]
+    },
+    {
+      "file": "tournament-ui.js",
+      "id": "tournament-ui.js:8",
+      "name": "tactics node cap",
+      "old": "(c.mode==='time'||v.nodes<=(c.mode==='depth'?1000000:c.budget))",
+      "replacement": "true",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "tournament tactics rejects excessive nodes",
+          "status": "FAIL",
+          "error": "Error: ASSERT: tactics over budget accepted"
+        }
+      ]
+    },
+    {
+      "file": "tournament-ui.js",
+      "id": "tournament-ui.js:9",
+      "name": "stale progress",
+      "old": "if(token!==epoch)return;if(!data",
+      "replacement": "if(false)return;if(!data",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "tournament stale message after cancellation",
+          "status": "FAIL",
+          "error": "Error: ASSERT: stale message changed new worker progress"
+        }
+      ]
+    },
+    {
+      "file": "tournament-ui.js",
+      "id": "tournament-ui.js:10",
+      "name": "valid progress refused",
+      "old": "p.completed!==$('tournamentMeter').value+1",
+      "replacement": "p.completed===$('tournamentMeter').value+1",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "tournament progress refresh and cancellation timer",
+          "status": "FAIL",
+          "error": "Error: ASSERT: valid progress rejected"
+        }
+      ]
+    },
+    {
+      "file": "tournament-ui.js",
+      "id": "tournament-ui.js:11",
+      "name": "cancel release",
+      "old": "worker?.terminate();worker=null;if(url)URL.revokeObjectURL(url);",
+      "replacement": "worker?.terminate();worker=null;",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "tournament wrong progress pair order",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "tournament silent worker watchdog",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "tournament valid report and forged timing",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "tournament progress refresh and cancellation timer",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "tournament tactics rejects excessive nodes",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        },
+        {
+          "name": "tournament stale message after cancellation",
+          "status": "FAIL",
+          "error": "Error: ASSERT: leaked or double-released resource"
+        }
+      ]
+    },
+    {
+      "file": "tournament-ui.js",
+      "id": "tournament-ui.js:12",
+      "name": "cancel guard",
+      "old": "function cancel(){if(worker){",
+      "replacement": "function cancel(){if(false){",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "tournament progress refresh and cancellation timer",
+          "status": "FAIL",
+          "error": "Error: ASSERT: watchdog not cleared"
+        },
+        {
+          "name": "tournament stale message after cancellation",
+          "status": "FAIL",
+          "error": "Error: ASSERT: stale message changed new worker progress"
+        }
+      ]
+    },
+    {
+      "file": "tournament-ui.js",
+      "id": "tournament-ui.js:13",
+      "name": "valid report refused",
+      "old": "return same(r.summary,T.summarize(r.games,c.seed));",
+      "replacement": "return false;",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "tournament valid report and forged timing",
+          "status": "FAIL",
+          "error": "Error: ASSERT: valid report rejected"
+        }
+      ]
+    },
+    {
+      "file": "tournament-ui.js",
+      "id": "tournament-ui.js:14",
+      "name": "final game list missing",
+      "old": "$('tournamentGames').replaceChildren();for(const g of r.games)appendGame(g);",
+      "replacement": "$('tournamentGames').replaceChildren();",
+      "status": "detected",
+      "failures": [
+        {
+          "name": "tournament valid report and forged timing",
+          "status": "FAIL",
+          "error": "Error: ASSERT: final game list missing validated records"
+        }
+      ]
+    }
+  ]
+}

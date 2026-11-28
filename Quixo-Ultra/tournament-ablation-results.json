@@ -1,0 +1,2478 @@
+{
+  "schema": "quixo-ablation-v1",
+  "config": {
+    "a": "advanced",
+    "b": "bitboard",
+    "mode": "depth",
+    "pairs": 12,
+    "seed": 20261128,
+    "openingPlies": 12,
+    "maxPlies": 80,
+    "depth": 4,
+    "budget": 2000,
+    "ms": 20
+  },
+  "openings": [
+    {
+      "id": 1,
+      "board": [
+        2,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "turn": 1,
+      "history": [
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 23,
+          "to": 20
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "board": [
+        1,
+        1,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        0,
+        2
+      ],
+      "turn": 1,
+      "history": [
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 9,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "board": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        2,
+        2
+      ],
+      "turn": 1,
+      "history": [
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 4,
+          "to": 24
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "board": [
+        2,
+        0,
+        0,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        1,
+        2
+      ],
+      "turn": 1,
+      "history": [
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 24,
+          "to": 20
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 22,
+          "to": 24
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "board": [
+        1,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        2
+      ],
+      "turn": 1,
+      "history": [
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 20,
+          "to": 24
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "board": [
+        2,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        1,
+        1
+      ],
+      "turn": 1,
+      "history": [
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 5,
+          "to": 9
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "board": [
+        2,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        2
+      ],
+      "turn": 1,
+      "history": [
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 2,
+          "to": 22
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "board": [
+        2,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        1
+      ],
+      "turn": 1,
+      "history": [
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 3,
+          "to": 0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "board": [
+        2,
+        0,
+        2,
+        1,
+        1,
+        0,
+        2,
+        0,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        1
+      ],
+      "turn": 1,
+      "history": [
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 9
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "board": [
+        1,
+        2,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        2,
+        2
+      ],
+      "turn": 1,
+      "history": [
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 5,
+          "to": 20
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "board": [
+        1,
+        0,
+        2,
+        2,
+        2,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "turn": 1,
+      "history": [
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 23,
+          "to": 3
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "board": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        0,
+        0,
+        1,
+        1
+      ],
+      "turn": 1,
+      "history": [
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 22,
+          "to": 20
+        }
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "engine": "array",
+      "results": [
+        {
+          "opening": 1,
+          "move": {
+            "from": 15,
+            "to": 19
+          },
+          "score": -6,
+          "depth": 4,
+          "nodes": 4026,
+          "elapsed": 41.696560999999996,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 2,
+          "move": {
+            "from": 9,
+            "to": 24
+          },
+          "score": 0,
+          "depth": 4,
+          "nodes": 2894,
+          "elapsed": 24.408078000000003,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 3,
+          "move": {
+            "from": 10,
+            "to": 0
+          },
+          "score": -82,
+          "depth": 4,
+          "nodes": 4500,
+          "elapsed": 27.831464999999994,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 4,
+          "move": {
+            "from": 1,
+            "to": 21
+          },
+          "score": -70,
+          "depth": 4,
+          "nodes": 4858,
+          "elapsed": 32.902364000000006,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 5,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "score": 0,
+          "depth": 4,
+          "nodes": 6609,
+          "elapsed": 41.57142299999998,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 6,
+          "move": {
+            "from": 2,
+            "to": 0
+          },
+          "score": -68,
+          "depth": 4,
+          "nodes": 3688,
+          "elapsed": 19.702950999999985,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 7,
+          "move": {
+            "from": 20,
+            "to": 24
+          },
+          "score": -14,
+          "depth": 4,
+          "nodes": 3735,
+          "elapsed": 24.855361999999985,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 8,
+          "move": {
+            "from": 22,
+            "to": 20
+          },
+          "score": -8,
+          "depth": 4,
+          "nodes": 3405,
+          "elapsed": 22.82185799999999,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 9,
+          "move": {
+            "from": 14,
+            "to": 10
+          },
+          "score": 2,
+          "depth": 4,
+          "nodes": 6009,
+          "elapsed": 38.76515499999999,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 10,
+          "move": {
+            "from": 21,
+            "to": 24
+          },
+          "score": -58,
+          "depth": 4,
+          "nodes": 3069,
+          "elapsed": 21.72512599999999,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 11,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "score": -4,
+          "depth": 4,
+          "nodes": 4005,
+          "elapsed": 25.055493999999953,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 12,
+          "move": {
+            "from": 2,
+            "to": 4
+          },
+          "score": 50,
+          "depth": 4,
+          "nodes": 4248,
+          "elapsed": 29.734741999999983,
+          "attempts": 1,
+          "overrun": 0
+        }
+      ]
+    },
+    {
+      "engine": "bitboard",
+      "results": [
+        {
+          "opening": 1,
+          "move": {
+            "from": 15,
+            "to": 19
+          },
+          "score": -6,
+          "depth": 4,
+          "nodes": 4026,
+          "elapsed": 20.319308999999976,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 2,
+          "move": {
+            "from": 9,
+            "to": 24
+          },
+          "score": 0,
+          "depth": 4,
+          "nodes": 2894,
+          "elapsed": 11.613265000000013,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 3,
+          "move": {
+            "from": 10,
+            "to": 0
+          },
+          "score": -82,
+          "depth": 4,
+          "nodes": 4500,
+          "elapsed": 8.318420000000003,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 4,
+          "move": {
+            "from": 1,
+            "to": 21
+          },
+          "score": -70,
+          "depth": 4,
+          "nodes": 4858,
+          "elapsed": 8.737311000000034,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 5,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "score": 0,
+          "depth": 4,
+          "nodes": 6609,
+          "elapsed": 9.656247000000008,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 6,
+          "move": {
+            "from": 2,
+            "to": 0
+          },
+          "score": -68,
+          "depth": 4,
+          "nodes": 3688,
+          "elapsed": 4.452427,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 7,
+          "move": {
+            "from": 20,
+            "to": 24
+          },
+          "score": -14,
+          "depth": 4,
+          "nodes": 3735,
+          "elapsed": 5.628829000000053,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 8,
+          "move": {
+            "from": 22,
+            "to": 20
+          },
+          "score": -8,
+          "depth": 4,
+          "nodes": 3405,
+          "elapsed": 5.689850999999976,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 9,
+          "move": {
+            "from": 14,
+            "to": 10
+          },
+          "score": 2,
+          "depth": 4,
+          "nodes": 6009,
+          "elapsed": 9.085015999999996,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 10,
+          "move": {
+            "from": 21,
+            "to": 24
+          },
+          "score": -58,
+          "depth": 4,
+          "nodes": 3069,
+          "elapsed": 4.920703000000003,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 11,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "score": -4,
+          "depth": 4,
+          "nodes": 4005,
+          "elapsed": 5.5861450000000445,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 12,
+          "move": {
+            "from": 2,
+            "to": 4
+          },
+          "score": 50,
+          "depth": 4,
+          "nodes": 4248,
+          "elapsed": 6.502724999999998,
+          "attempts": 1,
+          "overrun": 0
+        }
+      ]
+    },
+    {
+      "engine": "advanced",
+      "results": [
+        {
+          "opening": 1,
+          "move": {
+            "from": 15,
+            "to": 19
+          },
+          "score": -6,
+          "depth": 4,
+          "nodes": 4456,
+          "stats": {
+            "hits": 258,
+            "cutoffs": 229,
+            "researches": 39,
+            "entries": 924
+          },
+          "elapsed": 14.767164999999977,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 2,
+          "move": {
+            "from": 9,
+            "to": 24
+          },
+          "score": 0,
+          "depth": 4,
+          "nodes": 2675,
+          "stats": {
+            "hits": 93,
+            "cutoffs": 74,
+            "researches": 21,
+            "entries": 575
+          },
+          "elapsed": 10.488760000000013,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 3,
+          "move": {
+            "from": 10,
+            "to": 0
+          },
+          "score": -82,
+          "depth": 4,
+          "nodes": 4838,
+          "stats": {
+            "hits": 211,
+            "cutoffs": 168,
+            "researches": 42,
+            "entries": 817
+          },
+          "elapsed": 7.40000699999996,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 4,
+          "move": {
+            "from": 1,
+            "to": 21
+          },
+          "score": -70,
+          "depth": 4,
+          "nodes": 4972,
+          "stats": {
+            "hits": 127,
+            "cutoffs": 110,
+            "researches": 23,
+            "entries": 855
+          },
+          "elapsed": 8.822170000000028,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 5,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "score": 0,
+          "depth": 4,
+          "nodes": 7130,
+          "stats": {
+            "hits": 336,
+            "cutoffs": 278,
+            "researches": 62,
+            "entries": 1211
+          },
+          "elapsed": 11.767857000000049,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 6,
+          "move": {
+            "from": 2,
+            "to": 0
+          },
+          "score": -68,
+          "depth": 4,
+          "nodes": 3916,
+          "stats": {
+            "hits": 176,
+            "cutoffs": 146,
+            "researches": 33,
+            "entries": 661
+          },
+          "elapsed": 5.9200779999999895,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 7,
+          "move": {
+            "from": 20,
+            "to": 24
+          },
+          "score": -14,
+          "depth": 4,
+          "nodes": 4851,
+          "stats": {
+            "hits": 194,
+            "cutoffs": 146,
+            "researches": 47,
+            "entries": 885
+          },
+          "elapsed": 6.970119999999952,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 8,
+          "move": {
+            "from": 22,
+            "to": 20
+          },
+          "score": -8,
+          "depth": 4,
+          "nodes": 3487,
+          "stats": {
+            "hits": 91,
+            "cutoffs": 75,
+            "researches": 20,
+            "entries": 630
+          },
+          "elapsed": 5.717201999999929,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 9,
+          "move": {
+            "from": 14,
+            "to": 10
+          },
+          "score": 2,
+          "depth": 4,
+          "nodes": 6214,
+          "stats": {
+            "hits": 317,
+            "cutoffs": 258,
+            "researches": 50,
+            "entries": 1027
+          },
+          "elapsed": 8.699876000000017,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 10,
+          "move": {
+            "from": 21,
+            "to": 24
+          },
+          "score": -58,
+          "depth": 4,
+          "nodes": 3990,
+          "stats": {
+            "hits": 204,
+            "cutoffs": 175,
+            "researches": 35,
+            "entries": 730
+          },
+          "elapsed": 6.026116999999999,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 11,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "score": -4,
+          "depth": 4,
+          "nodes": 4766,
+          "stats": {
+            "hits": 313,
+            "cutoffs": 236,
+            "researches": 46,
+            "entries": 872
+          },
+          "elapsed": 6.92661499999997,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 12,
+          "move": {
+            "from": 2,
+            "to": 4
+          },
+          "score": 50,
+          "depth": 4,
+          "nodes": 4344,
+          "stats": {
+            "hits": 221,
+            "cutoffs": 194,
+            "researches": 22,
+            "entries": 848
+          },
+          "elapsed": 7.260656999999924,
+          "attempts": 1,
+          "overrun": 0
+        }
+      ]
+    },
+    {
+      "engine": "no-table",
+      "results": [
+        {
+          "opening": 1,
+          "move": {
+            "from": 15,
+            "to": 19
+          },
+          "score": -6,
+          "depth": 4,
+          "nodes": 4592,
+          "stats": {
+            "hits": 0,
+            "cutoffs": 0,
+            "researches": 43,
+            "entries": 0
+          },
+          "elapsed": 12.562774999999988,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 2,
+          "move": {
+            "from": 9,
+            "to": 24
+          },
+          "score": 0,
+          "depth": 4,
+          "nodes": 2779,
+          "stats": {
+            "hits": 0,
+            "cutoffs": 0,
+            "researches": 28,
+            "entries": 0
+          },
+          "elapsed": 9.287090000000035,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 3,
+          "move": {
+            "from": 10,
+            "to": 0
+          },
+          "score": -82,
+          "depth": 4,
+          "nodes": 4806,
+          "stats": {
+            "hits": 0,
+            "cutoffs": 0,
+            "researches": 47,
+            "entries": 0
+          },
+          "elapsed": 13.403661000000056,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 4,
+          "move": {
+            "from": 1,
+            "to": 21
+          },
+          "score": -70,
+          "depth": 4,
+          "nodes": 8290,
+          "stats": {
+            "hits": 0,
+            "cutoffs": 0,
+            "researches": 108,
+            "entries": 0
+          },
+          "elapsed": 13.702830999999946,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 5,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "score": 0,
+          "depth": 4,
+          "nodes": 8140,
+          "stats": {
+            "hits": 0,
+            "cutoffs": 0,
+            "researches": 106,
+            "entries": 0
+          },
+          "elapsed": 12.745971000000054,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 6,
+          "move": {
+            "from": 2,
+            "to": 0
+          },
+          "score": -68,
+          "depth": 4,
+          "nodes": 4001,
+          "stats": {
+            "hits": 0,
+            "cutoffs": 0,
+            "researches": 48,
+            "entries": 0
+          },
+          "elapsed": 5.470400000000041,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 7,
+          "move": {
+            "from": 20,
+            "to": 24
+          },
+          "score": -14,
+          "depth": 4,
+          "nodes": 5445,
+          "stats": {
+            "hits": 0,
+            "cutoffs": 0,
+            "researches": 76,
+            "entries": 0
+          },
+          "elapsed": 7.459896999999955,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 8,
+          "move": {
+            "from": 22,
+            "to": 20
+          },
+          "score": -8,
+          "depth": 4,
+          "nodes": 4109,
+          "stats": {
+            "hits": 0,
+            "cutoffs": 0,
+            "researches": 47,
+            "entries": 0
+          },
+          "elapsed": 6.86265800000001,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 9,
+          "move": {
+            "from": 14,
+            "to": 10
+          },
+          "score": 2,
+          "depth": 4,
+          "nodes": 7265,
+          "stats": {
+            "hits": 0,
+            "cutoffs": 0,
+            "researches": 91,
+            "entries": 0
+          },
+          "elapsed": 12.899721999999997,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 10,
+          "move": {
+            "from": 21,
+            "to": 24
+          },
+          "score": -58,
+          "depth": 4,
+          "nodes": 4356,
+          "stats": {
+            "hits": 0,
+            "cutoffs": 0,
+            "researches": 65,
+            "entries": 0
+          },
+          "elapsed": 7.308670000000006,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 11,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "score": -4,
+          "depth": 4,
+          "nodes": 4086,
+          "stats": {
+            "hits": 0,
+            "cutoffs": 0,
+            "researches": 39,
+            "entries": 0
+          },
+          "elapsed": 6.350826999999981,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 12,
+          "move": {
+            "from": 2,
+            "to": 4
+          },
+          "score": 50,
+          "depth": 4,
+          "nodes": 5498,
+          "stats": {
+            "hits": 0,
+            "cutoffs": 0,
+            "researches": 58,
+            "entries": 0
+          },
+          "elapsed": 9.944340000000011,
+          "attempts": 1,
+          "overrun": 0
+        }
+      ]
+    },
+    {
+      "engine": "no-symmetry",
+      "results": [
+        {
+          "opening": 1,
+          "move": {
+            "from": 15,
+            "to": 19
+          },
+          "score": -6,
+          "depth": 4,
+          "nodes": 4567,
+          "stats": {
+            "hits": 263,
+            "cutoffs": 234,
+            "researches": 38,
+            "entries": 955
+          },
+          "elapsed": 7.676473999999985,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 2,
+          "move": {
+            "from": 9,
+            "to": 24
+          },
+          "score": 0,
+          "depth": 4,
+          "nodes": 2675,
+          "stats": {
+            "hits": 93,
+            "cutoffs": 74,
+            "researches": 21,
+            "entries": 575
+          },
+          "elapsed": 4.618496999999934,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 3,
+          "move": {
+            "from": 10,
+            "to": 0
+          },
+          "score": -82,
+          "depth": 4,
+          "nodes": 4880,
+          "stats": {
+            "hits": 207,
+            "cutoffs": 164,
+            "researches": 42,
+            "entries": 821
+          },
+          "elapsed": 6.891742000000022,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 4,
+          "move": {
+            "from": 1,
+            "to": 21
+          },
+          "score": -70,
+          "depth": 4,
+          "nodes": 5005,
+          "stats": {
+            "hits": 106,
+            "cutoffs": 90,
+            "researches": 23,
+            "entries": 876
+          },
+          "elapsed": 7.0525539999999864,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 5,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "score": 0,
+          "depth": 4,
+          "nodes": 7144,
+          "stats": {
+            "hits": 324,
+            "cutoffs": 266,
+            "researches": 62,
+            "entries": 1223
+          },
+          "elapsed": 9.657488000000058,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 6,
+          "move": {
+            "from": 2,
+            "to": 0
+          },
+          "score": -68,
+          "depth": 4,
+          "nodes": 3917,
+          "stats": {
+            "hits": 175,
+            "cutoffs": 145,
+            "researches": 33,
+            "entries": 662
+          },
+          "elapsed": 5.266834000000017,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 7,
+          "move": {
+            "from": 20,
+            "to": 24
+          },
+          "score": -14,
+          "depth": 4,
+          "nodes": 4851,
+          "stats": {
+            "hits": 194,
+            "cutoffs": 146,
+            "researches": 47,
+            "entries": 885
+          },
+          "elapsed": 7.009940000000029,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 8,
+          "move": {
+            "from": 22,
+            "to": 20
+          },
+          "score": -8,
+          "depth": 4,
+          "nodes": 3487,
+          "stats": {
+            "hits": 91,
+            "cutoffs": 75,
+            "researches": 20,
+            "entries": 630
+          },
+          "elapsed": 5.87190499999997,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 9,
+          "move": {
+            "from": 14,
+            "to": 10
+          },
+          "score": 2,
+          "depth": 4,
+          "nodes": 6214,
+          "stats": {
+            "hits": 317,
+            "cutoffs": 258,
+            "researches": 50,
+            "entries": 1027
+          },
+          "elapsed": 8.232621999999992,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 10,
+          "move": {
+            "from": 21,
+            "to": 24
+          },
+          "score": -58,
+          "depth": 4,
+          "nodes": 3990,
+          "stats": {
+            "hits": 204,
+            "cutoffs": 175,
+            "researches": 35,
+            "entries": 730
+          },
+          "elapsed": 5.681738999999993,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 11,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "score": -4,
+          "depth": 4,
+          "nodes": 4766,
+          "stats": {
+            "hits": 313,
+            "cutoffs": 236,
+            "researches": 46,
+            "entries": 872
+          },
+          "elapsed": 7.073346000000015,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 12,
+          "move": {
+            "from": 2,
+            "to": 4
+          },
+          "score": 50,
+          "depth": 4,
+          "nodes": 4344,
+          "stats": {
+            "hits": 221,
+            "cutoffs": 194,
+            "researches": 22,
+            "entries": 848
+          },
+          "elapsed": 6.4018630000000485,
+          "attempts": 1,
+          "overrun": 0
+        }
+      ]
+    },
+    {
+      "engine": "no-pvs",
+      "results": [
+        {
+          "opening": 1,
+          "move": {
+            "from": 15,
+            "to": 19
+          },
+          "score": -6,
+          "depth": 4,
+          "nodes": 3985,
+          "stats": {
+            "hits": 151,
+            "cutoffs": 149,
+            "researches": 0,
+            "entries": 924
+          },
+          "elapsed": 7.098402999999962,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 2,
+          "move": {
+            "from": 9,
+            "to": 24
+          },
+          "score": 0,
+          "depth": 4,
+          "nodes": 2459,
+          "stats": {
+            "hits": 41,
+            "cutoffs": 40,
+            "researches": 0,
+            "entries": 575
+          },
+          "elapsed": 4.589753999999971,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 3,
+          "move": {
+            "from": 10,
+            "to": 0
+          },
+          "score": -82,
+          "depth": 4,
+          "nodes": 4866,
+          "stats": {
+            "hits": 54,
+            "cutoffs": 54,
+            "researches": 0,
+            "entries": 784
+          },
+          "elapsed": 6.264136000000008,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 4,
+          "move": {
+            "from": 1,
+            "to": 21
+          },
+          "score": -70,
+          "depth": 4,
+          "nodes": 4948,
+          "stats": {
+            "hits": 87,
+            "cutoffs": 86,
+            "researches": 0,
+            "entries": 860
+          },
+          "elapsed": 7.305835999999999,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 5,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "score": 0,
+          "depth": 4,
+          "nodes": 6692,
+          "stats": {
+            "hits": 75,
+            "cutoffs": 69,
+            "researches": 0,
+            "entries": 1215
+          },
+          "elapsed": 9.423825999999963,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 6,
+          "move": {
+            "from": 2,
+            "to": 0
+          },
+          "score": -68,
+          "depth": 4,
+          "nodes": 3956,
+          "stats": {
+            "hits": 75,
+            "cutoffs": 74,
+            "researches": 0,
+            "entries": 661
+          },
+          "elapsed": 5.00440900000001,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 7,
+          "move": {
+            "from": 20,
+            "to": 24
+          },
+          "score": -14,
+          "depth": 4,
+          "nodes": 4687,
+          "stats": {
+            "hits": 60,
+            "cutoffs": 58,
+            "researches": 0,
+            "entries": 885
+          },
+          "elapsed": 6.752361999999948,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 8,
+          "move": {
+            "from": 22,
+            "to": 20
+          },
+          "score": -8,
+          "depth": 4,
+          "nodes": 3265,
+          "stats": {
+            "hits": 52,
+            "cutoffs": 52,
+            "researches": 0,
+            "entries": 630
+          },
+          "elapsed": 4.979170000000067,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 9,
+          "move": {
+            "from": 14,
+            "to": 10
+          },
+          "score": 2,
+          "depth": 4,
+          "nodes": 5608,
+          "stats": {
+            "hits": 89,
+            "cutoffs": 87,
+            "researches": 0,
+            "entries": 1033
+          },
+          "elapsed": 8.152390999999966,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 10,
+          "move": {
+            "from": 21,
+            "to": 24
+          },
+          "score": -58,
+          "depth": 4,
+          "nodes": 3770,
+          "stats": {
+            "hits": 101,
+            "cutoffs": 99,
+            "researches": 0,
+            "entries": 730
+          },
+          "elapsed": 5.495959000000084,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 11,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "score": -4,
+          "depth": 4,
+          "nodes": 4288,
+          "stats": {
+            "hits": 63,
+            "cutoffs": 63,
+            "researches": 0,
+            "entries": 853
+          },
+          "elapsed": 6.429354999999987,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 12,
+          "move": {
+            "from": 2,
+            "to": 4
+          },
+          "score": 50,
+          "depth": 4,
+          "nodes": 4308,
+          "stats": {
+            "hits": 108,
+            "cutoffs": 105,
+            "researches": 0,
+            "entries": 851
+          },
+          "elapsed": 7.376551999999947,
+          "attempts": 1,
+          "overrun": 0
+        }
+      ]
+    },
+    {
+      "engine": "no-ordering",
+      "results": [
+        {
+          "opening": 1,
+          "move": {
+            "from": 15,
+            "to": 19
+          },
+          "score": -6,
+          "depth": 4,
+          "nodes": 3982,
+          "stats": {
+            "hits": 271,
+            "cutoffs": 246,
+            "researches": 18,
+            "entries": 904
+          },
+          "elapsed": 7.119553999999994,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 2,
+          "move": {
+            "from": 9,
+            "to": 24
+          },
+          "score": 0,
+          "depth": 4,
+          "nodes": 2459,
+          "stats": {
+            "hits": 92,
+            "cutoffs": 71,
+            "researches": 13,
+            "entries": 575
+          },
+          "elapsed": 4.719049000000041,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 3,
+          "move": {
+            "from": 10,
+            "to": 0
+          },
+          "score": -82,
+          "depth": 4,
+          "nodes": 4265,
+          "stats": {
+            "hits": 172,
+            "cutoffs": 146,
+            "researches": 18,
+            "entries": 713
+          },
+          "elapsed": 5.950204000000099,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 4,
+          "move": {
+            "from": 1,
+            "to": 21
+          },
+          "score": -70,
+          "depth": 4,
+          "nodes": 4638,
+          "stats": {
+            "hits": 232,
+            "cutoffs": 208,
+            "researches": 18,
+            "entries": 887
+          },
+          "elapsed": 7.929364999999962,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 5,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "score": 0,
+          "depth": 4,
+          "nodes": 6830,
+          "stats": {
+            "hits": 351,
+            "cutoffs": 295,
+            "researches": 39,
+            "entries": 1269
+          },
+          "elapsed": 10.121145999999953,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 6,
+          "move": {
+            "from": 2,
+            "to": 0
+          },
+          "score": -68,
+          "depth": 4,
+          "nodes": 3381,
+          "stats": {
+            "hits": 68,
+            "cutoffs": 52,
+            "researches": 16,
+            "entries": 592
+          },
+          "elapsed": 4.595122999999944,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 7,
+          "move": {
+            "from": 20,
+            "to": 24
+          },
+          "score": -14,
+          "depth": 4,
+          "nodes": 3716,
+          "stats": {
+            "hits": 67,
+            "cutoffs": 52,
+            "researches": 15,
+            "entries": 764
+          },
+          "elapsed": 5.66699600000004,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 8,
+          "move": {
+            "from": 22,
+            "to": 20
+          },
+          "score": -8,
+          "depth": 4,
+          "nodes": 3355,
+          "stats": {
+            "hits": 141,
+            "cutoffs": 118,
+            "researches": 16,
+            "entries": 665
+          },
+          "elapsed": 5.228236000000038,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 9,
+          "move": {
+            "from": 14,
+            "to": 10
+          },
+          "score": 2,
+          "depth": 4,
+          "nodes": 6440,
+          "stats": {
+            "hits": 281,
+            "cutoffs": 240,
+            "researches": 33,
+            "entries": 1188
+          },
+          "elapsed": 9.956087999999909,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 10,
+          "move": {
+            "from": 21,
+            "to": 24
+          },
+          "score": -58,
+          "depth": 4,
+          "nodes": 2950,
+          "stats": {
+            "hits": 86,
+            "cutoffs": 76,
+            "researches": 8,
+            "entries": 623
+          },
+          "elapsed": 4.751377000000048,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 11,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "score": -4,
+          "depth": 4,
+          "nodes": 3968,
+          "stats": {
+            "hits": 197,
+            "cutoffs": 160,
+            "researches": 26,
+            "entries": 787
+          },
+          "elapsed": 5.764313000000016,
+          "attempts": 1,
+          "overrun": 0
+        },
+        {
+          "opening": 12,
+          "move": {
+            "from": 2,
+            "to": 4
+          },
+          "score": 50,
+          "depth": 4,
+          "nodes": 3989,
+          "stats": {
+            "hits": 164,
+            "cutoffs": 148,
+            "researches": 12,
+            "entries": 842
+          },
+          "elapsed": 6.1778470000000425,
+          "attempts": 1,
+          "overrun": 0
+        }
+      ]
+    }
+  ]
+}

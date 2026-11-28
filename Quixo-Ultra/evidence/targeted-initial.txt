@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: safe edge options, zero-horizon terminal semantics and strict import validation
+ok 1 - safe edge options, zero-horizon terminal semantics and strict import validation
+  ---
+  duration_ms: 7.079106
+  type: 'test'
+  ...
+# Subtest: tournament clock boundaries, per-attempt cap, terminal and completed pair accounting
+ok 2 - tournament clock boundaries, per-attempt cap, terminal and completed pair accounting
+  ---
+  duration_ms: 7.83925
+  type: 'test'
+  ...
+# Subtest: expanded mutation edges: perimeter, exact budget limits, strict codecs and storage
+ok 3 - expanded mutation edges: perimeter, exact budget limits, strict codecs and storage
+  ---
+  duration_ms: 10.026917
+  type: 'test'
+  ...
+# Subtest: advanced cache, ablations and mate score properties on nontrivial search depths
+ok 4 - advanced cache, ablations and mate score properties on nontrivial search depths
+  ---
+  duration_ms: 360.122758
+  type: 'test'
+  ...
+# Subtest: tournament unresolved scoring, seeded bootstrap, tactic labels and time accounting
+ok 5 - tournament unresolved scoring, seeded bootstrap, tactic labels and time accounting
+  ---
+  duration_ms: 23.3102
+  type: 'test'
+  ...
+# Subtest: visual controller preview and animated displacement preserve face, geometry and callback ownership
+ok 6 - visual controller preview and animated displacement preserve face, geometry and callback ownership
+  ---
+  duration_ms: 6.004016
+  type: 'test'
+  ...
+# Subtest: visual controller timer, rejected animation, cancelled stale completion, hidden and fallback
+ok 7 - visual controller timer, rejected animation, cancelled stale completion, hidden and fallback
+  ---
+  duration_ms: 2.740949
+  type: 'test'
+  ...
+# Subtest: visual audio unlock, oscillator duration and cleanup
+ok 8 - visual audio unlock, oscillator duration and cleanup
+  ---
+  duration_ms: 1.57305
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 465.758847

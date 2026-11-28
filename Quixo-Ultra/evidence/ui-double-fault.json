@@ -1,0 +1,132 @@
+[
+  {
+    "name": "game",
+    "scope": "double guard removal",
+    "tests": [
+      {
+        "name": "game legal turn and undo",
+        "status": "PASS"
+      },
+      {
+        "name": "game stale response after reset",
+        "status": "FAIL",
+        "error": "Error: ASSERT: stale response changed game"
+      },
+      {
+        "name": "game invalid worker score and budget fallback",
+        "status": "FAIL",
+        "error": "Error: ASSERT: leaked or double-released resource"
+      },
+      {
+        "name": "studio duplicate root and stale result",
+        "status": "FAIL",
+        "error": "Error: ASSERT: leaked or double-released resource"
+      },
+      {
+        "name": "studio false multiple and shorter proof metadata",
+        "status": "FAIL",
+        "error": "Error: ASSERT: leaked or double-released resource"
+      },
+      {
+        "name": "studio valid proof and export",
+        "status": "FAIL",
+        "error": "Error: ASSERT: leaked or double-released resource"
+      },
+      {
+        "name": "tournament wrong progress pair order",
+        "status": "FAIL",
+        "error": "Error: ASSERT: leaked or double-released resource"
+      },
+      {
+        "name": "tournament silent worker watchdog",
+        "status": "FAIL",
+        "error": "Error: ASSERT: leaked or double-released resource"
+      },
+      {
+        "name": "tournament valid report and forged timing",
+        "status": "FAIL",
+        "error": "Error: ASSERT: leaked or double-released resource"
+      },
+      {
+        "name": "tournament progress refresh and cancellation timer",
+        "status": "FAIL",
+        "error": "Error: ASSERT: leaked or double-released resource"
+      },
+      {
+        "name": "tournament tactics rejects excessive nodes",
+        "status": "FAIL",
+        "error": "Error: ASSERT: leaked or double-released resource"
+      },
+      {
+        "name": "tournament stale message after cancellation",
+        "status": "FAIL",
+        "error": "Error: ASSERT: leaked or double-released resource"
+      }
+    ],
+    "assertion_detected": true
+  },
+  {
+    "name": "studio",
+    "scope": "double guard removal",
+    "tests": [
+      {
+        "name": "game legal turn and undo",
+        "status": "PASS"
+      },
+      {
+        "name": "game stale response after reset",
+        "status": "PASS"
+      },
+      {
+        "name": "game invalid worker score and budget fallback",
+        "status": "PASS"
+      },
+      {
+        "name": "studio duplicate root and stale result",
+        "status": "FAIL",
+        "error": "Error: ASSERT: stale rank"
+      },
+      {
+        "name": "studio false multiple and shorter proof metadata",
+        "status": "FAIL",
+        "error": "Error: ASSERT: leaked or double-released resource"
+      },
+      {
+        "name": "studio valid proof and export",
+        "status": "FAIL",
+        "error": "Error: ASSERT: leaked or double-released resource"
+      },
+      {
+        "name": "tournament wrong progress pair order",
+        "status": "FAIL",
+        "error": "Error: ASSERT: leaked or double-released resource"
+      },
+      {
+        "name": "tournament silent worker watchdog",
+        "status": "FAIL",
+        "error": "Error: ASSERT: leaked or double-released resource"
+      },
+      {
+        "name": "tournament valid report and forged timing",
+        "status": "FAIL",
+        "error": "Error: ASSERT: leaked or double-released resource"
+      },
+      {
+        "name": "tournament progress refresh and cancellation timer",
+        "status": "FAIL",
+        "error": "Error: ASSERT: leaked or double-released resource"
+      },
+      {
+        "name": "tournament tactics rejects excessive nodes",
+        "status": "FAIL",
+        "error": "Error: ASSERT: leaked or double-released resource"
+      },
+      {
+        "name": "tournament stale message after cancellation",
+        "status": "FAIL",
+        "error": "Error: ASSERT: leaked or double-released resource"
+      }
+    ],
+    "assertion_detected": true
+  }
+]

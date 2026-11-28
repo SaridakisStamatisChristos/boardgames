@@ -1,0 +1,235 @@
+[
+  {
+    "patch": {
+      "lane": "c"
+    },
+    "before": {
+      "accepted": false,
+      "error": "Cannot read properties of undefined (reading 'moves')"
+    },
+    "after": {
+      "accepted": false,
+      "error": "Invalid tournament move"
+    }
+  },
+  {
+    "patch": {
+      "nodes": "-1"
+    },
+    "before": {
+      "accepted": true,
+      "stats": {
+        "moves": 1,
+        "nodes": -1,
+        "elapsed": 1,
+        "depth": 2,
+        "overruns": 0,
+        "maxOverrun": 0
+      }
+    },
+    "after": {
+      "accepted": false,
+      "error": "Invalid tournament move"
+    }
+  },
+  {
+    "patch": {
+      "nodes": "1.5"
+    },
+    "before": {
+      "accepted": true,
+      "stats": {
+        "moves": 1,
+        "nodes": 1.5,
+        "elapsed": 1,
+        "depth": 2,
+        "overruns": 0,
+        "maxOverrun": 0
+      }
+    },
+    "after": {
+      "accepted": false,
+      "error": "Invalid tournament move"
+    }
+  },
+  {
+    "patch": {
+      "nodes": "Infinity"
+    },
+    "before": {
+      "accepted": true,
+      "stats": {
+        "moves": 1,
+        "nodes": null,
+        "elapsed": 1,
+        "depth": 2,
+        "overruns": 0,
+        "maxOverrun": 0
+      }
+    },
+    "after": {
+      "accepted": false,
+      "error": "Invalid tournament move"
+    }
+  },
+  {
+    "patch": {
+      "elapsed": "-1"
+    },
+    "before": {
+      "accepted": true,
+      "stats": {
+        "moves": 1,
+        "nodes": 12,
+        "elapsed": -1,
+        "depth": 2,
+        "overruns": 0,
+        "maxOverrun": 0
+      }
+    },
+    "after": {
+      "accepted": false,
+      "error": "Invalid tournament move"
+    }
+  },
+  {
+    "patch": {
+      "elapsed": "NaN"
+    },
+    "before": {
+      "accepted": true,
+      "stats": {
+        "moves": 1,
+        "nodes": 12,
+        "elapsed": null,
+        "depth": 2,
+        "overruns": 0,
+        "maxOverrun": 0
+      }
+    },
+    "after": {
+      "accepted": false,
+      "error": "Invalid tournament move"
+    }
+  },
+  {
+    "patch": {
+      "depth": "-1"
+    },
+    "before": {
+      "accepted": true,
+      "stats": {
+        "moves": 1,
+        "nodes": 12,
+        "elapsed": 1,
+        "depth": -1,
+        "overruns": 0,
+        "maxOverrun": 0
+      }
+    },
+    "after": {
+      "accepted": false,
+      "error": "Invalid tournament move"
+    }
+  },
+  {
+    "patch": {
+      "depth": "9"
+    },
+    "before": {
+      "accepted": true,
+      "stats": {
+        "moves": 1,
+        "nodes": 12,
+        "elapsed": 1,
+        "depth": 9,
+        "overruns": 0,
+        "maxOverrun": 0
+      }
+    },
+    "after": {
+      "accepted": false,
+      "error": "Invalid tournament move"
+    }
+  },
+  {
+    "patch": {
+      "depth": "1.5"
+    },
+    "before": {
+      "accepted": true,
+      "stats": {
+        "moves": 1,
+        "nodes": 12,
+        "elapsed": 1,
+        "depth": 1.5,
+        "overruns": 0,
+        "maxOverrun": 0
+      }
+    },
+    "after": {
+      "accepted": false,
+      "error": "Invalid tournament move"
+    }
+  },
+  {
+    "patch": {
+      "overrun": "-1"
+    },
+    "before": {
+      "accepted": true,
+      "stats": {
+        "moves": 1,
+        "nodes": 12,
+        "elapsed": 1,
+        "depth": 2,
+        "overruns": 0,
+        "maxOverrun": 0
+      }
+    },
+    "after": {
+      "accepted": false,
+      "error": "Invalid tournament move"
+    }
+  },
+  {
+    "patch": {
+      "overrun": "Infinity"
+    },
+    "before": {
+      "accepted": true,
+      "stats": {
+        "moves": 1,
+        "nodes": 12,
+        "elapsed": 1,
+        "depth": 2,
+        "overruns": 1,
+        "maxOverrun": null
+      }
+    },
+    "after": {
+      "accepted": false,
+      "error": "Invalid tournament move"
+    }
+  },
+  {
+    "patch": {
+      "overrun": "2"
+    },
+    "before": {
+      "accepted": true,
+      "stats": {
+        "moves": 1,
+        "nodes": 12,
+        "elapsed": 1,
+        "depth": 2,
+        "overruns": 1,
+        "maxOverrun": 2
+      }
+    },
+    "after": {
+      "accepted": false,
+      "error": "Invalid tournament move"
+    }
+  }
+]

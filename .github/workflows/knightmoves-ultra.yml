@@ -28,7 +28,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Core, certified engine and quotient regressions
-        run: node --test test_engine.js test_tablebase29.js test_certified310.js test_quotient40.js
+        run: node --test test_engine.js test_tablebase29.js test_certified310.js test_quotient40.js test_packed40.js
       - name: Reproduce bounded quotient campaign
         run: node campaign40.js "$RUNNER_TEMP/knightmoves40"
       - name: Independent Python certificate replay
@@ -52,3 +52,8 @@ jobs:
               assert result['result'] == ('loss' if i < 4 else 'draw')
               print(result)
           PY
+
+      - name: Reproduce packed index and sparse graph campaign
+        run: node campaign_packed40.js "$RUNNER_TEMP/knightmoves-packed40"
+      - name: Independent packed integer and certificate audit
+        run: python audit_packed40.py "$RUNNER_TEMP/knightmoves-packed40"

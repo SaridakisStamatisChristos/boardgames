@@ -103,6 +103,17 @@ segments can cross the centreline without an opposing reflected
 endpoint on their interior. The counterexample is against one
 fixed policy, not a forced opening win.
 
+A stronger restricted-policy counterexample allows S, after each F
+move, to choose **any** legal reply restoring rank reflection or
+180-degree rotational pairing, or an immediate S goal. The audit
+regenerates all such replies independently at every S node and
+checks the entire two-leaf strategy tree with exact threefold
+history. Both branches end in F goals at ply 11. The JS diagnostic found the tree in 340 visits at horizon 11 after
+an inconclusive 100000-visit attempt at horizon 9; minimality
+is not claimed. This rules out even adaptive switching between
+these two global pairing symmetries as a sufficient queen
+defence, but not a general queen nonloss strategy.
+
 No live solver, UI, previous proof schema, finite proof result, or
 verification cap is modified. The 19-ply shared certificate
 producer and verifier remain archived in merged PR #32 comments

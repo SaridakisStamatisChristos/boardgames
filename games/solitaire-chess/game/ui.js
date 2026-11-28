@@ -15,7 +15,7 @@ let at=0,frames=[],cursor=0,selected=null,hintMove=null,assisted=false,notice=""
 const P=globalThis.CaptureProgress;
 const store="capture-atlas-v1-clears",key=k=>"capture-atlas-v2-"+k,cleared={classic:P.create(),king:P.create()};
 const mode=()=>keep?"king":"classic";
-const dirty=new Set();
+const dirty=new Set(),pendingSaves=new Set();
 let legacy=null,legacyRaw=null;
 try{legacyRaw=localStorage.getItem(store);legacy=JSON.parse(legacyRaw||"null");}
 catch{$("storage").textContent="Legacy progress could not be read; playing still works.";}
@@ -41,7 +41,10 @@ const saveFailure=()=>{$("storage").textContent="Progress could not be saved; re
 function renderClears(){ $("clears").textContent=library==="custom"?"—":cleared[mode()].count(library)+" / "+size(); }
 function persist(k=mode()){
  dirty.add(k);
+ if(pendingSaves.has(k))return;
+ pendingSaves.add(k);
  const save=()=>{
+  pendingSaves.delete(k);
   try{
    const previous=localStorage.getItem(key(k));
    if(cleared[k].merge(previous))renderClears();
@@ -69,14 +72,16 @@ globalThis.addEventListener("storage",e=>{
 let task=null;
 function cancelTask(){
  if(!task)return;
- const t=task;task=null;clearTimeout(t.timer);t.worker.terminate();URL.revokeObjectURL(t.url);
+ const t=task;task=null;clearTimeout(t.timer);
+ try{t.worker.terminate();}catch{/* cleanup must not prevent UI recovery */}
+ try{URL.revokeObjectURL(t.url);}catch{/* URL cleanup is best effort */}
 }
 function work(kind,callback,extra={}){
  cancelTask();let url,worker;
  try{
   url=URL.createObjectURL(new Blob([$("engine-source").textContent,"\n",$("worker-source").textContent],{type:"text/javascript"}));
   worker=new Worker(url);
- }catch(e){if(url)URL.revokeObjectURL(url);notice="Background calculation unavailable in this browser.";render();return;}
+ }catch(e){if(url)try{URL.revokeObjectURL(url);}catch{}notice="Background calculation unavailable in this browser.";render();return;}
  const current={worker,url,timer:null};task=current;
  const finish=(answer)=>{
   if(task!==current)return;
@@ -84,7 +89,7 @@ function work(kind,callback,extra={}){
   try{if(answer.ok)callback(answer.result);else{notice=answer.error||"Calculation failed";render();}}
   catch{notice="Invalid calculation result.";render();}
  };
- worker.onmessage=e=>finish(e.data&&typeof e.data.ok==="boolean"?e.data:{ok:false,error:"Malformed calculation result."});worker.onmessageerror=()=>finish({ok:false,error:"Calculation result could not be decoded."});worker.onerror=()=>finish({ok:false,error:"Background calculation failed."});
+ worker.onmessage=e=>finish(e.data&&typeof e.data.ok==="boolean"&&(e.data.ok||typeof e.data.error==="string")?e.data:{ok:false,error:"Malformed calculation result."});worker.onmessageerror=()=>finish({ok:false,error:"Calculation result could not be decoded."});worker.onerror=()=>finish({ok:false,error:"Background calculation failed."});
  current.timer=setTimeout(()=>finish({ok:false,error:"Calculation time limit reached; result unknown."}),15000);
  notice="Calculating…";render();try{worker.postMessage({kind,board:board(),keep,...extra});}catch{finish({ok:false,error:"Unable to send calculation request."});}
 }

@@ -79,3 +79,14 @@ jobs:
           name: knightmoves-retrograde40-summary
           path: ${{ runner.temp }}/knightmoves-retrograde40/summary.json
           if-no-files-found: warn
+      - name: Physical shard messaging and fault recovery
+        run: python -m unittest -v test_sharded40
+      - name: Physical shard campaign and independent transcript replay
+        run: python campaign_sharded40.py "$RUNNER_TEMP/knightmoves-sharded40"
+      - name: Preserve sharded campaign evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: knightmoves-sharded40-summary
+          path: ${{ runner.temp }}/knightmoves-sharded40/summary.json
+          if-no-files-found: warn

@@ -105,3 +105,18 @@ jobs:
             ${{ runner.temp }}/knightmoves-pns40/summary.json
             ${{ runner.temp }}/knightmoves-pns40/proofs.json
           if-no-files-found: warn
+      - name: Exact history reduction regressions
+        run: node --test test_reduction40.js
+      - name: History elimination and symmetry ablation
+        run: node campaign_reduction40.js "$RUNNER_TEMP/knightmoves-reduction40"
+      - name: Independent reduced proof DAG and exhaustive oracle audit
+        run: python audit_reduction40.py campaign "$RUNNER_TEMP/knightmoves-reduction40/proofs.json"
+      - name: Preserve reduction evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: knightmoves-reduction40-evidence
+          path: |
+            ${{ runner.temp }}/knightmoves-reduction40/summary.json
+            ${{ runner.temp }}/knightmoves-reduction40/proofs.json
+          if-no-files-found: warn

@@ -1,0 +1,13 @@
+/* Syntax-tree driven deterministic stratified mutation selection. TypeScript parser only. */
+'use strict';const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process');
+let ts;try{ts=require('typescript');}catch{ts=require(path.join(cp.execFileSync('npm',['root','-g'],{encoding:'utf8'}).trim(),'typescript'));}
+const files=['app.js','studio-ui.js','tournament-ui.js'];
+const binary={'===':'!==','!==':'===','==':'!=','!=':'==','<':'<=','<=':'<','>':'>=','>=':'>','&&':'||','||':'&&','+':'-','-':'+','*':'/','/':'*','&':'|','|':'&','^':'|','<<':'>>','>>':'<<','>>>':'<<'};
+const family=t=>['===','!==','==','!='].includes(t)?'equality':['<','<=','>','>='].includes(t)?'boundary':['&&','||','!'].includes(t)?'logic':['&','|','^','<<','>>','>>>'].includes(t)?'bitwise':t==='conditional'?'conditional':t==='literal'?'literal':'arithmetic';
+function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+let total=0,selected=[];const limit=Number(process.argv[2]||16);
+for(const file of files){const s=fs.readFileSync(path.join(__dirname,file),'utf8'),sf=ts.createSourceFile(file,s,ts.ScriptTarget.Latest,true,ts.ScriptKind.JS),arr=[];function add(n,replacement,operator){const start=n.getStart(sf),end=n.getEnd(),old=s.slice(start,end);if(old===replacement)return;arr.push({file,start,end,old,replacement,operator,family:family(operator),line:sf.getLineAndCharacterOfPosition(start).line+1});}
+function walk(n){if(ts.isBinaryExpression(n)){const op=n.operatorToken.getText(sf);if(binary[op])add(n.operatorToken,binary[op],op);}if(ts.isPrefixUnaryExpression(n)&&n.operator===ts.SyntaxKind.ExclamationToken)add(n,`(${n.operand.getText(sf)})`,'!');if(ts.isConditionalExpression(n))add(n,`(${n.condition.getText(sf)}?${n.whenFalse.getText(sf)}:${n.whenTrue.getText(sf)})`,'conditional');if(n.kind===ts.SyntaxKind.TrueKeyword||n.kind===ts.SyntaxKind.FalseKeyword)add(n,n.kind===ts.SyntaxKind.TrueKeyword?'false':'true','literal');ts.forEachChild(n,walk);}
+walk(sf);total+=arr.length;const grouped=new Map();for(const a of arr){if(!grouped.has(a.family))grouped.set(a.family,[]);grouped.get(a.family).push(a);}for(const a of grouped.values())a.sort((x,y)=>hash(`${file}:${x.start}:20261128`)-hash(`${file}:${y.start}:20261128`));const sample=[];while(sample.length<limit){let progress=false;for(const a of grouped.values()){if(a.length&&sample.length<limit){sample.push(a.shift());progress=true;}}if(!progress)break;}
+selected.push(...sample.map((a,i)=>({...a,id:`${file.replace('.js','')}-${String(i+1).padStart(2,'0')}`})));}
+console.log(JSON.stringify({parserVersion:ts.version,seed:20261128,available:total,limit,selected},null,2));

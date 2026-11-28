@@ -1,0 +1,25 @@
+{
+  "session": "KnightMoves-Ultra-campaign17",
+  "goal": "repair remaining assurance gaps",
+  "source": "v3.0.17",
+  "baseline": "v3.0.16",
+  "completed": [
+    "atomic single-file output repairs",
+    "browser protocol and cache repairs",
+    "per-module branch gates",
+    "normalized UI source-range gate",
+    "102-mutant new sample and matched replays",
+    "six additional SMT obligations",
+    "100000-search soak",
+    "final isolated full release verification exit 0"
+  ],
+  "evidence": "evidence/campaign17",
+  "open": [
+    "full generated mutation population",
+    "cross-platform/browser portability and local-file persistence",
+    "full implementation proof",
+    "multi-day soak and broader resource exhaustion",
+    "isolated strength experiments"
+  ],
+  "next": "new mutation offsets and native/Python/UI populations; platform matrix; no universal claims"
+}

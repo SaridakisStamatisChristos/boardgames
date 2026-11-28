@@ -1,0 +1,1 @@
+browser global module mutation outcomes 9 { killed: 6, survived: 3 }

@@ -1,0 +1,1557 @@
+{
+  "runtime": "v22.16.0",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "method": "Smoke; 16 deterministic reachable positions, same rules/evaluation, depth 3, median 3 alternating WASM/JS timing runs; every trial checked; native batch one run",
+  "options": {
+    "depth": 3,
+    "ms": 60000
+  },
+  "rows": [
+    {
+      "state": {
+        "blocks": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            50,
+            51,
+            52,
+            53,
+            54
+          ]
+        ],
+        "balls": [
+          3,
+          52
+        ],
+        "turn": 0,
+        "geometry": "queen"
+      },
+      "allTrials": {
+        "forge": [
+          {
+            "ms": 35.804826000000006,
+            "score": 99,
+            "nodes": 622,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 13.456265000000002,
+            "score": 99,
+            "nodes": 622,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 11.827859999999987,
+            "score": 99,
+            "nodes": 622,
+            "depth": 3,
+            "stopped": false
+          }
+        ],
+        "wasm": [
+          {
+            "ms": 0.7676030000000083,
+            "score": 99,
+            "nodes": 622,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 1.249953000000005,
+            "score": 99,
+            "nodes": 622,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 1.0250149999999962,
+            "score": 99,
+            "nodes": 622,
+            "depth": 3,
+            "stopped": false
+          }
+        ]
+      },
+      "forge": {
+        "ms": 13.456265000000002,
+        "score": 99,
+        "nodes": 622,
+        "depth": 3,
+        "stopped": false
+      },
+      "wasm": {
+        "ms": 1.0250149999999962,
+        "score": 99,
+        "nodes": 622,
+        "depth": 3,
+        "stopped": false
+      },
+      "native": {
+        "score": 99,
+        "depth": 3,
+        "nodes": 622,
+        "ms": 1.33537,
+        "stopped": false
+      },
+      "sameScore": true
+    },
+    {
+      "state": {
+        "blocks": [
+          [
+            1,
+            2,
+            3,
+            5,
+            13
+          ],
+          [
+            46,
+            50,
+            52,
+            53,
+            54
+          ]
+        ],
+        "balls": [
+          3,
+          52
+        ],
+        "turn": 1,
+        "geometry": "queen"
+      },
+      "allTrials": {
+        "wasm": [
+          {
+            "ms": 2.8462049999999977,
+            "score": 115,
+            "nodes": 589,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 1.027278999999993,
+            "score": 115,
+            "nodes": 589,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 1.167478999999986,
+            "score": 115,
+            "nodes": 589,
+            "depth": 3,
+            "stopped": false
+          }
+        ],
+        "forge": [
+          {
+            "ms": 18.477884999999986,
+            "score": 115,
+            "nodes": 589,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 14.782933999999983,
+            "score": 115,
+            "nodes": 589,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 30.269847999999996,
+            "score": 115,
+            "nodes": 589,
+            "depth": 3,
+            "stopped": false
+          }
+        ]
+      },
+      "wasm": {
+        "ms": 1.167478999999986,
+        "score": 115,
+        "nodes": 589,
+        "depth": 3,
+        "stopped": false
+      },
+      "forge": {
+        "ms": 18.477884999999986,
+        "score": 115,
+        "nodes": 589,
+        "depth": 3,
+        "stopped": false
+      },
+      "native": {
+        "score": 115,
+        "depth": 3,
+        "nodes": 589,
+        "ms": 0.520445,
+        "stopped": false
+      },
+      "sameScore": true
+    },
+    {
+      "state": {
+        "blocks": [
+          [
+            1,
+            2,
+            3,
+            5,
+            9
+          ],
+          [
+            39,
+            50,
+            51,
+            52,
+            53
+          ]
+        ],
+        "balls": [
+          5,
+          50
+        ],
+        "turn": 0,
+        "geometry": "queen"
+      },
+      "allTrials": {
+        "forge": [
+          {
+            "ms": 34.85391900000002,
+            "score": 66,
+            "nodes": 611,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 43.616615000000024,
+            "score": 66,
+            "nodes": 611,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 17.42162399999995,
+            "score": 66,
+            "nodes": 611,
+            "depth": 3,
+            "stopped": false
+          }
+        ],
+        "wasm": [
+          {
+            "ms": 5.150957000000005,
+            "score": 66,
+            "nodes": 611,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.6796939999999836,
+            "score": 66,
+            "nodes": 611,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.4809209999999666,
+            "score": 66,
+            "nodes": 611,
+            "depth": 3,
+            "stopped": false
+          }
+        ]
+      },
+      "forge": {
+        "ms": 34.85391900000002,
+        "score": 66,
+        "nodes": 611,
+        "depth": 3,
+        "stopped": false
+      },
+      "wasm": {
+        "ms": 0.6796939999999836,
+        "score": 66,
+        "nodes": 611,
+        "depth": 3,
+        "stopped": false
+      },
+      "native": {
+        "score": 66,
+        "depth": 3,
+        "nodes": 611,
+        "ms": 0.608147,
+        "stopped": false
+      },
+      "sameScore": true
+    },
+    {
+      "state": {
+        "blocks": [
+          [
+            1,
+            2,
+            3,
+            4,
+            20
+          ],
+          [
+            22,
+            51,
+            52,
+            53,
+            54
+          ]
+        ],
+        "balls": [
+          1,
+          51
+        ],
+        "turn": 1,
+        "geometry": "queen"
+      },
+      "allTrials": {
+        "wasm": [
+          {
+            "ms": 7.555649999999957,
+            "score": 280,
+            "nodes": 763,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.3213259999999991,
+            "score": 280,
+            "nodes": 763,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.29876500000000306,
+            "score": 280,
+            "nodes": 763,
+            "depth": 3,
+            "stopped": false
+          }
+        ],
+        "forge": [
+          {
+            "ms": 20.334449999999947,
+            "score": 280,
+            "nodes": 763,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 38.57913000000002,
+            "score": 280,
+            "nodes": 763,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 12.45357899999999,
+            "score": 280,
+            "nodes": 763,
+            "depth": 3,
+            "stopped": false
+          }
+        ]
+      },
+      "wasm": {
+        "ms": 0.3213259999999991,
+        "score": 280,
+        "nodes": 763,
+        "depth": 3,
+        "stopped": false
+      },
+      "forge": {
+        "ms": 20.334449999999947,
+        "score": 280,
+        "nodes": 763,
+        "depth": 3,
+        "stopped": false
+      },
+      "native": {
+        "score": 280,
+        "depth": 3,
+        "nodes": 763,
+        "ms": 0.870837,
+        "stopped": false
+      },
+      "sameScore": true
+    },
+    {
+      "state": {
+        "blocks": [
+          [
+            2,
+            3,
+            9,
+            14,
+            18
+          ],
+          [
+            41,
+            43,
+            45,
+            51,
+            53
+          ]
+        ],
+        "balls": [
+          9,
+          41
+        ],
+        "turn": 0,
+        "geometry": "queen"
+      },
+      "allTrials": {
+        "forge": [
+          {
+            "ms": 9.309307999999987,
+            "score": 128,
+            "nodes": 615,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 9.788253999999995,
+            "score": 128,
+            "nodes": 615,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 10.067448000000013,
+            "score": 128,
+            "nodes": 615,
+            "depth": 3,
+            "stopped": false
+          }
+        ],
+        "wasm": [
+          {
+            "ms": 1.253670999999997,
+            "score": 128,
+            "nodes": 615,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.3391419999999812,
+            "score": 128,
+            "nodes": 615,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 1.4309110000000373,
+            "score": 128,
+            "nodes": 615,
+            "depth": 3,
+            "stopped": false
+          }
+        ]
+      },
+      "forge": {
+        "ms": 9.788253999999995,
+        "score": 128,
+        "nodes": 615,
+        "depth": 3,
+        "stopped": false
+      },
+      "wasm": {
+        "ms": 1.253670999999997,
+        "score": 128,
+        "nodes": 615,
+        "depth": 3,
+        "stopped": false
+      },
+      "native": {
+        "score": 128,
+        "depth": 3,
+        "nodes": 615,
+        "ms": 0.497337,
+        "stopped": false
+      },
+      "sameScore": true
+    },
+    {
+      "state": {
+        "blocks": [
+          [
+            1,
+            2,
+            3,
+            4,
+            33
+          ],
+          [
+            47,
+            51,
+            53,
+            54,
+            55
+          ]
+        ],
+        "balls": [
+          4,
+          51
+        ],
+        "turn": 1,
+        "geometry": "queen"
+      },
+      "allTrials": {
+        "wasm": [
+          {
+            "ms": 2.00560999999999,
+            "score": -92,
+            "nodes": 454,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.48146000000002687,
+            "score": -92,
+            "nodes": 454,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.3102959999999939,
+            "score": -92,
+            "nodes": 454,
+            "depth": 3,
+            "stopped": false
+          }
+        ],
+        "forge": [
+          {
+            "ms": 8.011959999999988,
+            "score": -92,
+            "nodes": 454,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 26.977262999999994,
+            "score": -92,
+            "nodes": 454,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 5.723048999999946,
+            "score": -92,
+            "nodes": 454,
+            "depth": 3,
+            "stopped": false
+          }
+        ]
+      },
+      "wasm": {
+        "ms": 0.48146000000002687,
+        "score": -92,
+        "nodes": 454,
+        "depth": 3,
+        "stopped": false
+      },
+      "forge": {
+        "ms": 8.011959999999988,
+        "score": -92,
+        "nodes": 454,
+        "depth": 3,
+        "stopped": false
+      },
+      "native": {
+        "score": -92,
+        "depth": 3,
+        "nodes": 454,
+        "ms": 0.800324,
+        "stopped": false
+      },
+      "sameScore": true
+    },
+    {
+      "state": {
+        "blocks": [
+          [
+            2,
+            3,
+            5,
+            10,
+            33
+          ],
+          [
+            14,
+            26,
+            50,
+            52,
+            54
+          ]
+        ],
+        "balls": [
+          3,
+          52
+        ],
+        "turn": 0,
+        "geometry": "queen"
+      },
+      "allTrials": {
+        "forge": [
+          {
+            "ms": 9.482645999999988,
+            "score": 17,
+            "nodes": 731,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 5.998665000000074,
+            "score": 17,
+            "nodes": 731,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 6.451067999999964,
+            "score": 17,
+            "nodes": 731,
+            "depth": 3,
+            "stopped": false
+          }
+        ],
+        "wasm": [
+          {
+            "ms": 0.9565620000000763,
+            "score": 17,
+            "nodes": 731,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.3334700000000339,
+            "score": 17,
+            "nodes": 731,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.37858600000004117,
+            "score": 17,
+            "nodes": 731,
+            "depth": 3,
+            "stopped": false
+          }
+        ]
+      },
+      "forge": {
+        "ms": 6.451067999999964,
+        "score": 17,
+        "nodes": 731,
+        "depth": 3,
+        "stopped": false
+      },
+      "wasm": {
+        "ms": 0.37858600000004117,
+        "score": 17,
+        "nodes": 731,
+        "depth": 3,
+        "stopped": false
+      },
+      "native": {
+        "score": 17,
+        "depth": 3,
+        "nodes": 731,
+        "ms": 0.882724,
+        "stopped": false
+      },
+      "sameScore": true
+    },
+    {
+      "state": {
+        "blocks": [
+          [
+            3,
+            4,
+            10,
+            18,
+            37
+          ],
+          [
+            39,
+            46,
+            48,
+            50,
+            52
+          ]
+        ],
+        "balls": [
+          10,
+          39
+        ],
+        "turn": 1,
+        "geometry": "queen"
+      },
+      "allTrials": {
+        "wasm": [
+          {
+            "ms": 1.9342799999999443,
+            "score": -5,
+            "nodes": 756,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.7440649999999778,
+            "score": -5,
+            "nodes": 756,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.3301120000000992,
+            "score": -5,
+            "nodes": 756,
+            "depth": 3,
+            "stopped": false
+          }
+        ],
+        "forge": [
+          {
+            "ms": 9.044831999999928,
+            "score": -5,
+            "nodes": 756,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 6.9395379999999705,
+            "score": -5,
+            "nodes": 756,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 11.945197000000007,
+            "score": -5,
+            "nodes": 756,
+            "depth": 3,
+            "stopped": false
+          }
+        ]
+      },
+      "wasm": {
+        "ms": 0.7440649999999778,
+        "score": -5,
+        "nodes": 756,
+        "depth": 3,
+        "stopped": false
+      },
+      "forge": {
+        "ms": 9.044831999999928,
+        "score": -5,
+        "nodes": 756,
+        "depth": 3,
+        "stopped": false
+      },
+      "native": {
+        "score": -5,
+        "depth": 3,
+        "nodes": 756,
+        "ms": 0.607468,
+        "stopped": false
+      },
+      "sameScore": true
+    },
+    {
+      "state": {
+        "blocks": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            50,
+            51,
+            52,
+            53,
+            54
+          ]
+        ],
+        "balls": [
+          3,
+          52
+        ],
+        "turn": 0,
+        "geometry": "straight"
+      },
+      "allTrials": {
+        "forge": [
+          {
+            "ms": 6.75672899999995,
+            "score": 102,
+            "nodes": 538,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 6.342104999999947,
+            "score": 102,
+            "nodes": 538,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 6.5632269999999835,
+            "score": 102,
+            "nodes": 538,
+            "depth": 3,
+            "stopped": false
+          }
+        ],
+        "wasm": [
+          {
+            "ms": 0.6340589999999793,
+            "score": 102,
+            "nodes": 538,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.23220900000001166,
+            "score": 102,
+            "nodes": 538,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.20277199999998174,
+            "score": 102,
+            "nodes": 538,
+            "depth": 3,
+            "stopped": false
+          }
+        ]
+      },
+      "forge": {
+        "ms": 6.5632269999999835,
+        "score": 102,
+        "nodes": 538,
+        "depth": 3,
+        "stopped": false
+      },
+      "wasm": {
+        "ms": 0.23220900000001166,
+        "score": 102,
+        "nodes": 538,
+        "depth": 3,
+        "stopped": false
+      },
+      "native": {
+        "score": 102,
+        "depth": 3,
+        "nodes": 538,
+        "ms": 0.44842,
+        "stopped": false
+      },
+      "sameScore": true
+    },
+    {
+      "state": {
+        "blocks": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            50,
+            51,
+            52,
+            53,
+            54
+          ]
+        ],
+        "balls": [
+          5,
+          50
+        ],
+        "turn": 1,
+        "geometry": "straight"
+      },
+      "allTrials": {
+        "wasm": [
+          {
+            "ms": 0.6548789999999372,
+            "score": 104,
+            "nodes": 670,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.2775450000000319,
+            "score": 104,
+            "nodes": 670,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.25545199999999113,
+            "score": 104,
+            "nodes": 670,
+            "depth": 3,
+            "stopped": false
+          }
+        ],
+        "forge": [
+          {
+            "ms": 24.872479999999996,
+            "score": 104,
+            "nodes": 670,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 9.983525999999983,
+            "score": 104,
+            "nodes": 670,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 7.49886499999991,
+            "score": 104,
+            "nodes": 670,
+            "depth": 3,
+            "stopped": false
+          }
+        ]
+      },
+      "wasm": {
+        "ms": 0.2775450000000319,
+        "score": 104,
+        "nodes": 670,
+        "depth": 3,
+        "stopped": false
+      },
+      "forge": {
+        "ms": 9.983525999999983,
+        "score": 104,
+        "nodes": 670,
+        "depth": 3,
+        "stopped": false
+      },
+      "native": {
+        "score": 104,
+        "depth": 3,
+        "nodes": 670,
+        "ms": 0.696176,
+        "stopped": false
+      },
+      "sameScore": true
+    },
+    {
+      "state": {
+        "blocks": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            21,
+            50,
+            52,
+            53,
+            54
+          ]
+        ],
+        "balls": [
+          1,
+          52
+        ],
+        "turn": 0,
+        "geometry": "straight"
+      },
+      "allTrials": {
+        "forge": [
+          {
+            "ms": 5.562876000000074,
+            "score": 36,
+            "nodes": 533,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 6.495142999999985,
+            "score": 36,
+            "nodes": 533,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 6.141823000000045,
+            "score": 36,
+            "nodes": 533,
+            "depth": 3,
+            "stopped": false
+          }
+        ],
+        "wasm": [
+          {
+            "ms": 0.9780450000000656,
+            "score": 36,
+            "nodes": 533,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.2605389999999943,
+            "score": 36,
+            "nodes": 533,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.2325230000000147,
+            "score": 36,
+            "nodes": 533,
+            "depth": 3,
+            "stopped": false
+          }
+        ]
+      },
+      "forge": {
+        "ms": 6.141823000000045,
+        "score": 36,
+        "nodes": 533,
+        "depth": 3,
+        "stopped": false
+      },
+      "wasm": {
+        "ms": 0.2605389999999943,
+        "score": 36,
+        "nodes": 533,
+        "depth": 3,
+        "stopped": false
+      },
+      "native": {
+        "score": 36,
+        "depth": 3,
+        "nodes": 533,
+        "ms": 0.385492,
+        "stopped": false
+      },
+      "sameScore": true
+    },
+    {
+      "state": {
+        "blocks": [
+          [
+            2,
+            3,
+            5,
+            14,
+            17
+          ],
+          [
+            46,
+            50,
+            51,
+            52,
+            53
+          ]
+        ],
+        "balls": [
+          17,
+          50
+        ],
+        "turn": 1,
+        "geometry": "straight"
+      },
+      "allTrials": {
+        "wasm": [
+          {
+            "ms": 0.9498379999999997,
+            "score": 30,
+            "nodes": 630,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.361821999999961,
+            "score": 30,
+            "nodes": 630,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.29965600000002723,
+            "score": 30,
+            "nodes": 630,
+            "depth": 3,
+            "stopped": false
+          }
+        ],
+        "forge": [
+          {
+            "ms": 10.23585700000001,
+            "score": 30,
+            "nodes": 630,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 11.982887000000005,
+            "score": 30,
+            "nodes": 630,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 7.612615000000005,
+            "score": 30,
+            "nodes": 630,
+            "depth": 3,
+            "stopped": false
+          }
+        ]
+      },
+      "wasm": {
+        "ms": 0.361821999999961,
+        "score": 30,
+        "nodes": 630,
+        "depth": 3,
+        "stopped": false
+      },
+      "forge": {
+        "ms": 10.23585700000001,
+        "score": 30,
+        "nodes": 630,
+        "depth": 3,
+        "stopped": false
+      },
+      "native": {
+        "score": 30,
+        "depth": 3,
+        "nodes": 630,
+        "ms": 0.491049,
+        "stopped": false
+      },
+      "sameScore": true
+    },
+    {
+      "state": {
+        "blocks": [
+          [
+            3,
+            5,
+            14,
+            16,
+            19
+          ],
+          [
+            23,
+            35,
+            51,
+            52,
+            54
+          ]
+        ],
+        "balls": [
+          3,
+          54
+        ],
+        "turn": 0,
+        "geometry": "straight"
+      },
+      "allTrials": {
+        "forge": [
+          {
+            "ms": 25.87809799999991,
+            "score": 17,
+            "nodes": 654,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 11.35844899999995,
+            "score": 17,
+            "nodes": 654,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 6.654533000000015,
+            "score": 17,
+            "nodes": 654,
+            "depth": 3,
+            "stopped": false
+          }
+        ],
+        "wasm": [
+          {
+            "ms": 0.46598600000004353,
+            "score": 17,
+            "nodes": 654,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.22563100000002123,
+            "score": 17,
+            "nodes": 654,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.16994099999999435,
+            "score": 17,
+            "nodes": 654,
+            "depth": 3,
+            "stopped": false
+          }
+        ]
+      },
+      "forge": {
+        "ms": 11.35844899999995,
+        "score": 17,
+        "nodes": 654,
+        "depth": 3,
+        "stopped": false
+      },
+      "wasm": {
+        "ms": 0.22563100000002123,
+        "score": 17,
+        "nodes": 654,
+        "depth": 3,
+        "stopped": false
+      },
+      "native": {
+        "score": 17,
+        "depth": 3,
+        "nodes": 654,
+        "ms": 0.685535,
+        "stopped": false
+      },
+      "sameScore": true
+    },
+    {
+      "state": {
+        "blocks": [
+          [
+            1,
+            4,
+            8,
+            17,
+            23
+          ],
+          [
+            34,
+            40,
+            42,
+            50,
+            54
+          ]
+        ],
+        "balls": [
+          4,
+          54
+        ],
+        "turn": 1,
+        "geometry": "straight"
+      },
+      "allTrials": {
+        "wasm": [
+          {
+            "ms": 0.31388700000002245,
+            "score": 124,
+            "nodes": 521,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.14196300000003248,
+            "score": 124,
+            "nodes": 521,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.12739199999998618,
+            "score": 124,
+            "nodes": 521,
+            "depth": 3,
+            "stopped": false
+          }
+        ],
+        "forge": [
+          {
+            "ms": 3.123316999999929,
+            "score": 124,
+            "nodes": 521,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 14.107383000000027,
+            "score": 124,
+            "nodes": 521,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 8.440590999999927,
+            "score": 124,
+            "nodes": 521,
+            "depth": 3,
+            "stopped": false
+          }
+        ]
+      },
+      "wasm": {
+        "ms": 0.14196300000003248,
+        "score": 124,
+        "nodes": 521,
+        "depth": 3,
+        "stopped": false
+      },
+      "forge": {
+        "ms": 8.440590999999927,
+        "score": 124,
+        "nodes": 521,
+        "depth": 3,
+        "stopped": false
+      },
+      "native": {
+        "score": 124,
+        "depth": 3,
+        "nodes": 521,
+        "ms": 1.11128,
+        "stopped": false
+      },
+      "sameScore": true
+    },
+    {
+      "state": {
+        "blocks": [
+          [
+            3,
+            9,
+            10,
+            17,
+            28
+          ],
+          [
+            35,
+            38,
+            50,
+            52,
+            53
+          ]
+        ],
+        "balls": [
+          3,
+          52
+        ],
+        "turn": 0,
+        "geometry": "straight"
+      },
+      "allTrials": {
+        "forge": [
+          {
+            "ms": 14.913286999999968,
+            "score": 181,
+            "nodes": 1132,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 12.553791000000047,
+            "score": 181,
+            "nodes": 1132,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 30.902021999999988,
+            "score": 181,
+            "nodes": 1132,
+            "depth": 3,
+            "stopped": false
+          }
+        ],
+        "wasm": [
+          {
+            "ms": 1.4363559999999325,
+            "score": 181,
+            "nodes": 1226,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.9061179999999922,
+            "score": 181,
+            "nodes": 1226,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.6680020000000013,
+            "score": 181,
+            "nodes": 1226,
+            "depth": 3,
+            "stopped": false
+          }
+        ]
+      },
+      "forge": {
+        "ms": 14.913286999999968,
+        "score": 181,
+        "nodes": 1132,
+        "depth": 3,
+        "stopped": false
+      },
+      "wasm": {
+        "ms": 0.9061179999999922,
+        "score": 181,
+        "nodes": 1226,
+        "depth": 3,
+        "stopped": false
+      },
+      "native": {
+        "score": 181,
+        "depth": 3,
+        "nodes": 1226,
+        "ms": 0.937813,
+        "stopped": false
+      },
+      "sameScore": true
+    },
+    {
+      "state": {
+        "blocks": [
+          [
+            1,
+            5,
+            6,
+            8,
+            9
+          ],
+          [
+            33,
+            39,
+            50,
+            51,
+            52
+          ]
+        ],
+        "balls": [
+          5,
+          50
+        ],
+        "turn": 1,
+        "geometry": "straight"
+      },
+      "allTrials": {
+        "wasm": [
+          {
+            "ms": 1.7151290000000472,
+            "score": 233,
+            "nodes": 769,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.3192379999999275,
+            "score": 233,
+            "nodes": 769,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 0.3142729999999574,
+            "score": 233,
+            "nodes": 769,
+            "depth": 3,
+            "stopped": false
+          }
+        ],
+        "forge": [
+          {
+            "ms": 8.097852999999986,
+            "score": 233,
+            "nodes": 769,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 7.954426000000012,
+            "score": 233,
+            "nodes": 769,
+            "depth": 3,
+            "stopped": false
+          },
+          {
+            "ms": 6.965937000000054,
+            "score": 233,
+            "nodes": 769,
+            "depth": 3,
+            "stopped": false
+          }
+        ]
+      },
+      "wasm": {
+        "ms": 0.3192379999999275,
+        "score": 233,
+        "nodes": 769,
+        "depth": 3,
+        "stopped": false
+      },
+      "forge": {
+        "ms": 7.954426000000012,
+        "score": 233,
+        "nodes": 769,
+        "depth": 3,
+        "stopped": false
+      },
+      "native": {
+        "score": 233,
+        "depth": 3,
+        "nodes": 769,
+        "ms": 0.603071,
+        "stopped": false
+      },
+      "sameScore": true
+    }
+  ],
+  "matched": 16,
+  "totalMs": {
+    "forge": 196.0098189999997,
+    "wasm": 8.77636099999998,
+    "native": 11.481488
+  },
+  "speedup": {
+    "wasm": 22.33383733873301,
+    "native": 17.071813252776966
+  }
+}

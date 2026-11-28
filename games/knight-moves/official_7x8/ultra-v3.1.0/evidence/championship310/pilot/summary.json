@@ -1,0 +1,283 @@
+{
+  "schema": 1,
+  "manifestDigest": "cfc02f226be9849ec01d787d47491f9e59e2b6727bad01cf488076047a6c2fc4",
+  "complete": true,
+  "completedPairs": 24,
+  "totalPairs": 24,
+  "matches": [
+    {
+      "candidate": "certified",
+      "baseline": "native",
+      "pairs": 4,
+      "expectedPairs": 4,
+      "complete": true,
+      "games": 8,
+      "wins": 7,
+      "losses": 1,
+      "draws": 0,
+      "caps": 0,
+      "score": 0.875,
+      "eloDifference": 338.0392160057027,
+      "eloBoundary": null,
+      "positive": 3,
+      "negative": 0,
+      "tied": 1,
+      "oneSidedPairedSignP": 0.12500000000000003,
+      "pairedScore95Hoeffding": [
+        0.19594924212969023,
+        1
+      ],
+      "overruns": 0,
+      "decisions": 345,
+      "search": [
+        {
+          "decisions": 174,
+          "meanMs": 9.378325413793108,
+          "meanNodes": 39614.66091954023,
+          "meanDepth": 5.080459770114943
+        },
+        {
+          "decisions": 171,
+          "meanMs": 10.217930222222217,
+          "meanNodes": 42830.21052631579,
+          "meanDepth": 5.251461988304094
+        }
+      ],
+      "promotion": false
+    },
+    {
+      "candidate": "certified",
+      "baseline": "strategic",
+      "pairs": 4,
+      "expectedPairs": 4,
+      "complete": true,
+      "games": 8,
+      "wins": 2,
+      "losses": 6,
+      "draws": 0,
+      "caps": 0,
+      "score": 0.25,
+      "eloDifference": -190.84850188786498,
+      "eloBoundary": null,
+      "positive": 0,
+      "negative": 2,
+      "tied": 2,
+      "oneSidedPairedSignP": 1,
+      "pairedScore95Hoeffding": [
+        0,
+        0.9290507578703098
+      ],
+      "overruns": 0,
+      "decisions": 380,
+      "search": [
+        {
+          "decisions": 189,
+          "meanMs": 9.575180724867732,
+          "meanNodes": 40840.80952380953,
+          "meanDepth": 5.195767195767195
+        },
+        {
+          "decisions": 191,
+          "meanMs": 10.443048602094242,
+          "meanNodes": 32172.958115183246,
+          "meanDepth": 5.0890052356020945
+        }
+      ],
+      "promotion": false
+    },
+    {
+      "candidate": "certified",
+      "baseline": "nnue",
+      "pairs": 4,
+      "expectedPairs": 4,
+      "complete": true,
+      "games": 8,
+      "wins": 6,
+      "losses": 2,
+      "draws": 0,
+      "caps": 0,
+      "score": 0.75,
+      "eloDifference": 190.84850188786498,
+      "eloBoundary": null,
+      "positive": 2,
+      "negative": 0,
+      "tied": 2,
+      "oneSidedPairedSignP": 0.25,
+      "pairedScore95Hoeffding": [
+        0.07094924212969023,
+        1
+      ],
+      "overruns": 0,
+      "decisions": 380,
+      "search": [
+        {
+          "decisions": 191,
+          "meanMs": 9.6196642984293,
+          "meanNodes": 38974.64921465969,
+          "meanDepth": 4.947643979057592
+        },
+        {
+          "decisions": 189,
+          "meanMs": 10.676330010581983,
+          "meanNodes": 19651.777777777777,
+          "meanDepth": 4.650793650793651
+        }
+      ],
+      "promotion": false
+    },
+    {
+      "candidate": "native",
+      "baseline": "strategic",
+      "pairs": 4,
+      "expectedPairs": 4,
+      "complete": true,
+      "games": 8,
+      "wins": 3,
+      "losses": 5,
+      "draws": 0,
+      "caps": 0,
+      "score": 0.375,
+      "eloDifference": -88.73949984654254,
+      "eloBoundary": null,
+      "positive": 0,
+      "negative": 1,
+      "tied": 3,
+      "oneSidedPairedSignP": 1,
+      "pairedScore95Hoeffding": [
+        0,
+        1
+      ],
+      "overruns": 0,
+      "decisions": 347,
+      "search": [
+        {
+          "decisions": 173,
+          "meanMs": 10.35446348554913,
+          "meanNodes": 43939.28901734104,
+          "meanDepth": 5.179190751445087
+        },
+        {
+          "decisions": 174,
+          "meanMs": 10.320608994252892,
+          "meanNodes": 31201.764367816093,
+          "meanDepth": 5.080459770114943
+        }
+      ],
+      "promotion": false
+    },
+    {
+      "candidate": "native",
+      "baseline": "nnue",
+      "pairs": 4,
+      "expectedPairs": 4,
+      "complete": true,
+      "games": 8,
+      "wins": 7,
+      "losses": 1,
+      "draws": 0,
+      "caps": 0,
+      "score": 0.875,
+      "eloDifference": 338.0392160057027,
+      "eloBoundary": null,
+      "positive": 3,
+      "negative": 0,
+      "tied": 1,
+      "oneSidedPairedSignP": 0.12500000000000003,
+      "pairedScore95Hoeffding": [
+        0.19594924212969023,
+        1
+      ],
+      "overruns": 0,
+      "decisions": 365,
+      "search": [
+        {
+          "decisions": 184,
+          "meanMs": 10.404142619565178,
+          "meanNodes": 41681.375,
+          "meanDepth": 4.978260869565218
+        },
+        {
+          "decisions": 181,
+          "meanMs": 10.69818173480663,
+          "meanNodes": 19200.872928176796,
+          "meanDepth": 4.629834254143646
+        }
+      ],
+      "promotion": false
+    },
+    {
+      "candidate": "strategic",
+      "baseline": "nnue",
+      "pairs": 4,
+      "expectedPairs": 4,
+      "complete": true,
+      "games": 8,
+      "wins": 5,
+      "losses": 3,
+      "draws": 0,
+      "caps": 0,
+      "score": 0.625,
+      "eloDifference": 88.73949984654254,
+      "eloBoundary": null,
+      "positive": 2,
+      "negative": 1,
+      "tied": 1,
+      "oneSidedPairedSignP": 0.5000000000000001,
+      "pairedScore95Hoeffding": [
+        0,
+        1
+      ],
+      "overruns": 0,
+      "decisions": 347,
+      "search": [
+        {
+          "decisions": 174,
+          "meanMs": 10.447519919540266,
+          "meanNodes": 31211.402298850575,
+          "meanDepth": 4.936781609195402
+        },
+        {
+          "decisions": 173,
+          "meanMs": 10.681344502890148,
+          "meanNodes": 20323.28323699422,
+          "meanDepth": 4.624277456647399
+        }
+      ],
+      "promotion": false
+    }
+  ],
+  "standings": [
+    {
+      "engine": "certified",
+      "wins": 15,
+      "losses": 9,
+      "draws": 0,
+      "caps": 0,
+      "score": 0.625
+    },
+    {
+      "engine": "native",
+      "wins": 11,
+      "losses": 13,
+      "draws": 0,
+      "caps": 0,
+      "score": 0.4583333333333333
+    },
+    {
+      "engine": "strategic",
+      "wins": 16,
+      "losses": 8,
+      "draws": 0,
+      "caps": 0,
+      "score": 0.6666666666666666
+    },
+    {
+      "engine": "nnue",
+      "wins": 6,
+      "losses": 18,
+      "draws": 0,
+      "caps": 0,
+      "score": 0.25
+    }
+  ]
+}

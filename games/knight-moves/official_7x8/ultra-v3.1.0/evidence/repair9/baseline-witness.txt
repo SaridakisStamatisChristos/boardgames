@@ -1,0 +1,6 @@
+Reproduced against unmodified v3.0.8:
+1. Research.duel({engine:'native',depth:undefined,ms:undefined},'native',{pairs:1,depth:1,plies:5,ms:30000,timed:true}) reported both depth caps as 1, but candidateDepth was [5] in its searched game.
+2. lab.bookMove(initial, shippedBook) returned 5->18; reversing the order of both block arrays returned null for the same position.
+3. run_league.py with 18 completed games plus a duplicate of the first with seed 123456, campaign seed 123456, one round, games=2, pairs=1, simulations=1, epochs=1: exit status 0, output directory created. The overlapping seed was lost during deduplication.
+4. Python verify_gate on historical gate-smoke.json with timed=True,depth=32,ms=1 returned verifiedRecords=True.
+5. Ultra CLI search native 1 1000 on a valid eight-ply threefold match export failed Invalid position; legacy CLI returned draw with move:null and score:0.

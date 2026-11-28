@@ -1,0 +1,10 @@
+calibration [
+  { result: 'survived', elapsed: 144.999764 },
+  { result: 'survived', elapsed: 192.04130499999997 },
+  { result: 'survived', elapsed: 124.02239400000002 }
+] 961
+advanced.js 50 / 222 { survived: 34, timeout: 4, killed: 12 }
+advanced.js 100 / 222 { survived: 80, timeout: 4, killed: 16 }
+advanced.js 150 / 222 { survived: 130, timeout: 4, killed: 16 }
+advanced.js 200 / 222 { survived: 177, timeout: 4, killed: 19 }
+advanced.js { survived: 196, timeout: 4, killed: 22 }

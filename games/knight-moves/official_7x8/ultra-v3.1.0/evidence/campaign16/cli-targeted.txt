@@ -1,0 +1,22 @@
+TAP version 13
+# Subtest: CLI defaults persist outputs and optional history/proof commands are usable
+ok 1 - CLI defaults persist outputs and optional history/proof commands are usable
+  ---
+  duration_ms: 929.674724
+  type: 'test'
+  ...
+# Subtest: graph tuning accepts decisive candidate and reserves distinct final holdout
+ok 2 - graph tuning accepts decisive candidate and reserves distinct final holdout
+  ---
+  duration_ms: 3.855802
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1002.926429

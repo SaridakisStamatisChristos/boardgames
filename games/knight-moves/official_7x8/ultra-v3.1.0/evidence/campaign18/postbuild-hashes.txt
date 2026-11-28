@@ -1,0 +1,3 @@
+5b7aba01fc1eef1861f37fdcdcd7011ac8008db8b5b48cf347e4b304ed53280d  native/knight-native
+e6712ea84716156bb8a1e873633ea958a316e25f69163f9720a6862625a3b294  native/knight.wasm
+d480705e328abda272a66b3aad97ad743892ffdd54b49fc6ae2a294cd782a7fe  KnightMoves.html

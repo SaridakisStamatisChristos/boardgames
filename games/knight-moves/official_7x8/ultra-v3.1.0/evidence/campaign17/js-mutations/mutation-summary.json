@@ -1,0 +1,1042 @@
+{
+  "population": {
+    "engine.js": 516,
+    "advanced.js": 370,
+    "ultra.js": 326,
+    "solve.js": 312,
+    "proof_number.js": 166,
+    "lab.js": 397,
+    "league.js": 300,
+    "research.js": 369,
+    "parallel.js": 124,
+    "native_parallel.js": 137,
+    "io_guard.js": 34,
+    "cli.js": 75,
+    "ultra_cli.js": 71,
+    "benchmark.js": 41,
+    "benchmark_ultra.js": 91,
+    "build.js": 12,
+    "benchmark_check.js": 58
+  },
+  "offset": 0,
+  "limit": 4,
+  "jobs": 68,
+  "counts": {
+    "killed": 45,
+    "survived": 23
+  },
+  "rows": [
+    {
+      "file": "engine.js",
+      "suite": [
+        "test_campaign13.js",
+        "test_campaign16.js",
+        "randomized exact engine|Classic ordering"
+      ],
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 3649,
+      "end": 3650,
+      "text": " ",
+      "operator": "!",
+      "original": "!",
+      "result": "killed"
+    },
+    {
+      "file": "engine.js",
+      "suite": [
+        "test_campaign13.js",
+        "test_campaign16.js",
+        "randomized exact engine|Classic ordering"
+      ],
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 10583,
+      "end": 10585,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    {
+      "file": "engine.js",
+      "suite": [
+        "test_campaign13.js",
+        "test_campaign16.js",
+        "randomized exact engine|Classic ordering"
+      ],
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 756,
+      "end": 758,
+      "text": "||",
+      "operator": "&&",
+      "original": "&&",
+      "result": "killed"
+    },
+    {
+      "file": "engine.js",
+      "suite": [
+        "test_campaign13.js",
+        "test_campaign16.js",
+        "randomized exact engine|Classic ordering"
+      ],
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 5607,
+      "end": 5608,
+      "text": "/",
+      "operator": "*",
+      "original": "*",
+      "result": "killed"
+    },
+    {
+      "file": "advanced.js",
+      "suite": [
+        "test_campaign13.js",
+        "test_campaign16.js",
+        "randomized exact engine|Forge positive mate cache|Forge goal ordering"
+      ],
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 911,
+      "end": 913,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "killed"
+    },
+    {
+      "file": "advanced.js",
+      "suite": [
+        "test_campaign13.js",
+        "test_campaign16.js",
+        "randomized exact engine|Forge positive mate cache|Forge goal ordering"
+      ],
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6267,
+      "end": 6268,
+      "text": "/",
+      "operator": "*",
+      "original": "*",
+      "result": "killed"
+    },
+    {
+      "file": "advanced.js",
+      "suite": [
+        "test_campaign13.js",
+        "test_campaign16.js",
+        "randomized exact engine|Forge positive mate cache|Forge goal ordering"
+      ],
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 4565,
+      "end": 4566,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    {
+      "file": "advanced.js",
+      "suite": [
+        "test_campaign13.js",
+        "test_campaign16.js",
+        "randomized exact engine|Forge positive mate cache|Forge goal ordering"
+      ],
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6910,
+      "end": 6935,
+      "text": "false",
+      "operator": "force-false",
+      "original": "(nodes&63)===0&&expired()",
+      "result": "survived"
+    },
+    {
+      "file": "ultra.js",
+      "suite": [
+        "test_ultra.js",
+        "test_campaign16.js",
+        "Native legal endpoints|NNUE|MCTS|policy|native"
+      ],
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6984,
+      "end": 6985,
+      "text": ">=",
+      "operator": "<",
+      "original": "<",
+      "result": "killed"
+    },
+    {
+      "file": "ultra.js",
+      "suite": [
+        "test_ultra.js",
+        "test_campaign16.js",
+        "Native legal endpoints|NNUE|MCTS|policy|native"
+      ],
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 3797,
+      "end": 3799,
+      "text": "||",
+      "operator": "&&",
+      "original": "&&",
+      "result": "survived"
+    },
+    {
+      "file": "ultra.js",
+      "suite": [
+        "test_ultra.js",
+        "test_campaign16.js",
+        "Native legal endpoints|NNUE|MCTS|policy|native"
+      ],
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 4925,
+      "end": 4926,
+      "text": "<=",
+      "operator": ">",
+      "original": ">",
+      "result": "killed"
+    },
+    {
+      "file": "ultra.js",
+      "suite": [
+        "test_ultra.js",
+        "test_campaign16.js",
+        "Native legal endpoints|NNUE|MCTS|policy|native"
+      ],
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 4964,
+      "end": 4966,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "killed"
+    },
+    {
+      "file": "solve.js",
+      "suite": [
+        "test_campaign14.js",
+        "test_campaign16.js",
+        "proof_number and solve: bounded budget|tablebase certified winning policy|proof DAG construction"
+      ],
+      "source_sha256": "801b3d1e2e59ca338962e70bccef04a51c943b3e876fc25cb3505de056750c66",
+      "start": 6759,
+      "end": 6762,
+      "text": "!==",
+      "operator": "===",
+      "original": "===",
+      "result": "killed"
+    },
+    {
+      "file": "solve.js",
+      "suite": [
+        "test_campaign14.js",
+        "test_campaign16.js",
+        "proof_number and solve: bounded budget|tablebase certified winning policy|proof DAG construction"
+      ],
+      "source_sha256": "801b3d1e2e59ca338962e70bccef04a51c943b3e876fc25cb3505de056750c66",
+      "start": 6052,
+      "end": 6054,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    {
+      "file": "solve.js",
+      "suite": [
+        "test_campaign14.js",
+        "test_campaign16.js",
+        "proof_number and solve: bounded budget|tablebase certified winning policy|proof DAG construction"
+      ],
+      "source_sha256": "801b3d1e2e59ca338962e70bccef04a51c943b3e876fc25cb3505de056750c66",
+      "start": 4839,
+      "end": 4841,
+      "text": "||",
+      "operator": "&&",
+      "original": "&&",
+      "result": "killed"
+    },
+    {
+      "file": "proof_number.js",
+      "suite": [
+        "test_campaign14.js",
+        "proof_number and solve: bounded budget|proof_number and solve: malformed index"
+      ],
+      "source_sha256": "ad56923731519b47e79248d4b9a9e6ac6bed44df8ea6b9b6cbc9a26066bda612",
+      "start": 3526,
+      "end": 3527,
+      "text": " ",
+      "operator": "!",
+      "original": "!",
+      "result": "killed"
+    },
+    {
+      "file": "solve.js",
+      "suite": [
+        "test_campaign14.js",
+        "test_campaign16.js",
+        "proof_number and solve: bounded budget|tablebase certified winning policy|proof DAG construction"
+      ],
+      "source_sha256": "801b3d1e2e59ca338962e70bccef04a51c943b3e876fc25cb3505de056750c66",
+      "start": 1633,
+      "end": 1638,
+      "text": "true",
+      "operator": "boolean",
+      "original": "false",
+      "result": "survived"
+    },
+    {
+      "file": "proof_number.js",
+      "suite": [
+        "test_campaign14.js",
+        "proof_number and solve: bounded budget|proof_number and solve: malformed index"
+      ],
+      "source_sha256": "ad56923731519b47e79248d4b9a9e6ac6bed44df8ea6b9b6cbc9a26066bda612",
+      "start": 755,
+      "end": 765,
+      "text": "false",
+      "operator": "force-false",
+      "original": "n.children",
+      "result": "killed"
+    },
+    {
+      "file": "proof_number.js",
+      "suite": [
+        "test_campaign14.js",
+        "proof_number and solve: bounded budget|proof_number and solve: malformed index"
+      ],
+      "source_sha256": "ad56923731519b47e79248d4b9a9e6ac6bed44df8ea6b9b6cbc9a26066bda612",
+      "start": 1446,
+      "end": 1456,
+      "text": "true",
+      "operator": "force-true",
+      "original": "root.p===0",
+      "result": "killed"
+    },
+    {
+      "file": "proof_number.js",
+      "suite": [
+        "test_campaign14.js",
+        "proof_number and solve: bounded budget|proof_number and solve: malformed index"
+      ],
+      "source_sha256": "ad56923731519b47e79248d4b9a9e6ac6bed44df8ea6b9b6cbc9a26066bda612",
+      "start": 1452,
+      "end": 1455,
+      "text": "!==",
+      "operator": "===",
+      "original": "===",
+      "result": "killed"
+    },
+    {
+      "file": "lab.js",
+      "suite": [
+        "test_campaign14.js",
+        "test_repair4.js",
+        "lab research league: invalid controls|legacy research|legacy trainers"
+      ],
+      "source_sha256": "62aa21baf24fe01de60fa5489b6ac2cc793f4b8ca7e107a54c6a4ed50dcc2cbb",
+      "start": 3291,
+      "end": 3294,
+      "text": "===",
+      "operator": "!==",
+      "original": "!==",
+      "result": "killed"
+    },
+    {
+      "file": "lab.js",
+      "suite": [
+        "test_campaign14.js",
+        "test_repair4.js",
+        "lab research league: invalid controls|legacy research|legacy trainers"
+      ],
+      "source_sha256": "62aa21baf24fe01de60fa5489b6ac2cc793f4b8ca7e107a54c6a4ed50dcc2cbb",
+      "start": 1670,
+      "end": 1698,
+      "text": "false",
+      "operator": "force-false",
+      "original": "i<randomOpening||r()<explore",
+      "result": "killed"
+    },
+    {
+      "file": "lab.js",
+      "suite": [
+        "test_campaign14.js",
+        "test_repair4.js",
+        "lab research league: invalid controls|legacy research|legacy trainers"
+      ],
+      "source_sha256": "62aa21baf24fe01de60fa5489b6ac2cc793f4b8ca7e107a54c6a4ed50dcc2cbb",
+      "start": 8251,
+      "end": 8253,
+      "text": "<",
+      "operator": ">=",
+      "original": ">=",
+      "result": "killed"
+    },
+    {
+      "file": "lab.js",
+      "suite": [
+        "test_campaign14.js",
+        "test_repair4.js",
+        "lab research league: invalid controls|legacy research|legacy trainers"
+      ],
+      "source_sha256": "62aa21baf24fe01de60fa5489b6ac2cc793f4b8ca7e107a54c6a4ed50dcc2cbb",
+      "start": 7632,
+      "end": 7693,
+      "text": "false",
+      "operator": "force-false",
+      "original": "!integer(pairs,1,20000)||!seedOK(seed)||!seedOK(seed+pairs-1)",
+      "result": "survived"
+    },
+    {
+      "file": "league.js",
+      "suite": [
+        "test_campaign15.js",
+        "test_campaign16.js",
+        "promotion summary|deterministic decision replay|large paired sign-test"
+      ],
+      "source_sha256": "8b37ec1f03110202ef72ab5f0c5a28d2c69d99b5461e964244dc77fdf961ee58",
+      "start": 2315,
+      "end": 2328,
+      "text": "true",
+      "operator": "force-true",
+      "original": "n&&positive>0",
+      "result": "survived"
+    },
+    {
+      "file": "league.js",
+      "suite": [
+        "test_campaign15.js",
+        "test_campaign16.js",
+        "promotion summary|deterministic decision replay|large paired sign-test"
+      ],
+      "source_sha256": "8b37ec1f03110202ef72ab5f0c5a28d2c69d99b5461e964244dc77fdf961ee58",
+      "start": 1602,
+      "end": 1622,
+      "text": "true",
+      "operator": "force-true",
+      "original": "x.reason==='ply cap'",
+      "result": "killed"
+    },
+    {
+      "file": "league.js",
+      "suite": [
+        "test_campaign15.js",
+        "test_campaign16.js",
+        "promotion summary|deterministic decision replay|large paired sign-test"
+      ],
+      "source_sha256": "8b37ec1f03110202ef72ab5f0c5a28d2c69d99b5461e964244dc77fdf961ee58",
+      "start": 1782,
+      "end": 1785,
+      "text": "===",
+      "operator": "!==",
+      "original": "!==",
+      "result": "killed"
+    },
+    {
+      "file": "league.js",
+      "suite": [
+        "test_campaign15.js",
+        "test_campaign16.js",
+        "promotion summary|deterministic decision replay|large paired sign-test"
+      ],
+      "source_sha256": "8b37ec1f03110202ef72ab5f0c5a28d2c69d99b5461e964244dc77fdf961ee58",
+      "start": 5773,
+      "end": 5849,
+      "text": "false",
+      "operator": "force-false",
+      "original": "['timeControls','requestedMs','equalTimeBudget'].some(k=>Object.hasOwn(g,k))",
+      "result": "survived"
+    },
+    {
+      "file": "research.js",
+      "suite": [
+        "test_repair10.js",
+        "test_campaign14.js",
+        "deterministic self-play|fractional native|lab research league: invalid controls"
+      ],
+      "source_sha256": "ef6f085ba5de18bfc3eea97d848ce15f06293b6933c9198b0abe48de66b92eb4",
+      "start": 6134,
+      "end": 6135,
+      "text": " ",
+      "operator": "!",
+      "original": "!",
+      "result": "killed"
+    },
+    {
+      "file": "research.js",
+      "suite": [
+        "test_repair10.js",
+        "test_campaign14.js",
+        "deterministic self-play|fractional native|lab research league: invalid controls"
+      ],
+      "source_sha256": "ef6f085ba5de18bfc3eea97d848ce15f06293b6933c9198b0abe48de66b92eb4",
+      "start": 8252,
+      "end": 8273,
+      "text": "false",
+      "operator": "force-false",
+      "original": "require.main===module",
+      "result": "survived"
+    },
+    {
+      "file": "research.js",
+      "suite": [
+        "test_repair10.js",
+        "test_campaign14.js",
+        "deterministic self-play|fractional native|lab research league: invalid controls"
+      ],
+      "source_sha256": "ef6f085ba5de18bfc3eea97d848ce15f06293b6933c9198b0abe48de66b92eb4",
+      "start": 2427,
+      "end": 2429,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    {
+      "file": "research.js",
+      "suite": [
+        "test_repair10.js",
+        "test_campaign14.js",
+        "deterministic self-play|fractional native|lab research league: invalid controls"
+      ],
+      "source_sha256": "ef6f085ba5de18bfc3eea97d848ce15f06293b6933c9198b0abe48de66b92eb4",
+      "start": 5833,
+      "end": 5851,
+      "text": "false",
+      "operator": "force-false",
+      "original": "openingPlan===null",
+      "result": "killed"
+    },
+    {
+      "file": "parallel.js",
+      "suite": [
+        "test_campaign14.js",
+        "test_repair11.js",
+        "parallel worker reply|real parallel worker|parallel cleanup"
+      ],
+      "source_sha256": "d94092175a7fbe8f777c6e94d3c7d29fcc748eb2ccc8b2ad5ea43d712c3ecbb0",
+      "start": 524,
+      "end": 525,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    {
+      "file": "parallel.js",
+      "suite": [
+        "test_campaign14.js",
+        "test_repair11.js",
+        "parallel worker reply|real parallel worker|parallel cleanup"
+      ],
+      "source_sha256": "d94092175a7fbe8f777c6e94d3c7d29fcc748eb2ccc8b2ad5ea43d712c3ecbb0",
+      "start": 2425,
+      "end": 2433,
+      "text": "false",
+      "operator": "force-false",
+      "original": "r?.error",
+      "result": "killed"
+    },
+    {
+      "file": "parallel.js",
+      "suite": [
+        "test_campaign14.js",
+        "test_repair11.js",
+        "parallel worker reply|real parallel worker|parallel cleanup"
+      ],
+      "source_sha256": "d94092175a7fbe8f777c6e94d3c7d29fcc748eb2ccc8b2ad5ea43d712c3ecbb0",
+      "start": 997,
+      "end": 998,
+      "text": ">=",
+      "operator": "<",
+      "original": "<",
+      "result": "killed"
+    },
+    {
+      "file": "native_parallel.js",
+      "suite": [
+        "test_campaign14.js",
+        "test_repair11.js",
+        "parallel worker reply|real parallel worker|parallel cleanup"
+      ],
+      "source_sha256": "a92272dfe21615295bb806116db39a8da1dcb5a71e0c64bfec11b0ea9a400122",
+      "start": 1168,
+      "end": 1170,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    {
+      "file": "native_parallel.js",
+      "suite": [
+        "test_campaign14.js",
+        "test_repair11.js",
+        "parallel worker reply|real parallel worker|parallel cleanup"
+      ],
+      "source_sha256": "a92272dfe21615295bb806116db39a8da1dcb5a71e0c64bfec11b0ea9a400122",
+      "start": 2854,
+      "end": 2855,
+      "text": " ",
+      "operator": "!",
+      "original": "!",
+      "result": "survived"
+    },
+    {
+      "file": "native_parallel.js",
+      "suite": [
+        "test_campaign14.js",
+        "test_repair11.js",
+        "parallel worker reply|real parallel worker|parallel cleanup"
+      ],
+      "source_sha256": "a92272dfe21615295bb806116db39a8da1dcb5a71e0c64bfec11b0ea9a400122",
+      "start": 2394,
+      "end": 2396,
+      "text": "<",
+      "operator": ">=",
+      "original": ">=",
+      "result": "killed"
+    },
+    {
+      "file": "native_parallel.js",
+      "suite": [
+        "test_campaign14.js",
+        "test_repair11.js",
+        "parallel worker reply|real parallel worker|parallel cleanup"
+      ],
+      "source_sha256": "a92272dfe21615295bb806116db39a8da1dcb5a71e0c64bfec11b0ea9a400122",
+      "start": 827,
+      "end": 830,
+      "text": "!==",
+      "operator": "===",
+      "original": "===",
+      "result": "survived"
+    },
+    {
+      "file": "parallel.js",
+      "suite": [
+        "test_campaign14.js",
+        "test_repair11.js",
+        "parallel worker reply|real parallel worker|parallel cleanup"
+      ],
+      "source_sha256": "d94092175a7fbe8f777c6e94d3c7d29fcc748eb2ccc8b2ad5ea43d712c3ecbb0",
+      "start": 2307,
+      "end": 2309,
+      "text": "||",
+      "operator": "&&",
+      "original": "&&",
+      "result": "killed"
+    },
+    {
+      "file": "io_guard.js",
+      "suite": [
+        "test_repair8.js",
+        "test_campaign17.js",
+        "CLI output alias|atomic outputs"
+      ],
+      "source_sha256": "38136a514d8d02a382c20d4f509a03369c4fb39a0d73a097e4ebf8ba000219c6",
+      "start": 572,
+      "end": 605,
+      "text": "true",
+      "operator": "force-true",
+      "original": "source===undefined||source===null",
+      "result": "killed"
+    },
+    {
+      "file": "io_guard.js",
+      "suite": [
+        "test_repair8.js",
+        "test_campaign17.js",
+        "CLI output alias|atomic outputs"
+      ],
+      "source_sha256": "38136a514d8d02a382c20d4f509a03369c4fb39a0d73a097e4ebf8ba000219c6",
+      "start": 1150,
+      "end": 1151,
+      "text": " ",
+      "operator": "!",
+      "original": "!",
+      "result": "killed"
+    },
+    {
+      "file": "io_guard.js",
+      "suite": [
+        "test_repair8.js",
+        "test_campaign17.js",
+        "CLI output alias|atomic outputs"
+      ],
+      "source_sha256": "38136a514d8d02a382c20d4f509a03369c4fb39a0d73a097e4ebf8ba000219c6",
+      "start": 1150,
+      "end": 1165,
+      "text": "true",
+      "operator": "force-true",
+      "original": "!prior.isFile()",
+      "result": "killed"
+    },
+    {
+      "file": "io_guard.js",
+      "suite": [
+        "test_repair8.js",
+        "test_campaign17.js",
+        "CLI output alias|atomic outputs"
+      ],
+      "source_sha256": "38136a514d8d02a382c20d4f509a03369c4fb39a0d73a097e4ebf8ba000219c6",
+      "start": 1511,
+      "end": 1515,
+      "text": "false",
+      "operator": "boolean",
+      "original": "true",
+      "result": "survived"
+    },
+    {
+      "file": "cli.js",
+      "suite": [
+        "test_repair11.js",
+        "test_campaign15.js",
+        "malformed match markers|CLI terminal serial history"
+      ],
+      "source_sha256": "9260468df98ee663b8b623f8b5eb329d1fa874561a0d96466ea6bbd5ad823fd6",
+      "start": 2118,
+      "end": 2138,
+      "text": "false",
+      "operator": "force-false",
+      "original": "cut<1||cut>=g.length",
+      "result": "survived"
+    },
+    {
+      "file": "cli.js",
+      "suite": [
+        "test_repair11.js",
+        "test_campaign15.js",
+        "malformed match markers|CLI terminal serial history"
+      ],
+      "source_sha256": "9260468df98ee663b8b623f8b5eb329d1fa874561a0d96466ea6bbd5ad823fd6",
+      "start": 469,
+      "end": 471,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    {
+      "file": "cli.js",
+      "suite": [
+        "test_repair11.js",
+        "test_campaign15.js",
+        "malformed match markers|CLI terminal serial history"
+      ],
+      "source_sha256": "9260468df98ee663b8b623f8b5eb329d1fa874561a0d96466ea6bbd5ad823fd6",
+      "start": 3250,
+      "end": 3252,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    {
+      "file": "cli.js",
+      "suite": [
+        "test_repair11.js",
+        "test_campaign15.js",
+        "malformed match markers|CLI terminal serial history"
+      ],
+      "source_sha256": "9260468df98ee663b8b623f8b5eb329d1fa874561a0d96466ea6bbd5ad823fd6",
+      "start": 1552,
+      "end": 1553,
+      "text": "<=",
+      "operator": ">",
+      "original": ">",
+      "result": "survived"
+    },
+    {
+      "file": "ultra_cli.js",
+      "suite": [
+        "test_repair9.js",
+        "test_campaign15.js",
+        "Ultra CLI accepts|CLI terminal serial history"
+      ],
+      "source_sha256": "05ec938eee72043d946535102c76ae18e4cfb13b5ad4a505f96fc9e3b74a86b8",
+      "start": 1456,
+      "end": 1459,
+      "text": "!==",
+      "operator": "===",
+      "original": "===",
+      "result": "killed"
+    },
+    {
+      "file": "ultra_cli.js",
+      "suite": [
+        "test_repair9.js",
+        "test_campaign15.js",
+        "Ultra CLI accepts|CLI terminal serial history"
+      ],
+      "source_sha256": "05ec938eee72043d946535102c76ae18e4cfb13b5ad4a505f96fc9e3b74a86b8",
+      "start": 1951,
+      "end": 1952,
+      "text": " ",
+      "operator": "!",
+      "original": "!",
+      "result": "killed"
+    },
+    {
+      "file": "ultra_cli.js",
+      "suite": [
+        "test_repair9.js",
+        "test_campaign15.js",
+        "Ultra CLI accepts|CLI terminal serial history"
+      ],
+      "source_sha256": "05ec938eee72043d946535102c76ae18e4cfb13b5ad4a505f96fc9e3b74a86b8",
+      "start": 1901,
+      "end": 1902,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    {
+      "file": "ultra_cli.js",
+      "suite": [
+        "test_repair9.js",
+        "test_campaign15.js",
+        "Ultra CLI accepts|CLI terminal serial history"
+      ],
+      "source_sha256": "05ec938eee72043d946535102c76ae18e4cfb13b5ad4a505f96fc9e3b74a86b8",
+      "start": 646,
+      "end": 647,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "survived"
+    },
+    {
+      "file": "benchmark.js",
+      "suite": [
+        "test_repair12.js",
+        "test_campaign13.js",
+        "benchmark rejects a bad|benchmark detects an inferior"
+      ],
+      "source_sha256": "0b1de38b6122afc7050f4722b593870bde7ee39aa785f7a42271395675de3666",
+      "start": 1146,
+      "end": 1147,
+      "text": " ",
+      "operator": "!",
+      "original": "!",
+      "result": "killed"
+    },
+    {
+      "file": "benchmark.js",
+      "suite": [
+        "test_repair12.js",
+        "test_campaign13.js",
+        "benchmark rejects a bad|benchmark detects an inferior"
+      ],
+      "source_sha256": "0b1de38b6122afc7050f4722b593870bde7ee39aa785f7a42271395675de3666",
+      "start": 905,
+      "end": 906,
+      "text": " ",
+      "operator": "!",
+      "original": "!",
+      "result": "killed"
+    },
+    {
+      "file": "benchmark.js",
+      "suite": [
+        "test_repair12.js",
+        "test_campaign13.js",
+        "benchmark rejects a bad|benchmark detects an inferior"
+      ],
+      "source_sha256": "0b1de38b6122afc7050f4722b593870bde7ee39aa785f7a42271395675de3666",
+      "start": 274,
+      "end": 275,
+      "text": ">=",
+      "operator": "<",
+      "original": "<",
+      "result": "killed"
+    },
+    {
+      "file": "benchmark.js",
+      "suite": [
+        "test_repair12.js",
+        "test_campaign13.js",
+        "benchmark rejects a bad|benchmark detects an inferior"
+      ],
+      "source_sha256": "0b1de38b6122afc7050f4722b593870bde7ee39aa785f7a42271395675de3666",
+      "start": 276,
+      "end": 277,
+      "text": "/",
+      "operator": "*",
+      "original": "*",
+      "result": "survived"
+    },
+    {
+      "file": "benchmark_ultra.js",
+      "suite": [
+        "test_repair12.js",
+        "test_campaign13.js",
+        "benchmark rejects malformed native|benchmark detects an inferior"
+      ],
+      "source_sha256": "c3403e453cfb158765dc5b28ce4f03537f677b0528247e553ccffe9b81b7f565",
+      "start": 2505,
+      "end": 2506,
+      "text": " ",
+      "operator": "!",
+      "original": "!",
+      "result": "killed"
+    },
+    {
+      "file": "benchmark_ultra.js",
+      "suite": [
+        "test_repair12.js",
+        "test_campaign13.js",
+        "benchmark rejects malformed native|benchmark detects an inferior"
+      ],
+      "source_sha256": "c3403e453cfb158765dc5b28ce4f03537f677b0528247e553ccffe9b81b7f565",
+      "start": 824,
+      "end": 825,
+      "text": ">=",
+      "operator": "<",
+      "original": "<",
+      "result": "killed"
+    },
+    {
+      "file": "benchmark_ultra.js",
+      "suite": [
+        "test_repair12.js",
+        "test_campaign13.js",
+        "benchmark rejects malformed native|benchmark detects an inferior"
+      ],
+      "source_sha256": "c3403e453cfb158765dc5b28ce4f03537f677b0528247e553ccffe9b81b7f565",
+      "start": 2143,
+      "end": 2145,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "killed"
+    },
+    {
+      "file": "benchmark_ultra.js",
+      "suite": [
+        "test_repair12.js",
+        "test_campaign13.js",
+        "benchmark rejects malformed native|benchmark detects an inferior"
+      ],
+      "source_sha256": "c3403e453cfb158765dc5b28ce4f03537f677b0528247e553ccffe9b81b7f565",
+      "start": 2066,
+      "end": 2067,
+      "text": ">=",
+      "operator": "<",
+      "original": "<",
+      "result": "killed"
+    },
+    {
+      "file": "build.js",
+      "suite": [
+        "test_campaign_build.js",
+        "standalone build"
+      ],
+      "source_sha256": "c8e8e9053bebe87009e6153523e2c946fc3a53f1e068a2530c43d04fa5f2068e",
+      "start": 869,
+      "end": 870,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "killed"
+    },
+    {
+      "file": "build.js",
+      "suite": [
+        "test_campaign_build.js",
+        "standalone build"
+      ],
+      "source_sha256": "c8e8e9053bebe87009e6153523e2c946fc3a53f1e068a2530c43d04fa5f2068e",
+      "start": 662,
+      "end": 663,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "killed"
+    },
+    {
+      "file": "build.js",
+      "suite": [
+        "test_campaign_build.js",
+        "standalone build"
+      ],
+      "source_sha256": "c8e8e9053bebe87009e6153523e2c946fc3a53f1e068a2530c43d04fa5f2068e",
+      "start": 553,
+      "end": 554,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "killed"
+    },
+    {
+      "file": "benchmark_check.js",
+      "suite": [
+        "test_campaign14.js",
+        "test_campaign13.js",
+        "benchmark checker rejects|move-value checker"
+      ],
+      "source_sha256": "fb811da9a81435704de4f87bdfe155068996948d7acd32ab3ab9535f2815b569",
+      "start": 1242,
+      "end": 1245,
+      "text": "===",
+      "operator": "!==",
+      "original": "!==",
+      "result": "killed"
+    },
+    {
+      "file": "benchmark_check.js",
+      "suite": [
+        "test_campaign14.js",
+        "test_campaign13.js",
+        "benchmark checker rejects|move-value checker"
+      ],
+      "source_sha256": "fb811da9a81435704de4f87bdfe155068996948d7acd32ab3ab9535f2815b569",
+      "start": 496,
+      "end": 607,
+      "text": "false",
+      "operator": "force-false",
+      "original": "!Number.isSafeInteger(r.score)||Math.abs(r.score)>E.MATE||r.stopped||r.depth!==depth-1&&Math.abs(r.score)<99000",
+      "result": "killed"
+    },
+    {
+      "file": "benchmark_check.js",
+      "suite": [
+        "test_campaign14.js",
+        "test_campaign13.js",
+        "benchmark checker rejects|move-value checker"
+      ],
+      "source_sha256": "fb811da9a81435704de4f87bdfe155068996948d7acd32ab3ab9535f2815b569",
+      "start": 701,
+      "end": 702,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "killed"
+    },
+    {
+      "file": "benchmark_check.js",
+      "suite": [
+        "test_campaign14.js",
+        "test_campaign13.js",
+        "benchmark checker rejects|move-value checker"
+      ],
+      "source_sha256": "fb811da9a81435704de4f87bdfe155068996948d7acd32ab3ab9535f2815b569",
+      "start": 1229,
+      "end": 1231,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "killed"
+    },
+    {
+      "file": "build.js",
+      "suite": [
+        "test_campaign_build.js",
+        "standalone build"
+      ],
+      "source_sha256": "c8e8e9053bebe87009e6153523e2c946fc3a53f1e068a2530c43d04fa5f2068e",
+      "start": 642,
+      "end": 643,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "killed"
+    }
+  ]
+}

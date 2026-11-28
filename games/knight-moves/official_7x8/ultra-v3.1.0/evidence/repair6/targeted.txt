@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: fabricated tournament summaries cannot authorize promotion
+ok 1 - fabricated tournament summaries cannot authorize promotion
+  ---
+  duration_ms: 34.795652
+  type: 'test'
+  ...
+# Subtest: reserved openings are distinct, reproducible, exclude the training corpus and fail closed at exhaustion
+ok 2 - reserved openings are distinct, reproducible, exclude the training corpus and fail closed at exhaustion
+  ---
+  duration_ms: 39.86194
+  type: 'test'
+  ...
+# Subtest: real complete replay evidence is checked, including corrupted moves, labels, plan and training overlap
+ok 3 - real complete replay evidence is checked, including corrupted moves, labels, plan and training overlap
+  ---
+  duration_ms: 34.185241
+  type: 'test'
+  ...
+# Subtest: native CLI preserves all per-record diagnostics but signals mixed invalid batch failure
+ok 4 - native CLI preserves all per-record diagnostics but signals mixed invalid batch failure
+  ---
+  duration_ms: 6.828605
+  type: 'test'
+  ...
+# Subtest: finite-depth exact search is invariant under horizontal reflection and rotated color swap, including warmed cache
+ok 5 - finite-depth exact search is invariant under horizontal reflection and rotated color swap, including warmed cache
+  ---
+  duration_ms: 169.130235
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 404.649337

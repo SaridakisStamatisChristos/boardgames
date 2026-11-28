@@ -1,0 +1,8 @@
+(set-option :timeout 10000)
+(set-logic QF_BV)
+(declare-const a (_ BitVec 6))(declare-const b (_ BitVec 6))(declare-const t (_ BitVec 1))(declare-const g (_ BitVec 1))(declare-const e (_ BitVec 2))
+(declare-const A (_ BitVec 6))(declare-const B (_ BitVec 6))(declare-const T (_ BitVec 1))(declare-const G (_ BitVec 1))(declare-const E (_ BitVec 2))
+(define-fun pack ((a (_ BitVec 6))(b (_ BitVec 6))(t (_ BitVec 1))(g (_ BitVec 1))(e (_ BitVec 2))) (_ BitVec 16) (concat e g t b a))
+(assert (= (pack a b t g e) (pack A B T G E)))
+(assert (or (distinct a A)(distinct b B)(distinct t T)(distinct g G)(distinct e E)))
+(check-sat)

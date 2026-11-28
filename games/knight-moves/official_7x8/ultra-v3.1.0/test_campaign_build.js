@@ -1,0 +1,2 @@
+const test=require('node:test'),A=require('node:assert/strict'),fs=require('fs'),cp=require('child_process'),path=require('path');
+test('standalone build reproducibly embeds exact source and native binary',()=>{const f=path.join(__dirname,'KnightMoves.html'),expected=fs.readFileSync(f);try{const r=cp.spawnSync(process.execPath,['build.js'],{cwd:__dirname,encoding:'utf8',timeout:5000});A.equal(r.error,undefined);A.equal(r.status,0,r.stderr);A.deepEqual(fs.readFileSync(f),expected);}finally{fs.writeFileSync(f,expected);}});

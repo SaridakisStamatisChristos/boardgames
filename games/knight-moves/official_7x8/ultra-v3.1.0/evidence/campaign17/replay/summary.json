@@ -1,0 +1,17 @@
+{
+  "js": {
+    "killed": 22,
+    "survived": 1
+  },
+  "native": {
+    "killed": 8
+  },
+  "py": {
+    "survived": 1,
+    "killed": 1
+  },
+  "ui": {
+    "survived": 2,
+    "killed": 3
+  }
+}

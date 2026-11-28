@@ -1,0 +1,1 @@
+Attempted file:// and intercepted synthetic HTTPS origin navigation: Chromium ERR_BLOCKED_BY_ADMINISTRATOR. Actual reload persistence remains unverified.

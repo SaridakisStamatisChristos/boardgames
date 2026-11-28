@@ -1,0 +1,12 @@
+{
+  "queries": 18,
+  "counts": {
+    "win": 0,
+    "loss": 0,
+    "draw": 0,
+    "unknown": 18
+  },
+  "visited": 360000,
+  "proofNodes": 0,
+  "elapsedMs": 4410
+}

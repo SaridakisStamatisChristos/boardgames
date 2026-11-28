@@ -1,0 +1,15 @@
+{
+  "scope": "ui.js inline browser script only, aggregated across listed CDP runs",
+  "runs": [
+    "test_browser.json",
+    "test_forge_browser.json",
+    "campaign_browser.json"
+  ],
+  "physical_nonblank_lines": 43,
+  "executed_lines": 43,
+  "line_percent": 100.0,
+  "missed_lines": [],
+  "observed_ranges": 301,
+  "executed_ranges": 238,
+  "range_percent": 79.06976744186046
+}

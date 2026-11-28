@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/mnt/data/km14work/KnightMoves-Ultra-v3.0.13/test_campaign14_browser.py", line 23, in <module>
+    page.evaluate('''()=>{window.Worker=class{postMessage(m){this.sent=m;}terminate(){this.dead=true;}};}''');page.select_option('#mode','human');page.select_option('#human','0');page.select_option('#level','casual');page.check('#ponder');page.click('#new');assert page.evaluate('workerKind==="ponder"');page.locator('[data-square="1"]').click();assert page.evaluate('!worker && selected===1');page.locator('[data-square="16"]').click();assert page.evaluate('workerKind==="move" && moves.length===1');page.evaluate('requestSearch("move")');assert page.evaluate('!!worker')
+                                                                                                                                                                                                                                                                         ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

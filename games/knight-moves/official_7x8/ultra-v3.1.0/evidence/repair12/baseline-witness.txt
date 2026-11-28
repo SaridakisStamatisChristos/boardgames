@@ -1,0 +1,10 @@
+file navigation blocked: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/km12work/KnightMoves-Ultra-v3.0.11/KnightMoves.html
+Call log:
+  - navigating to "file:///mnt/data/km12work/KnightMoves-Ultra-v3.0.11/Kn
+geometry wanted straight actual queen
+first wanted 1 actual 0
+human wanted 1 actual 0
+mode wanted auto actual hotseat
+draw wanted True actual False
+route before late import [3, 2]
+route after late import None moves 1

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "rule": "no repetition adjudication",
+  "result": "win",
+  "states": 200,
+  "closed": false,
+  "counts": {
+    "win": 1,
+    "loss": 2,
+    "draw": 0,
+    "unknown": 197
+  },
+  "entries": {
+    "queen:0:0,55:0,8,16,49,51:1,2,3,4,55": "win",
+    "queen:1:49,55:0,8,16,49,51:1,2,3,4,55": "loss",
+    "queen:1:51,55:0,8,16,49,51:1,2,3,4,55": "loss"
+  }
+}

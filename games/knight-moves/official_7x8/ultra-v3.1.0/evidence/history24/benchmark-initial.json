@@ -1,0 +1,4233 @@
+{
+  "protocol": "WASM kernel only, same fixed depth 5, cold caches, 2 warmups + 7 alternating pairs, synthetic histories are valid states but not continuous matches",
+  "rows": [
+    {
+      "case": "off",
+      "history": null,
+      "mode": 0,
+      "depth": 5,
+      "score": 154,
+      "baselineNodes": 8351,
+      "candidateNodes": 8351,
+      "baselineMs": 3.2752869999999916,
+      "candidateMs": 5.173857999999996,
+      "speedup": 0.6330453986174329,
+      "samples": [
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 8351,
+            "hits": 486,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 2.516446999999971
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 8351,
+            "hits": 486,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 3.436947000000032
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 8351,
+            "hits": 486,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 2.6167559999999526
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 8351,
+            "hits": 486,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 2.702322000000038
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 8351,
+            "hits": 486,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 6.24215700000002
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 8351,
+            "hits": 486,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 7.655903000000023
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 8351,
+            "hits": 486,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 7.07199700000001
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 8351,
+            "hits": 486,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 5.173857999999996
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 8351,
+            "hits": 486,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 2.8129519999999957
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 8351,
+            "hits": 486,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 2.8702880000000164
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 8351,
+            "hits": 486,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 3.744775000000004
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 8351,
+            "hits": 486,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 5.253874999999994
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 8351,
+            "hits": 486,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 3.2752869999999916
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 8351,
+            "hits": 486,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 5.622435999999993
+          }
+        }
+      ]
+    },
+    {
+      "case": "off",
+      "history": null,
+      "mode": 1,
+      "depth": 5,
+      "score": 110,
+      "baselineNodes": 10057,
+      "candidateNodes": 10057,
+      "baselineMs": 8.080423999999994,
+      "candidateMs": 8.202841000000035,
+      "speedup": 0.9850762680880879,
+      "samples": [
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 10057,
+            "hits": 369,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 7.540564000000018
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 10057,
+            "hits": 369,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 7.387896000000012
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 10057,
+            "hits": 369,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 8.117892999999981
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 10057,
+            "hits": 369,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 8.202841000000035
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 10057,
+            "hits": 369,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 8.572109000000012
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 10057,
+            "hits": 369,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 10.793296999999995
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 10057,
+            "hits": 369,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 8.080423999999994
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 10057,
+            "hits": 369,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 9.529165999999975
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 10057,
+            "hits": 369,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 7.288197000000025
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 10057,
+            "hits": 369,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 9.138588000000027
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 10057,
+            "hits": 369,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 8.13812200000001
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 10057,
+            "hits": 369,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 8.08972799999998
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 10057,
+            "hits": 369,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 7.617194999999981
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 10057,
+            "hits": 369,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 8.032123000000013
+          }
+        }
+      ]
+    },
+    {
+      "case": "off",
+      "history": null,
+      "mode": 3,
+      "depth": 5,
+      "score": 110,
+      "baselineNodes": 13485,
+      "candidateNodes": 13485,
+      "baselineMs": 11.656930999999986,
+      "candidateMs": 11.63014099999998,
+      "speedup": 1.0023034974382516,
+      "samples": [
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 13485,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 15.305250000000001
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 13485,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 12.093444999999974
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 13485,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 11.656930999999986
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 13485,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 10.211998999999992
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 13485,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 22.71455500000002
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 13485,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 10.663817999999992
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 13485,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 10.25445400000001
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 13485,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 11.651471000000015
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 13485,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 10.391811999999959
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 13485,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 11.88734599999998
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 13485,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 10.093664999999987
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 13485,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 10.226783000000069
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 13485,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 11.706813000000011
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 13485,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 11.63014099999998
+          }
+        }
+      ]
+    },
+    {
+      "case": "opening",
+      "history": 1,
+      "mode": 0,
+      "depth": 5,
+      "score": 154,
+      "baselineNodes": 12882,
+      "candidateNodes": 12070,
+      "baselineMs": 4.215539000000035,
+      "candidateMs": 4.289170999999897,
+      "speedup": 0.9828330462926604,
+      "samples": [
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 4.3440650000000005
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 4.912511999999992
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 4.480209000000059
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 4.5880709999999
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 4.728216999999972
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 4.961358000000018
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 4.14105399999994
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 4.262789999999995
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 4.174784000000045
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 3.9505920000000287
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 3.546416000000022
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 3.4566109999999526
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 4.215539000000035
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 4.289170999999897
+          }
+        }
+      ]
+    },
+    {
+      "case": "opening",
+      "history": 1,
+      "mode": 1,
+      "depth": 5,
+      "score": 110,
+      "baselineNodes": 12356,
+      "candidateNodes": 12280,
+      "baselineMs": 9.102529000000004,
+      "candidateMs": 8.560492000000067,
+      "speedup": 1.063318440108341,
+      "samples": [
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 9.330508000000009
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 8.560492000000067
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 9.0747530000001
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 9.009030999999936
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 9.424789999999916
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 9.32807600000001
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 9.102753000000007
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 9.511458000000061
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 9.102529000000004
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 6.084660999999983
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.74165400000004
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 4.984999000000016
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.612541999999962
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 5.068681000000083
+          }
+        }
+      ]
+    },
+    {
+      "case": "opening",
+      "history": 1,
+      "mode": 3,
+      "depth": 5,
+      "score": 110,
+      "baselineNodes": 12764,
+      "candidateNodes": 12764,
+      "baselineMs": 5.167349000000058,
+      "candidateMs": 4.988969999999995,
+      "speedup": 1.0357546748126494,
+      "samples": [
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 4.914839999999913
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 4.833977000000004
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 4.786050000000046
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 4.988969999999995
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 6.352349999999888
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.216509000000087
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 4.7888490000000274
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 4.93549199999984
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.289093999999977
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.439194000000043
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.352832000000035
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 4.98160299999995
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.167349000000058
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.4730429999999615
+          }
+        }
+      ]
+    },
+    {
+      "case": "synthetic-100",
+      "history": 100,
+      "mode": 0,
+      "depth": 5,
+      "score": 154,
+      "baselineNodes": 12882,
+      "candidateNodes": 12070,
+      "baselineMs": 3.6308400000000347,
+      "candidateMs": 2.7675309999999627,
+      "speedup": 1.3119419439204416,
+      "samples": [
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 4.551877999999988
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 2.7675309999999627
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 3.6308400000000347
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 2.72070100000019
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 3.6684040000000095
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 2.5396639999999024
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 3.3617930000000342
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 2.2761769999999615
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 3.788449000000128
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 2.995335999999952
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 3.425752999999986
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 2.8159860000000663
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 3.453352999999879
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 2.8667270000000826
+          }
+        }
+      ]
+    },
+    {
+      "case": "synthetic-100",
+      "history": 100,
+      "mode": 1,
+      "depth": 5,
+      "score": 110,
+      "baselineNodes": 12356,
+      "candidateNodes": 12280,
+      "baselineMs": 6.3174209999999675,
+      "candidateMs": 5.531850000000077,
+      "speedup": 1.1420087312562488,
+      "samples": [
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.673152000000073
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 4.965533999999934
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 6.2749710000000505
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 5.471706999999924
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.793374000000085
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 5.413852000000134
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 6.608674999999948
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 5.531850000000077
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 6.3174209999999675
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 6.475920999999971
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 6.51280799999995
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 6.3283460000000105
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 6.934091999999964
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 5.590036000000055
+          }
+        }
+      ]
+    },
+    {
+      "case": "synthetic-100",
+      "history": 100,
+      "mode": 3,
+      "depth": 5,
+      "score": 110,
+      "baselineNodes": 12764,
+      "candidateNodes": 12764,
+      "baselineMs": 6.166619999999966,
+      "candidateMs": 5.005453999999872,
+      "speedup": 1.23198015604581,
+      "samples": [
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 6.8116959999999835
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.534746000000041
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.864795999999842
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.498921999999993
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 6.2597279999999955
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 4.737395000000106
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 6.39903900000013
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.005453999999872
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 6.166619999999966
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.44682499999999
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.785390000000007
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 4.758184000000028
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.966239999999971
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 4.633726000000024
+          }
+        }
+      ]
+    },
+    {
+      "case": "synthetic-1000",
+      "history": 1000,
+      "mode": 0,
+      "depth": 5,
+      "score": 154,
+      "baselineNodes": 12882,
+      "candidateNodes": 12070,
+      "baselineMs": 10.90088999999989,
+      "candidateMs": 2.7533670000000257,
+      "speedup": 3.959112606492265,
+      "samples": [
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 10.90088999999989
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 2.7533670000000257
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 11.128159000000096
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 2.7458449999999175
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 12.248268999999937
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 2.7415240000000267
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 10.98063000000002
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 3.0901830000000245
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 10.564540999999963
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 3.1656719999998586
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 10.601928000000044
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 3.5229289999999764
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 10.882074000000102
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 2.6076419999999416
+          }
+        }
+      ]
+    },
+    {
+      "case": "synthetic-1000",
+      "history": 1000,
+      "mode": 1,
+      "depth": 5,
+      "score": 110,
+      "baselineNodes": 12356,
+      "candidateNodes": 12280,
+      "baselineMs": 13.520487000000003,
+      "candidateMs": 5.506980999999996,
+      "speedup": 2.4551541034915525,
+      "samples": [
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 12.388140000000021
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 5.506980999999996
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 13.520487000000003
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 6.107704999999896
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 13.076929000000064
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 5.152679999999918
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 14.069792000000007
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 4.958323000000064
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 13.402481999999964
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 5.998272000000043
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 13.534356000000116
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 5.14164199999982
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 16.302431999999953
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 5.824781999999914
+          }
+        }
+      ]
+    },
+    {
+      "case": "synthetic-1000",
+      "history": 1000,
+      "mode": 3,
+      "depth": 5,
+      "score": 110,
+      "baselineNodes": 12764,
+      "candidateNodes": 12764,
+      "baselineMs": 13.531114000000116,
+      "candidateMs": 5.3420860000001085,
+      "speedup": 2.532927025135844,
+      "samples": [
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 13.531114000000116
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.721573000000035
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 12.608711999999969
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 4.885775999999851
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 18.210794000000078
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 6.0855320000000575
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 16.323548999999957
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 6.3609100000001035
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 14.637040999999954
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.116700000000037
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 12.561824999999999
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.154172000000017
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 12.601415999999972
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.3420860000001085
+          }
+        }
+      ]
+    },
+    {
+      "case": "synthetic-10001",
+      "history": 10001,
+      "mode": 0,
+      "depth": 5,
+      "score": 154,
+      "baselineNodes": 12882,
+      "candidateNodes": 12070,
+      "baselineMs": 98.06429800000024,
+      "candidateMs": 4.099369000000024,
+      "speedup": 23.92180308725554,
+      "samples": [
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 96.80523999999969
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 4.481206999999813
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 98.06429800000024
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 3.3422410000002856
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 94.38935200000014
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 3.8241829999997208
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 96.61896200000001
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 4.099369000000024
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 115.49255600000015
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 4.104229999999916
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 126.74981100000014
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 3.926668999999947
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12882,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 116.73892799999976
+          },
+          "candidate": {
+            "move": 80,
+            "score": 154,
+            "depth": 5,
+            "nodes": 12070,
+            "hits": 21,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              4319
+            ],
+            "reused": false,
+            "ms": 6.137768000000051
+          }
+        }
+      ]
+    },
+    {
+      "case": "synthetic-10001",
+      "history": 10001,
+      "mode": 1,
+      "depth": 5,
+      "score": 110,
+      "baselineNodes": 12356,
+      "candidateNodes": 12280,
+      "baselineMs": 95.96017900000015,
+      "candidateMs": 6.5467610000000604,
+      "speedup": 14.65765727510127,
+      "samples": [
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 95.96017900000015
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 7.056944000000385
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 93.92660599999999
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 6.781606000000011
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 91.38035100000025
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 6.5467610000000604
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 100.09097400000019
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 6.114313000000038
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 134.6719250000001
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 5.8344999999999345
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 102.37316099999998
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 6.113357999999607
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12356,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 93.96272299999964
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 6.877075999999761
+          }
+        }
+      ]
+    },
+    {
+      "case": "synthetic-10001",
+      "history": 10001,
+      "mode": 3,
+      "depth": 5,
+      "score": 110,
+      "baselineNodes": 12764,
+      "candidateNodes": 12764,
+      "baselineMs": 95.48629399999936,
+      "candidateMs": 5.719922999999653,
+      "speedup": 16.693632763938457,
+      "samples": [
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 95.48629399999936
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.67637300000024
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 98.84256499999992
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.873634999999922
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 93.46907099999953
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 6.189331000000493
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 113.61430199999995
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.719922999999653
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 90.51807999999983
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 6.023783999999978
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 95.4180150000002
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.265353000000687
+          }
+        },
+        {
+          "baseline": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 97.43948899999941
+          },
+          "candidate": {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12764,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              80
+            ],
+            "reused": false,
+            "ms": 5.613971000000674
+          }
+        }
+      ]
+    },
+    {
+      "case": "legal-21",
+      "history": 21,
+      "mode": 0,
+      "depth": 5,
+      "score": 223,
+      "baselineNodes": 49026,
+      "candidateNodes": 31533,
+      "baselineMs": 12.779309999999896,
+      "candidateMs": 8.320335000000341,
+      "speedup": 1.535912916967811,
+      "samples": [
+        {
+          "baseline": {
+            "move": 1183,
+            "score": 223,
+            "depth": 5,
+            "nodes": 49026,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1183
+            ],
+            "reused": false,
+            "ms": 12.427889999999934
+          },
+          "candidate": {
+            "move": 1183,
+            "score": 223,
+            "depth": 5,
+            "nodes": 31533,
+            "hits": 306,
+            "stopped": false,
+            "pv": [
+              1183,
+              2585,
+              5343,
+              3365,
+              1240
+            ],
+            "reused": false,
+            "ms": 8.603557000000364
+          }
+        },
+        {
+          "baseline": {
+            "move": 1183,
+            "score": 223,
+            "depth": 5,
+            "nodes": 49026,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1183
+            ],
+            "reused": false,
+            "ms": 12.92913099999987
+          },
+          "candidate": {
+            "move": 1183,
+            "score": 223,
+            "depth": 5,
+            "nodes": 31533,
+            "hits": 306,
+            "stopped": false,
+            "pv": [
+              1183,
+              2585,
+              5343,
+              3365,
+              1240
+            ],
+            "reused": false,
+            "ms": 8.480889999999818
+          }
+        },
+        {
+          "baseline": {
+            "move": 1183,
+            "score": 223,
+            "depth": 5,
+            "nodes": 49026,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1183
+            ],
+            "reused": false,
+            "ms": 11.891997000000629
+          },
+          "candidate": {
+            "move": 1183,
+            "score": 223,
+            "depth": 5,
+            "nodes": 31533,
+            "hits": 306,
+            "stopped": false,
+            "pv": [
+              1183,
+              2585,
+              5343,
+              3365,
+              1240
+            ],
+            "reused": false,
+            "ms": 8.320335000000341
+          }
+        },
+        {
+          "baseline": {
+            "move": 1183,
+            "score": 223,
+            "depth": 5,
+            "nodes": 49026,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1183
+            ],
+            "reused": false,
+            "ms": 12.779309999999896
+          },
+          "candidate": {
+            "move": 1183,
+            "score": 223,
+            "depth": 5,
+            "nodes": 31533,
+            "hits": 306,
+            "stopped": false,
+            "pv": [
+              1183,
+              2585,
+              5343,
+              3365,
+              1240
+            ],
+            "reused": false,
+            "ms": 7.468620999999985
+          }
+        },
+        {
+          "baseline": {
+            "move": 1183,
+            "score": 223,
+            "depth": 5,
+            "nodes": 49026,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1183
+            ],
+            "reused": false,
+            "ms": 12.592915999999605
+          },
+          "candidate": {
+            "move": 1183,
+            "score": 223,
+            "depth": 5,
+            "nodes": 31533,
+            "hits": 306,
+            "stopped": false,
+            "pv": [
+              1183,
+              2585,
+              5343,
+              3365,
+              1240
+            ],
+            "reused": false,
+            "ms": 8.799955999999838
+          }
+        },
+        {
+          "baseline": {
+            "move": 1183,
+            "score": 223,
+            "depth": 5,
+            "nodes": 49026,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1183
+            ],
+            "reused": false,
+            "ms": 13.676402999999482
+          },
+          "candidate": {
+            "move": 1183,
+            "score": 223,
+            "depth": 5,
+            "nodes": 31533,
+            "hits": 306,
+            "stopped": false,
+            "pv": [
+              1183,
+              2585,
+              5343,
+              3365,
+              1240
+            ],
+            "reused": false,
+            "ms": 8.316851999999926
+          }
+        },
+        {
+          "baseline": {
+            "move": 1183,
+            "score": 223,
+            "depth": 5,
+            "nodes": 49026,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1183
+            ],
+            "reused": false,
+            "ms": 13.964135999999598
+          },
+          "candidate": {
+            "move": 1183,
+            "score": 223,
+            "depth": 5,
+            "nodes": 31533,
+            "hits": 306,
+            "stopped": false,
+            "pv": [
+              1183,
+              2585,
+              5343,
+              3365,
+              1240
+            ],
+            "reused": false,
+            "ms": 7.9293240000006335
+          }
+        }
+      ]
+    },
+    {
+      "case": "legal-21",
+      "history": 21,
+      "mode": 1,
+      "depth": 5,
+      "score": 249,
+      "baselineNodes": 36657,
+      "candidateNodes": 26746,
+      "baselineMs": 19.115061999999853,
+      "candidateMs": 13.756746000000021,
+      "speedup": 1.3895046110468146,
+      "samples": [
+        {
+          "baseline": {
+            "move": 1445,
+            "score": 249,
+            "depth": 5,
+            "nodes": 36657,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1445
+            ],
+            "reused": false,
+            "ms": 19.115061999999853
+          },
+          "candidate": {
+            "move": 1445,
+            "score": 249,
+            "depth": 5,
+            "nodes": 26746,
+            "hits": 804,
+            "stopped": false,
+            "pv": [
+              1445,
+              2591,
+              208,
+              2270,
+              2414
+            ],
+            "reused": false,
+            "ms": 13.629423000000315
+          }
+        },
+        {
+          "baseline": {
+            "move": 1445,
+            "score": 249,
+            "depth": 5,
+            "nodes": 36657,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1445
+            ],
+            "reused": false,
+            "ms": 20.334725999999137
+          },
+          "candidate": {
+            "move": 1445,
+            "score": 249,
+            "depth": 5,
+            "nodes": 26746,
+            "hits": 804,
+            "stopped": false,
+            "pv": [
+              1445,
+              2591,
+              208,
+              2270,
+              2414
+            ],
+            "reused": false,
+            "ms": 13.66667999999936
+          }
+        },
+        {
+          "baseline": {
+            "move": 1445,
+            "score": 249,
+            "depth": 5,
+            "nodes": 36657,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1445
+            ],
+            "reused": false,
+            "ms": 20.04722099999981
+          },
+          "candidate": {
+            "move": 1445,
+            "score": 249,
+            "depth": 5,
+            "nodes": 26746,
+            "hits": 804,
+            "stopped": false,
+            "pv": [
+              1445,
+              2591,
+              208,
+              2270,
+              2414
+            ],
+            "reused": false,
+            "ms": 16.103049000000283
+          }
+        },
+        {
+          "baseline": {
+            "move": 1445,
+            "score": 249,
+            "depth": 5,
+            "nodes": 36657,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1445
+            ],
+            "reused": false,
+            "ms": 19.442482000000382
+          },
+          "candidate": {
+            "move": 1445,
+            "score": 249,
+            "depth": 5,
+            "nodes": 26746,
+            "hits": 804,
+            "stopped": false,
+            "pv": [
+              1445,
+              2591,
+              208,
+              2270,
+              2414
+            ],
+            "reused": false,
+            "ms": 13.417421999999533
+          }
+        },
+        {
+          "baseline": {
+            "move": 1445,
+            "score": 249,
+            "depth": 5,
+            "nodes": 36657,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1445
+            ],
+            "reused": false,
+            "ms": 18.02444100000048
+          },
+          "candidate": {
+            "move": 1445,
+            "score": 249,
+            "depth": 5,
+            "nodes": 26746,
+            "hits": 804,
+            "stopped": false,
+            "pv": [
+              1445,
+              2591,
+              208,
+              2270,
+              2414
+            ],
+            "reused": false,
+            "ms": 13.756746000000021
+          }
+        },
+        {
+          "baseline": {
+            "move": 1445,
+            "score": 249,
+            "depth": 5,
+            "nodes": 36657,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1445
+            ],
+            "reused": false,
+            "ms": 18.781450999999834
+          },
+          "candidate": {
+            "move": 1445,
+            "score": 249,
+            "depth": 5,
+            "nodes": 26746,
+            "hits": 804,
+            "stopped": false,
+            "pv": [
+              1445,
+              2591,
+              208,
+              2270,
+              2414
+            ],
+            "reused": false,
+            "ms": 13.993500999999924
+          }
+        },
+        {
+          "baseline": {
+            "move": 1445,
+            "score": 249,
+            "depth": 5,
+            "nodes": 36657,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1445
+            ],
+            "reused": false,
+            "ms": 18.480179999999564
+          },
+          "candidate": {
+            "move": 1445,
+            "score": 249,
+            "depth": 5,
+            "nodes": 26746,
+            "hits": 804,
+            "stopped": false,
+            "pv": [
+              1445,
+              2591,
+              208,
+              2270,
+              2414
+            ],
+            "reused": false,
+            "ms": 13.843246999999792
+          }
+        }
+      ]
+    },
+    {
+      "case": "legal-21",
+      "history": 21,
+      "mode": 3,
+      "depth": 5,
+      "score": 200,
+      "baselineNodes": 34460,
+      "candidateNodes": 34460,
+      "baselineMs": 18.30702999999994,
+      "candidateMs": 17.519693999999618,
+      "speedup": 1.0449400543183198,
+      "samples": [
+        {
+          "baseline": {
+            "move": 1445,
+            "score": 200,
+            "depth": 5,
+            "nodes": 34460,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1445
+            ],
+            "reused": false,
+            "ms": 17.682565999999497
+          },
+          "candidate": {
+            "move": 1445,
+            "score": 200,
+            "depth": 5,
+            "nodes": 34460,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1445
+            ],
+            "reused": false,
+            "ms": 17.207540000000336
+          }
+        },
+        {
+          "baseline": {
+            "move": 1445,
+            "score": 200,
+            "depth": 5,
+            "nodes": 34460,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1445
+            ],
+            "reused": false,
+            "ms": 18.651699000000008
+          },
+          "candidate": {
+            "move": 1445,
+            "score": 200,
+            "depth": 5,
+            "nodes": 34460,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1445
+            ],
+            "reused": false,
+            "ms": 16.824391000000105
+          }
+        },
+        {
+          "baseline": {
+            "move": 1445,
+            "score": 200,
+            "depth": 5,
+            "nodes": 34460,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1445
+            ],
+            "reused": false,
+            "ms": 18.30702999999994
+          },
+          "candidate": {
+            "move": 1445,
+            "score": 200,
+            "depth": 5,
+            "nodes": 34460,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1445
+            ],
+            "reused": false,
+            "ms": 18.255621000000247
+          }
+        },
+        {
+          "baseline": {
+            "move": 1445,
+            "score": 200,
+            "depth": 5,
+            "nodes": 34460,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1445
+            ],
+            "reused": false,
+            "ms": 17.699283999999352
+          },
+          "candidate": {
+            "move": 1445,
+            "score": 200,
+            "depth": 5,
+            "nodes": 34460,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1445
+            ],
+            "reused": false,
+            "ms": 17.519693999999618
+          }
+        },
+        {
+          "baseline": {
+            "move": 1445,
+            "score": 200,
+            "depth": 5,
+            "nodes": 34460,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1445
+            ],
+            "reused": false,
+            "ms": 17.32129299999997
+          },
+          "candidate": {
+            "move": 1445,
+            "score": 200,
+            "depth": 5,
+            "nodes": 34460,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1445
+            ],
+            "reused": false,
+            "ms": 16.008058999999776
+          }
+        },
+        {
+          "baseline": {
+            "move": 1445,
+            "score": 200,
+            "depth": 5,
+            "nodes": 34460,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1445
+            ],
+            "reused": false,
+            "ms": 19.15368000000035
+          },
+          "candidate": {
+            "move": 1445,
+            "score": 200,
+            "depth": 5,
+            "nodes": 34460,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1445
+            ],
+            "reused": false,
+            "ms": 17.89648599999964
+          }
+        },
+        {
+          "baseline": {
+            "move": 1445,
+            "score": 200,
+            "depth": 5,
+            "nodes": 34460,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1445
+            ],
+            "reused": false,
+            "ms": 19.03521600000022
+          },
+          "candidate": {
+            "move": 1445,
+            "score": 200,
+            "depth": 5,
+            "nodes": 34460,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1445
+            ],
+            "reused": false,
+            "ms": 17.527681999999913
+          }
+        }
+      ]
+    }
+  ]
+}

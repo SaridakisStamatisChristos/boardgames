@@ -1,0 +1,41 @@
+TAP version 13
+# Real history certificate hits: 30
+# Subtest: all nonterminal win certificates choose a decreasing loss witness, with and without fresh history
+ok 1 - all nonterminal win certificates choose a decreasing loss witness, with and without fresh history
+  ---
+  duration_ms: 298.793576
+  type: 'test'
+  ...
+# Subtest: all archived real queries match conservative live lookup, and selected wins return a legal exact witness
+ok 2 - all archived real queries match conservative live lookup, and selected wins return a legal exact witness
+  ---
+  duration_ms: 100.826929
+  type: 'test'
+  ...
+# Subtest: unknown and losing/drawing positions fall back to native; reject malformed budgets
+ok 3 - unknown and losing/drawing positions fall back to native; reject malformed budgets
+  ---
+  duration_ms: 3.792449
+  type: 'test'
+  ...
+# Subtest: certified decision metrics and fixed depth acceptance
+ok 4 - certified decision metrics and fixed depth acceptance
+  ---
+  duration_ms: 1.717271
+  type: 'test'
+  ...
+# Subtest: completed archived pilot replays and cannot qualify a candidate, independent of host identity
+ok 5 - completed archived pilot replays and cannot qualify a candidate, independent of host identity
+  ---
+  duration_ms: 33.508749
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 508.286266

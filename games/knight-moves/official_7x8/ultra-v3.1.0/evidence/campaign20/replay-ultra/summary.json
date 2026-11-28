@@ -1,0 +1,30 @@
+{
+  "file": "ultra.js",
+  "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+  "jobs": 72,
+  "calibration": [
+    {
+      "result": "survived",
+      "elapsed": 260.150606
+    },
+    {
+      "result": "survived",
+      "elapsed": 230.616197
+    },
+    {
+      "result": "survived",
+      "elapsed": 244.0777250000001
+    }
+  ],
+  "deadline": 1301,
+  "counts": {
+    "survived": 59,
+    "killed": 12,
+    "timeout": 1
+  },
+  "transitions": {
+    "survived->survived": 59,
+    "survived->killed": 12,
+    "inconclusive-timeout->timeout": 1
+  }
+}

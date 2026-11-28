@@ -1,0 +1,5752 @@
+[
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 202,
+      "end": 233,
+      "text": "true",
+      "operator": "force-true",
+      "original": "typeof globalThis!=='undefined'",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "browser-global": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 202,
+      "end": 233,
+      "text": "false",
+      "operator": "force-false",
+      "original": "typeof globalThis!=='undefined'",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "browser-global": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 219,
+      "end": 222,
+      "text": "===",
+      "operator": "!==",
+      "original": "!==",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "browser-global": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 722,
+      "end": 723,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 731,
+      "end": 732,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 943,
+      "end": 945,
+      "text": "false",
+      "operator": "force-false",
+      "original": "!g",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 984,
+      "end": 985,
+      "text": ">=",
+      "operator": "<",
+      "original": "<",
+      "result": "timeout",
+      "phase": "load",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "timeout",
+      "deep": "timeout"
+    },
+    "status": "inconclusive-timeout"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 1239,
+      "end": 1241,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 1216,
+      "end": 1218,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 1197,
+      "end": 1199,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 1402,
+      "end": 1404,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 1809,
+      "end": 1842,
+      "text": "false",
+      "operator": "force-false",
+      "original": "!Array.isArray(h)||h.length>10001",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 1826,
+      "end": 1828,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 1904,
+      "end": 1923,
+      "text": "false",
+      "operator": "force-false",
+      "original": "typeof k!=='string'",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 2002,
+      "end": 2131,
+      "text": "false",
+      "operator": "force-false",
+      "original": "rest.length||!a||!b||!c||key(state([a.split(',').map(Number),c.split(',').map(Number)],b.split(',').map(Number),Number(t),g))!==k",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 2025,
+      "end": 2027,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 2021,
+      "end": 2023,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 2017,
+      "end": 2019,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 2013,
+      "end": 2015,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 2525,
+      "end": 2582,
+      "text": "false",
+      "operator": "force-false",
+      "original": "a===b||!s.blocks[p].includes(a)||!s.blocks[p].includes(b)",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 2556,
+      "end": 2558,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 2530,
+      "end": 2532,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 2665,
+      "end": 2688,
+      "text": "true",
+      "operator": "force-true",
+      "original": "s.geometry==='straight'",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 2703,
+      "end": 2708,
+      "text": "true",
+      "operator": "boolean",
+      "original": "false",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 2825,
+      "end": 2834,
+      "text": "false",
+      "operator": "force-false",
+      "original": "goal(p,a)",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 3270,
+      "end": 3280,
+      "text": "true",
+      "operator": "force-true",
+      "original": "!goal(p,b)",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 3649,
+      "end": 3720,
+      "text": "false",
+      "operator": "force-false",
+      "original": "!m||typeof m!=='object'||winner(s)!==null||!valid(m.from)||!valid(m.to)",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 3706,
+      "end": 3708,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 3690,
+      "end": 3692,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 3672,
+      "end": 3674,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 3651,
+      "end": 3653,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 4089,
+      "end": 4109,
+      "text": "false",
+      "operator": "force-false",
+      "original": "!Array.isArray(path)",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 4276,
+      "end": 4278,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 4182,
+      "end": 4184,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 4167,
+      "end": 4169,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 4152,
+      "end": 4154,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 4914,
+      "end": 4930,
+      "text": "false",
+      "operator": "force-false",
+      "original": "!legal(s).length",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 5027,
+      "end": 5043,
+      "text": "false",
+      "operator": "force-false",
+      "original": "m.kind==='block'",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived",
+      "validation": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 5421,
+      "end": 5423,
+      "text": "||",
+      "operator": "&&",
+      "original": "&&",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 5419,
+      "end": 5420,
+      "text": "<=",
+      "operator": ">",
+      "original": ">",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 5876,
+      "end": 5891,
+      "text": "true",
+      "operator": "force-true",
+      "original": "m.kind==='pass'",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 5876,
+      "end": 5891,
+      "text": "false",
+      "operator": "force-false",
+      "original": "m.kind==='pass'",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 5882,
+      "end": 5885,
+      "text": "!==",
+      "operator": "===",
+      "original": "===",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 5900,
+      "end": 5912,
+      "text": "true",
+      "operator": "force-true",
+      "original": "goal(p,m.to)",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 5900,
+      "end": 5912,
+      "text": "false",
+      "operator": "force-false",
+      "original": "goal(p,m.to)",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 5923,
+      "end": 5924,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 5943,
+      "end": 5944,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 6131,
+      "end": 6132,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 6087,
+      "end": 6088,
+      "text": "/",
+      "operator": "*",
+      "original": "*",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 6104,
+      "end": 6105,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 6126,
+      "end": 6127,
+      "text": "/",
+      "operator": "*",
+      "original": "*",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 6133,
+      "end": 6141,
+      "text": "true",
+      "operator": "force-true",
+      "original": "best===7",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 6133,
+      "end": 6141,
+      "text": "false",
+      "operator": "force-false",
+      "original": "best===7",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 6137,
+      "end": 6140,
+      "text": "!==",
+      "operator": "===",
+      "original": "===",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 6564,
+      "end": 6664,
+      "text": "false",
+      "operator": "force-false",
+      "original": "o.tableSize!==undefined&&(!Number.isSafeInteger(o.tableSize)||o.tableSize<100||o.tableSize>maxTable)",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "timeout",
+      "deep": "survived"
+    },
+    "status": "inconclusive-timeout"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 6641,
+      "end": 6643,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "timeout",
+      "deep": "survived"
+    },
+    "status": "inconclusive-timeout"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 6624,
+      "end": 6626,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "timeout",
+      "deep": "survived"
+    },
+    "status": "inconclusive-timeout"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 6942,
+      "end": 6974,
+      "text": "true",
+      "operator": "force-true",
+      "original": "typeof performance!=='undefined'",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 6942,
+      "end": 6974,
+      "text": "false",
+      "operator": "force-false",
+      "original": "typeof performance!=='undefined'",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 6960,
+      "end": 6963,
+      "text": "===",
+      "operator": "!==",
+      "original": "!==",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 7253,
+      "end": 7281,
+      "text": "true",
+      "operator": "force-true",
+      "original": "opts.history.at(-1)!==key(s)",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 7372,
+      "end": 7407,
+      "text": "false",
+      "operator": "force-false",
+      "original": "nodes>=nodeLimit||clock()>=deadline",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 7388,
+      "end": 7390,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 7585,
+      "end": 7590,
+      "text": "true",
+      "operator": "boolean",
+      "original": "false",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 7612,
+      "end": 7614,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 7742,
+      "end": 7747,
+      "text": "true",
+      "operator": "boolean",
+      "original": "false",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 7786,
+      "end": 7787,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 7848,
+      "end": 7860,
+      "text": "false",
+      "operator": "force-false",
+      "original": "v> MATE-1000",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 7855,
+      "end": 7856,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 7862,
+      "end": 7863,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 7867,
+      "end": 7880,
+      "text": "true",
+      "operator": "force-true",
+      "original": "v< -MATE+1000",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 7905,
+      "end": 7916,
+      "text": "false",
+      "operator": "force-false",
+      "original": "v>MATE-1000",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 7911,
+      "end": 7912,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 7918,
+      "end": 7919,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 7923,
+      "end": 7936,
+      "text": "true",
+      "operator": "force-true",
+      "original": "v< -MATE+1000",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 7968,
+      "end": 7975,
+      "text": "false",
+      "operator": "force-false",
+      "original": "history",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 8068,
+      "end": 8092,
+      "text": "true",
+      "operator": "force-true",
+      "original": "!old||e.depth>=old.depth",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 8081,
+      "end": 8083,
+      "text": "<",
+      "operator": ">=",
+      "original": ">=",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 8289,
+      "end": 8294,
+      "text": "true",
+      "operator": "force-true",
+      "original": "count",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 8372,
+      "end": 8388,
+      "text": "false",
+      "operator": "force-false",
+      "original": "nodes>=nodeLimit",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 8411,
+      "end": 8444,
+      "text": "false",
+      "operator": "force-false",
+      "original": "(nodes&63)===0&&clock()>=deadline",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 8421,
+      "end": 8424,
+      "text": "!==",
+      "operator": "===",
+      "original": "===",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 8475,
+      "end": 8483,
+      "text": "false",
+      "operator": "force-false",
+      "original": "w!==null",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 8491,
+      "end": 8501,
+      "text": "false",
+      "operator": "force-false",
+      "original": "w===s.turn",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 8506,
+      "end": 8507,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 8561,
+      "end": 8575,
+      "text": "false",
+      "operator": "force-false",
+      "original": "e&&e.depth===d",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 8613,
+      "end": 8629,
+      "text": "false",
+      "operator": "force-false",
+      "original": "e.flag==='exact'",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 8642,
+      "end": 8688,
+      "text": "false",
+      "operator": "force-false",
+      "original": "e.flag==='lower'&&v>=b||e.flag==='upper'&&v<=a",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 8664,
+      "end": 8666,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 8648,
+      "end": 8651,
+      "text": "!==",
+      "operator": "===",
+      "original": "===",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 8682,
+      "end": 8684,
+      "text": "||",
+      "operator": "&&",
+      "original": "&&",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 8672,
+      "end": 8675,
+      "text": "!==",
+      "operator": "===",
+      "original": "===",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 8685,
+      "end": 8687,
+      "text": ">",
+      "operator": "<=",
+      "original": "<=",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 8723,
+      "end": 8736,
+      "text": "false",
+      "operator": "force-false",
+      "original": "!moves.length",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 8749,
+      "end": 8750,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 9254,
+      "end": 9259,
+      "text": "true",
+      "operator": "force-true",
+      "original": "v<=aa",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 9254,
+      "end": 9259,
+      "text": "false",
+      "operator": "force-false",
+      "original": "v<=aa",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 9255,
+      "end": 9257,
+      "text": ">",
+      "operator": "<=",
+      "original": "<=",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 9268,
+      "end": 9273,
+      "text": "true",
+      "operator": "force-true",
+      "original": "v>=bb",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 9454,
+      "end": 9455,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 9655,
+      "end": 9656,
+      "text": ">=",
+      "operator": "<",
+      "original": "<",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 9689,
+      "end": 9720,
+      "text": "true",
+      "operator": "force-true",
+      "original": "!e||!e.move||winner(pos)!==null",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 9700,
+      "end": 9702,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 9693,
+      "end": 9694,
+      "text": " ",
+      "operator": "!",
+      "original": "!",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 9713,
+      "end": 9716,
+      "text": "===",
+      "operator": "!==",
+      "original": "!==",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 9867,
+      "end": 9868,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 10044,
+      "end": 10045,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 10054,
+      "end": 10063,
+      "text": "false",
+      "operator": "force-false",
+      "original": "pv.length",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 10246,
+      "end": 10248,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 10197,
+      "end": 10199,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 10170,
+      "end": 10172,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 10505,
+      "end": 10515,
+      "text": "false",
+      "operator": "force-false",
+      "original": "outcome(s)",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 10587,
+      "end": 10589,
+      "text": "<",
+      "operator": ">=",
+      "original": ">=",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "engine.js",
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+      "start": 10712,
+      "end": 10713,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 482,
+      "end": 484,
+      "text": "<",
+      "operator": ">=",
+      "original": ">=",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 983,
+      "end": 984,
+      "text": ">=",
+      "operator": "<",
+      "original": "<",
+      "result": "timeout",
+      "phase": "load",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "timeout",
+      "deep": "timeout"
+    },
+    "status": "inconclusive-timeout"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 1673,
+      "end": 1699,
+      "text": "false",
+      "operator": "force-false",
+      "original": "seen&(1<<j)||!can(s,p,x,y)",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "timeout",
+      "deep": "timeout"
+    },
+    "status": "inconclusive-timeout"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 1684,
+      "end": 1686,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "timeout",
+      "deep": "timeout"
+    },
+    "status": "inconclusive-timeout"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3059,
+      "end": 3060,
+      "text": ">=",
+      "operator": "<",
+      "original": "<",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "timeout",
+      "deep": "timeout"
+    },
+    "status": "inconclusive-timeout"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3362,
+      "end": 3366,
+      "text": "false",
+      "operator": "force-false",
+      "original": "s.bb",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3672,
+      "end": 4036,
+      "text": "true",
+      "operator": "force-true",
+      "original": "!m||m.version!==1||!Array.isArray(m.hidden)||m.hidden.length<1||m.hidden.length>128||!Array.isArray(m.output)||m.output.length!==m.hidden.length||[...m.hidden].some(h=>!Array.isArray(h)||h.length!==13||[...h].some(x=>!Number.isFinite(x)||Math.abs(x)>100))||[...m.output].some(x=>!Number.isFinite(x)||Math.abs(x)>100)||!Number.isFinite(m.bias)||Math.abs(m.bias)>100",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 4014,
+      "end": 4016,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3988,
+      "end": 3990,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3927,
+      "end": 3929,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3755,
+      "end": 3757,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3734,
+      "end": 3736,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3715,
+      "end": 3717,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3672,
+      "end": 3673,
+      "text": " ",
+      "operator": "!",
+      "original": "!",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3691,
+      "end": 3692,
+      "text": " ",
+      "operator": "!",
+      "original": "!",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3732,
+      "end": 3733,
+      "text": ">=",
+      "operator": "<",
+      "original": "<",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3751,
+      "end": 3752,
+      "text": "<=",
+      "operator": ">",
+      "original": ">",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3757,
+      "end": 3758,
+      "text": " ",
+      "operator": "!",
+      "original": "!",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3872,
+      "end": 3874,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3857,
+      "end": 3859,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3840,
+      "end": 3841,
+      "text": " ",
+      "operator": "!",
+      "original": "!",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3867,
+      "end": 3870,
+      "text": "===",
+      "operator": "!==",
+      "original": "!==",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3908,
+      "end": 3910,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3889,
+      "end": 3890,
+      "text": " ",
+      "operator": "!",
+      "original": "!",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3921,
+      "end": 3922,
+      "text": "<=",
+      "operator": ">",
+      "original": ">",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3970,
+      "end": 3972,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3951,
+      "end": 3952,
+      "text": " ",
+      "operator": "!",
+      "original": "!",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3983,
+      "end": 3984,
+      "text": "<=",
+      "operator": ">",
+      "original": ">",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 3990,
+      "end": 3991,
+      "text": " ",
+      "operator": "!",
+      "original": "!",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 4032,
+      "end": 4033,
+      "text": "<=",
+      "operator": ">",
+      "original": ">",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 4214,
+      "end": 4215,
+      "text": "/",
+      "operator": "*",
+      "original": "*",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 4504,
+      "end": 4505,
+      "text": "false",
+      "operator": "force-false",
+      "original": "m",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 4517,
+      "end": 4518,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 4515,
+      "end": 4516,
+      "text": "/",
+      "operator": "*",
+      "original": "*",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 4508,
+      "end": 4509,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 4527,
+      "end": 4528,
+      "text": "/",
+      "operator": "*",
+      "original": "*",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 4523,
+      "end": 4524,
+      "text": "/",
+      "operator": "*",
+      "original": "*",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 4569,
+      "end": 4570,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 4565,
+      "end": 4566,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 4737,
+      "end": 4747,
+      "text": "false",
+      "operator": "force-false",
+      "original": "opts.model",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 4774,
+      "end": 4785,
+      "text": "false",
+      "operator": "force-false",
+      "original": "opts.hybrid",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 5341,
+      "end": 5371,
+      "text": "true",
+      "operator": "force-true",
+      "original": "opts.history.at(-1)!==R.key(s)",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 5461,
+      "end": 5462,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 5492,
+      "end": 5519,
+      "text": "false",
+      "operator": "force-false",
+      "original": "nodes>=nodeLimit||expired()",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 5508,
+      "end": 5510,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 5614,
+      "end": 5615,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 5655,
+      "end": 5666,
+      "text": "false",
+      "operator": "force-false",
+      "original": "v>MATE-1000",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 5661,
+      "end": 5662,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 5668,
+      "end": 5669,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 5673,
+      "end": 5686,
+      "text": "true",
+      "operator": "force-true",
+      "original": "v< -MATE+1000",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 5711,
+      "end": 5722,
+      "text": "true",
+      "operator": "force-true",
+      "original": "v>MATE-1000",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 5711,
+      "end": 5722,
+      "text": "false",
+      "operator": "force-false",
+      "original": "v>MATE-1000",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 5712,
+      "end": 5713,
+      "text": "<=",
+      "operator": ">",
+      "original": ">",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 5717,
+      "end": 5718,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 5724,
+      "end": 5725,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 5729,
+      "end": 5742,
+      "text": "true",
+      "operator": "force-true",
+      "original": "v< -MATE+1000",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 5729,
+      "end": 5742,
+      "text": "false",
+      "operator": "force-false",
+      "original": "v< -MATE+1000",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 5730,
+      "end": 5731,
+      "text": ">=",
+      "operator": "<",
+      "original": "<",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 5737,
+      "end": 5738,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 5744,
+      "end": 5745,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 5946,
+      "end": 5947,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 5956,
+      "end": 5965,
+      "text": "false",
+      "operator": "force-false",
+      "original": "pv.length",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6007,
+      "end": 6009,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6186,
+      "end": 6187,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6206,
+      "end": 6207,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6228,
+      "end": 6229,
+      "text": "/",
+      "operator": "*",
+      "original": "*",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6245,
+      "end": 6246,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6337,
+      "end": 6338,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6312,
+      "end": 6313,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6314,
+      "end": 6331,
+      "text": "true",
+      "operator": "force-true",
+      "original": "killers[ply]===id",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6314,
+      "end": 6331,
+      "text": "false",
+      "operator": "force-false",
+      "original": "killers[ply]===id",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6326,
+      "end": 6329,
+      "text": "!==",
+      "operator": "===",
+      "original": "===",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6361,
+      "end": 6362,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6478,
+      "end": 6485,
+      "text": "false",
+      "operator": "force-false",
+      "original": "history",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6514,
+      "end": 6536,
+      "text": "false",
+      "operator": "force-false",
+      "original": "old&&old.depth>e.depth",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6528,
+      "end": 6529,
+      "text": "<=",
+      "operator": ">",
+      "original": ">",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6547,
+      "end": 6567,
+      "text": "true",
+      "operator": "force-true",
+      "original": "tt.size>=limit&&!old",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6561,
+      "end": 6563,
+      "text": "||",
+      "operator": "&&",
+      "original": "&&",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6554,
+      "end": 6556,
+      "text": "<",
+      "operator": ">=",
+      "original": ">=",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6796,
+      "end": 6797,
+      "text": "true",
+      "operator": "force-true",
+      "original": "n",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6871,
+      "end": 6887,
+      "text": "false",
+      "operator": "force-false",
+      "original": "nodes>=nodeLimit",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6910,
+      "end": 6935,
+      "text": "false",
+      "operator": "force-false",
+      "original": "(nodes&63)===0&&expired()",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6920,
+      "end": 6923,
+      "text": "!==",
+      "operator": "===",
+      "original": "===",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6972,
+      "end": 6980,
+      "text": "false",
+      "operator": "force-false",
+      "original": "t!==null",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 6996,
+      "end": 7003,
+      "text": "true",
+      "operator": "force-true",
+      "original": "history",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7047,
+      "end": 7061,
+      "text": "false",
+      "operator": "force-false",
+      "original": "e&&e.depth===d",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7092,
+      "end": 7139,
+      "text": "false",
+      "operator": "force-false",
+      "original": "e.flag===0||e.flag===1&&v>=b||e.flag===-1&&v<=a",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7120,
+      "end": 7122,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7102,
+      "end": 7104,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7110,
+      "end": 7113,
+      "text": "!==",
+      "operator": "===",
+      "original": "===",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7133,
+      "end": 7135,
+      "text": "||",
+      "operator": "&&",
+      "original": "&&",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7128,
+      "end": 7131,
+      "text": "!==",
+      "operator": "===",
+      "original": "===",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7136,
+      "end": 7138,
+      "text": ">",
+      "operator": "<=",
+      "original": "<=",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7180,
+      "end": 7190,
+      "text": "false",
+      "operator": "force-false",
+      "original": "!ms.length",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7203,
+      "end": 7204,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7458,
+      "end": 7484,
+      "text": "true",
+      "operator": "force-true",
+      "original": "v===-INF||opts.pvs===false",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7458,
+      "end": 7484,
+      "text": "false",
+      "operator": "force-false",
+      "original": "v===-INF||opts.pvs===false",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7466,
+      "end": 7468,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7459,
+      "end": 7462,
+      "text": "!==",
+      "operator": "===",
+      "original": "===",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7476,
+      "end": 7479,
+      "text": "!==",
+      "operator": "===",
+      "original": "===",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7479,
+      "end": 7484,
+      "text": "true",
+      "operator": "boolean",
+      "original": "false",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7550,
+      "end": 7551,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7557,
+      "end": 7565,
+      "text": "false",
+      "operator": "force-false",
+      "original": "z>a&&z<b",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7563,
+      "end": 7564,
+      "text": ">=",
+      "operator": "<",
+      "original": "<",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7607,
+      "end": 7608,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7653,
+      "end": 7657,
+      "text": "false",
+      "operator": "force-false",
+      "original": "a>=b",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "timeout"
+    },
+    "status": "inconclusive-timeout"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7716,
+      "end": 7717,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7744,
+      "end": 7745,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7740,
+      "end": 7742,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7736,
+      "end": 7737,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7746,
+      "end": 7747,
+      "text": "/",
+      "operator": "*",
+      "original": "*",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7800,
+      "end": 7805,
+      "text": "true",
+      "operator": "force-true",
+      "original": "v<=aa",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7800,
+      "end": 7805,
+      "text": "false",
+      "operator": "force-false",
+      "original": "v<=aa",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7801,
+      "end": 7803,
+      "text": ">",
+      "operator": "<=",
+      "original": "<=",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 7809,
+      "end": 7814,
+      "text": "true",
+      "operator": "force-true",
+      "original": "v>=bb",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 8082,
+      "end": 8083,
+      "text": ">=",
+      "operator": "<",
+      "original": "<",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 8116,
+      "end": 8162,
+      "text": "true",
+      "operator": "force-true",
+      "original": "!e||!e.move||e.depth!==d-i||R.winner(q)!==null",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 8142,
+      "end": 8144,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 8127,
+      "end": 8129,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 8120,
+      "end": 8121,
+      "text": " ",
+      "operator": "!",
+      "original": "!",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 8136,
+      "end": 8139,
+      "text": "===",
+      "operator": "!==",
+      "original": "!==",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 8140,
+      "end": 8141,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "advanced.js",
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+      "start": 8155,
+      "end": 8158,
+      "text": "===",
+      "operator": "!==",
+      "original": "!==",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 560,
+      "end": 561,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 550,
+      "end": 551,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 527,
+      "end": 542,
+      "text": "true",
+      "operator": "force-true",
+      "original": "m.kind==='pass'",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 527,
+      "end": 542,
+      "text": "false",
+      "operator": "force-false",
+      "original": "m.kind==='pass'",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 533,
+      "end": 536,
+      "text": "!==",
+      "operator": "===",
+      "original": "===",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 557,
+      "end": 558,
+      "text": "/",
+      "operator": "*",
+      "original": "*",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 1112,
+      "end": 1115,
+      "text": "false",
+      "operator": "force-false",
+      "original": "n<0",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 1303,
+      "end": 1331,
+      "text": "true",
+      "operator": "force-true",
+      "original": "typeof strategic==='boolean'",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 1356,
+      "end": 1383,
+      "text": "false",
+      "operator": "force-false",
+      "original": "![0,1,2,3,4].includes(mode)",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 1785,
+      "end": 1818,
+      "text": "false",
+      "operator": "force-false",
+      "original": "!Array.isArray(h)||h.length>10001",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 1802,
+      "end": 1804,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 1968,
+      "end": 1987,
+      "text": "false",
+      "operator": "force-false",
+      "original": "typeof k!=='string'",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 2066,
+      "end": 2089,
+      "text": "false",
+      "operator": "force-false",
+      "original": "rest.length||!a||!b||!c",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 2085,
+      "end": 2087,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 2081,
+      "end": 2083,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 2077,
+      "end": 2079,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 2235,
+      "end": 2247,
+      "text": "false",
+      "operator": "force-false",
+      "original": "E.key(s)!==k",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 2727,
+      "end": 2729,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 2709,
+      "end": 2711,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 2663,
+      "end": 2665,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 2657,
+      "end": 2659,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 2635,
+      "end": 2637,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 2629,
+      "end": 2631,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 3337,
+      "end": 3338,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 3797,
+      "end": 3799,
+      "text": "||",
+      "operator": "&&",
+      "original": "&&",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 3882,
+      "end": 3884,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 3875,
+      "end": 3877,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 3870,
+      "end": 3872,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 3848,
+      "end": 3850,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 4611,
+      "end": 4612,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 4932,
+      "end": 4934,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 5229,
+      "end": 5284,
+      "text": "false",
+      "operator": "force-false",
+      "original": "!Array.isArray(opts.history)||opts.history.length>10001",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 5257,
+      "end": 5259,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 5357,
+      "end": 5376,
+      "text": "false",
+      "operator": "force-false",
+      "original": "typeof k!=='string'",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 5455,
+      "end": 5588,
+      "text": "false",
+      "operator": "force-false",
+      "original": "rest.length||!a||!b||!c||E.key(E.state([a.split(',').map(Number),c.split(',').map(Number)],b.split(',').map(Number),Number(t),g))!==k",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 5478,
+      "end": 5480,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 5474,
+      "end": 5476,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 5470,
+      "end": 5472,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 5466,
+      "end": 5468,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 5669,
+      "end": 5700,
+      "text": "true",
+      "operator": "force-true",
+      "original": "opts.history?.at(-1)!==E.key(s)",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6192,
+      "end": 6193,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6314,
+      "end": 6315,
+      "text": "false",
+      "operator": "force-false",
+      "original": "o",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6331,
+      "end": 6334,
+      "text": "!==",
+      "operator": "===",
+      "original": "===",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6344,
+      "end": 6379,
+      "text": "true",
+      "operator": "force-true",
+      "original": "history&&(base.get(E.key(q))||0)>=2",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6344,
+      "end": 6379,
+      "text": "false",
+      "operator": "force-false",
+      "original": "history&&(base.get(E.key(q))||0)>=2",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6351,
+      "end": 6353,
+      "text": "||",
+      "operator": "&&",
+      "original": "&&",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6376,
+      "end": 6378,
+      "text": "<",
+      "operator": ">=",
+      "original": ">=",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6372,
+      "end": 6374,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6399,
+      "end": 6400,
+      "text": " ",
+      "operator": "!",
+      "original": "!",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6434,
+      "end": 6436,
+      "text": "||",
+      "operator": "&&",
+      "original": "&&",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6425,
+      "end": 6428,
+      "text": "!==",
+      "operator": "===",
+      "original": "===",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6510,
+      "end": 6511,
+      "text": "false",
+      "operator": "force-false",
+      "original": "o",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6519,
+      "end": 6538,
+      "text": "true",
+      "operator": "force-true",
+      "original": "o.winner===n.s.turn",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6519,
+      "end": 6538,
+      "text": "false",
+      "operator": "force-false",
+      "original": "o.winner===n.s.turn",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6527,
+      "end": 6530,
+      "text": "!==",
+      "operator": "===",
+      "original": "===",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6547,
+      "end": 6586,
+      "text": "false",
+      "operator": "force-false",
+      "original": "history&&(counts.get(E.key(n.s))||0)>=3",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6579,
+      "end": 6581,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6680,
+      "end": 6694,
+      "text": "false",
+      "operator": "force-false",
+      "original": "winning.length",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6766,
+      "end": 6774,
+      "text": "true",
+      "operator": "force-true",
+      "original": "n===root",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6766,
+      "end": 6774,
+      "text": "false",
+      "operator": "force-false",
+      "original": "n===root",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6767,
+      "end": 6770,
+      "text": "!==",
+      "operator": "===",
+      "original": "===",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6818,
+      "end": 6829,
+      "text": "true",
+      "operator": "force-true",
+      "original": "safe.length",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6818,
+      "end": 6829,
+      "text": "false",
+      "operator": "force-false",
+      "original": "safe.length",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6866,
+      "end": 6883,
+      "text": "true",
+      "operator": "force-true",
+      "original": "n.children===null",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 6991,
+      "end": 6993,
+      "text": "||",
+      "operator": "&&",
+      "original": "&&",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "timeout",
+      "deep": "timeout"
+    },
+    "status": "inconclusive-timeout"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 7254,
+      "end": 7258,
+      "text": "true",
+      "operator": "force-true",
+      "original": "!c.s",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 7355,
+      "end": 7397,
+      "text": "false",
+      "operator": "force-false",
+      "original": "history&&counts.get(k)>=3&&!E.outcome(n.s)",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 7382,
+      "end": 7383,
+      "text": " ",
+      "operator": "!",
+      "original": "!",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 7404,
+      "end": 7408,
+      "text": "false",
+      "operator": "boolean",
+      "original": "true",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 7425,
+      "end": 7429,
+      "text": "false",
+      "operator": "force-false",
+      "original": "draw",
+      "result": "timeout",
+      "phase": "test",
+      "error": "Script execution timed out after 250ms"
+    },
+    "observations": {
+      "v3.0.18": "timeout",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 7887,
+      "end": 7894,
+      "text": "true",
+      "operator": "force-true",
+      "original": "best?.n",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  },
+  {
+    "mutation": {
+      "file": "ultra.js",
+      "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+      "start": 7984,
+      "end": 7985,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "result": "survived"
+    },
+    "observations": {
+      "v3.0.18": "survived",
+      "replay": "survived",
+      "deep": "survived"
+    },
+    "status": "survived"
+  }
+]

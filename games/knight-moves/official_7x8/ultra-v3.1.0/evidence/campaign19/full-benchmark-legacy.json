@@ -1,0 +1,1686 @@
+{
+  "runtime": "v22.16.0",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "logicalCPUs": 5,
+  "options": {
+    "depth": 5,
+    "ms": 30000
+  },
+  "method": "median of 3 timing runs, every trial score and selected-move value checked, alternating order, 12 deterministic reachable positions, same heuristic and rules; requested depth 5",
+  "rows": [
+    {
+      "index": 0,
+      "geometry": "queen",
+      "state": {
+        "blocks": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            50,
+            51,
+            52,
+            53,
+            54
+          ]
+        ],
+        "balls": [
+          3,
+          52
+        ],
+        "turn": 0,
+        "geometry": "queen"
+      },
+      "classic": {
+        "ms": 138.65103400000004,
+        "nodes": 11095,
+        "depth": 5,
+        "score": 154,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 1,
+          "to": 16
+        },
+        "moveValue": 154
+      },
+      "forge": {
+        "ms": 41.72816599999999,
+        "nodes": 8351,
+        "depth": 5,
+        "score": 154,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 1,
+          "to": 16
+        },
+        "moveValue": 154
+      },
+      "allTrials": {
+        "classic": [
+          {
+            "ms": 174.498969,
+            "nodes": 11095,
+            "depth": 5,
+            "score": 154,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 1,
+              "to": 16
+            },
+            "moveValue": 154
+          },
+          {
+            "ms": 138.65103400000004,
+            "nodes": 11095,
+            "depth": 5,
+            "score": 154,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 1,
+              "to": 16
+            },
+            "moveValue": 154
+          },
+          {
+            "ms": 127.17313700000005,
+            "nodes": 11095,
+            "depth": 5,
+            "score": 154,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 1,
+              "to": 16
+            },
+            "moveValue": 154
+          }
+        ],
+        "forge": [
+          {
+            "ms": 82.45403099999999,
+            "nodes": 8351,
+            "depth": 5,
+            "score": 154,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 1,
+              "to": 16
+            },
+            "moveValue": 154
+          },
+          {
+            "ms": 41.72816599999999,
+            "nodes": 8351,
+            "depth": 5,
+            "score": 154,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 1,
+              "to": 16
+            },
+            "moveValue": 154
+          },
+          {
+            "ms": 40.76216999999997,
+            "nodes": 8351,
+            "depth": 5,
+            "score": 154,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 1,
+              "to": 16
+            },
+            "moveValue": 154
+          }
+        ]
+      },
+      "sameScore": true
+    },
+    {
+      "index": 1,
+      "geometry": "queen",
+      "state": {
+        "blocks": [
+          [
+            2,
+            3,
+            4,
+            5,
+            10
+          ],
+          [
+            50,
+            51,
+            52,
+            53,
+            54
+          ]
+        ],
+        "balls": [
+          3,
+          51
+        ],
+        "turn": 1,
+        "geometry": "queen"
+      },
+      "classic": {
+        "ms": 208.02907099999993,
+        "nodes": 12437,
+        "depth": 5,
+        "score": 89,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 50,
+          "to": 37
+        },
+        "moveValue": 89
+      },
+      "forge": {
+        "ms": 43.39991299999997,
+        "nodes": 7218,
+        "depth": 5,
+        "score": 89,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 50,
+          "to": 37
+        },
+        "moveValue": 89
+      },
+      "allTrials": {
+        "forge": [
+          {
+            "ms": 39.761660000000006,
+            "nodes": 7218,
+            "depth": 5,
+            "score": 89,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 50,
+              "to": 37
+            },
+            "moveValue": 89
+          },
+          {
+            "ms": 43.39991299999997,
+            "nodes": 7218,
+            "depth": 5,
+            "score": 89,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 50,
+              "to": 37
+            },
+            "moveValue": 89
+          },
+          {
+            "ms": 48.47778900000003,
+            "nodes": 7218,
+            "depth": 5,
+            "score": 89,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 50,
+              "to": 37
+            },
+            "moveValue": 89
+          }
+        ],
+        "classic": [
+          {
+            "ms": 214.57399600000008,
+            "nodes": 12437,
+            "depth": 5,
+            "score": 89,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 50,
+              "to": 37
+            },
+            "moveValue": 89
+          },
+          {
+            "ms": 208.02907099999993,
+            "nodes": 12437,
+            "depth": 5,
+            "score": 89,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 50,
+              "to": 37
+            },
+            "moveValue": 89
+          },
+          {
+            "ms": 158.66223600000012,
+            "nodes": 12437,
+            "depth": 5,
+            "score": 89,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 50,
+              "to": 37
+            },
+            "moveValue": 89
+          }
+        ]
+      },
+      "sameScore": true
+    },
+    {
+      "index": 2,
+      "geometry": "queen",
+      "state": {
+        "blocks": [
+          [
+            2,
+            3,
+            4,
+            5,
+            21
+          ],
+          [
+            45,
+            51,
+            52,
+            53,
+            54
+          ]
+        ],
+        "balls": [
+          3,
+          51
+        ],
+        "turn": 0,
+        "geometry": "queen"
+      },
+      "classic": {
+        "ms": 210.885493,
+        "nodes": 17855,
+        "depth": 5,
+        "score": 158,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 2,
+          "to": 15
+        },
+        "moveValue": 158
+      },
+      "forge": {
+        "ms": 76.80146100000002,
+        "nodes": 14052,
+        "depth": 5,
+        "score": 158,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 2,
+          "to": 15
+        },
+        "moveValue": 158
+      },
+      "allTrials": {
+        "classic": [
+          {
+            "ms": 210.885493,
+            "nodes": 17855,
+            "depth": 5,
+            "score": 158,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 2,
+              "to": 15
+            },
+            "moveValue": 158
+          },
+          {
+            "ms": 209.28443700000003,
+            "nodes": 17855,
+            "depth": 5,
+            "score": 158,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 2,
+              "to": 15
+            },
+            "moveValue": 158
+          },
+          {
+            "ms": 228.879414,
+            "nodes": 17855,
+            "depth": 5,
+            "score": 158,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 2,
+              "to": 15
+            },
+            "moveValue": 158
+          }
+        ],
+        "forge": [
+          {
+            "ms": 82.25037899999961,
+            "nodes": 14052,
+            "depth": 5,
+            "score": 158,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 2,
+              "to": 15
+            },
+            "moveValue": 158
+          },
+          {
+            "ms": 76.80146100000002,
+            "nodes": 14052,
+            "depth": 5,
+            "score": 158,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 2,
+              "to": 15
+            },
+            "moveValue": 158
+          },
+          {
+            "ms": 71.24642399999993,
+            "nodes": 14052,
+            "depth": 5,
+            "score": 158,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 2,
+              "to": 15
+            },
+            "moveValue": 158
+          }
+        ]
+      },
+      "sameScore": true
+    },
+    {
+      "index": 3,
+      "geometry": "queen",
+      "state": {
+        "blocks": [
+          [
+            2,
+            3,
+            4,
+            20,
+            29
+          ],
+          [
+            50,
+            51,
+            52,
+            53,
+            54
+          ]
+        ],
+        "balls": [
+          3,
+          53
+        ],
+        "turn": 1,
+        "geometry": "queen"
+      },
+      "classic": {
+        "ms": 147.12635100000034,
+        "nodes": 10192,
+        "depth": 5,
+        "score": -42,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 51,
+          "to": 38
+        },
+        "moveValue": -42
+      },
+      "forge": {
+        "ms": 39.40063400000008,
+        "nodes": 8512,
+        "depth": 5,
+        "score": -42,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 51,
+          "to": 38
+        },
+        "moveValue": -42
+      },
+      "allTrials": {
+        "forge": [
+          {
+            "ms": 39.40063400000008,
+            "nodes": 8512,
+            "depth": 5,
+            "score": -42,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 51,
+              "to": 38
+            },
+            "moveValue": -42
+          },
+          {
+            "ms": 39.001348000000235,
+            "nodes": 8512,
+            "depth": 5,
+            "score": -42,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 51,
+              "to": 38
+            },
+            "moveValue": -42
+          },
+          {
+            "ms": 44.9350800000002,
+            "nodes": 8512,
+            "depth": 5,
+            "score": -42,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 51,
+              "to": 38
+            },
+            "moveValue": -42
+          }
+        ],
+        "classic": [
+          {
+            "ms": 151.14974699999993,
+            "nodes": 10192,
+            "depth": 5,
+            "score": -42,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 51,
+              "to": 38
+            },
+            "moveValue": -42
+          },
+          {
+            "ms": 142.5438350000004,
+            "nodes": 10192,
+            "depth": 5,
+            "score": -42,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 51,
+              "to": 38
+            },
+            "moveValue": -42
+          },
+          {
+            "ms": 147.12635100000034,
+            "nodes": 10192,
+            "depth": 5,
+            "score": -42,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 51,
+              "to": 38
+            },
+            "moveValue": -42
+          }
+        ]
+      },
+      "sameScore": true
+    },
+    {
+      "index": 4,
+      "geometry": "queen",
+      "state": {
+        "blocks": [
+          [
+            1,
+            3,
+            5,
+            7,
+            18
+          ],
+          [
+            31,
+            47,
+            50,
+            53,
+            54
+          ]
+        ],
+        "balls": [
+          5,
+          53
+        ],
+        "turn": 0,
+        "geometry": "queen"
+      },
+      "classic": {
+        "ms": 194.57876899999974,
+        "nodes": 15181,
+        "depth": 5,
+        "score": 96,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 18,
+          "to": 23
+        },
+        "moveValue": 96
+      },
+      "forge": {
+        "ms": 66.96452200000022,
+        "nodes": 13979,
+        "depth": 5,
+        "score": 96,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 18,
+          "to": 23
+        },
+        "moveValue": 96
+      },
+      "allTrials": {
+        "classic": [
+          {
+            "ms": 191.2472319999997,
+            "nodes": 15181,
+            "depth": 5,
+            "score": 96,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 18,
+              "to": 23
+            },
+            "moveValue": 96
+          },
+          {
+            "ms": 194.57876899999974,
+            "nodes": 15181,
+            "depth": 5,
+            "score": 96,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 18,
+              "to": 23
+            },
+            "moveValue": 96
+          },
+          {
+            "ms": 198.09682999999995,
+            "nodes": 15181,
+            "depth": 5,
+            "score": 96,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 18,
+              "to": 23
+            },
+            "moveValue": 96
+          }
+        ],
+        "forge": [
+          {
+            "ms": 66.96452200000022,
+            "nodes": 13979,
+            "depth": 5,
+            "score": 96,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 18,
+              "to": 23
+            },
+            "moveValue": 96
+          },
+          {
+            "ms": 63.025538000000324,
+            "nodes": 13979,
+            "depth": 5,
+            "score": 96,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 18,
+              "to": 23
+            },
+            "moveValue": 96
+          },
+          {
+            "ms": 74.23331700000017,
+            "nodes": 13979,
+            "depth": 5,
+            "score": 96,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 18,
+              "to": 23
+            },
+            "moveValue": 96
+          }
+        ]
+      },
+      "sameScore": true
+    },
+    {
+      "index": 5,
+      "geometry": "queen",
+      "state": {
+        "blocks": [
+          [
+            2,
+            3,
+            9,
+            18,
+            28
+          ],
+          [
+            35,
+            44,
+            45,
+            51,
+            52
+          ]
+        ],
+        "balls": [
+          3,
+          52
+        ],
+        "turn": 1,
+        "geometry": "queen"
+      },
+      "classic": {
+        "ms": 287.4739920000002,
+        "nodes": 23739,
+        "depth": 5,
+        "score": 31,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 44,
+          "to": 31
+        },
+        "moveValue": 31
+      },
+      "forge": {
+        "ms": 105.53400099999999,
+        "nodes": 21885,
+        "depth": 5,
+        "score": 31,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 44,
+          "to": 31
+        },
+        "moveValue": 31
+      },
+      "allTrials": {
+        "forge": [
+          {
+            "ms": 105.53400099999999,
+            "nodes": 21885,
+            "depth": 5,
+            "score": 31,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 44,
+              "to": 31
+            },
+            "moveValue": 31
+          },
+          {
+            "ms": 105.02890900000057,
+            "nodes": 21885,
+            "depth": 5,
+            "score": 31,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 44,
+              "to": 31
+            },
+            "moveValue": 31
+          },
+          {
+            "ms": 108.76059499999974,
+            "nodes": 21885,
+            "depth": 5,
+            "score": 31,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 44,
+              "to": 31
+            },
+            "moveValue": 31
+          }
+        ],
+        "classic": [
+          {
+            "ms": 287.4739920000002,
+            "nodes": 23739,
+            "depth": 5,
+            "score": 31,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 44,
+              "to": 31
+            },
+            "moveValue": 31
+          },
+          {
+            "ms": 283.31806700000016,
+            "nodes": 23739,
+            "depth": 5,
+            "score": 31,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 44,
+              "to": 31
+            },
+            "moveValue": 31
+          },
+          {
+            "ms": 288.89392899999984,
+            "nodes": 23739,
+            "depth": 5,
+            "score": 31,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 44,
+              "to": 31
+            },
+            "moveValue": 31
+          }
+        ]
+      },
+      "sameScore": true
+    },
+    {
+      "index": 6,
+      "geometry": "straight",
+      "state": {
+        "blocks": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            50,
+            51,
+            52,
+            53,
+            54
+          ]
+        ],
+        "balls": [
+          3,
+          52
+        ],
+        "turn": 0,
+        "geometry": "straight"
+      },
+      "classic": {
+        "ms": 184.9201919999996,
+        "nodes": 14960,
+        "depth": 5,
+        "score": 96,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 1,
+          "to": 16
+        },
+        "moveValue": 96
+      },
+      "forge": {
+        "ms": 43.125975000000835,
+        "nodes": 10465,
+        "depth": 5,
+        "score": 96,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 1,
+          "to": 16
+        },
+        "moveValue": 96
+      },
+      "allTrials": {
+        "classic": [
+          {
+            "ms": 184.9201919999996,
+            "nodes": 14960,
+            "depth": 5,
+            "score": 96,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 1,
+              "to": 16
+            },
+            "moveValue": 96
+          },
+          {
+            "ms": 171.49550499999987,
+            "nodes": 14960,
+            "depth": 5,
+            "score": 96,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 1,
+              "to": 16
+            },
+            "moveValue": 96
+          },
+          {
+            "ms": 233.74593100000038,
+            "nodes": 14960,
+            "depth": 5,
+            "score": 96,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 1,
+              "to": 16
+            },
+            "moveValue": 96
+          }
+        ],
+        "forge": [
+          {
+            "ms": 43.22639600000002,
+            "nodes": 10465,
+            "depth": 5,
+            "score": 96,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 1,
+              "to": 16
+            },
+            "moveValue": 96
+          },
+          {
+            "ms": 42.95982499999991,
+            "nodes": 10465,
+            "depth": 5,
+            "score": 96,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 1,
+              "to": 16
+            },
+            "moveValue": 96
+          },
+          {
+            "ms": 43.125975000000835,
+            "nodes": 10465,
+            "depth": 5,
+            "score": 96,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 1,
+              "to": 16
+            },
+            "moveValue": 96
+          }
+        ]
+      },
+      "sameScore": true
+    },
+    {
+      "index": 7,
+      "geometry": "straight",
+      "state": {
+        "blocks": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            41,
+            50,
+            51,
+            52,
+            53
+          ]
+        ],
+        "balls": [
+          2,
+          52
+        ],
+        "turn": 1,
+        "geometry": "straight"
+      },
+      "classic": {
+        "ms": 298.25387200000023,
+        "nodes": 26388,
+        "depth": 5,
+        "score": 150,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 51,
+          "to": 38
+        },
+        "moveValue": 150
+      },
+      "forge": {
+        "ms": 69.24793399999999,
+        "nodes": 14223,
+        "depth": 5,
+        "score": 150,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 51,
+          "to": 38
+        },
+        "moveValue": 150
+      },
+      "allTrials": {
+        "forge": [
+          {
+            "ms": 95.82237799999984,
+            "nodes": 14223,
+            "depth": 5,
+            "score": 150,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 51,
+              "to": 38
+            },
+            "moveValue": 150
+          },
+          {
+            "ms": 69.24793399999999,
+            "nodes": 14223,
+            "depth": 5,
+            "score": 150,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 51,
+              "to": 38
+            },
+            "moveValue": 150
+          },
+          {
+            "ms": 60.944916000000376,
+            "nodes": 14223,
+            "depth": 5,
+            "score": 150,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 51,
+              "to": 38
+            },
+            "moveValue": 150
+          }
+        ],
+        "classic": [
+          {
+            "ms": 307.18054799999936,
+            "nodes": 26388,
+            "depth": 5,
+            "score": 150,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 51,
+              "to": 38
+            },
+            "moveValue": 150
+          },
+          {
+            "ms": 298.25387200000023,
+            "nodes": 26388,
+            "depth": 5,
+            "score": 150,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 51,
+              "to": 38
+            },
+            "moveValue": 150
+          },
+          {
+            "ms": 298.15242899999976,
+            "nodes": 26388,
+            "depth": 5,
+            "score": 150,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 51,
+              "to": 38
+            },
+            "moveValue": 150
+          }
+        ]
+      },
+      "sameScore": true
+    },
+    {
+      "index": 8,
+      "geometry": "straight",
+      "state": {
+        "blocks": [
+          [
+            2,
+            3,
+            4,
+            5,
+            29
+          ],
+          [
+            36,
+            50,
+            52,
+            53,
+            54
+          ]
+        ],
+        "balls": [
+          3,
+          50
+        ],
+        "turn": 0,
+        "geometry": "straight"
+      },
+      "classic": {
+        "ms": 249.34576199999992,
+        "nodes": 20587,
+        "depth": 5,
+        "score": 254,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 29,
+          "to": 38
+        },
+        "moveValue": 254
+      },
+      "forge": {
+        "ms": 86.37622600000032,
+        "nodes": 16175,
+        "depth": 5,
+        "score": 254,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 29,
+          "to": 38
+        },
+        "moveValue": 254
+      },
+      "allTrials": {
+        "classic": [
+          {
+            "ms": 273.3995270000005,
+            "nodes": 20587,
+            "depth": 5,
+            "score": 254,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 29,
+              "to": 38
+            },
+            "moveValue": 254
+          },
+          {
+            "ms": 249.34576199999992,
+            "nodes": 20587,
+            "depth": 5,
+            "score": 254,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 29,
+              "to": 38
+            },
+            "moveValue": 254
+          },
+          {
+            "ms": 221.454479,
+            "nodes": 20587,
+            "depth": 5,
+            "score": 254,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 29,
+              "to": 38
+            },
+            "moveValue": 254
+          }
+        ],
+        "forge": [
+          {
+            "ms": 86.37622600000032,
+            "nodes": 16175,
+            "depth": 5,
+            "score": 254,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 29,
+              "to": 38
+            },
+            "moveValue": 254
+          },
+          {
+            "ms": 103.09888899999987,
+            "nodes": 16175,
+            "depth": 5,
+            "score": 254,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 29,
+              "to": 38
+            },
+            "moveValue": 254
+          },
+          {
+            "ms": 75.96877500000028,
+            "nodes": 16175,
+            "depth": 5,
+            "score": 254,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 29,
+              "to": 38
+            },
+            "moveValue": 254
+          }
+        ]
+      },
+      "sameScore": true
+    },
+    {
+      "index": 9,
+      "geometry": "straight",
+      "state": {
+        "blocks": [
+          [
+            3,
+            5,
+            7,
+            14,
+            19
+          ],
+          [
+            48,
+            50,
+            52,
+            53,
+            54
+          ]
+        ],
+        "balls": [
+          3,
+          52
+        ],
+        "turn": 1,
+        "geometry": "straight"
+      },
+      "classic": {
+        "ms": 133.1590670000005,
+        "nodes": 11919,
+        "depth": 5,
+        "score": 79,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 48,
+          "to": 33
+        },
+        "moveValue": 79
+      },
+      "forge": {
+        "ms": 53.55467300000055,
+        "nodes": 10421,
+        "depth": 5,
+        "score": 79,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 48,
+          "to": 33
+        },
+        "moveValue": 79
+      },
+      "allTrials": {
+        "forge": [
+          {
+            "ms": 53.65461800000048,
+            "nodes": 10421,
+            "depth": 5,
+            "score": 79,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 48,
+              "to": 33
+            },
+            "moveValue": 79
+          },
+          {
+            "ms": 53.55467300000055,
+            "nodes": 10421,
+            "depth": 5,
+            "score": 79,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 48,
+              "to": 33
+            },
+            "moveValue": 79
+          },
+          {
+            "ms": 43.1795860000002,
+            "nodes": 10421,
+            "depth": 5,
+            "score": 79,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 48,
+              "to": 33
+            },
+            "moveValue": 79
+          }
+        ],
+        "classic": [
+          {
+            "ms": 127.4030729999995,
+            "nodes": 11919,
+            "depth": 5,
+            "score": 79,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 48,
+              "to": 33
+            },
+            "moveValue": 79
+          },
+          {
+            "ms": 133.1590670000005,
+            "nodes": 11919,
+            "depth": 5,
+            "score": 79,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 48,
+              "to": 33
+            },
+            "moveValue": 79
+          },
+          {
+            "ms": 133.77880899999946,
+            "nodes": 11919,
+            "depth": 5,
+            "score": 79,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 48,
+              "to": 33
+            },
+            "moveValue": 79
+          }
+        ]
+      },
+      "sameScore": true
+    },
+    {
+      "index": 10,
+      "geometry": "straight",
+      "state": {
+        "blocks": [
+          [
+            2,
+            3,
+            4,
+            5,
+            9
+          ],
+          [
+            30,
+            38,
+            39,
+            51,
+            52
+          ]
+        ],
+        "balls": [
+          3,
+          52
+        ],
+        "turn": 0,
+        "geometry": "straight"
+      },
+      "classic": {
+        "ms": 162.09781999999905,
+        "nodes": 14523,
+        "depth": 5,
+        "score": -44,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 2,
+          "to": 17
+        },
+        "moveValue": -44
+      },
+      "forge": {
+        "ms": 48.71503500000108,
+        "nodes": 11629,
+        "depth": 5,
+        "score": -44,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 2,
+          "to": 17
+        },
+        "moveValue": -44
+      },
+      "allTrials": {
+        "classic": [
+          {
+            "ms": 218.56637799999953,
+            "nodes": 14523,
+            "depth": 5,
+            "score": -44,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 2,
+              "to": 17
+            },
+            "moveValue": -44
+          },
+          {
+            "ms": 162.09781999999905,
+            "nodes": 14523,
+            "depth": 5,
+            "score": -44,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 2,
+              "to": 17
+            },
+            "moveValue": -44
+          },
+          {
+            "ms": 150.10321300000032,
+            "nodes": 14523,
+            "depth": 5,
+            "score": -44,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 2,
+              "to": 17
+            },
+            "moveValue": -44
+          }
+        ],
+        "forge": [
+          {
+            "ms": 55.869776999999885,
+            "nodes": 11629,
+            "depth": 5,
+            "score": -44,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 2,
+              "to": 17
+            },
+            "moveValue": -44
+          },
+          {
+            "ms": 47.50687899999866,
+            "nodes": 11629,
+            "depth": 5,
+            "score": -44,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 2,
+              "to": 17
+            },
+            "moveValue": -44
+          },
+          {
+            "ms": 48.71503500000108,
+            "nodes": 11629,
+            "depth": 5,
+            "score": -44,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 2,
+              "to": 17
+            },
+            "moveValue": -44
+          }
+        ]
+      },
+      "sameScore": true
+    },
+    {
+      "index": 11,
+      "geometry": "straight",
+      "state": {
+        "blocks": [
+          [
+            1,
+            3,
+            5,
+            16,
+            19
+          ],
+          [
+            45,
+            50,
+            51,
+            52,
+            53
+          ]
+        ],
+        "balls": [
+          3,
+          52
+        ],
+        "turn": 1,
+        "geometry": "straight"
+      },
+      "classic": {
+        "ms": 172.4639700000007,
+        "nodes": 14824,
+        "depth": 5,
+        "score": 130,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 45,
+          "to": 32
+        },
+        "moveValue": 130
+      },
+      "forge": {
+        "ms": 60.84273100000064,
+        "nodes": 13280,
+        "depth": 5,
+        "score": 130,
+        "stopped": false,
+        "move": {
+          "kind": "block",
+          "from": 45,
+          "to": 32
+        },
+        "moveValue": 130
+      },
+      "allTrials": {
+        "forge": [
+          {
+            "ms": 61.39357899999959,
+            "nodes": 13280,
+            "depth": 5,
+            "score": 130,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 45,
+              "to": 32
+            },
+            "moveValue": 130
+          },
+          {
+            "ms": 57.412656999998944,
+            "nodes": 13280,
+            "depth": 5,
+            "score": 130,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 45,
+              "to": 32
+            },
+            "moveValue": 130
+          },
+          {
+            "ms": 60.84273100000064,
+            "nodes": 13280,
+            "depth": 5,
+            "score": 130,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 45,
+              "to": 32
+            },
+            "moveValue": 130
+          }
+        ],
+        "classic": [
+          {
+            "ms": 172.4639700000007,
+            "nodes": 14824,
+            "depth": 5,
+            "score": 130,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 45,
+              "to": 32
+            },
+            "moveValue": 130
+          },
+          {
+            "ms": 172.18058399999973,
+            "nodes": 14824,
+            "depth": 5,
+            "score": 130,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 45,
+              "to": 32
+            },
+            "moveValue": 130
+          },
+          {
+            "ms": 213.57950300000084,
+            "nodes": 14824,
+            "depth": 5,
+            "score": 130,
+            "stopped": false,
+            "move": {
+              "kind": "block",
+              "from": 45,
+              "to": 32
+            },
+            "moveValue": 130
+          }
+        ]
+      },
+      "sameScore": true
+    }
+  ],
+  "totalClassicMs": 2386.985393,
+  "totalForgeMs": 735.6912710000037,
+  "speedup": 3.2445476616236597,
+  "totalClassicNodes": 193700,
+  "totalForgeNodes": 150190,
+  "equalScores": 12
+}

@@ -1,0 +1,142 @@
+TAP version 13
+# Subtest: CLI branches: empty command, invalid and omitted controls, optional match history, raw and wrapped weights
+ok 1 - CLI branches: empty command, invalid and omitted controls, optional match history, raw and wrapped weights
+  ---
+  duration_ms: 7899.721617
+  type: 'test'
+  ...
+# Subtest: proof verifier failure propagates; bounded proof never claims unknown is a loss
+ok 2 - proof verifier failure propagates; bounded proof never claims unknown is a loss
+  ---
+  duration_ms: 14.533657
+  type: 'test'
+  ...
+# Subtest: proof_number and solve: bounded budget, both terminal colors, forced certificates and valid ranks
+ok 3 - proof_number and solve: bounded budget, both terminal colors, forced certificates and valid ranks
+  ---
+  duration_ms: 133.108435
+  type: 'test'
+  ...
+# Subtest: CLI and ultra_cli: invalid hybrid match markers, history-aware and plain parallel paths, defaults and graph tuning
+ok 4 - CLI and ultra_cli: invalid hybrid match markers, history-aware and plain parallel paths, defaults and graph tuning
+  ---
+  duration_ms: 7574.839724
+  type: 'test'
+  ...
+# Subtest: native_parallel and parallel: real terminal and live workers, invalid controls and exact score
+ok 5 - native_parallel and parallel: real terminal and live workers, invalid controls and exact score
+  ---
+  duration_ms: 574.759721
+  type: 'test'
+  ...
+# Subtest: parallel worker reply validation rejects fractional score and incomplete duplicate replies
+ok 6 - parallel worker reply validation rejects fractional score and incomplete duplicate replies
+  ---
+  duration_ms: 50.122458
+  type: 'test'
+  ...
+# Subtest: CLI entrypoints: valid commands, corrupted inputs, nonzero failure exit codes and build reproduction
+ok 7 - CLI entrypoints: valid commands, corrupted inputs, nonzero failure exit codes and build reproduction
+  ---
+  duration_ms: 31323.802569
+  type: 'test'
+  ...
+# Subtest: CLI default filenames operate in an isolated working directory, including omitted position and proof output
+ok 8 - CLI default filenames operate in an isolated working directory, including omitted position and proof output
+  ---
+  duration_ms: 13001.963315
+  type: 'test'
+  ...
+# Subtest: proof verification covers a real forced loss and rejects tampered terminal claims
+ok 9 - proof verification covers a real forced loss and rejects tampered terminal claims
+  ---
+  duration_ms: 1286.90211
+  type: 'test'
+  ...
+# Subtest: malformed match markers must not fall through to raw-state CLI parsing
+ok 10 - malformed match markers must not fall through to raw-state CLI parsing
+  ---
+  duration_ms: 2206.564222
+  type: 'test'
+  ...
+# Subtest: real parallel worker rejects malformed envelopes and invalid controls without dying
+ok 11 - real parallel worker rejects malformed envelopes and invalid controls without dying
+  ---
+  duration_ms: 953.795698
+  type: 'test'
+  ...
+# Subtest: parallel cleanup survives synchronous and rejected worker termination
+ok 12 - parallel cleanup survives synchronous and rejected worker termination
+  ---
+  duration_ms: 82.965426
+  type: 'test'
+  ...
+# Subtest: parallel budgets and malformed roots rejected before worker allocation
+ok 13 - parallel budgets and malformed roots rejected before worker allocation
+  ---
+  duration_ms: 22.419546
+  type: 'test'
+  ...
+# Subtest: ultra CLI unknown command exits nonzero; explicit help succeeds
+ok 14 - ultra CLI unknown command exits nonzero; explicit help succeeds
+  ---
+  duration_ms: 762.643476
+  type: 'test'
+  ...
+# Subtest: legacy research rejects aliased seeds, malformed budgets and unused invalid agents
+ok 15 - legacy research rejects aliased seeds, malformed budgets and unused invalid agents
+  ---
+  duration_ms: 21.224013
+  type: 'test'
+  ...
+# Subtest: combinatorial unrank rejects coercion and unsafe integers
+ok 16 - combinatorial unrank rejects coercion and unsafe integers
+  ---
+  duration_ms: 14.720191
+  type: 'test'
+  ...
+# Subtest: parallel workers cannot inject an invalid route through matching endpoints
+ok 17 - parallel workers cannot inject an invalid route through matching endpoints
+  ---
+  duration_ms: 66.887577
+  type: 'test'
+  ...
+# Subtest: CLI output alias guards preserve inputs through literal paths, hardlinks, and symlinks
+ok 18 - CLI output alias guards preserve inputs through literal paths, hardlinks, and symlinks
+  ---
+  duration_ms: 9505.099359
+  type: 'test'
+  ...
+# Subtest: CLI search respects adjudicated match histories; proof search remains board-only
+ok 19 - CLI search respects adjudicated match histories; proof search remains board-only
+  ---
+  duration_ms: 2210.190077
+  type: 'test'
+  ...
+# Subtest: Ultra CLI accepts match exports and adjudicates repetition in every profile
+ok 20 - Ultra CLI accepts match exports and adjudicates repetition in every profile
+  ---
+  duration_ms: 10505.754899
+  type: 'test'
+  ...
+# Subtest: PNS certificates, cutoff unknown, independent verification and corrupt proof rejection
+ok 21 - PNS certificates, cutoff unknown, independent verification and corrupt proof rejection
+  ---
+  duration_ms: 1710.577682
+  type: 'test'
+  ...
+# Subtest: Native parallel exact root search matches serial and reports timeout honestly
+ok 22 - Native parallel exact root search matches serial and reports timeout honestly
+  ---
+  duration_ms: 2435.864302
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 33759.896493

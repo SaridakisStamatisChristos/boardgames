@@ -1,0 +1,9 @@
+{
+  "real_origin": false,
+  "origin_error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:39601/KnightMoves.html\nCall log:\n  - navigating to \"http://127.0.0.1:39601/KnightMoves.html\", waiting until \"load\"\n",
+  "real_worker_restart_cycles": 24,
+  "stale_callback_schedules": 180,
+  "keyboard_focus": true,
+  "page_errors": [],
+  "external_requests": []
+}

@@ -1,0 +1,9592 @@
+[
+  {
+    "state": {
+      "blocks": [
+        [
+          14,
+          16,
+          30,
+          42,
+          49
+        ],
+        [
+          12,
+          24,
+          28,
+          40,
+          43
+        ]
+      ],
+      "balls": [
+        30,
+        12
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 30,
+        "to": 49,
+        "path": [
+          30,
+          42,
+          49
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          4,
+          22,
+          23,
+          38,
+          44
+        ],
+        [
+          2,
+          9,
+          50,
+          51,
+          53
+        ]
+      ],
+      "balls": [
+        38,
+        9
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 9,
+        "to": 2,
+        "path": [
+          9,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          9,
+          24,
+          31,
+          32,
+          38
+        ],
+        [
+          3,
+          10,
+          17,
+          37,
+          39
+        ]
+      ],
+      "balls": [
+        38,
+        10
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 10,
+        "to": 3,
+        "path": [
+          10,
+          3
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          3,
+          5,
+          17,
+          37,
+          44
+        ],
+        [
+          2,
+          18,
+          30,
+          38,
+          54
+        ]
+      ],
+      "balls": [
+        44,
+        18
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 18,
+        "to": 2,
+        "path": [
+          18,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          24,
+          25,
+          38,
+          39,
+          53
+        ],
+        [
+          2,
+          4,
+          16,
+          32,
+          33
+        ]
+      ],
+      "balls": [
+        38,
+        32
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 38,
+        "to": 53,
+        "path": [
+          38,
+          39,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          17,
+          19,
+          24,
+          44,
+          51
+        ],
+        [
+          7,
+          15,
+          25,
+          32,
+          39
+        ]
+      ],
+      "balls": [
+        44,
+        15
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 44,
+        "to": 51,
+        "path": [
+          44,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          25,
+          31,
+          33,
+          38,
+          52
+        ],
+        [
+          4,
+          17,
+          24,
+          40,
+          47
+        ]
+      ],
+      "balls": [
+        33,
+        17
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 33,
+        "to": 52,
+        "path": [
+          33,
+          31,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          17,
+          18,
+          47,
+          53
+        ],
+        [
+          9,
+          15,
+          25,
+          31,
+          52
+        ]
+      ],
+      "balls": [
+        47,
+        15
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 47,
+        "to": 53,
+        "path": [
+          47,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          15,
+          29,
+          31,
+          50,
+          52
+        ],
+        [
+          1,
+          19,
+          22,
+          26,
+          38
+        ]
+      ],
+      "balls": [
+        31,
+        19
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 31,
+        "to": 50,
+        "path": [
+          31,
+          29,
+          50
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          4,
+          15,
+          18,
+          42,
+          49
+        ],
+        [
+          6,
+          11,
+          23,
+          31,
+          37
+        ]
+      ],
+      "balls": [
+        42,
+        11
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 42,
+        "to": 49,
+        "path": [
+          42,
+          49
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          31,
+          50,
+          51,
+          52,
+          53
+        ],
+        [
+          2,
+          9,
+          10,
+          32,
+          38
+        ]
+      ],
+      "balls": [
+        31,
+        9
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 9,
+        "to": 2,
+        "path": [
+          9,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          18,
+          22,
+          31,
+          38,
+          50
+        ],
+        [
+          11,
+          19,
+          24,
+          29,
+          40
+        ]
+      ],
+      "balls": [
+        31,
+        11
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 31,
+        "to": 50,
+        "path": [
+          31,
+          38,
+          50
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          30,
+          31,
+          50,
+          51,
+          52
+        ],
+        [
+          1,
+          9,
+          11,
+          32,
+          38
+        ]
+      ],
+      "balls": [
+        31,
+        11
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 31,
+        "to": 51,
+        "path": [
+          31,
+          30,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          8,
+          11,
+          18,
+          38,
+          45
+        ],
+        [
+          4,
+          16,
+          39,
+          51,
+          53
+        ]
+      ],
+      "balls": [
+        45,
+        16
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 16,
+        "to": 4,
+        "path": [
+          16,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          31,
+          40,
+          50,
+          51,
+          54
+        ],
+        [
+          4,
+          18,
+          27,
+          30,
+          38
+        ]
+      ],
+      "balls": [
+        31,
+        18
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 18,
+        "to": 4,
+        "path": [
+          18,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          18,
+          31,
+          45,
+          52
+        ],
+        [
+          10,
+          12,
+          26,
+          38,
+          44
+        ]
+      ],
+      "balls": [
+        45,
+        10
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 45,
+        "to": 52,
+        "path": [
+          45,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          15,
+          23,
+          39,
+          40,
+          53
+        ],
+        [
+          1,
+          4,
+          9,
+          22,
+          36
+        ]
+      ],
+      "balls": [
+        40,
+        22
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 40,
+        "to": 53,
+        "path": [
+          40,
+          39,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          32,
+          42,
+          43,
+          53
+        ],
+        [
+          3,
+          10,
+          11,
+          39,
+          45
+        ]
+      ],
+      "balls": [
+        42,
+        10
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 10,
+        "to": 3,
+        "path": [
+          10,
+          3
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          23,
+          39,
+          44,
+          50,
+          51
+        ],
+        [
+          1,
+          5,
+          12,
+          38,
+          46
+        ]
+      ],
+      "balls": [
+        39,
+        12
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 12,
+        "to": 5,
+        "path": [
+          12,
+          5
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          4,
+          5,
+          16,
+          28,
+          52
+        ],
+        [
+          6,
+          11,
+          38,
+          42,
+          50
+        ]
+      ],
+      "balls": [
+        28,
+        11
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 28,
+        "to": 52,
+        "path": [
+          28,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          15,
+          23,
+          38,
+          52,
+          53
+        ],
+        [
+          2,
+          3,
+          4,
+          9,
+          22
+        ]
+      ],
+      "balls": [
+        38,
+        22
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 38,
+        "to": 52,
+        "path": [
+          38,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          29,
+          31,
+          43,
+          50
+        ],
+        [
+          8,
+          12,
+          26,
+          40,
+          44
+        ]
+      ],
+      "balls": [
+        43,
+        8
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 43,
+        "to": 50,
+        "path": [
+          43,
+          50
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          33,
+          37,
+          44,
+          51,
+          54
+        ],
+        [
+          3,
+          4,
+          5,
+          10,
+          40
+        ]
+      ],
+      "balls": [
+        44,
+        40
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 44,
+        "to": 51,
+        "path": [
+          44,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          18,
+          41,
+          48,
+          54
+        ],
+        [
+          11,
+          24,
+          32,
+          35,
+          40
+        ]
+      ],
+      "balls": [
+        41,
+        40
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 41,
+        "to": 54,
+        "path": [
+          41,
+          48,
+          54
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          23,
+          26,
+          40,
+          46,
+          50
+        ],
+        [
+          2,
+          9,
+          11,
+          30,
+          32
+        ]
+      ],
+      "balls": [
+        40,
+        11
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 11,
+        "to": 2,
+        "path": [
+          11,
+          9,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          2,
+          16,
+          40,
+          46,
+          52
+        ],
+        [
+          4,
+          9,
+          38,
+          50,
+          51
+        ]
+      ],
+      "balls": [
+        46,
+        9
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 52,
+        "path": [
+          46,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          9,
+          31,
+          38,
+          45,
+          53
+        ],
+        [
+          0,
+          2,
+          7,
+          8,
+          39
+        ]
+      ],
+      "balls": [
+        45,
+        8
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 8,
+        "to": 0,
+        "path": [
+          8,
+          7,
+          0
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          12,
+          20,
+          40,
+          46,
+          52
+        ],
+        [
+          3,
+          6,
+          10,
+          39,
+          53
+        ]
+      ],
+      "balls": [
+        46,
+        10
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 52,
+        "path": [
+          46,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          29,
+          31,
+          50,
+          52,
+          53
+        ],
+        [
+          4,
+          10,
+          11,
+          36,
+          38
+        ]
+      ],
+      "balls": [
+        31,
+        10
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 10,
+        "to": 4,
+        "path": [
+          10,
+          11,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          17,
+          30,
+          37,
+          53
+        ],
+        [
+          7,
+          8,
+          24,
+          31,
+          38
+        ]
+      ],
+      "balls": [
+        30,
+        7
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 30,
+        "to": 53,
+        "path": [
+          30,
+          37,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          23,
+          37,
+          38,
+          39,
+          51
+        ],
+        [
+          1,
+          9,
+          16,
+          30,
+          32
+        ]
+      ],
+      "balls": [
+        38,
+        9
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 38,
+        "to": 51,
+        "path": [
+          38,
+          37,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          2,
+          16,
+          18,
+          43,
+          51
+        ],
+        [
+          17,
+          24,
+          38,
+          40,
+          44
+        ]
+      ],
+      "balls": [
+        43,
+        17
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 43,
+        "to": 51,
+        "path": [
+          43,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          17,
+          25,
+          47,
+          51,
+          54
+        ],
+        [
+          1,
+          2,
+          12,
+          13,
+          24
+        ]
+      ],
+      "balls": [
+        47,
+        24
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 47,
+        "to": 54,
+        "path": [
+          47,
+          54
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          11,
+          17,
+          23,
+          42,
+          50
+        ],
+        [
+          9,
+          18,
+          30,
+          32,
+          38
+        ]
+      ],
+      "balls": [
+        42,
+        18
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 42,
+        "to": 50,
+        "path": [
+          42,
+          50
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          29,
+          32,
+          46,
+          52,
+          54
+        ],
+        [
+          2,
+          8,
+          9,
+          30,
+          36
+        ]
+      ],
+      "balls": [
+        29,
+        8
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 8,
+        "to": 2,
+        "path": [
+          8,
+          9,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          15,
+          33,
+          36,
+          55
+        ],
+        [
+          2,
+          10,
+          24,
+          31,
+          37
+        ]
+      ],
+      "balls": [
+        36,
+        10
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 10,
+        "to": 2,
+        "path": [
+          10,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          30,
+          31,
+          44,
+          45,
+          51
+        ],
+        [
+          9,
+          10,
+          12,
+          13,
+          16
+        ]
+      ],
+      "balls": [
+        45,
+        9
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 45,
+        "to": 51,
+        "path": [
+          45,
+          44,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          16,
+          17,
+          46,
+          53
+        ],
+        [
+          8,
+          11,
+          25,
+          35,
+          39
+        ]
+      ],
+      "balls": [
+        46,
+        11
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 53,
+        "path": [
+          46,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          45,
+          46,
+          50,
+          52
+        ],
+        [
+          2,
+          10,
+          17,
+          24,
+          25
+        ]
+      ],
+      "balls": [
+        46,
+        10
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 52,
+        "path": [
+          46,
+          45,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          10,
+          16,
+          22,
+          42,
+          43
+        ],
+        [
+          6,
+          14,
+          18,
+          37,
+          38
+        ]
+      ],
+      "balls": [
+        42,
+        18
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 18,
+        "to": 6,
+        "path": [
+          18,
+          6
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          23,
+          27,
+          39,
+          55
+        ],
+        [
+          9,
+          17,
+          36,
+          37,
+          47
+        ]
+      ],
+      "balls": [
+        39,
+        9
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 39,
+        "to": 55,
+        "path": [
+          39,
+          27,
+          55
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          24,
+          31,
+          33,
+          38,
+          47
+        ],
+        [
+          3,
+          9,
+          10,
+          39,
+          45
+        ]
+      ],
+      "balls": [
+        47,
+        10
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 10,
+        "to": 3,
+        "path": [
+          10,
+          3
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          17,
+          18,
+          47,
+          53
+        ],
+        [
+          0,
+          9,
+          31,
+          38,
+          46
+        ]
+      ],
+      "balls": [
+        47,
+        9
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 47,
+        "to": 53,
+        "path": [
+          47,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          17,
+          19,
+          25,
+          46,
+          53
+        ],
+        [
+          4,
+          15,
+          24,
+          32,
+          43
+        ]
+      ],
+      "balls": [
+        46,
+        24
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 53,
+        "path": [
+          46,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          4,
+          16,
+          32,
+          40,
+          46
+        ],
+        [
+          2,
+          18,
+          45,
+          52,
+          53
+        ]
+      ],
+      "balls": [
+        40,
+        18
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 18,
+        "to": 2,
+        "path": [
+          18,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          31,
+          32,
+          38,
+          43,
+          53
+        ],
+        [
+          3,
+          9,
+          10,
+          37,
+          39
+        ]
+      ],
+      "balls": [
+        38,
+        10
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 10,
+        "to": 3,
+        "path": [
+          10,
+          3
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          19,
+          23,
+          35,
+          44
+        ],
+        [
+          5,
+          13,
+          37,
+          38,
+          39
+        ]
+      ],
+      "balls": [
+        35,
+        13
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 13,
+        "to": 5,
+        "path": [
+          13,
+          5
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          22,
+          38,
+          39,
+          50,
+          52
+        ],
+        [
+          2,
+          3,
+          4,
+          29,
+          46
+        ]
+      ],
+      "balls": [
+        39,
+        29
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 39,
+        "to": 52,
+        "path": [
+          39,
+          38,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          4,
+          16,
+          18,
+          36,
+          50
+        ],
+        [
+          6,
+          11,
+          35,
+          46,
+          48
+        ]
+      ],
+      "balls": [
+        36,
+        11
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 36,
+        "to": 50,
+        "path": [
+          36,
+          50
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          2,
+          18,
+          31,
+          45,
+          51
+        ],
+        [
+          4,
+          10,
+          11,
+          15,
+          29
+        ]
+      ],
+      "balls": [
+        45,
+        10
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 10,
+        "to": 4,
+        "path": [
+          10,
+          11,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          29,
+          32,
+          43,
+          45,
+          53
+        ],
+        [
+          9,
+          10,
+          13,
+          37,
+          44
+        ]
+      ],
+      "balls": [
+        43,
+        9
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 43,
+        "to": 53,
+        "path": [
+          43,
+          29,
+          32,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          17,
+          31,
+          33,
+          50,
+          52
+        ],
+        [
+          2,
+          4,
+          23,
+          24,
+          38
+        ]
+      ],
+      "balls": [
+        33,
+        24
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 24,
+        "to": 2,
+        "path": [
+          24,
+          23,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          31,
+          41,
+          47,
+          51
+        ],
+        [
+          2,
+          7,
+          10,
+          24,
+          54
+        ]
+      ],
+      "balls": [
+        47,
+        7
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 7,
+        "to": 2,
+        "path": [
+          7,
+          10,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          9,
+          15,
+          17,
+          39,
+          53
+        ],
+        [
+          16,
+          22,
+          24,
+          30,
+          38
+        ]
+      ],
+      "balls": [
+        39,
+        16
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 39,
+        "to": 53,
+        "path": [
+          39,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          17,
+          31,
+          33,
+          45,
+          51
+        ],
+        [
+          7,
+          8,
+          23,
+          30,
+          35
+        ]
+      ],
+      "balls": [
+        45,
+        8
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 45,
+        "to": 51,
+        "path": [
+          45,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          4,
+          18,
+          22,
+          32,
+          44
+        ],
+        [
+          1,
+          19,
+          25,
+          43,
+          45
+        ]
+      ],
+      "balls": [
+        44,
+        25
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 25,
+        "to": 1,
+        "path": [
+          25,
+          1
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          2,
+          11,
+          18,
+          45,
+          46
+        ],
+        [
+          1,
+          4,
+          8,
+          17,
+          24
+        ]
+      ],
+      "balls": [
+        46,
+        8
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 8,
+        "to": 1,
+        "path": [
+          8,
+          1
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          17,
+          18,
+          31,
+          42,
+          45
+        ],
+        [
+          3,
+          19,
+          30,
+          49,
+          50
+        ]
+      ],
+      "balls": [
+        45,
+        19
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 19,
+        "to": 3,
+        "path": [
+          19,
+          3
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          18,
+          29,
+          30,
+          44,
+          50
+        ],
+        [
+          4,
+          10,
+          11,
+          24,
+          25
+        ]
+      ],
+      "balls": [
+        44,
+        10
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 10,
+        "to": 4,
+        "path": [
+          10,
+          11,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          24,
+          30,
+          31,
+          42,
+          51
+        ],
+        [
+          0,
+          3,
+          10,
+          26,
+          40
+        ]
+      ],
+      "balls": [
+        42,
+        10
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 10,
+        "to": 3,
+        "path": [
+          10,
+          3
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          24,
+          46,
+          47,
+          54
+        ],
+        [
+          2,
+          4,
+          23,
+          25,
+          27
+        ]
+      ],
+      "balls": [
+        46,
+        23
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 54,
+        "path": [
+          46,
+          47,
+          54
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          18,
+          23,
+          35,
+          37
+        ],
+        [
+          2,
+          9,
+          38,
+          42,
+          50
+        ]
+      ],
+      "balls": [
+        37,
+        9
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 9,
+        "to": 2,
+        "path": [
+          9,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          24,
+          26,
+          40,
+          43
+        ],
+        [
+          4,
+          20,
+          23,
+          31,
+          37
+        ]
+      ],
+      "balls": [
+        40,
+        20
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 20,
+        "to": 4,
+        "path": [
+          20,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          24,
+          26,
+          40,
+          52
+        ],
+        [
+          4,
+          20,
+          31,
+          36,
+          37
+        ]
+      ],
+      "balls": [
+        40,
+        20
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 20,
+        "to": 4,
+        "path": [
+          20,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          43,
+          44,
+          50,
+          52
+        ],
+        [
+          2,
+          10,
+          17,
+          24,
+          45
+        ]
+      ],
+      "balls": [
+        44,
+        10
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 44,
+        "to": 50,
+        "path": [
+          44,
+          43,
+          50
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          11,
+          18,
+          19,
+          40,
+          52
+        ],
+        [
+          10,
+          17,
+          26,
+          35,
+          38
+        ]
+      ],
+      "balls": [
+        40,
+        10
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 40,
+        "to": 52,
+        "path": [
+          40,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          18,
+          39,
+          46,
+          53
+        ],
+        [
+          9,
+          17,
+          31,
+          32,
+          43
+        ]
+      ],
+      "balls": [
+        46,
+        17
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 53,
+        "path": [
+          46,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          9,
+          16,
+          17,
+          44,
+          50
+        ],
+        [
+          2,
+          8,
+          25,
+          43,
+          45
+        ]
+      ],
+      "balls": [
+        44,
+        8
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 8,
+        "to": 2,
+        "path": [
+          8,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          17,
+          18,
+          23,
+          43,
+          51
+        ],
+        [
+          2,
+          10,
+          13,
+          38,
+          52
+        ]
+      ],
+      "balls": [
+        43,
+        13
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 43,
+        "to": 51,
+        "path": [
+          43,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          10,
+          33,
+          40,
+          51,
+          54
+        ],
+        [
+          3,
+          14,
+          16,
+          17,
+          24
+        ]
+      ],
+      "balls": [
+        40,
+        14
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 40,
+        "to": 54,
+        "path": [
+          40,
+          54
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          3,
+          5,
+          22,
+          54
+        ],
+        [
+          16,
+          24,
+          50,
+          52,
+          53
+        ]
+      ],
+      "balls": [
+        22,
+        16
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 22,
+        "to": 54,
+        "path": [
+          22,
+          54
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          29,
+          32,
+          43,
+          44,
+          51
+        ],
+        [
+          0,
+          8,
+          22,
+          24,
+          25
+        ]
+      ],
+      "balls": [
+        43,
+        8
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 43,
+        "to": 51,
+        "path": [
+          43,
+          44,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          2,
+          5,
+          6,
+          44,
+          51
+        ],
+        [
+          10,
+          11,
+          32,
+          37,
+          39
+        ]
+      ],
+      "balls": [
+        44,
+        11
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 44,
+        "to": 51,
+        "path": [
+          44,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          29,
+          31,
+          45,
+          52
+        ],
+        [
+          3,
+          11,
+          25,
+          36,
+          37
+        ]
+      ],
+      "balls": [
+        45,
+        11
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 11,
+        "to": 3,
+        "path": [
+          11,
+          3
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          29,
+          31,
+          45,
+          52
+        ],
+        [
+          3,
+          11,
+          30,
+          36,
+          37
+        ]
+      ],
+      "balls": [
+        45,
+        11
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 45,
+        "to": 52,
+        "path": [
+          45,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          3,
+          24,
+          31,
+          45,
+          51
+        ],
+        [
+          4,
+          11,
+          12,
+          37,
+          39
+        ]
+      ],
+      "balls": [
+        45,
+        12
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 12,
+        "to": 4,
+        "path": [
+          12,
+          11,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          8,
+          18,
+          32,
+          44,
+          51
+        ],
+        [
+          1,
+          7,
+          36,
+          50,
+          54
+        ]
+      ],
+      "balls": [
+        44,
+        7
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 7,
+        "to": 1,
+        "path": [
+          7,
+          1
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          23,
+          29,
+          50,
+          51,
+          54
+        ],
+        [
+          2,
+          9,
+          16,
+          30,
+          36
+        ]
+      ],
+      "balls": [
+        29,
+        9
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 9,
+        "to": 2,
+        "path": [
+          9,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          10,
+          18,
+          36,
+          44,
+          52
+        ],
+        [
+          2,
+          9,
+          25,
+          41,
+          51
+        ]
+      ],
+      "balls": [
+        44,
+        9
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 44,
+        "to": 52,
+        "path": [
+          44,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          29,
+          33,
+          47,
+          50
+        ],
+        [
+          1,
+          2,
+          22,
+          23,
+          36
+        ]
+      ],
+      "balls": [
+        47,
+        23
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 23,
+        "to": 1,
+        "path": [
+          23,
+          22,
+          1
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          9,
+          25,
+          31,
+          44,
+          54
+        ],
+        [
+          4,
+          11,
+          18,
+          38,
+          52
+        ]
+      ],
+      "balls": [
+        44,
+        11
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 11,
+        "to": 4,
+        "path": [
+          11,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          17,
+          19,
+          44,
+          51
+        ],
+        [
+          0,
+          15,
+          29,
+          30,
+          37
+        ]
+      ],
+      "balls": [
+        44,
+        15
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 44,
+        "to": 51,
+        "path": [
+          44,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          2,
+          16,
+          34,
+          39,
+          46
+        ],
+        [
+          5,
+          13,
+          37,
+          40,
+          54
+        ]
+      ],
+      "balls": [
+        39,
+        13
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 13,
+        "to": 5,
+        "path": [
+          13,
+          5
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          15,
+          38,
+          45,
+          46,
+          53
+        ],
+        [
+          1,
+          4,
+          11,
+          22,
+          24
+        ]
+      ],
+      "balls": [
+        38,
+        24
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 38,
+        "to": 53,
+        "path": [
+          38,
+          45,
+          46,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          11,
+          17,
+          23,
+          40,
+          46
+        ],
+        [
+          6,
+          12,
+          24,
+          36,
+          39
+        ]
+      ],
+      "balls": [
+        46,
+        12
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 12,
+        "to": 6,
+        "path": [
+          12,
+          6
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          31,
+          38,
+          39,
+          46,
+          47
+        ],
+        [
+          2,
+          9,
+          23,
+          40,
+          54
+        ]
+      ],
+      "balls": [
+        46,
+        9
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 9,
+        "to": 2,
+        "path": [
+          9,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          17,
+          18,
+          44,
+          52
+        ],
+        [
+          12,
+          19,
+          33,
+          43,
+          45
+        ]
+      ],
+      "balls": [
+        44,
+        12
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 44,
+        "to": 52,
+        "path": [
+          44,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          17,
+          18,
+          47,
+          54
+        ],
+        [
+          4,
+          21,
+          22,
+          23,
+          24
+        ]
+      ],
+      "balls": [
+        47,
+        21
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 47,
+        "to": 54,
+        "path": [
+          47,
+          54
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          14,
+          16,
+          30,
+          42,
+          44
+        ],
+        [
+          2,
+          9,
+          33,
+          36,
+          39
+        ]
+      ],
+      "balls": [
+        44,
+        9
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 9,
+        "to": 2,
+        "path": [
+          9,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          23,
+          25,
+          45,
+          46,
+          52
+        ],
+        [
+          7,
+          21,
+          24,
+          28,
+          30
+        ]
+      ],
+      "balls": [
+        46,
+        7
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 52,
+        "path": [
+          46,
+          45,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          18,
+          19,
+          31,
+          45,
+          49
+        ],
+        [
+          10,
+          24,
+          26,
+          34,
+          53
+        ]
+      ],
+      "balls": [
+        45,
+        26
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 45,
+        "to": 49,
+        "path": [
+          45,
+          31,
+          49
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          2,
+          30,
+          33,
+          44,
+          50
+        ],
+        [
+          5,
+          12,
+          38,
+          39,
+          40
+        ]
+      ],
+      "balls": [
+        44,
+        12
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 12,
+        "to": 5,
+        "path": [
+          12,
+          5
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          17,
+          38,
+          40,
+          45,
+          46
+        ],
+        [
+          4,
+          10,
+          24,
+          26,
+          53
+        ]
+      ],
+      "balls": [
+        45,
+        10
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 10,
+        "to": 4,
+        "path": [
+          10,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          23,
+          37,
+          46,
+          53
+        ],
+        [
+          4,
+          11,
+          15,
+          22,
+          25
+        ]
+      ],
+      "balls": [
+        46,
+        15
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 53,
+        "path": [
+          46,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          18,
+          24,
+          36,
+          45
+        ],
+        [
+          4,
+          11,
+          39,
+          40,
+          43
+        ]
+      ],
+      "balls": [
+        45,
+        11
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 11,
+        "to": 4,
+        "path": [
+          11,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          17,
+          18,
+          43,
+          50
+        ],
+        [
+          2,
+          4,
+          23,
+          24,
+          25
+        ]
+      ],
+      "balls": [
+        43,
+        24
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 43,
+        "to": 50,
+        "path": [
+          43,
+          50
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          12,
+          15,
+          19,
+          36,
+          44
+        ],
+        [
+          3,
+          5,
+          13,
+          30,
+          37
+        ]
+      ],
+      "balls": [
+        44,
+        13
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 13,
+        "to": 5,
+        "path": [
+          13,
+          5
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          15,
+          31,
+          37,
+          38,
+          51
+        ],
+        [
+          1,
+          2,
+          22,
+          25,
+          33
+        ]
+      ],
+      "balls": [
+        31,
+        25
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 31,
+        "to": 51,
+        "path": [
+          31,
+          38,
+          37,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          2,
+          8,
+          10,
+          39,
+          46
+        ],
+        [
+          3,
+          9,
+          38,
+          50,
+          54
+        ]
+      ],
+      "balls": [
+        46,
+        9
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 9,
+        "to": 3,
+        "path": [
+          9,
+          3
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          31,
+          45,
+          51,
+          52,
+          53
+        ],
+        [
+          9,
+          10,
+          17,
+          44,
+          46
+        ]
+      ],
+      "balls": [
+        45,
+        9
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 45,
+        "to": 52,
+        "path": [
+          45,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          10,
+          11,
+          29,
+          30,
+          49
+        ],
+        [
+          2,
+          9,
+          18,
+          25,
+          37
+        ]
+      ],
+      "balls": [
+        30,
+        18
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 18,
+        "to": 2,
+        "path": [
+          18,
+          25,
+          9,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          24,
+          39,
+          45,
+          51,
+          53
+        ],
+        [
+          3,
+          10,
+          17,
+          37,
+          46
+        ]
+      ],
+      "balls": [
+        45,
+        10
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 10,
+        "to": 3,
+        "path": [
+          10,
+          3
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          17,
+          18,
+          19,
+          46,
+          53
+        ],
+        [
+          10,
+          15,
+          29,
+          32,
+          37
+        ]
+      ],
+      "balls": [
+        46,
+        15
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 53,
+        "path": [
+          46,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          17,
+          45,
+          46,
+          52
+        ],
+        [
+          18,
+          23,
+          30,
+          32,
+          53
+        ]
+      ],
+      "balls": [
+        46,
+        18
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 52,
+        "path": [
+          46,
+          45,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          18,
+          19,
+          43,
+          46
+        ],
+        [
+          2,
+          8,
+          31,
+          37,
+          39
+        ]
+      ],
+      "balls": [
+        46,
+        8
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 8,
+        "to": 2,
+        "path": [
+          8,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          31,
+          33,
+          45,
+          50,
+          51
+        ],
+        [
+          2,
+          9,
+          18,
+          32,
+          40
+        ]
+      ],
+      "balls": [
+        33,
+        9
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 9,
+        "to": 2,
+        "path": [
+          9,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          4,
+          15,
+          40,
+          46
+        ],
+        [
+          6,
+          18,
+          38,
+          39,
+          50
+        ]
+      ],
+      "balls": [
+        40,
+        18
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 18,
+        "to": 6,
+        "path": [
+          18,
+          6
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          32,
+          44,
+          51,
+          53
+        ],
+        [
+          8,
+          10,
+          29,
+          30,
+          45
+        ]
+      ],
+      "balls": [
+        44,
+        10
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 44,
+        "to": 51,
+        "path": [
+          44,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          2,
+          4,
+          46,
+          53
+        ],
+        [
+          15,
+          16,
+          39,
+          44,
+          50
+        ]
+      ],
+      "balls": [
+        46,
+        16
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 53,
+        "path": [
+          46,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          10,
+          43,
+          44,
+          45,
+          51
+        ],
+        [
+          3,
+          11,
+          25,
+          37,
+          39
+        ]
+      ],
+      "balls": [
+        43,
+        11
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 43,
+        "to": 51,
+        "path": [
+          43,
+          44,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          4,
+          16,
+          33,
+          43,
+          51
+        ],
+        [
+          10,
+          11,
+          24,
+          38,
+          44
+        ]
+      ],
+      "balls": [
+        43,
+        10
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 43,
+        "to": 51,
+        "path": [
+          43,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          10,
+          16,
+          18,
+          34,
+          52
+        ],
+        [
+          12,
+          19,
+          33,
+          41,
+          50
+        ]
+      ],
+      "balls": [
+        34,
+        19
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 34,
+        "to": 52,
+        "path": [
+          34,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          9,
+          17,
+          43,
+          45,
+          51
+        ],
+        [
+          1,
+          15,
+          16,
+          18,
+          25
+        ]
+      ],
+      "balls": [
+        45,
+        16
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 16,
+        "to": 1,
+        "path": [
+          16,
+          15,
+          1
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          23,
+          37,
+          46,
+          54
+        ],
+        [
+          4,
+          7,
+          15,
+          25,
+          52
+        ]
+      ],
+      "balls": [
+        46,
+        15
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 54,
+        "path": [
+          46,
+          54
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          3,
+          43,
+          45,
+          52,
+          53
+        ],
+        [
+          1,
+          11,
+          17,
+          18,
+          37
+        ]
+      ],
+      "balls": [
+        43,
+        11
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 43,
+        "to": 52,
+        "path": [
+          43,
+          45,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          28,
+          44,
+          46,
+          50
+        ],
+        [
+          2,
+          9,
+          23,
+          24,
+          51
+        ]
+      ],
+      "balls": [
+        44,
+        9
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 44,
+        "to": 50,
+        "path": [
+          44,
+          50
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          39,
+          41,
+          45,
+          46,
+          52
+        ],
+        [
+          2,
+          18,
+          19,
+          22,
+          26
+        ]
+      ],
+      "balls": [
+        41,
+        18
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 41,
+        "to": 52,
+        "path": [
+          41,
+          39,
+          46,
+          45,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          18,
+          25,
+          28,
+          45,
+          51
+        ],
+        [
+          2,
+          10,
+          30,
+          35,
+          40
+        ]
+      ],
+      "balls": [
+        28,
+        10
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 10,
+        "to": 2,
+        "path": [
+          10,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          32,
+          45,
+          46,
+          53
+        ],
+        [
+          4,
+          9,
+          23,
+          38,
+          39
+        ]
+      ],
+      "balls": [
+        45,
+        23
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 45,
+        "to": 53,
+        "path": [
+          45,
+          46,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          2,
+          5,
+          16,
+          43,
+          51
+        ],
+        [
+          18,
+          24,
+          32,
+          38,
+          40
+        ]
+      ],
+      "balls": [
+        43,
+        24
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 43,
+        "to": 51,
+        "path": [
+          43,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          17,
+          25,
+          39,
+          46,
+          53
+        ],
+        [
+          1,
+          9,
+          23,
+          26,
+          47
+        ]
+      ],
+      "balls": [
+        46,
+        9
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 53,
+        "path": [
+          46,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          15,
+          17,
+          18,
+          47,
+          53
+        ],
+        [
+          8,
+          24,
+          36,
+          38,
+          52
+        ]
+      ],
+      "balls": [
+        47,
+        8
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 47,
+        "to": 53,
+        "path": [
+          47,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          30,
+          43,
+          44,
+          51
+        ],
+        [
+          3,
+          4,
+          15,
+          27,
+          29
+        ]
+      ],
+      "balls": [
+        43,
+        15
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 43,
+        "to": 51,
+        "path": [
+          43,
+          44,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          2,
+          19,
+          27,
+          31,
+          48
+        ],
+        [
+          3,
+          11,
+          32,
+          33,
+          38
+        ]
+      ],
+      "balls": [
+        48,
+        11
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 11,
+        "to": 3,
+        "path": [
+          11,
+          3
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          30,
+          34,
+          46,
+          53
+        ],
+        [
+          10,
+          15,
+          31,
+          39,
+          41
+        ]
+      ],
+      "balls": [
+        46,
+        10
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 53,
+        "path": [
+          46,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          25,
+          30,
+          32,
+          51,
+          53
+        ],
+        [
+          1,
+          9,
+          10,
+          24,
+          39
+        ]
+      ],
+      "balls": [
+        25,
+        10
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 25,
+        "to": 51,
+        "path": [
+          25,
+          32,
+          30,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          23,
+          37,
+          44,
+          45
+        ],
+        [
+          4,
+          12,
+          50,
+          51,
+          52
+        ]
+      ],
+      "balls": [
+        45,
+        12
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 12,
+        "to": 4,
+        "path": [
+          12,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          5,
+          17,
+          23,
+          40,
+          52
+        ],
+        [
+          18,
+          19,
+          30,
+          36,
+          38
+        ]
+      ],
+      "balls": [
+        40,
+        19
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 40,
+        "to": 52,
+        "path": [
+          40,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          32,
+          46,
+          52,
+          53
+        ],
+        [
+          3,
+          10,
+          15,
+          20,
+          45
+        ]
+      ],
+      "balls": [
+        46,
+        20
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 53,
+        "path": [
+          46,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          18,
+          37,
+          44,
+          52
+        ],
+        [
+          10,
+          17,
+          33,
+          39,
+          45
+        ]
+      ],
+      "balls": [
+        37,
+        10
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 37,
+        "to": 52,
+        "path": [
+          37,
+          44,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          23,
+          24,
+          32,
+          44,
+          46
+        ],
+        [
+          5,
+          17,
+          33,
+          37,
+          38
+        ]
+      ],
+      "balls": [
+        46,
+        17
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 17,
+        "to": 5,
+        "path": [
+          17,
+          5
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          17,
+          18,
+          19,
+          46,
+          53
+        ],
+        [
+          4,
+          10,
+          24,
+          25,
+          26
+        ]
+      ],
+      "balls": [
+        46,
+        25
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 53,
+        "path": [
+          46,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          5,
+          11,
+          17,
+          44,
+          51
+        ],
+        [
+          13,
+          22,
+          26,
+          39,
+          40
+        ]
+      ],
+      "balls": [
+        44,
+        13
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 44,
+        "to": 51,
+        "path": [
+          44,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          30,
+          44,
+          46,
+          51,
+          53
+        ],
+        [
+          2,
+          11,
+          16,
+          18,
+          37
+        ]
+      ],
+      "balls": [
+        30,
+        11
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 11,
+        "to": 2,
+        "path": [
+          11,
+          18,
+          16,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          4,
+          22,
+          36,
+          44
+        ],
+        [
+          2,
+          18,
+          37,
+          38,
+          39
+        ]
+      ],
+      "balls": [
+        44,
+        18
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 18,
+        "to": 2,
+        "path": [
+          18,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          15,
+          18,
+          45,
+          46,
+          53
+        ],
+        [
+          1,
+          2,
+          4,
+          22,
+          25
+        ]
+      ],
+      "balls": [
+        46,
+        25
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 53,
+        "path": [
+          46,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          17,
+          38,
+          44,
+          50
+        ],
+        [
+          8,
+          15,
+          20,
+          45,
+          51
+        ]
+      ],
+      "balls": [
+        44,
+        8
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 44,
+        "to": 50,
+        "path": [
+          44,
+          50
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          17,
+          37,
+          44,
+          51
+        ],
+        [
+          0,
+          8,
+          20,
+          45,
+          46
+        ]
+      ],
+      "balls": [
+        44,
+        8
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 44,
+        "to": 51,
+        "path": [
+          44,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          29,
+          30,
+          46,
+          51,
+          53
+        ],
+        [
+          2,
+          9,
+          10,
+          31,
+          37
+        ]
+      ],
+      "balls": [
+        29,
+        10
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 10,
+        "to": 2,
+        "path": [
+          10,
+          9,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          5,
+          17,
+          21,
+          37,
+          49
+        ],
+        [
+          11,
+          14,
+          38,
+          40,
+          54
+        ]
+      ],
+      "balls": [
+        37,
+        14
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 37,
+        "to": 49,
+        "path": [
+          37,
+          49
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          4,
+          16,
+          18,
+          46,
+          52
+        ],
+        [
+          9,
+          10,
+          37,
+          38,
+          45
+        ]
+      ],
+      "balls": [
+        46,
+        9
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 52,
+        "path": [
+          46,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          17,
+          18,
+          45,
+          46,
+          53
+        ],
+        [
+          3,
+          10,
+          11,
+          24,
+          25
+        ]
+      ],
+      "balls": [
+        17,
+        11
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 11,
+        "to": 3,
+        "path": [
+          11,
+          10,
+          3
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          23,
+          25,
+          31,
+          43,
+          46
+        ],
+        [
+          4,
+          11,
+          37,
+          54,
+          55
+        ]
+      ],
+      "balls": [
+        46,
+        11
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 11,
+        "to": 4,
+        "path": [
+          11,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          9,
+          25,
+          36,
+          39,
+          53
+        ],
+        [
+          2,
+          4,
+          16,
+          17,
+          51
+        ]
+      ],
+      "balls": [
+        39,
+        17
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 39,
+        "to": 53,
+        "path": [
+          39,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          10,
+          18,
+          34,
+          46,
+          54
+        ],
+        [
+          9,
+          24,
+          36,
+          37,
+          38
+        ]
+      ],
+      "balls": [
+        34,
+        9
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 34,
+        "to": 54,
+        "path": [
+          34,
+          46,
+          54
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          9,
+          23,
+          25,
+          40,
+          54
+        ],
+        [
+          1,
+          2,
+          10,
+          17,
+          24
+        ]
+      ],
+      "balls": [
+        40,
+        10
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 40,
+        "to": 54,
+        "path": [
+          40,
+          54
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          17,
+          18,
+          44,
+          52
+        ],
+        [
+          15,
+          25,
+          33,
+          39,
+          45
+        ]
+      ],
+      "balls": [
+        44,
+        25
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 44,
+        "to": 52,
+        "path": [
+          44,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          18,
+          22,
+          38,
+          50
+        ],
+        [
+          9,
+          25,
+          33,
+          37,
+          51
+        ]
+      ],
+      "balls": [
+        38,
+        9
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 38,
+        "to": 50,
+        "path": [
+          38,
+          50
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          29,
+          45,
+          51,
+          52,
+          53
+        ],
+        [
+          4,
+          11,
+          12,
+          30,
+          36
+        ]
+      ],
+      "balls": [
+        29,
+        12
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 12,
+        "to": 4,
+        "path": [
+          12,
+          11,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          17,
+          18,
+          46,
+          52
+        ],
+        [
+          7,
+          15,
+          24,
+          38,
+          48
+        ]
+      ],
+      "balls": [
+        46,
+        15
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 52,
+        "path": [
+          46,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          23,
+          30,
+          31,
+          44,
+          45
+        ],
+        [
+          4,
+          11,
+          18,
+          25,
+          38
+        ]
+      ],
+      "balls": [
+        44,
+        11
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 11,
+        "to": 4,
+        "path": [
+          11,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          4,
+          23,
+          30,
+          44,
+          51
+        ],
+        [
+          2,
+          11,
+          25,
+          31,
+          35
+        ]
+      ],
+      "balls": [
+        44,
+        11
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 44,
+        "to": 51,
+        "path": [
+          44,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          15,
+          25,
+          37,
+          44,
+          51
+        ],
+        [
+          4,
+          8,
+          16,
+          30,
+          45
+        ]
+      ],
+      "balls": [
+        44,
+        16
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 44,
+        "to": 51,
+        "path": [
+          44,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          17,
+          23,
+          31,
+          32,
+          44
+        ],
+        [
+          5,
+          11,
+          18,
+          38,
+          40
+        ]
+      ],
+      "balls": [
+        44,
+        18
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 18,
+        "to": 5,
+        "path": [
+          18,
+          11,
+          5
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          23,
+          25,
+          39,
+          45,
+          53
+        ],
+        [
+          5,
+          9,
+          12,
+          30,
+          46
+        ]
+      ],
+      "balls": [
+        39,
+        12
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 12,
+        "to": 5,
+        "path": [
+          12,
+          5
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          5,
+          14,
+          16,
+          32,
+          44
+        ],
+        [
+          4,
+          10,
+          31,
+          52,
+          54
+        ]
+      ],
+      "balls": [
+        44,
+        10
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 10,
+        "to": 4,
+        "path": [
+          10,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          5,
+          14,
+          16,
+          44,
+          45
+        ],
+        [
+          4,
+          10,
+          31,
+          39,
+          54
+        ]
+      ],
+      "balls": [
+        44,
+        10
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 10,
+        "to": 4,
+        "path": [
+          10,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          23,
+          24,
+          38,
+          40,
+          54
+        ],
+        [
+          2,
+          4,
+          12,
+          30,
+          33
+        ]
+      ],
+      "balls": [
+        38,
+        12
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 38,
+        "to": 54,
+        "path": [
+          38,
+          40,
+          54
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          14,
+          16,
+          18,
+          42,
+          45
+        ],
+        [
+          4,
+          11,
+          38,
+          50,
+          52
+        ]
+      ],
+      "balls": [
+        45,
+        11
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 11,
+        "to": 4,
+        "path": [
+          11,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          30,
+          31,
+          32,
+          38,
+          49
+        ],
+        [
+          2,
+          5,
+          9,
+          37,
+          45
+        ]
+      ],
+      "balls": [
+        38,
+        9
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 9,
+        "to": 2,
+        "path": [
+          9,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          14,
+          31,
+          38,
+          46,
+          54
+        ],
+        [
+          10,
+          17,
+          32,
+          39,
+          53
+        ]
+      ],
+      "balls": [
+        46,
+        10
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 54,
+        "path": [
+          46,
+          54
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          32,
+          46,
+          52,
+          53
+        ],
+        [
+          2,
+          9,
+          23,
+          31,
+          39
+        ]
+      ],
+      "balls": [
+        32,
+        23
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 23,
+        "to": 2,
+        "path": [
+          23,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          17,
+          18,
+          46,
+          53
+        ],
+        [
+          4,
+          24,
+          25,
+          31,
+          39
+        ]
+      ],
+      "balls": [
+        46,
+        25
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 53,
+        "path": [
+          46,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          12,
+          18,
+          45,
+          46
+        ],
+        [
+          2,
+          8,
+          9,
+          10,
+          25
+        ]
+      ],
+      "balls": [
+        46,
+        8
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 8,
+        "to": 2,
+        "path": [
+          8,
+          9,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          25,
+          33,
+          45,
+          50
+        ],
+        [
+          2,
+          10,
+          29,
+          40,
+          44
+        ]
+      ],
+      "balls": [
+        45,
+        10
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 10,
+        "to": 2,
+        "path": [
+          10,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          7,
+          17,
+          30,
+          32,
+          44
+        ],
+        [
+          5,
+          11,
+          50,
+          52,
+          54
+        ]
+      ],
+      "balls": [
+        44,
+        11
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 11,
+        "to": 5,
+        "path": [
+          11,
+          5
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          33,
+          40,
+          46,
+          47,
+          54
+        ],
+        [
+          2,
+          10,
+          24,
+          39,
+          53
+        ]
+      ],
+      "balls": [
+        46,
+        10
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 54,
+        "path": [
+          46,
+          47,
+          54
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          3,
+          4,
+          47,
+          53
+        ],
+        [
+          17,
+          24,
+          36,
+          38,
+          46
+        ]
+      ],
+      "balls": [
+        47,
+        17
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 47,
+        "to": 53,
+        "path": [
+          47,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          29,
+          32,
+          43,
+          44,
+          50
+        ],
+        [
+          7,
+          11,
+          24,
+          25,
+          36
+        ]
+      ],
+      "balls": [
+        44,
+        11
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 44,
+        "to": 50,
+        "path": [
+          44,
+          43,
+          50
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          10,
+          23,
+          24,
+          29,
+          50
+        ],
+        [
+          2,
+          25,
+          30,
+          46,
+          53
+        ]
+      ],
+      "balls": [
+        29,
+        25
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 29,
+        "to": 50,
+        "path": [
+          29,
+          50
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          12,
+          17,
+          31,
+          45
+        ],
+        [
+          5,
+          13,
+          50,
+          52,
+          54
+        ]
+      ],
+      "balls": [
+        45,
+        13
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 13,
+        "to": 5,
+        "path": [
+          13,
+          5
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          15,
+          22,
+          36,
+          38,
+          53
+        ],
+        [
+          3,
+          10,
+          11,
+          30,
+          32
+        ]
+      ],
+      "balls": [
+        38,
+        11
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 11,
+        "to": 3,
+        "path": [
+          11,
+          10,
+          3
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          15,
+          22,
+          38,
+          44,
+          45
+        ],
+        [
+          3,
+          10,
+          11,
+          30,
+          32
+        ]
+      ],
+      "balls": [
+        38,
+        11
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 11,
+        "to": 3,
+        "path": [
+          11,
+          10,
+          3
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          12,
+          23,
+          35,
+          42,
+          44
+        ],
+        [
+          3,
+          11,
+          40,
+          43,
+          50
+        ]
+      ],
+      "balls": [
+        42,
+        11
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 11,
+        "to": 3,
+        "path": [
+          11,
+          3
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          11,
+          38,
+          39,
+          46,
+          50
+        ],
+        [
+          4,
+          5,
+          12,
+          25,
+          26
+        ]
+      ],
+      "balls": [
+        46,
+        12
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 12,
+        "to": 5,
+        "path": [
+          12,
+          5
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          2,
+          13,
+          46,
+          53
+        ],
+        [
+          8,
+          11,
+          35,
+          37,
+          39
+        ]
+      ],
+      "balls": [
+        46,
+        11
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 53,
+        "path": [
+          46,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          18,
+          19,
+          44,
+          45,
+          51
+        ],
+        [
+          5,
+          22,
+          24,
+          25,
+          32
+        ]
+      ],
+      "balls": [
+        45,
+        25
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 45,
+        "to": 51,
+        "path": [
+          45,
+          44,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          17,
+          18,
+          44,
+          45,
+          51
+        ],
+        [
+          4,
+          22,
+          26,
+          32,
+          33
+        ]
+      ],
+      "balls": [
+        45,
+        22
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 45,
+        "to": 51,
+        "path": [
+          45,
+          44,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          17,
+          19,
+          25,
+          40,
+          44
+        ],
+        [
+          3,
+          11,
+          32,
+          38,
+          39
+        ]
+      ],
+      "balls": [
+        40,
+        11
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 11,
+        "to": 3,
+        "path": [
+          11,
+          3
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          23,
+          33,
+          46,
+          47,
+          53
+        ],
+        [
+          1,
+          2,
+          6,
+          10,
+          30
+        ]
+      ],
+      "balls": [
+        47,
+        30
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 47,
+        "to": 53,
+        "path": [
+          47,
+          46,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          16,
+          18,
+          30,
+          46
+        ],
+        [
+          2,
+          14,
+          51,
+          53,
+          54
+        ]
+      ],
+      "balls": [
+        46,
+        14
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 14,
+        "to": 2,
+        "path": [
+          14,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          11,
+          17,
+          47,
+          50,
+          54
+        ],
+        [
+          1,
+          2,
+          9,
+          18,
+          30
+        ]
+      ],
+      "balls": [
+        47,
+        18
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 47,
+        "to": 54,
+        "path": [
+          47,
+          54
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          15,
+          16,
+          17,
+          46,
+          55
+        ],
+        [
+          3,
+          11,
+          50,
+          52,
+          53
+        ]
+      ],
+      "balls": [
+        46,
+        11
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 11,
+        "to": 3,
+        "path": [
+          11,
+          3
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          24,
+          31,
+          43,
+          53
+        ],
+        [
+          4,
+          23,
+          25,
+          37,
+          39
+        ]
+      ],
+      "balls": [
+        31,
+        23
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 23,
+        "to": 4,
+        "path": [
+          23,
+          37,
+          39,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          17,
+          24,
+          31,
+          43,
+          53
+        ],
+        [
+          4,
+          12,
+          38,
+          46,
+          49
+        ]
+      ],
+      "balls": [
+        43,
+        12
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 12,
+        "to": 4,
+        "path": [
+          12,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          15,
+          17,
+          18,
+          29,
+          50
+        ],
+        [
+          9,
+          16,
+          26,
+          39,
+          40
+        ]
+      ],
+      "balls": [
+        29,
+        9
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 29,
+        "to": 50,
+        "path": [
+          29,
+          50
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          32,
+          42,
+          52,
+          53,
+          55
+        ],
+        [
+          3,
+          10,
+          17,
+          33,
+          39
+        ]
+      ],
+      "balls": [
+        32,
+        10
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 10,
+        "to": 3,
+        "path": [
+          10,
+          3
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          15,
+          16,
+          17,
+          34,
+          55
+        ],
+        [
+          18,
+          22,
+          24,
+          30,
+          38
+        ]
+      ],
+      "balls": [
+        34,
+        18
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 34,
+        "to": 55,
+        "path": [
+          34,
+          55
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          2,
+          9,
+          16,
+          23,
+          46
+        ],
+        [
+          5,
+          19,
+          50,
+          52,
+          54
+        ]
+      ],
+      "balls": [
+        23,
+        19
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 19,
+        "to": 5,
+        "path": [
+          19,
+          5
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          4,
+          16,
+          32,
+          46,
+          53
+        ],
+        [
+          6,
+          11,
+          25,
+          36,
+          47
+        ]
+      ],
+      "balls": [
+        46,
+        11
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 53,
+        "path": [
+          46,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          8,
+          9,
+          44,
+          45,
+          51
+        ],
+        [
+          1,
+          11,
+          22,
+          23,
+          25
+        ]
+      ],
+      "balls": [
+        45,
+        11
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 45,
+        "to": 51,
+        "path": [
+          45,
+          44,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          11,
+          16,
+          24,
+          40,
+          46
+        ],
+        [
+          3,
+          15,
+          37,
+          39,
+          53
+        ]
+      ],
+      "balls": [
+        46,
+        15
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 15,
+        "to": 3,
+        "path": [
+          15,
+          3
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          10,
+          44,
+          45,
+          51,
+          53
+        ],
+        [
+          3,
+          7,
+          8,
+          23,
+          24
+        ]
+      ],
+      "balls": [
+        45,
+        8
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 45,
+        "to": 51,
+        "path": [
+          45,
+          44,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          13,
+          16,
+          18,
+          36,
+          52
+        ],
+        [
+          10,
+          26,
+          30,
+          38,
+          40
+        ]
+      ],
+      "balls": [
+        36,
+        10
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 36,
+        "to": 52,
+        "path": [
+          36,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          11,
+          18,
+          36,
+          45,
+          53
+        ],
+        [
+          1,
+          4,
+          8,
+          22,
+          24
+        ]
+      ],
+      "balls": [
+        36,
+        8
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 8,
+        "to": 1,
+        "path": [
+          8,
+          1
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          3,
+          25,
+          31,
+          43
+        ],
+        [
+          4,
+          18,
+          37,
+          38,
+          39
+        ]
+      ],
+      "balls": [
+        43,
+        18
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 18,
+        "to": 4,
+        "path": [
+          18,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          23,
+          31,
+          32,
+          39,
+          53
+        ],
+        [
+          2,
+          16,
+          30,
+          38,
+          55
+        ]
+      ],
+      "balls": [
+        39,
+        30
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 39,
+        "to": 53,
+        "path": [
+          39,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          3,
+          39,
+          47,
+          53
+        ],
+        [
+          9,
+          16,
+          18,
+          30,
+          41
+        ]
+      ],
+      "balls": [
+        47,
+        30
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 47,
+        "to": 53,
+        "path": [
+          47,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          31,
+          32,
+          37,
+          38,
+          51
+        ],
+        [
+          2,
+          3,
+          4,
+          10,
+          39
+        ]
+      ],
+      "balls": [
+        38,
+        39
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 38,
+        "to": 51,
+        "path": [
+          38,
+          37,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          13,
+          25,
+          37,
+          49,
+          53
+        ],
+        [
+          3,
+          4,
+          8,
+          39,
+          45
+        ]
+      ],
+      "balls": [
+        37,
+        8
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 37,
+        "to": 49,
+        "path": [
+          37,
+          49
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          33,
+          45,
+          47,
+          49,
+          51
+        ],
+        [
+          1,
+          8,
+          15,
+          32,
+          40
+        ]
+      ],
+      "balls": [
+        33,
+        8
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 8,
+        "to": 1,
+        "path": [
+          8,
+          1
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          22,
+          25,
+          32,
+          44,
+          53
+        ],
+        [
+          1,
+          8,
+          24,
+          39,
+          51
+        ]
+      ],
+      "balls": [
+        44,
+        8
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 8,
+        "to": 1,
+        "path": [
+          8,
+          1
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          17,
+          18,
+          45,
+          46,
+          53
+        ],
+        [
+          9,
+          12,
+          19,
+          26,
+          33
+        ]
+      ],
+      "balls": [
+        45,
+        9
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 45,
+        "to": 53,
+        "path": [
+          45,
+          46,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          11,
+          23,
+          25,
+          46,
+          47
+        ],
+        [
+          3,
+          6,
+          13,
+          37,
+          38
+        ]
+      ],
+      "balls": [
+        46,
+        13
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 13,
+        "to": 6,
+        "path": [
+          13,
+          6
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          31,
+          32,
+          50,
+          51,
+          52
+        ],
+        [
+          2,
+          9,
+          10,
+          38,
+          39
+        ]
+      ],
+      "balls": [
+        31,
+        10
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 10,
+        "to": 2,
+        "path": [
+          10,
+          9,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          23,
+          26,
+          34,
+          43,
+          46
+        ],
+        [
+          5,
+          19,
+          25,
+          28,
+          39
+        ]
+      ],
+      "balls": [
+        46,
+        25
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 25,
+        "to": 5,
+        "path": [
+          25,
+          19,
+          5
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          30,
+          31,
+          44,
+          45,
+          51
+        ],
+        [
+          2,
+          3,
+          5,
+          8,
+          37
+        ]
+      ],
+      "balls": [
+        45,
+        37
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 45,
+        "to": 51,
+        "path": [
+          45,
+          44,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          12,
+          35,
+          37,
+          42,
+          51
+        ],
+        [
+          0,
+          2,
+          13,
+          23,
+          45
+        ]
+      ],
+      "balls": [
+        42,
+        13
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 42,
+        "to": 51,
+        "path": [
+          42,
+          35,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          3,
+          5,
+          40,
+          54
+        ],
+        [
+          11,
+          30,
+          37,
+          44,
+          51
+        ]
+      ],
+      "balls": [
+        40,
+        30
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 40,
+        "to": 54,
+        "path": [
+          40,
+          54
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          2,
+          19,
+          23,
+          39,
+          51
+        ],
+        [
+          4,
+          9,
+          18,
+          37,
+          41
+        ]
+      ],
+      "balls": [
+        39,
+        9
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 39,
+        "to": 51,
+        "path": [
+          39,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          25,
+          33,
+          49,
+          51,
+          52
+        ],
+        [
+          4,
+          11,
+          18,
+          32,
+          40
+        ]
+      ],
+      "balls": [
+        33,
+        11
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 11,
+        "to": 4,
+        "path": [
+          11,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          15,
+          16,
+          18,
+          44,
+          51
+        ],
+        [
+          2,
+          9,
+          25,
+          37,
+          41
+        ]
+      ],
+      "balls": [
+        44,
+        9
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 44,
+        "to": 51,
+        "path": [
+          44,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          23,
+          37,
+          38,
+          51,
+          53
+        ],
+        [
+          1,
+          2,
+          24,
+          30,
+          45
+        ]
+      ],
+      "balls": [
+        38,
+        30
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 38,
+        "to": 51,
+        "path": [
+          38,
+          37,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          10,
+          16,
+          17,
+          44,
+          45
+        ],
+        [
+          6,
+          18,
+          31,
+          34,
+          37
+        ]
+      ],
+      "balls": [
+        44,
+        18
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 18,
+        "to": 6,
+        "path": [
+          18,
+          6
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          18,
+          22,
+          45,
+          46,
+          52
+        ],
+        [
+          0,
+          3,
+          4,
+          16,
+          29
+        ]
+      ],
+      "balls": [
+        46,
+        29
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 52,
+        "path": [
+          46,
+          45,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          34,
+          44,
+          48,
+          52,
+          55
+        ],
+        [
+          14,
+          20,
+          32,
+          38,
+          46
+        ]
+      ],
+      "balls": [
+        48,
+        20
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 48,
+        "to": 55,
+        "path": [
+          48,
+          55
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          19,
+          29,
+          30,
+          50,
+          51
+        ],
+        [
+          1,
+          3,
+          4,
+          33,
+          37
+        ]
+      ],
+      "balls": [
+        30,
+        33
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 30,
+        "to": 50,
+        "path": [
+          30,
+          29,
+          50
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          17,
+          20,
+          45,
+          51
+        ],
+        [
+          0,
+          9,
+          31,
+          46,
+          50
+        ]
+      ],
+      "balls": [
+        45,
+        9
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 45,
+        "to": 51,
+        "path": [
+          45,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          37,
+          39,
+          43,
+          44,
+          50
+        ],
+        [
+          2,
+          10,
+          24,
+          30,
+          51
+        ]
+      ],
+      "balls": [
+        44,
+        10
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 44,
+        "to": 50,
+        "path": [
+          44,
+          43,
+          50
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          18,
+          29,
+          31,
+          32,
+          50
+        ],
+        [
+          9,
+          37,
+          38,
+          39,
+          40
+        ]
+      ],
+      "balls": [
+        31,
+        9
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 31,
+        "to": 50,
+        "path": [
+          31,
+          29,
+          50
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          17,
+          23,
+          48,
+          54
+        ],
+        [
+          7,
+          12,
+          24,
+          30,
+          32
+        ]
+      ],
+      "balls": [
+        48,
+        12
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 48,
+        "to": 54,
+        "path": [
+          48,
+          54
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          4,
+          10,
+          12,
+          44,
+          45
+        ],
+        [
+          3,
+          11,
+          25,
+          50,
+          52
+        ]
+      ],
+      "balls": [
+        45,
+        25
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 25,
+        "to": 3,
+        "path": [
+          25,
+          11,
+          3
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          32,
+          33,
+          45,
+          46,
+          52
+        ],
+        [
+          10,
+          11,
+          18,
+          37,
+          38
+        ]
+      ],
+      "balls": [
+        33,
+        38
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 33,
+        "to": 52,
+        "path": [
+          33,
+          32,
+          46,
+          45,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          23,
+          24,
+          38,
+          43
+        ],
+        [
+          4,
+          11,
+          29,
+          37,
+          45
+        ]
+      ],
+      "balls": [
+        38,
+        11
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 11,
+        "to": 4,
+        "path": [
+          11,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          35,
+          43,
+          46,
+          49,
+          53
+        ],
+        [
+          2,
+          9,
+          10,
+          44,
+          50
+        ]
+      ],
+      "balls": [
+        43,
+        10
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 10,
+        "to": 2,
+        "path": [
+          10,
+          9,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          31,
+          37,
+          43,
+          44
+        ],
+        [
+          3,
+          8,
+          10,
+          50,
+          52
+        ]
+      ],
+      "balls": [
+        44,
+        8
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 8,
+        "to": 3,
+        "path": [
+          8,
+          10,
+          3
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          23,
+          31,
+          42,
+          43,
+          54
+        ],
+        [
+          2,
+          8,
+          9,
+          32,
+          38
+        ]
+      ],
+      "balls": [
+        43,
+        8
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 8,
+        "to": 2,
+        "path": [
+          8,
+          9,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          17,
+          29,
+          45,
+          52
+        ],
+        [
+          0,
+          18,
+          27,
+          38,
+          44
+        ]
+      ],
+      "balls": [
+        29,
+        27
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 29,
+        "to": 52,
+        "path": [
+          29,
+          45,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          2,
+          38,
+          47,
+          51,
+          54
+        ],
+        [
+          6,
+          9,
+          10,
+          16,
+          17
+        ]
+      ],
+      "balls": [
+        47,
+        10
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 47,
+        "to": 54,
+        "path": [
+          47,
+          54
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          9,
+          31,
+          32,
+          40,
+          43
+        ],
+        [
+          1,
+          4,
+          7,
+          38,
+          39
+        ]
+      ],
+      "balls": [
+        40,
+        7
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 7,
+        "to": 1,
+        "path": [
+          7,
+          1
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          4,
+          16,
+          23,
+          30,
+          44
+        ],
+        [
+          5,
+          11,
+          12,
+          19,
+          39
+        ]
+      ],
+      "balls": [
+        44,
+        12
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 12,
+        "to": 5,
+        "path": [
+          12,
+          5
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          16,
+          17,
+          19,
+          37,
+          49
+        ],
+        [
+          7,
+          8,
+          25,
+          32,
+          39
+        ]
+      ],
+      "balls": [
+        37,
+        7
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 37,
+        "to": 49,
+        "path": [
+          37,
+          49
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          12,
+          17,
+          18,
+          43,
+          50
+        ],
+        [
+          1,
+          3,
+          4,
+          11,
+          19
+        ]
+      ],
+      "balls": [
+        43,
+        19
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 43,
+        "to": 50,
+        "path": [
+          43,
+          50
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          3,
+          5,
+          30,
+          42,
+          46
+        ],
+        [
+          2,
+          8,
+          36,
+          37,
+          50
+        ]
+      ],
+      "balls": [
+        46,
+        8
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 8,
+        "to": 2,
+        "path": [
+          8,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          30,
+          31,
+          32,
+          33,
+          53
+        ],
+        [
+          4,
+          18,
+          38,
+          39,
+          40
+        ]
+      ],
+      "balls": [
+        30,
+        18
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 18,
+        "to": 4,
+        "path": [
+          18,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          14,
+          16,
+          17,
+          46,
+          52
+        ],
+        [
+          10,
+          11,
+          38,
+          40,
+          41
+        ]
+      ],
+      "balls": [
+        46,
+        10
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 46,
+        "to": 52,
+        "path": [
+          46,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          33,
+          51,
+          52,
+          53,
+          54
+        ],
+        [
+          4,
+          10,
+          11,
+          32,
+          40
+        ]
+      ],
+      "balls": [
+        33,
+        10
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 10,
+        "to": 4,
+        "path": [
+          10,
+          11,
+          4
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          15,
+          23,
+          25,
+          44,
+          52
+        ],
+        [
+          2,
+          9,
+          36,
+          38,
+          39
+        ]
+      ],
+      "balls": [
+        44,
+        9
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 44,
+        "to": 52,
+        "path": [
+          44,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          5,
+          8,
+          17,
+          38,
+          44
+        ],
+        [
+          2,
+          9,
+          16,
+          36,
+          50
+        ]
+      ],
+      "balls": [
+        38,
+        9
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 9,
+        "to": 2,
+        "path": [
+          9,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          12,
+          16,
+          17,
+          37,
+          53
+        ],
+        [
+          8,
+          11,
+          25,
+          31,
+          39
+        ]
+      ],
+      "balls": [
+        37,
+        11
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 37,
+        "to": 53,
+        "path": [
+          37,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          12,
+          17,
+          21,
+          37,
+          53
+        ],
+        [
+          8,
+          11,
+          25,
+          31,
+          39
+        ]
+      ],
+      "balls": [
+        37,
+        8
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 37,
+        "to": 53,
+        "path": [
+          37,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          19,
+          25,
+          31,
+          43,
+          51
+        ],
+        [
+          1,
+          2,
+          9,
+          23,
+          27
+        ]
+      ],
+      "balls": [
+        43,
+        27
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 43,
+        "to": 51,
+        "path": [
+          43,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          7,
+          17,
+          30,
+          50,
+          51
+        ],
+        [
+          2,
+          23,
+          24,
+          31,
+          37
+        ]
+      ],
+      "balls": [
+        30,
+        24
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 24,
+        "to": 2,
+        "path": [
+          24,
+          23,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          3,
+          22,
+          38,
+          43
+        ],
+        [
+          5,
+          11,
+          35,
+          37,
+          39
+        ]
+      ],
+      "balls": [
+        38,
+        11
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 11,
+        "to": 5,
+        "path": [
+          11,
+          5
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          23,
+          29,
+          40,
+          50,
+          54
+        ],
+        [
+          2,
+          9,
+          18,
+          30,
+          36
+        ]
+      ],
+      "balls": [
+        29,
+        9
+      ],
+      "turn": 1,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 9,
+        "to": 2,
+        "path": [
+          9,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          8,
+          25,
+          32,
+          35,
+          52
+        ],
+        [
+          2,
+          10,
+          23,
+          24,
+          40
+        ]
+      ],
+      "balls": [
+        35,
+        10
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 10,
+        "to": 2,
+        "path": [
+          10,
+          2
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          23,
+          31,
+          45,
+          51,
+          52
+        ],
+        [
+          2,
+          6,
+          9,
+          30,
+          33
+        ]
+      ],
+      "balls": [
+        31,
+        30
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 31,
+        "to": 52,
+        "path": [
+          31,
+          52
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          3,
+          4,
+          29,
+          36
+        ],
+        [
+          6,
+          12,
+          37,
+          39,
+          45
+        ]
+      ],
+      "balls": [
+        36,
+        12
+      ],
+      "turn": 1,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 12,
+        "to": 6,
+        "path": [
+          12,
+          6
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          15,
+          17,
+          44,
+          45,
+          51
+        ],
+        [
+          9,
+          18,
+          23,
+          24,
+          25
+        ]
+      ],
+      "balls": [
+        44,
+        9
+      ],
+      "turn": 0,
+      "geometry": "straight"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 44,
+        "to": 51,
+        "path": [
+          44,
+          51
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  },
+  {
+    "state": {
+      "blocks": [
+        [
+          1,
+          3,
+          17,
+          47,
+          53
+        ],
+        [
+          5,
+          24,
+          37,
+          38,
+          45
+        ]
+      ],
+      "balls": [
+        47,
+        24
+      ],
+      "turn": 0,
+      "geometry": "queen"
+    },
+    "solutions": [
+      {
+        "kind": "pass",
+        "from": 47,
+        "to": 53,
+        "path": [
+          47,
+          53
+        ]
+      }
+    ],
+    "kind": "unique immediate winning move"
+  }
+]

@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: CLI branches: empty command, invalid and omitted controls, optional match history, raw and wrapped weights
+ok 1 - CLI branches: empty command, invalid and omitted controls, optional match history, raw and wrapped weights
+  ---
+  duration_ms: 1418.709959
+  type: 'test'
+  ...
+# Subtest: CLI and ultra_cli: invalid hybrid match markers, history-aware and plain parallel paths, defaults and graph tuning
+ok 2 - CLI and ultra_cli: invalid hybrid match markers, history-aware and plain parallel paths, defaults and graph tuning
+  ---
+  duration_ms: 1366.598645
+  type: 'test'
+  ...
+# Subtest: CLI and ultra_cli: default configuration, explicit file outputs, no-history match, and bounds
+ok 3 - CLI and ultra_cli: default configuration, explicit file outputs, no-history match, and bounds
+  ---
+  duration_ms: 3240.190214
+  type: 'test'
+  ...
+# Subtest: CLI terminal serial history, successful proof verification, default output files
+ok 4 - CLI terminal serial history, successful proof verification, default output files
+  ---
+  duration_ms: 374.876369
+  type: 'test'
+  ...
+# Subtest: CLI entrypoints: valid commands, corrupted inputs, nonzero failure exit codes and build reproduction
+ok 5 - CLI entrypoints: valid commands, corrupted inputs, nonzero failure exit codes and build reproduction
+  ---
+  duration_ms: 5689.302577
+  type: 'test'
+  ...
+# Subtest: CLI output alias guards preserve inputs through literal paths, hardlinks, and symlinks
+ok 6 - CLI output alias guards preserve inputs through literal paths, hardlinks, and symlinks
+  ---
+  duration_ms: 1551.410356
+  type: 'test'
+  ...
+# Subtest: CLI search respects adjudicated match histories; proof search remains board-only
+ok 7 - CLI search respects adjudicated match histories; proof search remains board-only
+  ---
+  duration_ms: 422.641941
+  type: 'test'
+  ...
+# Subtest: Ultra CLI accepts match exports and adjudicates repetition in every profile
+ok 8 - Ultra CLI accepts match exports and adjudicates repetition in every profile
+  ---
+  duration_ms: 1959.428998
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 6227.624364

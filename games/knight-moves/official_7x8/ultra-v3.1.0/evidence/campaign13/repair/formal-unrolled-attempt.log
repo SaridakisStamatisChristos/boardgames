@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/data/kmcampaign/KnightMoves-Ultra-v3.0.13/campaign_formal.py", line 28, in <module>
+    prove('failsoft-'+str(n),'\n'.join(s))
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/kmcampaign/KnightMoves-Ultra-v3.0.13/campaign_formal.py", line 12, in prove
+    script='(set-option :timeout 10000)\n'+script+'\n(check-sat)\n';(P/(name+'.smt2')).write_text(script);r=z.Z3_eval_smtlib2_string(ctx,script.encode()).decode().strip();results[name]=r;assert r=='unsat',(name,r)
+                                                                                                                                                                                                  ^^^^^^^^^^
+AssertionError: ('failsoft-16', 'unknown')

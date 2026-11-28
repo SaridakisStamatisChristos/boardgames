@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: expanded Forge recursion checks deadline inside a subtree and preserves distinct ordering keys
+ok 1 - expanded Forge recursion checks deadline inside a subtree and preserves distinct ordering keys
+  ---
+  duration_ms: 20.260045
+  type: 'test'
+  ...
+# Subtest: expanded model, proof and experiment validators reject malformed controls
+ok 2 - expanded model, proof and experiment validators reject malformed controls
+  ---
+  duration_ms: 3.101836
+  type: 'test'
+  ...
+# Subtest: expanded real parallel child frontier and full root completion
+ok 3 - expanded real parallel child frontier and full root completion
+  ---
+  duration_ms: 139.012668
+  type: 'test'
+  ...
+# Subtest: expanded CLI rejects split and numeric errors and accepts explicit proof output distinct from default name
+ok 4 - expanded CLI rejects split and numeric errors and accepts explicit proof output distinct from default name
+  ---
+  duration_ms: 223.999931
+  type: 'test'
+  ...
+# Subtest: expanded benchmark corpus and graph perturbation retain precommitted seeded schedule
+ok 5 - expanded benchmark corpus and graph perturbation retain precommitted seeded schedule
+  ---
+  duration_ms: 599.918135
+  type: 'test'
+  ...
+# Subtest: expanded atomic cleanup tolerates an already removed staging directory
+ok 6 - expanded atomic cleanup tolerates an already removed staging directory
+  ---
+  duration_ms: 2.255166
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1049.995631

@@ -1,0 +1,10 @@
+{
+  "accepted": false,
+  "positive": 0,
+  "negative": 1,
+  "tied": 0,
+  "oneSidedPairedSignP": 1,
+  "score": 0.25,
+  "rule": "No caps, distinct symmetry-canonical openings, at least 12 non-tied opening pairs, score >= 55%, one-sided paired sign p <= 0.05",
+  "verifiedRecords": true
+}

@@ -1,0 +1,100 @@
+TAP version 13
+# Subtest: official board opening and legal count
+ok 1 - official board opening and legal count
+  ---
+  duration_ms: 4.265113
+  type: 'test'
+  ...
+# Subtest: ball holder cannot move; no capture or non-knight move
+ok 2 - ball holder cannot move; no capture or non-knight move
+  ---
+  duration_ms: 1.528254
+  type: 'test'
+  ...
+# Subtest: strict queen lines and opposing blockers
+ok 3 - strict queen lines and opposing blockers
+  ---
+  duration_ms: 1.927214
+  type: 'test'
+  ...
+# Subtest: multi-hop routes, no revisits, no move after goal
+ok 4 - multi-hop routes, no revisits, no move after goal
+  ---
+  duration_ms: 1.175164
+  type: 'test'
+  ...
+# Subtest: immediate winning pass chosen for either color
+ok 5 - immediate winning pass chosen for either color
+  ---
+  duration_ms: 14.924998
+  type: 'test'
+  ...
+# Subtest: malformed state and imported move rejection
+ok 6 - malformed state and imported move rejection
+  ---
+  duration_ms: 3.972441
+  type: 'test'
+  ...
+# Subtest: independent exhaustive move oracle across 2,000 random reachable positions across both variants
+ok 7 - independent exhaustive move oracle across 2,000 random reachable positions across both variants
+  ---
+  duration_ms: 84.267742
+  type: 'test'
+  ...
+# Subtest: alpha-beta agrees with independent unpruned minimax on 24 positions
+ok 8 - alpha-beta agrees with independent unpruned minimax on 24 positions
+  ---
+  duration_ms: 139.004583
+  type: 'test'
+  ...
+# Subtest: deadline fallback is legal; completed iteration is legal
+ok 9 - deadline fallback is legal; completed iteration is legal
+  ---
+  duration_ms: 132.640329
+  type: 'test'
+  ...
+# Subtest: self-play preserves invariants, terminal results cannot continue
+ok 10 - self-play preserves invariants, terminal results cannot continue
+  ---
+  duration_ms: 142.835204
+  type: 'test'
+  ...
+# Subtest: optional repetition-aware search returns draw at a repeated root
+ok 11 - optional repetition-aware search returns draw at a repeated root
+  ---
+  duration_ms: 1.114715
+  type: 'test'
+  ...
+# Subtest: reported match regression: D8 to B1 is not a diagonal and cannot win
+ok 12 - reported match regression: D8 to B1 is not a diagonal and cannot win
+  ---
+  duration_ms: 217.543248
+  type: 'test'
+  ...
+# Subtest: all 3,080 directed square pairs: exact geometry and every possible intervening opposing block
+ok 13 - all 3,080 directed square pairs: exact geometry and every possible intervening opposing block
+  ---
+  duration_ms: 20.466163
+  type: 'test'
+  ...
+# Subtest: arbitrary-angle cannot be enabled even by a forged position object
+ok 14 - arbitrary-angle cannot be enabled even by a forged position object
+  ---
+  duration_ms: 0.252723
+  type: 'test'
+  ...
+# Subtest: straight-only rejects diagonals, permits orthogonal chains, enforces replay and AI
+ok 15 - straight-only rejects diagonals, permits orthogonal chains, enforces replay and AI
+  ---
+  duration_ms: 48.40197
+  type: 'test'
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 955.272285

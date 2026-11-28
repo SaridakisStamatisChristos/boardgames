@@ -1,0 +1,7 @@
+'use strict';
+// A large, extremely unbalanced paired tournament tests sign-tail underflow.
+// This is an analytical synthetic fixture, not a played tournament.
+const A=require('node:assert/strict'),fs=require('node:fs'),Module=require('node:module'),path=require('node:path'),R=require('./research'),G=require('./league');
+const n=1200,plan=R.planOpenings(n,731113),results=[];for(let i=0;i<n;i++)for(let side of [0,1])results.push({...plan[i],side,winner:i===0?side:1-side,reason:'goal'});
+const d={pairs:n,wins:2,losses:2*(n-1),draws:0,capped:0,results};const a=G.promotionSummary(d);A.equal(a.positive,1);A.equal(a.negative,n-1);A.equal(a.oneSidedPairedSignP,1);A.equal(a.accepted,false);
+const planEntry=require('./evidence/campaign15/matched-survivors-summary.json').rows.find(x=>x.file==='league.js'&&x.start===2096),source=fs.readFileSync(path.join(__dirname,'league.js'),'utf8');A.equal(source.slice(planEntry.start,planEntry.end),planEntry.original);const m=new Module(path.join(__dirname,'league.js'),module);m.filename=path.join(__dirname,'league.js');m.paths=module.paths;m._compile(source.slice(0,planEntry.start)+planEntry.text+source.slice(planEntry.end),m.filename);const b=m.exports.promotionSummary(d);A.equal(b.oneSidedPairedSignP,0);A.equal(b.accepted,false);console.log(JSON.stringify({pairs:n,baselineP:a.oneSidedPairedSignP,mutantP:b.oneSidedPairedSignP,detected:true,scope:'synthetic paired sign-tail calculation, not played games'},null,2));

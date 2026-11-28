@@ -1,0 +1,25 @@
+{
+  "file": "advanced.js",
+  "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+  "population": 222,
+  "counts": {
+    "survived": 196,
+    "timeout": 4,
+    "killed": 22
+  },
+  "calibration": [
+    {
+      "result": "survived",
+      "elapsed": 144.999764
+    },
+    {
+      "result": "survived",
+      "elapsed": 192.04130499999997
+    },
+    {
+      "result": "survived",
+      "elapsed": 124.02239400000002
+    }
+  ],
+  "deadline": 961
+}

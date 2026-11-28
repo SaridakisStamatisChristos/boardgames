@@ -1,0 +1,67 @@
+{
+  "engine.js": {
+    "baseline": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+    "candidate": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+    "identical": true
+  },
+  "advanced.js": {
+    "baseline": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+    "candidate": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+    "identical": true
+  },
+  "ultra.js": {
+    "baseline": "1e95d31979d6c90cbfbe9d51d13937b5d4f4841f36920988fd3e6598343c3c10",
+    "candidate": "1e95d31979d6c90cbfbe9d51d13937b5d4f4841f36920988fd3e6598343c3c10",
+    "identical": true
+  },
+  "ui.js": {
+    "baseline": "6cf7a16ba11ba256fd7088be65f12c6c79c26adba2deff898128b7c6a4bdf7e2",
+    "candidate": "6cf7a16ba11ba256fd7088be65f12c6c79c26adba2deff898128b7c6a4bdf7e2",
+    "identical": true
+  },
+  "native/engine.cpp": {
+    "baseline": "4328ef53114f1fa38712c67942c0309482590857a595829baffe2caebcd79b07",
+    "candidate": "4328ef53114f1fa38712c67942c0309482590857a595829baffe2caebcd79b07",
+    "identical": true
+  },
+  "native/knight.wasm": {
+    "baseline": "e6712ea84716156bb8a1e873633ea958a316e25f69163f9720a6862625a3b294",
+    "candidate": "e6712ea84716156bb8a1e873633ea958a316e25f69163f9720a6862625a3b294",
+    "identical": true
+  },
+  "native/knight-native": {
+    "baseline": "5b7aba01fc1eef1861f37fdcdcd7011ac8008db8b5b48cf347e4b304ed53280d",
+    "candidate": "5b7aba01fc1eef1861f37fdcdcd7011ac8008db8b5b48cf347e4b304ed53280d",
+    "identical": true
+  },
+  "native/model.h": {
+    "baseline": "5d7db6a152675861b13504ea5c9c8e411d405e17ee045d2204d035aca5c03891",
+    "candidate": "5d7db6a152675861b13504ea5c9c8e411d405e17ee045d2204d035aca5c03891",
+    "identical": true
+  },
+  "model.json": {
+    "baseline": "00170142c284a7a56393a166c5a470fd25be172ae7997ef587f5f480496c5cde",
+    "candidate": "00170142c284a7a56393a166c5a470fd25be172ae7997ef587f5f480496c5cde",
+    "identical": true
+  },
+  "policy-model.json": {
+    "baseline": "db6a5433c4ba90d9df0062e665e546191c8f5dad74f80a249c43bf26ad5cfc29",
+    "candidate": "db6a5433c4ba90d9df0062e665e546191c8f5dad74f80a249c43bf26ad5cfc29",
+    "identical": true
+  },
+  "opening-book.json": {
+    "baseline": "eb1b67f04750ace09de902b9867f8f3e8209ffe793333c690aae049a47a1c898",
+    "candidate": "eb1b67f04750ace09de902b9867f8f3e8209ffe793333c690aae049a47a1c898",
+    "identical": true
+  },
+  "solve.js": {
+    "baseline": "fc4089633b1f0934f41d57fd77e0869adc102307df2f579b09e6536cbb8ba31b",
+    "candidate": "fc4089633b1f0934f41d57fd77e0869adc102307df2f579b09e6536cbb8ba31b",
+    "identical": true
+  },
+  "proof_number.js": {
+    "baseline": "ad56923731519b47e79248d4b9a9e6ac6bed44df8ea6b9b6cbc9a26066bda612",
+    "candidate": "ad56923731519b47e79248d4b9a9e6ac6bed44df8ea6b9b6cbc9a26066bda612",
+    "identical": true
+  }
+}

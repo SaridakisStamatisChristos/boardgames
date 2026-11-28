@@ -1,0 +1,2 @@
+ASan/UBSan batch: 300 valid and 2 invalid records passed; no sanitizer diagnostics.
+Dedicated maximum-history reproducer: original ASan global-buffer-overflow, repaired ASan/UBSan exit 0.

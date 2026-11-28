@@ -1,0 +1,196 @@
+TAP version 13
+# Subtest: official board opening and legal count
+ok 1 - official board opening and legal count
+  ---
+  duration_ms: 2.08341
+  type: 'test'
+  ...
+# Subtest: ball holder cannot move; no capture or non-knight move
+ok 2 - ball holder cannot move; no capture or non-knight move
+  ---
+  duration_ms: 0.580926
+  type: 'test'
+  ...
+# Subtest: strict queen lines and opposing blockers
+ok 3 - strict queen lines and opposing blockers
+  ---
+  duration_ms: 0.186565
+  type: 'test'
+  ...
+# Subtest: multi-hop routes, no revisits, no move after goal
+ok 4 - multi-hop routes, no revisits, no move after goal
+  ---
+  duration_ms: 0.319721
+  type: 'test'
+  ...
+# Subtest: immediate winning pass chosen for either color
+ok 5 - immediate winning pass chosen for either color
+  ---
+  duration_ms: 15.671565
+  type: 'test'
+  ...
+# Subtest: malformed state and imported move rejection
+ok 6 - malformed state and imported move rejection
+  ---
+  duration_ms: 0.735494
+  type: 'test'
+  ...
+# Subtest: independent exhaustive move oracle across 2,000 random reachable positions across both variants
+ok 7 - independent exhaustive move oracle across 2,000 random reachable positions across both variants
+  ---
+  duration_ms: 194.239655
+  type: 'test'
+  ...
+# Subtest: alpha-beta agrees with independent unpruned minimax on 24 positions
+ok 8 - alpha-beta agrees with independent unpruned minimax on 24 positions
+  ---
+  duration_ms: 251.099343
+  type: 'test'
+  ...
+# Subtest: deadline fallback is legal; completed iteration is legal
+ok 9 - deadline fallback is legal; completed iteration is legal
+  ---
+  duration_ms: 132.082008
+  type: 'test'
+  ...
+# Subtest: self-play preserves invariants, terminal results cannot continue
+ok 10 - self-play preserves invariants, terminal results cannot continue
+  ---
+  duration_ms: 249.114267
+  type: 'test'
+  ...
+# Subtest: optional repetition-aware search returns draw at a repeated root
+ok 11 - optional repetition-aware search returns draw at a repeated root
+  ---
+  duration_ms: 2.621273
+  type: 'test'
+  ...
+# Subtest: reported match regression: D8 to B1 is not a diagonal and cannot win
+ok 12 - reported match regression: D8 to B1 is not a diagonal and cannot win
+  ---
+  duration_ms: 242.950283
+  type: 'test'
+  ...
+# Subtest: all 3,080 directed square pairs: exact geometry and every possible intervening opposing block
+ok 13 - all 3,080 directed square pairs: exact geometry and every possible intervening opposing block
+  ---
+  duration_ms: 17.719784
+  type: 'test'
+  ...
+# Subtest: arbitrary-angle cannot be enabled even by a forged position object
+ok 14 - arbitrary-angle cannot be enabled even by a forged position object
+  ---
+  duration_ms: 0.185283
+  type: 'test'
+  ...
+# Subtest: straight-only rejects diagonals, permits orthogonal chains, enforces replay and AI
+ok 15 - straight-only rejects diagonals, permits orthogonal chains, enforces replay and AI
+  ---
+  duration_ms: 90.584207
+  type: 'test'
+  ...
+# Subtest: Promotion requires distinct complete color-paired records and reconciled totals
+ok 16 - Promotion requires distinct complete color-paired records and reconciled totals
+  ---
+  duration_ms: 36.341446
+  type: 'test'
+  ...
+# Subtest: Sparse or malformed neural arrays and graph weights rejected
+ok 17 - Sparse or malformed neural arrays and graph weights rejected
+  ---
+  duration_ms: 4.791111
+  type: 'test'
+  ...
+# Subtest: MCTS history validation and immediate winning policy labels
+ok 18 - MCTS history validation and immediate winning policy labels
+  ---
+  duration_ms: 1.77715
+  type: 'test'
+  ...
+# Subtest: MCTS does not discard a repetition-draw defense as a losing move
+ok 19 - MCTS does not discard a repetition-draw defense as a losing move
+  ---
+  duration_ms: 44.39189
+  type: 'test'
+  ...
+# Subtest: Research search receives the adjudicated repetition history; invalid tournament budgets rejected
+ok 20 - Research search receives the adjudicated repetition history; invalid tournament budgets rejected
+  ---
+  duration_ms: 3.027792
+  type: 'test'
+  ...
+# Subtest: Raw native API safely reuses maximum-length history across different roots
+ok 21 - Raw native API safely reuses maximum-length history across different roots
+  ---
+  duration_ms: 629.291345
+  type: 'test'
+  ...
+# Subtest: config rejects invalid types, ranges, modes, unknown engines and duplicate openings
+ok 22 - config rejects invalid types, ranges, modes, unknown engines and duplicate openings
+  ---
+  duration_ms: 1.297983
+  type: 'test'
+  ...
+# Subtest: schedule covers all engine pairs, both geometries and first players; disjoint reservations
+ok 23 - schedule covers all engine pairs, both geometries and first players; disjoint reservations
+  ---
+  duration_ms: 7.262042
+  type: 'test'
+  ...
+# Subtest: paired sign tail known values and large n
+ok 24 - paired sign tail known values and large n
+  ---
+  duration_ms: 0.528669
+  type: 'test'
+  ...
+# Subtest: checkpoints resume without overwriting first completed pair, exact replay and color swap
+ok 25 - checkpoints resume without overwriting first completed pair, exact replay and color swap
+  ---
+  duration_ms: 17.7373
+  type: 'test'
+  ...
+# Subtest: interrupted pair not committed, resume succeeds, stale lock blocks
+ok 26 - interrupted pair not committed, resume succeeds, stale lock blocks
+  ---
+  duration_ms: 28.118538
+  type: 'test'
+  ...
+# Subtest: detects malformed replay, metrics, winner, prefix, side, manifest, unexpected file and summary
+ok 27 - detects malformed replay, metrics, winner, prefix, side, manifest, unexpected file and summary
+  ---
+  duration_ms: 26.773756
+  type: 'test'
+  ...
+# Subtest: promotion requires paired wins, full schedule, timed duel, no caps or overrun
+ok 28 - promotion requires paired wins, full schedule, timed duel, no caps or overrun
+  ---
+  duration_ms: 0.572484
+  type: 'test'
+  ...
+# Subtest: all eleven profiles produce legal real decisions; fixed depth completion enforced
+ok 29 - all eleven profiles produce legal real decisions; fixed depth completion enforced
+  ---
+  duration_ms: 351.178619
+  type: 'test'
+  ...
+# Subtest: empty, tied and all-loss summaries use explicit undefined/boundary ratings
+ok 30 - empty, tied and all-loss summaries use explicit undefined/boundary ratings
+  ---
+  duration_ms: 0.295355
+  type: 'test'
+  ...
+# Subtest: invalid limits and missing summary recovery, CLI validates arguments
+ok 31 - invalid limits and missing summary recovery, CLI validates arguments
+  ---
+  duration_ms: 325.927727
+  type: 'test'
+  ...
+1..31
+# tests 31
+# suites 0
+# pass 31
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1275.249228

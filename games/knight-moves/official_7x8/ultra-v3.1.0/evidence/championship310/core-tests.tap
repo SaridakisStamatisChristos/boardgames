@@ -1,0 +1,364 @@
+TAP version 13
+# Subtest: official board opening and legal count
+ok 1 - official board opening and legal count
+  ---
+  duration_ms: 1.596142
+  type: 'test'
+  ...
+# Subtest: ball holder cannot move; no capture or non-knight move
+ok 2 - ball holder cannot move; no capture or non-knight move
+  ---
+  duration_ms: 0.46834
+  type: 'test'
+  ...
+# Subtest: strict queen lines and opposing blockers
+ok 3 - strict queen lines and opposing blockers
+  ---
+  duration_ms: 0.735844
+  type: 'test'
+  ...
+# Subtest: multi-hop routes, no revisits, no move after goal
+ok 4 - multi-hop routes, no revisits, no move after goal
+  ---
+  duration_ms: 0.328795
+  type: 'test'
+  ...
+# Subtest: immediate winning pass chosen for either color
+ok 5 - immediate winning pass chosen for either color
+  ---
+  duration_ms: 3.428483
+  type: 'test'
+  ...
+# Subtest: malformed state and imported move rejection
+ok 6 - malformed state and imported move rejection
+  ---
+  duration_ms: 0.474309
+  type: 'test'
+  ...
+# Subtest: independent exhaustive move oracle across 2,000 random reachable positions across both variants
+ok 7 - independent exhaustive move oracle across 2,000 random reachable positions across both variants
+  ---
+  duration_ms: 130.892894
+  type: 'test'
+  ...
+# Subtest: alpha-beta agrees with independent unpruned minimax on 24 positions
+ok 8 - alpha-beta agrees with independent unpruned minimax on 24 positions
+  ---
+  duration_ms: 244.95345
+  type: 'test'
+  ...
+# Subtest: deadline fallback is legal; completed iteration is legal
+ok 9 - deadline fallback is legal; completed iteration is legal
+  ---
+  duration_ms: 132.100763
+  type: 'test'
+  ...
+# Subtest: self-play preserves invariants, terminal results cannot continue
+ok 10 - self-play preserves invariants, terminal results cannot continue
+  ---
+  duration_ms: 114.071993
+  type: 'test'
+  ...
+# Subtest: optional repetition-aware search returns draw at a repeated root
+ok 11 - optional repetition-aware search returns draw at a repeated root
+  ---
+  duration_ms: 1.256622
+  type: 'test'
+  ...
+# Subtest: reported match regression: D8 to B1 is not a diagonal and cannot win
+ok 12 - reported match regression: D8 to B1 is not a diagonal and cannot win
+  ---
+  duration_ms: 216.925943
+  type: 'test'
+  ...
+# Subtest: all 3,080 directed square pairs: exact geometry and every possible intervening opposing block
+ok 13 - all 3,080 directed square pairs: exact geometry and every possible intervening opposing block
+  ---
+  duration_ms: 24.553918
+  type: 'test'
+  ...
+# Subtest: arbitrary-angle cannot be enabled even by a forged position object
+ok 14 - arbitrary-angle cannot be enabled even by a forged position object
+  ---
+  duration_ms: 0.29835
+  type: 'test'
+  ...
+# Subtest: straight-only rejects diagonals, permits orthogonal chains, enforces replay and AI
+ok 15 - straight-only rejects diagonals, permits orthogonal chains, enforces replay and AI
+  ---
+  duration_ms: 46.928134
+  type: 'test'
+  ...
+# Subtest: official board opening and legal count
+ok 16 - official board opening and legal count
+  ---
+  duration_ms: 2.322743
+  type: 'test'
+  ...
+# Subtest: ball holder cannot move; no capture or non-knight move
+ok 17 - ball holder cannot move; no capture or non-knight move
+  ---
+  duration_ms: 0.539966
+  type: 'test'
+  ...
+# Subtest: strict queen lines and opposing blockers
+ok 18 - strict queen lines and opposing blockers
+  ---
+  duration_ms: 0.210721
+  type: 'test'
+  ...
+# Subtest: multi-hop routes, no revisits, no move after goal
+ok 19 - multi-hop routes, no revisits, no move after goal
+  ---
+  duration_ms: 0.375754
+  type: 'test'
+  ...
+# Subtest: immediate winning pass chosen for either color
+ok 20 - immediate winning pass chosen for either color
+  ---
+  duration_ms: 7.127214
+  type: 'test'
+  ...
+# Subtest: malformed state and imported move rejection
+ok 21 - malformed state and imported move rejection
+  ---
+  duration_ms: 0.473167
+  type: 'test'
+  ...
+# Subtest: independent exhaustive move oracle across 2,000 random reachable positions across both variants
+ok 22 - independent exhaustive move oracle across 2,000 random reachable positions across both variants
+  ---
+  duration_ms: 98.588342
+  type: 'test'
+  ...
+# Subtest: alpha-beta agrees with independent unpruned minimax on 24 positions
+ok 23 - alpha-beta agrees with independent unpruned minimax on 24 positions
+  ---
+  duration_ms: 273.579434
+  type: 'test'
+  ...
+# Subtest: deadline fallback is legal; completed iteration is legal
+ok 24 - deadline fallback is legal; completed iteration is legal
+  ---
+  duration_ms: 132.210145
+  type: 'test'
+  ...
+# Subtest: self-play preserves invariants, terminal results cannot continue
+ok 25 - self-play preserves invariants, terminal results cannot continue
+  ---
+  duration_ms: 256.58338
+  type: 'test'
+  ...
+# Subtest: optional repetition-aware search returns draw at a repeated root
+ok 26 - optional repetition-aware search returns draw at a repeated root
+  ---
+  duration_ms: 2.15073
+  type: 'test'
+  ...
+# Subtest: reported match regression: D8 to B1 is not a diagonal and cannot win
+ok 27 - reported match regression: D8 to B1 is not a diagonal and cannot win
+  ---
+  duration_ms: 244.589183
+  type: 'test'
+  ...
+# Subtest: all 3,080 directed square pairs: exact geometry and every possible intervening opposing block
+ok 28 - all 3,080 directed square pairs: exact geometry and every possible intervening opposing block
+  ---
+  duration_ms: 25.076428
+  type: 'test'
+  ...
+# Subtest: arbitrary-angle cannot be enabled even by a forged position object
+ok 29 - arbitrary-angle cannot be enabled even by a forged position object
+  ---
+  duration_ms: 0.159565
+  type: 'test'
+  ...
+# Subtest: straight-only rejects diagonals, permits orthogonal chains, enforces replay and AI
+ok 30 - straight-only rejects diagonals, permits orthogonal chains, enforces replay and AI
+  ---
+  duration_ms: 192.780406
+  type: 'test'
+  ...
+# Subtest: fast bitboard generator, transitions, exact identity and evaluation differential 4000 positions
+ok 31 - fast bitboard generator, transitions, exact identity and evaluation differential 4000 positions
+  ---
+  duration_ms: 240.914897
+  type: 'test'
+  ...
+# Subtest: PVS and full alpha-beta equal independent depth-3 minimax
+ok 32 - PVS and full alpha-beta equal independent depth-3 minimax
+  ---
+  duration_ms: 1501.428149
+  type: 'test'
+  ...
+# Subtest: hard node limit legal fallback and repetition draw
+ok 33 - hard node limit legal fallback and repetition draw
+  ---
+  duration_ms: 1.015938
+  type: 'test'
+  ...
+# Subtest: model validates, is antisymmetric and malformed data rejected
+ok 34 - model validates, is antisymmetric and malformed data rejected
+  ---
+  duration_ms: 2.214714
+  type: 'test'
+  ...
+# Subtest: bounded certificate validates and tampering is detected; unknown never draw
+ok 35 - bounded certificate validates and tampering is detected; unknown never draw
+  ---
+  duration_ms: 1.361517
+  type: 'test'
+  ...
+# Subtest: retrograde closed terminal and incomplete root no spurious draw
+ok 36 - retrograde closed terminal and incomplete root no spurious draw
+  ---
+  duration_ms: 4.538118
+  type: 'test'
+  ...
+# Subtest: selfplay, model fit, book legality and corrupted book entry
+ok 37 - selfplay, model fit, book legality and corrupted book entry
+  ---
+  duration_ms: 62.577328
+  type: 'test'
+  ...
+# Subtest: parallel root complete equals serial search on both geometries, timeout fallback
+ok 38 - parallel root complete equals serial search on both geometries, timeout fallback
+  ---
+  duration_ms: 193.250408
+  type: 'test'
+  ...
+# Subtest: exported retrograde tablebase probes legal winning move; mined patterns have held-out evidence
+ok 39 - exported retrograde tablebase probes legal winning move; mined patterns have held-out evidence
+  ---
+  duration_ms: 680.628891
+  type: 'test'
+  ...
+# Subtest: invalid node budgets rejected and extreme custom weights cannot masquerade as mate
+ok 40 - invalid node budgets rejected and extreme custom weights cannot masquerade as mate
+  ---
+  duration_ms: 0.774632
+  type: 'test'
+  ...
+# Subtest: terminal closure and open frontier never becomes draw
+ok 41 - terminal closure and open frontier never becomes draw
+  ---
+  duration_ms: 3.460079
+  type: 'test'
+  ...
+# Subtest: rank proofs: complete universal loss, existential win, no global distance claim
+ok 42 - rank proofs: complete universal loss, existential win, no global distance claim
+  ---
+  duration_ms: 16.54859
+  type: 'test'
+  ...
+# Subtest: real repeated history changes forced loss into draw
+ok 43 - real repeated history changes forced loss into draw
+  ---
+  duration_ms: 21.381452
+  type: 'test'
+  ...
+# Subtest: reject forged tables, circular proofs, false closure and malformed keys
+ok 44 - reject forged tables, circular proofs, false closure and malformed keys
+  ---
+  duration_ms: 22.341108
+  type: 'test'
+  ...
+# Subtest: reject malformed or incomplete live certificates and histories
+ok 45 - reject malformed or incomplete live certificates and histories
+  ---
+  duration_ms: 8.656978
+  type: 'test'
+  ...
+# Subtest: budgets, repeated queries and input ownership
+ok 46 - budgets, repeated queries and input ownership
+  ---
+  duration_ms: 2.604879
+  type: 'test'
+  ...
+# Subtest: differential bounded minimax across both geometries and real positions
+ok 47 - differential bounded minimax across both geometries and real positions
+  ---
+  duration_ms: 1034.842937
+  type: 'test'
+  ...
+# Subtest: CLI build, verify, lookup, live proof and safe output
+ok 48 - CLI build, verify, lookup, live proof and safe output
+  ---
+  duration_ms: 387.1376
+  type: 'test'
+  ...
+# Subtest: terminal side-to-move win, bad terminal claims and rank hint branch
+ok 49 - terminal side-to-move win, bad terminal claims and rank hint branch
+  ---
+  duration_ms: 191.628498
+  type: 'test'
+  ...
+# Subtest: config rejects invalid types, ranges, modes, unknown engines and duplicate openings
+ok 50 - config rejects invalid types, ranges, modes, unknown engines and duplicate openings
+  ---
+  duration_ms: 1.790679
+  type: 'test'
+  ...
+# Subtest: schedule covers all engine pairs, both geometries and first players; disjoint reservations
+ok 51 - schedule covers all engine pairs, both geometries and first players; disjoint reservations
+  ---
+  duration_ms: 11.427071
+  type: 'test'
+  ...
+# Subtest: paired sign tail known values and large n
+ok 52 - paired sign tail known values and large n
+  ---
+  duration_ms: 0.889811
+  type: 'test'
+  ...
+# Subtest: checkpoints resume without overwriting first completed pair, exact replay and color swap
+ok 53 - checkpoints resume without overwriting first completed pair, exact replay and color swap
+  ---
+  duration_ms: 27.07921
+  type: 'test'
+  ...
+# Subtest: interrupted pair not committed, resume succeeds, stale lock blocks
+ok 54 - interrupted pair not committed, resume succeeds, stale lock blocks
+  ---
+  duration_ms: 24.125486
+  type: 'test'
+  ...
+# Subtest: detects malformed replay, metrics, winner, prefix, side, manifest, unexpected file and summary
+ok 55 - detects malformed replay, metrics, winner, prefix, side, manifest, unexpected file and summary
+  ---
+  duration_ms: 44.435521
+  type: 'test'
+  ...
+# Subtest: promotion requires paired wins, full schedule, timed duel, no caps or overrun
+ok 56 - promotion requires paired wins, full schedule, timed duel, no caps or overrun
+  ---
+  duration_ms: 1.05816
+  type: 'test'
+  ...
+# Subtest: all eleven profiles produce legal real decisions; fixed depth completion enforced
+ok 57 - all eleven profiles produce legal real decisions; fixed depth completion enforced
+  ---
+  duration_ms: 286.113162
+  type: 'test'
+  ...
+# Subtest: empty, tied and all-loss summaries use explicit undefined/boundary ratings
+ok 58 - empty, tied and all-loss summaries use explicit undefined/boundary ratings
+  ---
+  duration_ms: 0.696967
+  type: 'test'
+  ...
+# Subtest: invalid limits and missing summary recovery, CLI validates arguments
+ok 59 - invalid limits and missing summary recovery, CLI validates arguments
+  ---
+  duration_ms: 413.228899
+  type: 'test'
+  ...
+1..59
+# tests 59
+# suites 0
+# pass 59
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2777.383193

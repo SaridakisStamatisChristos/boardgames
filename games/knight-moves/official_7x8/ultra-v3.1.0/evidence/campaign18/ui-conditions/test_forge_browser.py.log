@@ -1,0 +1,2 @@
+PASS: all three engines under both geometries, legal moves, opening book, book disabled for repetition-aware search.
+Direct file navigation/reload not verified: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///tmp/km18-ui-33h0z41d/KnightMoves.html

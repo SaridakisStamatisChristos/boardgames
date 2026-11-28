@@ -1,0 +1,3 @@
+PASS: 18 real human sphere -> AI handoffs across nine engines and both geometries
+PASS: keyboard Enter/Space commits one turn
+PASS: mobile touch handoff, no horizontal overflow

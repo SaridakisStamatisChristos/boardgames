@@ -1,0 +1,3 @@
+old unsupported tablebase: win move: { kind: 'pass', from: 3, to: 1, path: [ 3, 1 ] }
+old promotion with opening collision accepted: true
+old noncanonical book lookup returns null

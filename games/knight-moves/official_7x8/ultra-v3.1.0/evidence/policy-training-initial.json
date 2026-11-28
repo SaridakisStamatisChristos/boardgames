@@ -1,0 +1,25 @@
+{
+  "seed": 20261127,
+  "trainGames": 307,
+  "testGames": 77,
+  "trainRows": 24162,
+  "epochs": 20,
+  "before": {
+    "samples": 3097,
+    "mse": 0.9519354104995728,
+    "accuracy": 0.4736111111111111,
+    "fromAccuracy": 0.012592831772683243,
+    "toAccuracy": 0.019373587342589604,
+    "kindAccuracy": 0.6457862447529867
+  },
+  "after": {
+    "samples": 3097,
+    "mse": 0.8424457907676697,
+    "accuracy": 0.6434027777777778,
+    "fromAccuracy": 0.4107200516628996,
+    "toAccuracy": 0.2770422989990313,
+    "kindAccuracy": 0.827252179528576
+  },
+  "parameters": 16483,
+  "source": "evidence/games.json"
+}

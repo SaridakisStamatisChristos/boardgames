@@ -1,0 +1,17 @@
+{
+  "jobs": 34,
+  "counts": {
+    "native": {
+      "survived": 8,
+      "killed": 4
+    },
+    "python": {
+      "killed": 12,
+      "survived": 2
+    },
+    "browser": {
+      "killed": 3,
+      "survived": 5
+    }
+  }
+}

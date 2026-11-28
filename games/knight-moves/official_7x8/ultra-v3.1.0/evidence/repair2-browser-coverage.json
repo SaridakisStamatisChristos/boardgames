@@ -1,0 +1,19 @@
+{
+  "scope": "ui.js inline browser script only, aggregated across listed CDP runs",
+  "runs": [
+    "test_repair_browser.json",
+    "test_ultra_browser.json",
+    "test_browser.json",
+    "test_storage_corrupt.json",
+    "test_adversarial_browser.json",
+    "test_forge_browser.json",
+    "test_storage_recovery.json"
+  ],
+  "physical_nonblank_lines": 41,
+  "executed_lines": 41,
+  "line_percent": 100.0,
+  "missed_lines": [],
+  "observed_ranges": 313,
+  "executed_ranges": 276,
+  "range_percent": 88.17891373801918
+}

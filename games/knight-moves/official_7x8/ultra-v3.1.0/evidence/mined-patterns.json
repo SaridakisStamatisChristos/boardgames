@@ -1,0 +1,482 @@
+{
+  "trainGames": 288,
+  "testGames": 96,
+  "trainRows": 10525,
+  "testRows": 3337,
+  "patterns": [
+    {
+      "terms": [
+        {
+          "i": 1,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "reachableProgress"
+        },
+        {
+          "i": 8,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "immediateThreat"
+        }
+      ],
+      "train": {
+        "support": 259,
+        "winRate": 1
+      },
+      "test": {
+        "support": 79,
+        "winRate": 1
+      }
+    },
+    {
+      "terms": [
+        {
+          "i": 8,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "immediateThreat"
+        }
+      ],
+      "train": {
+        "support": 259,
+        "winRate": 1
+      },
+      "test": {
+        "support": 79,
+        "winRate": 1
+      }
+    },
+    {
+      "terms": [
+        {
+          "i": 8,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "immediateThreat"
+        },
+        {
+          "i": 10,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "goalRankPieces"
+        }
+      ],
+      "train": {
+        "support": 142,
+        "winRate": 1
+      },
+      "test": {
+        "support": 46,
+        "winRate": 1
+      }
+    },
+    {
+      "terms": [
+        {
+          "i": 7,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "receivers"
+        },
+        {
+          "i": 8,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "immediateThreat"
+        }
+      ],
+      "train": {
+        "support": 127,
+        "winRate": 1
+      },
+      "test": {
+        "support": 34,
+        "winRate": 1
+      }
+    },
+    {
+      "terms": [
+        {
+          "i": 2,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "frontPiece"
+        },
+        {
+          "i": 8,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "immediateThreat"
+        }
+      ],
+      "train": {
+        "support": 125,
+        "winRate": 1
+      },
+      "test": {
+        "support": 42,
+        "winRate": 1
+      }
+    },
+    {
+      "terms": [
+        {
+          "i": 8,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "immediateThreat"
+        },
+        {
+          "i": 11,
+          "threshold": 1,
+          "sign": -1,
+          "feature": "backwardReceivers"
+        }
+      ],
+      "train": {
+        "support": 123,
+        "winRate": 1
+      },
+      "test": {
+        "support": 39,
+        "winRate": 1
+      }
+    },
+    {
+      "terms": [
+        {
+          "i": 4,
+          "threshold": 1,
+          "sign": -1,
+          "feature": "mobility"
+        },
+        {
+          "i": 8,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "immediateThreat"
+        }
+      ],
+      "train": {
+        "support": 121,
+        "winRate": 1
+      },
+      "test": {
+        "support": 45,
+        "winRate": 1
+      }
+    },
+    {
+      "terms": [
+        {
+          "i": 4,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "mobility"
+        },
+        {
+          "i": 8,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "immediateThreat"
+        }
+      ],
+      "train": {
+        "support": 119,
+        "winRate": 1
+      },
+      "test": {
+        "support": 31,
+        "winRate": 1
+      }
+    },
+    {
+      "terms": [
+        {
+          "i": 3,
+          "threshold": 1,
+          "sign": -1,
+          "feature": "totalProgress"
+        },
+        {
+          "i": 8,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "immediateThreat"
+        }
+      ],
+      "train": {
+        "support": 117,
+        "winRate": 1
+      },
+      "test": {
+        "support": 34,
+        "winRate": 1
+      }
+    },
+    {
+      "terms": [
+        {
+          "i": 3,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "totalProgress"
+        },
+        {
+          "i": 8,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "immediateThreat"
+        }
+      ],
+      "train": {
+        "support": 113,
+        "winRate": 1
+      },
+      "test": {
+        "support": 37,
+        "winRate": 1
+      }
+    },
+    {
+      "terms": [
+        {
+          "i": 0,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "sphereProgress"
+        },
+        {
+          "i": 8,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "immediateThreat"
+        }
+      ],
+      "train": {
+        "support": 105,
+        "winRate": 1
+      },
+      "test": {
+        "support": 27,
+        "winRate": 1
+      }
+    },
+    {
+      "terms": [
+        {
+          "i": 8,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "immediateThreat"
+        },
+        {
+          "i": 9,
+          "threshold": 1,
+          "sign": -1,
+          "feature": "isolatedPieces"
+        }
+      ],
+      "train": {
+        "support": 104,
+        "winRate": 1
+      },
+      "test": {
+        "support": 33,
+        "winRate": 1
+      }
+    },
+    {
+      "terms": [
+        {
+          "i": 5,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "links"
+        },
+        {
+          "i": 8,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "immediateThreat"
+        }
+      ],
+      "train": {
+        "support": 103,
+        "winRate": 1
+      },
+      "test": {
+        "support": 35,
+        "winRate": 1
+      }
+    },
+    {
+      "terms": [
+        {
+          "i": 5,
+          "threshold": 1,
+          "sign": -1,
+          "feature": "links"
+        },
+        {
+          "i": 8,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "immediateThreat"
+        }
+      ],
+      "train": {
+        "support": 102,
+        "winRate": 1
+      },
+      "test": {
+        "support": 29,
+        "winRate": 1
+      }
+    },
+    {
+      "terms": [
+        {
+          "i": 6,
+          "threshold": 1,
+          "sign": -1,
+          "feature": "centrality"
+        },
+        {
+          "i": 8,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "immediateThreat"
+        }
+      ],
+      "train": {
+        "support": 94,
+        "winRate": 1
+      },
+      "test": {
+        "support": 31,
+        "winRate": 1
+      }
+    },
+    {
+      "terms": [
+        {
+          "i": 7,
+          "threshold": 1,
+          "sign": -1,
+          "feature": "receivers"
+        },
+        {
+          "i": 8,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "immediateThreat"
+        }
+      ],
+      "train": {
+        "support": 90,
+        "winRate": 1
+      },
+      "test": {
+        "support": 29,
+        "winRate": 1
+      }
+    },
+    {
+      "terms": [
+        {
+          "i": 8,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "immediateThreat"
+        },
+        {
+          "i": 11,
+          "threshold": 2,
+          "sign": -1,
+          "feature": "backwardReceivers"
+        }
+      ],
+      "train": {
+        "support": 88,
+        "winRate": 1
+      },
+      "test": {
+        "support": 29,
+        "winRate": 1
+      }
+    },
+    {
+      "terms": [
+        {
+          "i": 6,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "centrality"
+        },
+        {
+          "i": 8,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "immediateThreat"
+        }
+      ],
+      "train": {
+        "support": 87,
+        "winRate": 1
+      },
+      "test": {
+        "support": 24,
+        "winRate": 1
+      }
+    },
+    {
+      "terms": [
+        {
+          "i": 7,
+          "threshold": 2,
+          "sign": 1,
+          "feature": "receivers"
+        },
+        {
+          "i": 8,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "immediateThreat"
+        }
+      ],
+      "train": {
+        "support": 69,
+        "winRate": 1
+      },
+      "test": {
+        "support": 19,
+        "winRate": 1
+      }
+    },
+    {
+      "terms": [
+        {
+          "i": 7,
+          "threshold": 2,
+          "sign": -1,
+          "feature": "receivers"
+        },
+        {
+          "i": 8,
+          "threshold": 1,
+          "sign": 1,
+          "feature": "immediateThreat"
+        }
+      ],
+      "train": {
+        "support": 69,
+        "winRate": 1
+      },
+      "test": {
+        "support": 21,
+        "winRate": 1
+      }
+    }
+  ]
+}

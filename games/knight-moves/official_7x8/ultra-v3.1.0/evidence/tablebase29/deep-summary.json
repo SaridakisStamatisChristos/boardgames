@@ -1,0 +1,18 @@
+{
+  "states": 160000,
+  "edges": 3239286,
+  "missing": 2933330,
+  "closed": false,
+  "counts": {
+    "win": 3440,
+    "loss": 3100,
+    "draw": 0,
+    "unknown": 153460
+  },
+  "liveLift": {
+    "win": 30,
+    "loss": 16,
+    "unknown": 18
+  },
+  "elapsedMs": 4314
+}

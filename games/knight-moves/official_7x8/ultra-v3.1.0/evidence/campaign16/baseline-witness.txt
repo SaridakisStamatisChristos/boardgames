@@ -1,0 +1,72 @@
+TAP version 13
+# Subtest: Classic ordering maintains bounded node efficiency and exact score
+ok 1 - Classic ordering maintains bounded node efficiency and exact score
+  ---
+  duration_ms: 195.978836
+  type: 'test'
+  ...
+# Subtest: Forge goal ordering completes forced-loss proof within node budget
+ok 2 - Forge goal ordering completes forced-loss proof within node budget
+  ---
+  duration_ms: 70.968306
+  type: 'test'
+  ...
+# Subtest: Forge positive mate cache uses local distance rather than root ply
+ok 3 - Forge positive mate cache uses local distance rather than root ply
+  ---
+  duration_ms: 27.063564
+  type: 'test'
+  ...
+# Subtest: proof DAG construction visits each certificate edge only once
+ok 4 - proof DAG construction visits each certificate edge only once
+  ---
+  duration_ms: 5576.332462
+  type: 'test'
+  ...
+# Subtest: MCTS history rejects truncated canonical keys with a domain error
+ok 5 - MCTS history rejects truncated canonical keys with a domain error
+  ---
+  duration_ms: 4.405483
+  type: 'test'
+  ...
+# Subtest: tablebase certified winning policy decreases distance and takes immediate goal
+not ok 6 - tablebase certified winning policy decreases distance and takes immediate goal
+  ---
+  duration_ms: 2.65951
+  type: 'test'
+  location: '/tmp/km16/KnightMoves-Ultra-v3.0.15/test_campaign16.js:11:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    12 !== 4
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 4
+  actual: 12
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (/tmp/km16/KnightMoves-Ultra-v3.0.15/test_campaign16.js:11:613)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: large paired sign-test remains stable in the lower tail
+ok 7 - large paired sign-test remains stable in the lower tail
+  ---
+  duration_ms: 147.961474
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 6
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 6104.686463

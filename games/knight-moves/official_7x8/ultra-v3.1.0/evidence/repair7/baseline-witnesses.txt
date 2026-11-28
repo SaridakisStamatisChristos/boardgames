@@ -1,0 +1,2 @@
+ordinary tournament pairs 1000 distinct 917
+split invalid CLI rows 0 [0,80,102,1,18,0,0,0,0,0,1,80,0.381308]

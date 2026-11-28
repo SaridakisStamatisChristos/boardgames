@@ -1,0 +1,10 @@
+calibration [
+  { result: 'survived', elapsed: 129.910023 },
+  { result: 'survived', elapsed: 103.827438 },
+  { result: 'survived', elapsed: 95.19642799999997 }
+] 650
+engine.js 50 / 249 { survived: 41, killed: 8, timeout: 1 }
+engine.js 100 / 249 { survived: 72, killed: 24, timeout: 4 }
+engine.js 150 / 249 { survived: 119, killed: 26, timeout: 5 }
+engine.js 200 / 249 { survived: 161, killed: 33, timeout: 6 }
+engine.js { survived: 193, killed: 50, timeout: 6 }

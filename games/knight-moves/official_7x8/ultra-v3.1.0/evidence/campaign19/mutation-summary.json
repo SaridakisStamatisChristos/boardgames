@@ -1,0 +1,78 @@
+{
+  "population": 1212,
+  "original": {
+    "survived": 465,
+    "killed": 541,
+    "timeout": 205,
+    "invalid-mutant": 1
+  },
+  "cumulative": {
+    "detected": 902,
+    "survived": 299,
+    "inconclusive-timeout": 10,
+    "syntax-invalid": 1
+  },
+  "by_file": {
+    "engine.js": {
+      "detected": 402,
+      "survived": 110,
+      "inconclusive-timeout": 4
+    },
+    "advanced.js": {
+      "detected": 246,
+      "survived": 118,
+      "inconclusive-timeout": 5,
+      "syntax-invalid": 1
+    },
+    "ultra.js": {
+      "detected": 254,
+      "survived": 71,
+      "inconclusive-timeout": 1
+    }
+  },
+  "lanes": {
+    "replay-engine": {
+      "survived": 193,
+      "killed": 50,
+      "timeout": 6
+    },
+    "deep-engine": {
+      "survived": 124,
+      "timeout": 1,
+      "killed": 74
+    },
+    "replay-advanced": {
+      "survived": 196,
+      "timeout": 4,
+      "killed": 22
+    },
+    "deep-advanced": {
+      "survived": 120,
+      "timeout": 5,
+      "killed": 75
+    },
+    "replay-ultra": {
+      "survived": 119,
+      "killed": 79,
+      "timeout": 1
+    },
+    "deep-ultra": {
+      "survived": 73,
+      "killed": 46,
+      "timeout": 1
+    },
+    "browser-global": {
+      "killed": 6,
+      "survived": 3
+    },
+    "validation": {
+      "survived": 39,
+      "killed": 9
+    }
+  },
+  "notes": [
+    "All spans target exact v3.0.18 sources, not regenerated v3.0.19 mutants.",
+    "Detected means at least one test observed a failure. Timeouts never count as detections. Earlier detections were not all rerun.",
+    "Overlapping replay lanes merged by exact mutation identity; a surviving mutation is not automatically equivalent."
+  ]
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "geometry": "queen",
+    "move": {
+      "kind": "block",
+      "from": 2,
+      "to": 17
+    },
+    "score": -79,
+    "depth": 10,
+    "nodes": 20704768,
+    "hits": 2335759,
+    "cutoffs": 2889010,
+    "stopped": true,
+    "extensions": 0,
+    "researches": 1626,
+    "pv": [
+      {
+        "kind": "block",
+        "from": 2,
+        "to": 17
+      }
+    ],
+    "elapsed": 6504.1388099999995,
+    "backend": "WebAssembly",
+    "cacheReused": false,
+    "selective": false
+  },
+  {
+    "geometry": "straight",
+    "move": {
+      "kind": "block",
+      "from": 1,
+      "to": 16
+    },
+    "score": -61,
+    "depth": 10,
+    "nodes": 20085248,
+    "hits": 2478838,
+    "cutoffs": 2965628,
+    "stopped": true,
+    "extensions": 0,
+    "researches": 1127,
+    "pv": [
+      {
+        "kind": "block",
+        "from": 1,
+        "to": 16
+      }
+    ],
+    "elapsed": 6501.704935000001,
+    "backend": "WebAssembly",
+    "cacheReused": false,
+    "selective": false
+  }
+]

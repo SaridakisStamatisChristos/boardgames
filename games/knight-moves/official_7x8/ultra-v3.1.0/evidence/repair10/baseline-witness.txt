@@ -1,0 +1,5 @@
+Executed v3.0.9:
+E.mcts(E.initial(),{nodes:1,simulations:10,ms:10000}).nodes === 10 (violates cap)
+R.duel({engine:'mcts',nodes:1,simulations:10},'native',{pairs:1,depth:1,plies:5}).timeControls.candidate.nodes === 1 (reported despite ignored cap)
+R.duel({engine:'native',ms:1.9},{engine:'mcts',ms:1.9,simulations:1},{pairs:1,depth:1,plies:4,timed:true}) reported equal 1.9ms, despite native flooring milliseconds to 1 in km_search.
+Chromium file:// navigation failed: net::ERR_BLOCKED_BY_ADMINISTRATOR.

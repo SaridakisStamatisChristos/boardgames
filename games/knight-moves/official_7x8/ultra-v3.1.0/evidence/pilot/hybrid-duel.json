@@ -1,0 +1,104 @@
+{
+  "wins": 2,
+  "losses": 10,
+  "draws": 0,
+  "capped": 0,
+  "results": [
+    {
+      "seed": 200,
+      "geometry": "queen",
+      "candidateSide": 0,
+      "winner": 1,
+      "reason": "goal",
+      "plies": 36
+    },
+    {
+      "seed": 200,
+      "geometry": "queen",
+      "candidateSide": 1,
+      "winner": 1,
+      "reason": "goal",
+      "plies": 24
+    },
+    {
+      "seed": 201,
+      "geometry": "straight",
+      "candidateSide": 0,
+      "winner": 1,
+      "reason": "goal",
+      "plies": 48
+    },
+    {
+      "seed": 201,
+      "geometry": "straight",
+      "candidateSide": 1,
+      "winner": 0,
+      "reason": "goal",
+      "plies": 43
+    },
+    {
+      "seed": 202,
+      "geometry": "queen",
+      "candidateSide": 0,
+      "winner": 1,
+      "reason": "goal",
+      "plies": 33
+    },
+    {
+      "seed": 202,
+      "geometry": "queen",
+      "candidateSide": 1,
+      "winner": 0,
+      "reason": "goal",
+      "plies": 30
+    },
+    {
+      "seed": 203,
+      "geometry": "straight",
+      "candidateSide": 0,
+      "winner": 1,
+      "reason": "goal",
+      "plies": 73
+    },
+    {
+      "seed": 203,
+      "geometry": "straight",
+      "candidateSide": 1,
+      "winner": 1,
+      "reason": "goal",
+      "plies": 75
+    },
+    {
+      "seed": 204,
+      "geometry": "queen",
+      "candidateSide": 0,
+      "winner": 1,
+      "reason": "goal",
+      "plies": 44
+    },
+    {
+      "seed": 204,
+      "geometry": "queen",
+      "candidateSide": 1,
+      "winner": 0,
+      "reason": "goal",
+      "plies": 37
+    },
+    {
+      "seed": 205,
+      "geometry": "straight",
+      "candidateSide": 0,
+      "winner": 1,
+      "reason": "goal",
+      "plies": 64
+    },
+    {
+      "seed": 205,
+      "geometry": "straight",
+      "candidateSide": 1,
+      "winner": 0,
+      "reason": "goal",
+      "plies": 79
+    }
+  ]
+}

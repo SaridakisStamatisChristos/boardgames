@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: gate excludes later positions in completed training games, including symmetry
+ok 1 - gate excludes later positions in completed training games, including symmetry
+  ---
+  duration_ms: 407.359627
+  type: 'test'
+  ...
+# Subtest: shared replay stops at threefold adjudication, permits final draw and optional no-draw games
+ok 2 - shared replay stops at threefold adjudication, permits final draw and optional no-draw games
+  ---
+  duration_ms: 6.47955
+  type: 'test'
+  ...
+# Subtest: timed experiments reject undisclosed unequal limits and report actual per-agent controls
+ok 3 - timed experiments reject undisclosed unequal limits and report actual per-agent controls
+  ---
+  duration_ms: 6.656788
+  type: 'test'
+  ...
+# Subtest: CLI output alias guards preserve inputs through literal paths, hardlinks, and symlinks
+ok 4 - CLI output alias guards preserve inputs through literal paths, hardlinks, and symlinks
+  ---
+  duration_ms: 2072.550445
+  type: 'test'
+  ...
+# Subtest: CLI search respects adjudicated match histories; proof search remains board-only
+ok 5 - CLI search respects adjudicated match histories; proof search remains board-only
+  ---
+  duration_ms: 647.338092
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3313.697065

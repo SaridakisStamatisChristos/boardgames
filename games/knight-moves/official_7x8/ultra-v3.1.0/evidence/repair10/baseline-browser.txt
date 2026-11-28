@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/tmp/km10/KnightMoves-Ultra-v3.0.9/test_repair10_browser.py", line 11, in <module>
+    action();page.evaluate('''async()=>{resolveRead(raw);await waiting;}''');assert page.evaluate(expected),expected
+                                                                                    ~~~~~~~~~~~~~^^^^^^^^^^
+AssertionError: level==='casual'

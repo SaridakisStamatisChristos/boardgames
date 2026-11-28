@@ -1,0 +1,39 @@
+{
+  "seed": 180050000,
+  "trainGames": 14,
+  "validationGames": 3,
+  "testGames": 3,
+  "trainRows": 1034,
+  "epochs": 1,
+  "selectedEpoch": 1,
+  "initialValidation": {
+    "samples": 90,
+    "mse": 1.0271780490875244,
+    "accuracy": 0.5,
+    "fromAccuracy": 0.0,
+    "toAccuracy": 0.011111111111111112,
+    "kindAccuracy": 0.26666666666666666,
+    "policyCrossEntropy": 8.885638177394867
+  },
+  "validation": {
+    "samples": 90,
+    "mse": 1.0076345205307007,
+    "accuracy": 0.45555555555555555,
+    "fromAccuracy": 0.022222222222222223,
+    "toAccuracy": 0.011111111111111112,
+    "kindAccuracy": 0.7111111111111111,
+    "policyCrossEntropy": 8.710380911827087
+  },
+  "test": {
+    "samples": 104,
+    "mse": 0.225523442029953,
+    "accuracy": 0.4782608695652174,
+    "fromAccuracy": 0.009615384615384616,
+    "toAccuracy": 0.028846153846153848,
+    "kindAccuracy": 0.7884615384615384,
+    "policyCrossEntropy": 8.71410870552063
+  },
+  "parameters": 16483,
+  "source": "evidence/repair6/two-round-league/round-0001/replay.json",
+  "testSource": null
+}

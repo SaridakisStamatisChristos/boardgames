@@ -1,0 +1,7 @@
+(set-option :timeout 10000)
+(set-logic QF_BV)
+(declare-const a (_ BitVec 32)) (declare-const b (_ BitVec 32)) (declare-const pass Bool)
+(assert (and (bvult a (_ bv56 32)) (bvult b (_ bv56 32)) (distinct a b)))
+(define-fun move () (_ BitVec 32) (bvadd (bvadd (bvmul a (_ bv64 32)) b) (ite pass (_ bv4096 32) (_ bv0 32))))
+(assert (not (and (= (bvand (bvlshr move (_ bv6 32)) (_ bv63 32)) a) (= (bvand move (_ bv63 32)) b) (= (distinct (bvand move (_ bv4096 32)) (_ bv0 32)) pass) (distinct move (_ bv0 32)) (bvult move (_ bv8192 32)))))
+(check-sat)

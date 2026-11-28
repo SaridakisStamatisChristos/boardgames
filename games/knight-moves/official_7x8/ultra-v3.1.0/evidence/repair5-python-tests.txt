@@ -1,0 +1,1 @@
+Combined Python coverage process-level harness exceeded the 120-second execution limit. Completed coverage fragments combined with separate record validation, reflected-holdout rejection, one-epoch training, and one-round league runs. This log is a timeout record, not a PASS.

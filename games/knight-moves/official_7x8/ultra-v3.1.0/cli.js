@@ -1,0 +1,24 @@
+'use strict';
+const fs=require('node:fs'),E=require('./advanced'),L=require('./lab'),S=require('./solve'),P=require('./parallel'),{assertDistinctOutput,atomicWrite}=require('./io_guard');
+const write=(p,x)=>atomicWrite(p,JSON.stringify(x,null,2)+'\n');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+async function main(){let [cmd='help',...args]=process.argv.slice(2),n=(i,d,max=1000000)=>{let v=args[i]===undefined?d:Number(args[i]);if(!Number.isInteger(v)||v<1||v>max)throw Error('Invalid numeric argument '+i);return v;};let context=i=>{if(!args[i])return {s:E.initial()};const q=read(args[i]);if(q&&typeof q==='object'&&['moves','first','settings','version'].some(k=>Object.hasOwn(q,k))){const positions=E.replay(q).positions;return {s:positions.at(-1),history:q.settings?.drawRule===true?positions.map(E.key):undefined};}return {s:E.state(q.blocks,q.balls,q.turn,q.geometry)};};let position=i=>context(i).s,search=(i,o)=>{const {s,history}=context(i);return E.search(s,{...o,history});};let out;
+ switch(cmd){case 'search':out=search(2,{depth:n(0,7,32),ms:n(1,2500,600000)});break;
+ case 'search-model':out=search(3,{model:read(args[0]||'model.json'),depth:n(1,7,32),ms:n(2,2500,600000)});break;
+ case 'search-weights':{let w=read(args[0]);out=search(3,{weights:w.weights??w,depth:n(1,7,32),ms:n(2,2500,600000)});break;}
+ case 'parallel':{const q=context(3),depth=n(0,4,32),ms=n(1,10000,600000),workers=n(2,4,32);if(q.history){const r=E.search(q.s,{depth,ms,history:q.history});out={...r,complete:!r.move||r.depth===depth||Math.abs(r.score)>99000,parallel:false,fallbackReason:'Repetition-aware match requires serial search'};}else out=await P.parallel(q.s,{depth,ms,workers});break;}
+ case 'selfplay':{let g=L.generate({games:n(0,40,100000),depth:n(1,2,12),seed:n(2,17)});write(args[3]||'games.json',g);out={games:g.length,completed:g.filter(x=>x.reason!=='ply cap').length,positions:g.reduce((a,x)=>a+x.positions.length,0)};break;}
+ case 'train':{assertDistinctOutput(args[1]||'trained-model.json',args[0]||'games.json');let g=L.trainingGames(read(args[0]||'games.json')),cut=Math.floor(g.length*.75);if(cut<1||cut>=g.length)throw Error('Need multiple games');let train=L.samples(g.slice(0,cut)),test=L.samples(g.slice(cut)),m=L.fit(train,{epochs:n(2,15,1000)});write(assertDistinctOutput(args[1]||'trained-model.json',args[0]||'games.json'),m);out={trainGames:cut,testGames:g.length-cut,train:L.metrics(m,train),test:L.metrics(m,test)};break;}
+ case 'book':{assertDistinctOutput(args[1]||'opening-book.json',args[0]||'games.json');let b=L.book(read(args[0]||'games.json'),n(2,2));write(assertDistinctOutput(args[1]||'opening-book.json',args[0]||'games.json'),b);out={positions:Object.keys(b.entries).length};break;}
+ case 'book-move':{const q=context(1),b=read(args[0]||'opening-book.json');out=q.history?null:L.bookMove(q.s,b);break;}
+ case 'mine':out=L.mine(read(args[0]||'games.json'));break;
+ case 'patterns':out=L.patterns(read(args[0]||'games.json'));break;
+ case 'tune':out=L.tune({rounds:n(0,3,1000),pairs:n(1,3,1000),depth:n(2,2,12)});write(args[3]||'tuning.json',out);break;
+ case 'duel':out=L.duel({model:read(args[0]||'model.json')},{},{pairs:n(1,4,10000),depth:n(2,2,12)});break;
+ case 'solve':assertDistinctOutput(args[3]||'proof.json',args[2]);out=S.solve(position(2),{depth:n(0,5,32),nodes:n(1,100000)});write(assertDistinctOutput(args[3]||'proof.json',args[2]),out);out={result:out.result,visited:out.visited,cutoff:out.cutoff,verified:S.verify(out)};break;
+ case 'verify':out={verified:S.verify(read(args[0]||'proof.json'))};if(!out.verified)process.exitCode=1;break;
+ case 'retrograde':if(args[2])assertDistinctOutput(args[2],args[1]);out=S.retrograde(position(1),{limit:n(0,10000),exportTable:!!args[2]});if(args[2]){write(assertDistinctOutput(args[2],args[1]),out);delete out.entries;}break;
+ case 'probe':out=S.probe(position(1),read(args[0]));break;
+ case 'help':out='Commands: search depth ms [position]; search-model model depth ms [position]; search-weights weights depth ms [position]; parallel depth ms workers [position]; selfplay games depth seed [output]; train [games] [model] [epochs]; book [games] [book] [minVisits]; book-move [book] [position]; patterns [games]; mine [games]; tune rounds pairs depth [output]; duel [model] pairs depth; solve depth nodes [position] [proof]; verify [proof]; retrograde limit [position] [tablebase]; probe tablebase [position]. Position is JSON state or match export. Search honors match repetition; parallel falls back to serial for such matches, and the book is disabled. Proof/tablebase commands analyze board positions without repetition.';break;
+ default:throw Error('Unknown command');}console.log(typeof out==='string'?out:JSON.stringify(out,null,2));}
+main().catch(e=>{console.error(e.message);process.exitCode=1;});

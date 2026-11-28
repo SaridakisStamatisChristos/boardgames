@@ -1,0 +1,16 @@
+TAP version 13
+# Subtest: proof_number and solve: malformed index types, boundary ranks and independent certificate corpus
+ok 1 - proof_number and solve: malformed index types, boundary ranks and independent certificate corpus
+  ---
+  duration_ms: 2449.02844
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2917.714349

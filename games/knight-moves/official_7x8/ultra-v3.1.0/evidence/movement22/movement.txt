@@ -1,0 +1,6 @@
+PASS: 32 alternating single-click destinations, both starting sides/geometries, undo/review
+PASS: manual multi-hop, cancellation, mode switching
+PASS: independent oracle / reachable games {'pass': 197, 'multi': 137, 'block': 158}
+PASS: terminal win, threefold draw, post-terminal protection, undo
+PASS: real native AI handoff after import, both colors/geometries
+PASS: movement audit; zero page errors

@@ -1,0 +1,7 @@
+{
+  "pairs": 1200,
+  "baselineP": 1,
+  "mutantP": 0,
+  "detected": true,
+  "scope": "synthetic paired sign-tail calculation, not played games"
+}

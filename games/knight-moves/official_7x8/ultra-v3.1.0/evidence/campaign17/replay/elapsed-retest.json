@@ -1,0 +1,13 @@
+{
+  "start": 5255,
+  "end": 5257,
+  "old": "||",
+  "new": "&&",
+  "file": "ui.js",
+  "sha256": "54facef366c5c359ce4651518033f8a0c3a5ab9ba7ec11b197b24ec7de5c5acc",
+  "result": "survived",
+  "detail": "",
+  "lane": "ui",
+  "replay": "killed",
+  "replayLog": "Traceback (most recent call last):\n  File \"/tmp/tmpybs38io8/test_campaign17_browser.py\", line 14, in <module>\n    assert page.evaluate('paused && !worker && moves.length===0'),variant\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: {elapsed:-1}\n"
+}

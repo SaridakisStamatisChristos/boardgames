@@ -1,0 +1,54 @@
+{
+  "method": "exhaustive enumeration using independent coordinate-product knight predicate",
+  "combinations": 367290,
+  "minimum_required_occupied_squares": 11,
+  "available_blocks": 10,
+  "histogram": {
+    "11": 6,
+    "12": 93,
+    "13": 802,
+    "14": 3295,
+    "15": 7822,
+    "16": 15240,
+    "17": 23232,
+    "18": 33971,
+    "19": 43314,
+    "20": 46470,
+    "21": 48262,
+    "22": 42950,
+    "23": 34354,
+    "24": 28549,
+    "25": 16012,
+    "26": 12733,
+    "27": 4538,
+    "28": 3883,
+    "29": 864,
+    "30": 772,
+    "31": 48,
+    "32": 74,
+    "33": 4,
+    "34": 2
+  },
+  "minimum_witness": {
+    "noncarrier_blocks": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "required_occupancy": [
+      0,
+      2,
+      4,
+      6,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      19
+    ]
+  },
+  "conclusion": "Every valid nonterminal position has at least one legal knight move."
+}

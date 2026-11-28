@@ -1,0 +1,34 @@
+TAP version 13
+# Subtest: undefined profile fields cannot override declared search controls
+ok 1 - undefined profile fields cannot override declared search controls
+  ---
+  duration_ms: 31.44332
+  type: 'test'
+  ...
+# Subtest: opening book canonicalizes piece ordering without modifying caller state
+ok 2 - opening book canonicalizes piece ordering without modifying caller state
+  ---
+  duration_ms: 7.729851
+  type: 'test'
+  ...
+# Subtest: model decision replay rejects contradictory per-engine control metadata
+ok 3 - model decision replay rejects contradictory per-engine control metadata
+  ---
+  duration_ms: 399.134993
+  type: 'test'
+  ...
+# Subtest: Ultra CLI accepts match exports and adjudicates repetition in every profile
+ok 4 - Ultra CLI accepts match exports and adjudicates repetition in every profile
+  ---
+  duration_ms: 3420.501568
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4058.893189

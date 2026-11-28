@@ -1,0 +1,1 @@
+Candidate consolidated run stopped after >180 s in test_ultra_browser.py; baseline complete run and separate candidate stress passed.

@@ -1,0 +1,4 @@
+{"games":4,"positions":183}
+1 {'samples': 2887, 'mse': 0.8736517429351807, 'accuracy': 0.5752178855627131, 'fromAccuracy': 0.17873224800831314, 'toAccuracy': 0.10079667474887426, 'kindAccuracy': 0.7703498441288534, 'policyCrossEntropy': 7.029396593570709}
+{"wins":0,"losses":2,"draws":2,"capped":0,"promotion":{"accepted":false,"positive":0,"negative":2,"tied":0,"oneSidedPairedSignP":1,"score":0.25,"rule":"No caps, at least 12 non-tied opening pairs, score >= 55%, one-sided paired sign p <= 0.05"}}
+ROUND 1 REJECTED

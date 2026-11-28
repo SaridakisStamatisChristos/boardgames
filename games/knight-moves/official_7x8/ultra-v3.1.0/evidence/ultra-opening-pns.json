@@ -1,0 +1,1 @@
+{"version":1,"rule":"no repetition adjudication","state":{"blocks":[[1,2,3,4,5],[50,51,52,53,54]],"balls":[3,52],"turn":0,"geometry":"queen"},"depth":7,"result":"unknown","visited":49990,"cutoff":true,"entries":{},"proofNumber":70,"disproofNumber":348,"expanded":2619}

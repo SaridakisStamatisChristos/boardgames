@@ -1,0 +1,92 @@
+[
+  {
+    "path": "engine.js",
+    "baseline": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+    "current": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+    "identical": true
+  },
+  {
+    "path": "advanced.js",
+    "baseline": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+    "current": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+    "identical": true
+  },
+  {
+    "path": "ultra.js",
+    "baseline": "1e95d31979d6c90cbfbe9d51d13937b5d4f4841f36920988fd3e6598343c3c10",
+    "current": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+    "identical": false
+  },
+  {
+    "path": "research.js",
+    "baseline": "9ce29b6df2b68ff47aa6c7ffaaadc2435392654073dd5fac3a3f75712c502c55",
+    "current": "7422a20e31bb58c2ea29357a7e7bd91c2d1df863f95fa9f02d13ede5c5fb3149",
+    "identical": false
+  },
+  {
+    "path": "ui.js",
+    "baseline": "6cf7a16ba11ba256fd7088be65f12c6c79c26adba2deff898128b7c6a4bdf7e2",
+    "current": "154e16ddecc4de517a6f7f1926158e137e662e39729022e9c57de48242df9552",
+    "identical": false
+  },
+  {
+    "path": "native/engine.cpp",
+    "baseline": "4328ef53114f1fa38712c67942c0309482590857a595829baffe2caebcd79b07",
+    "current": "4328ef53114f1fa38712c67942c0309482590857a595829baffe2caebcd79b07",
+    "identical": true
+  },
+  {
+    "path": "native/knight.wasm",
+    "baseline": "e6712ea84716156bb8a1e873633ea958a316e25f69163f9720a6862625a3b294",
+    "current": "e6712ea84716156bb8a1e873633ea958a316e25f69163f9720a6862625a3b294",
+    "identical": true
+  },
+  {
+    "path": "native/knight-native",
+    "baseline": "5b7aba01fc1eef1861f37fdcdcd7011ac8008db8b5b48cf347e4b304ed53280d",
+    "current": "5b7aba01fc1eef1861f37fdcdcd7011ac8008db8b5b48cf347e4b304ed53280d",
+    "identical": true
+  },
+  {
+    "path": "model.json",
+    "baseline": "00170142c284a7a56393a166c5a470fd25be172ae7997ef587f5f480496c5cde",
+    "current": "00170142c284a7a56393a166c5a470fd25be172ae7997ef587f5f480496c5cde",
+    "identical": true
+  },
+  {
+    "path": "policy-model.json",
+    "baseline": "db6a5433c4ba90d9df0062e665e546191c8f5dad74f80a249c43bf26ad5cfc29",
+    "current": "db6a5433c4ba90d9df0062e665e546191c8f5dad74f80a249c43bf26ad5cfc29",
+    "identical": true
+  },
+  {
+    "path": "opening-book.json",
+    "baseline": "eb1b67f04750ace09de902b9867f8f3e8209ffe793333c690aae049a47a1c898",
+    "current": "eb1b67f04750ace09de902b9867f8f3e8209ffe793333c690aae049a47a1c898",
+    "identical": true
+  },
+  {
+    "path": "solve.js",
+    "baseline": "fc4089633b1f0934f41d57fd77e0869adc102307df2f579b09e6536cbb8ba31b",
+    "current": "fc4089633b1f0934f41d57fd77e0869adc102307df2f579b09e6536cbb8ba31b",
+    "identical": true
+  },
+  {
+    "path": "proof_number.js",
+    "baseline": "ad56923731519b47e79248d4b9a9e6ac6bed44df8ea6b9b6cbc9a26066bda612",
+    "current": "ad56923731519b47e79248d4b9a9e6ac6bed44df8ea6b9b6cbc9a26066bda612",
+    "identical": true
+  },
+  {
+    "path": "game_records.py",
+    "baseline": "cf67c9c3049182f2a4bbb1bf82ba361bc53ba91d9b238934a664da977c3b7336",
+    "current": "cf67c9c3049182f2a4bbb1bf82ba361bc53ba91d9b238934a664da977c3b7336",
+    "identical": true
+  },
+  {
+    "path": "gatecheck.py",
+    "baseline": "22e6f33ea56bb506e91a60147a27443177ed9a2545cc04e72dbe48f14391b514",
+    "current": "22e6f33ea56bb506e91a60147a27443177ed9a2545cc04e72dbe48f14391b514",
+    "identical": true
+  }
+]

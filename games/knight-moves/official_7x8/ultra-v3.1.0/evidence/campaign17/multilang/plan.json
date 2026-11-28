@@ -1,0 +1,274 @@
+[
+  {
+    "start": 10786,
+    "end": 10788,
+    "old": "||",
+    "new": "&&",
+    "file": "native/engine.cpp",
+    "sha256": "4328ef53114f1fa38712c67942c0309482590857a595829baffe2caebcd79b07"
+  },
+  {
+    "start": 11177,
+    "end": 11179,
+    "old": "==",
+    "new": "!=",
+    "file": "native/engine.cpp",
+    "sha256": "4328ef53114f1fa38712c67942c0309482590857a595829baffe2caebcd79b07"
+  },
+  {
+    "start": 10761,
+    "end": 10763,
+    "old": "||",
+    "new": "&&",
+    "file": "native/engine.cpp",
+    "sha256": "4328ef53114f1fa38712c67942c0309482590857a595829baffe2caebcd79b07"
+  },
+  {
+    "start": 9806,
+    "end": 9808,
+    "old": "==",
+    "new": "!=",
+    "file": "native/engine.cpp",
+    "sha256": "4328ef53114f1fa38712c67942c0309482590857a595829baffe2caebcd79b07"
+  },
+  {
+    "start": 10998,
+    "end": 11000,
+    "old": "||",
+    "new": "&&",
+    "file": "native/engine.cpp",
+    "sha256": "4328ef53114f1fa38712c67942c0309482590857a595829baffe2caebcd79b07"
+  },
+  {
+    "start": 2438,
+    "end": 2440,
+    "old": ">=",
+    "new": "<",
+    "file": "native/engine.cpp",
+    "sha256": "4328ef53114f1fa38712c67942c0309482590857a595829baffe2caebcd79b07"
+  },
+  {
+    "start": 7827,
+    "end": 7829,
+    "old": "==",
+    "new": "!=",
+    "file": "native/engine.cpp",
+    "sha256": "4328ef53114f1fa38712c67942c0309482590857a595829baffe2caebcd79b07"
+  },
+  {
+    "start": 11004,
+    "end": 11006,
+    "old": "==",
+    "new": "!=",
+    "file": "native/engine.cpp",
+    "sha256": "4328ef53114f1fa38712c67942c0309482590857a595829baffe2caebcd79b07"
+  },
+  {
+    "start": 10867,
+    "end": 10869,
+    "old": "||",
+    "new": "&&",
+    "file": "native/engine.cpp",
+    "sha256": "4328ef53114f1fa38712c67942c0309482590857a595829baffe2caebcd79b07"
+  },
+  {
+    "start": 1954,
+    "end": 1956,
+    "old": "&&",
+    "new": "||",
+    "file": "native/engine.cpp",
+    "sha256": "4328ef53114f1fa38712c67942c0309482590857a595829baffe2caebcd79b07"
+  },
+  {
+    "start": 6150,
+    "end": 6152,
+    "old": "&&",
+    "new": "||",
+    "file": "native/engine.cpp",
+    "sha256": "4328ef53114f1fa38712c67942c0309482590857a595829baffe2caebcd79b07"
+  },
+  {
+    "start": 9711,
+    "end": 9713,
+    "old": "==",
+    "new": "!=",
+    "file": "native/engine.cpp",
+    "sha256": "4328ef53114f1fa38712c67942c0309482590857a595829baffe2caebcd79b07"
+  },
+  {
+    "start": 2303,
+    "end": 2319,
+    "old": "not knight(a, b)",
+    "new": "(knight(a, b))",
+    "file": "game_records.py",
+    "sha256": "cf67c9c3049182f2a4bbb1bf82ba361bc53ba91d9b238934a664da977c3b7336"
+  },
+  {
+    "start": 748,
+    "end": 780,
+    "old": "not all(coord(x) for x in balls)",
+    "new": "(all((coord(x) for x in balls)))",
+    "file": "game_records.py",
+    "sha256": "cf67c9c3049182f2a4bbb1bf82ba361bc53ba91d9b238934a664da977c3b7336"
+  },
+  {
+    "start": 2852,
+    "end": 2869,
+    "old": "not line(s, x, y)",
+    "new": "(line(s, x, y))",
+    "file": "game_records.py",
+    "sha256": "cf67c9c3049182f2a4bbb1bf82ba361bc53ba91d9b238934a664da977c3b7336"
+  },
+  {
+    "start": 5620,
+    "end": 5668,
+    "old": "outcome(s, counts) != (g['winner'], g['reason'])",
+    "new": "(outcome(s, counts) == (g['winner'], g['reason']))",
+    "file": "game_records.py",
+    "sha256": "cf67c9c3049182f2a4bbb1bf82ba361bc53ba91d9b238934a664da977c3b7336"
+  },
+  {
+    "start": 508,
+    "end": 523,
+    "old": "t not in (0, 1)",
+    "new": "(t in (0, 1))",
+    "file": "game_records.py",
+    "sha256": "cf67c9c3049182f2a4bbb1bf82ba361bc53ba91d9b238934a664da977c3b7336"
+  },
+  {
+    "start": 2770,
+    "end": 2783,
+    "old": "path[-1] != b",
+    "new": "(path[-1] == b)",
+    "file": "game_records.py",
+    "sha256": "cf67c9c3049182f2a4bbb1bf82ba361bc53ba91d9b238934a664da977c3b7336"
+  },
+  {
+    "start": 4824,
+    "end": 4845,
+    "old": "row.get(key)==op[key]",
+    "new": "(row.get(key) != op[key])",
+    "file": "gatecheck.py",
+    "sha256": "22e6f33ea56bb506e91a60147a27443177ed9a2545cc04e72dbe48f14391b514"
+  },
+  {
+    "start": 5753,
+    "end": 5775,
+    "old": "n and sign['positive']",
+    "new": "(n or sign['positive'])",
+    "file": "gatecheck.py",
+    "sha256": "22e6f33ea56bb506e91a60147a27443177ed9a2545cc04e72dbe48f14391b514"
+  },
+  {
+    "start": 5298,
+    "end": 5320,
+    "old": "g['reason']=='ply cap'",
+    "new": "(g['reason'] != 'ply cap')",
+    "file": "gatecheck.py",
+    "sha256": "22e6f33ea56bb506e91a60147a27443177ed9a2545cc04e72dbe48f14391b514"
+  },
+  {
+    "start": 6166,
+    "end": 6172,
+    "old": "p<=.05",
+    "new": "(p > 0.05)",
+    "file": "gatecheck.py",
+    "sha256": "22e6f33ea56bb506e91a60147a27443177ed9a2545cc04e72dbe48f14391b514"
+  },
+  {
+    "start": 3592,
+    "end": 3622,
+    "old": "gate.get('requestedMs')==30000",
+    "new": "(gate.get('requestedMs') != 30000)",
+    "file": "gatecheck.py",
+    "sha256": "22e6f33ea56bb506e91a60147a27443177ed9a2545cc04e72dbe48f14391b514"
+  },
+  {
+    "start": 6216,
+    "end": 6255,
+    "old": "reported.get('verifiedRecords') is True",
+    "new": "(reported.get('verifiedRecords') is not True)",
+    "file": "gatecheck.py",
+    "sha256": "22e6f33ea56bb506e91a60147a27443177ed9a2545cc04e72dbe48f14391b514"
+  },
+  {
+    "start": 289,
+    "end": 323,
+    "old": "not stat.S_ISREG(previous.st_mode)",
+    "new": "(stat.S_ISREG(previous.st_mode))",
+    "file": "atomic_write.py",
+    "sha256": "09d42f06ac946696fd1120ffceb284c7573d8440785cd78ac2e132c3718978c7"
+  },
+  {
+    "start": 770,
+    "end": 786,
+    "old": "mode is not None",
+    "new": "(mode is None)",
+    "file": "atomic_write.py",
+    "sha256": "09d42f06ac946696fd1120ffceb284c7573d8440785cd78ac2e132c3718978c7"
+  },
+  {
+    "start": 5568,
+    "end": 5570,
+    "old": "||",
+    "new": "&&",
+    "file": "ui.js",
+    "sha256": "54facef366c5c359ce4651518033f8a0c3a5ab9ba7ec11b197b24ec7de5c5acc"
+  },
+  {
+    "start": 3089,
+    "end": 3091,
+    "old": "||",
+    "new": "&&",
+    "file": "ui.js",
+    "sha256": "54facef366c5c359ce4651518033f8a0c3a5ab9ba7ec11b197b24ec7de5c5acc"
+  },
+  {
+    "start": 5939,
+    "end": 5941,
+    "old": "==",
+    "new": "!=",
+    "file": "ui.js",
+    "sha256": "54facef366c5c359ce4651518033f8a0c3a5ab9ba7ec11b197b24ec7de5c5acc"
+  },
+  {
+    "start": 13941,
+    "end": 13943,
+    "old": "==",
+    "new": "!=",
+    "file": "ui.js",
+    "sha256": "54facef366c5c359ce4651518033f8a0c3a5ab9ba7ec11b197b24ec7de5c5acc"
+  },
+  {
+    "start": 5255,
+    "end": 5257,
+    "old": "||",
+    "new": "&&",
+    "file": "ui.js",
+    "sha256": "54facef366c5c359ce4651518033f8a0c3a5ab9ba7ec11b197b24ec7de5c5acc"
+  },
+  {
+    "start": 14001,
+    "end": 14003,
+    "old": "==",
+    "new": "!=",
+    "file": "ui.js",
+    "sha256": "54facef366c5c359ce4651518033f8a0c3a5ab9ba7ec11b197b24ec7de5c5acc"
+  },
+  {
+    "start": 4820,
+    "end": 4822,
+    "old": "!=",
+    "new": "==",
+    "file": "ui.js",
+    "sha256": "54facef366c5c359ce4651518033f8a0c3a5ab9ba7ec11b197b24ec7de5c5acc"
+  },
+  {
+    "start": 5366,
+    "end": 5368,
+    "old": "||",
+    "new": "&&",
+    "file": "ui.js",
+    "sha256": "54facef366c5c359ce4651518033f8a0c3a5ab9ba7ec11b197b24ec7de5c5acc"
+  }
+]

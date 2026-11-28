@@ -1,0 +1,9 @@
+'use strict';
+const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),cp=require('node:child_process'),assert=require('node:assert/strict');
+const root=__dirname,dir=fs.mkdtempSync(path.join(os.tmpdir(),'km20-mutation-'));try{
+ for(const file of ['engine.js','advanced.js','ultra.js','model.json','policy-model.json','test_campaign20.js'])fs.copyFileSync(path.join(root,file),path.join(dir,file));fs.mkdirSync(path.join(dir,'native'));fs.copyFileSync(path.join(root,'native/knight.wasm'),path.join(dir,'native/knight.wasm'));
+ const run=()=>cp.spawnSync(process.execPath,['--test','test_campaign20.js'],{cwd:dir,encoding:'utf8',timeout:15000});assert.equal(run().status,0);
+ const changes=[['engine.js','return detachedTransition(s,normalize(s,m))','return fastApply(s,normalize(s,m))'],['engine.js','s=detachedTransition(s,n);moves.push(n)','s=fastApply(s,n);moves.push(n)'],['advanced.js','w=validateWeights(opts.weights??WEIGHTS).slice()','w=validateWeights(opts.weights??WEIGHTS)'],['advanced.js','m=sourceModel?{version:sourceModel.version,hidden:sourceModel.hidden.map(h=>h.slice()),output:sourceModel.output.slice(),bias:sourceModel.bias}:null','m=sourceModel'],['advanced.js','v===-INF||!pvs','v===-INF||opts.pvs===false'],['advanced.js','WEIGHTS:WEIGHTS.slice(),SCALES:SCALES.slice()','WEIGHTS,SCALES']];let rows=[];
+ for(const [file,a,b] of changes){let p=path.join(dir,file),s=fs.readFileSync(p,'utf8');assert.equal(s.split(a).length,2);fs.writeFileSync(p,s.replace(a,b));let q;try{q=run()}finally{fs.writeFileSync(p,s)}assert.equal(q.status,1,q.stdout+q.stderr);assert.match(q.stdout,/# fail [1-9]/);rows.push({file,removed:a,result:'killed',log:q.stdout+q.stderr});}
+ fs.writeFileSync(path.join(root,'evidence/campaign20/new-repair-mutations.json'),JSON.stringify(rows,null,2));console.log('new repair reversal mutants detected',rows.length);
+}finally{fs.rmSync(dir,{recursive:true,force:true});}

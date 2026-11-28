@@ -1,0 +1,1 @@
+{"queries":64,"sourceGames":{"queen":8,"straight":8},"board":{"states":27664,"edges":565528,"missing":502455,"closed":false,"counts":{"win":795,"loss":487,"draw":0,"unknown":26382},"rootCounts":{"win":30,"loss":16,"unknown":18}},"live":{"counts":{"win":30,"loss":16,"draw":0,"unknown":18},"visited":89661,"proofNodes":1368},"elapsedMs":3024}

@@ -1,0 +1,8 @@
+Direct file navigation unavailable: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///tmp/km18-ui-rhhx9nqu/KnightMoves.html
+PASS: all nine opponents under both passing rules, offline, legal replies.
+PASS: native repetition-aware search.
+PASS: opening book.
+PASS: new match cancels active AI.
+PASS: human move, hint and undo.
+PASS: pondering never makes a human move; subsequent reply reuses cache.
+PASS: zero network requests, no page errors.

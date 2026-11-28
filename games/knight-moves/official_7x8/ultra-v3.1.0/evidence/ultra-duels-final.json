@@ -1,0 +1,1142 @@
+[
+  {
+    "candidate": "tactical",
+    "baseline": "native",
+    "depth": 4,
+    "seed": 960400,
+    "pairs": 24,
+    "wins": 19,
+    "losses": 20,
+    "draws": 9,
+    "capped": 0,
+    "results": [
+      {
+        "seed": 960400,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 30
+      },
+      {
+        "seed": 960400,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 26
+      },
+      {
+        "seed": 960401,
+        "geometry": "straight",
+        "side": 0,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 32
+      },
+      {
+        "seed": 960401,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 35
+      },
+      {
+        "seed": 960402,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 36
+      },
+      {
+        "seed": 960402,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 36
+      },
+      {
+        "seed": 960403,
+        "geometry": "straight",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 30
+      },
+      {
+        "seed": 960403,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 40
+      },
+      {
+        "seed": 960404,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 27
+      },
+      {
+        "seed": 960404,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 22
+      },
+      {
+        "seed": 960405,
+        "geometry": "straight",
+        "side": 0,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 56
+      },
+      {
+        "seed": 960405,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 36
+      },
+      {
+        "seed": 960406,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 32
+      },
+      {
+        "seed": 960406,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 25
+      },
+      {
+        "seed": 960407,
+        "geometry": "straight",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 49
+      },
+      {
+        "seed": 960407,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 38
+      },
+      {
+        "seed": 960408,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 37
+      },
+      {
+        "seed": 960408,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 23
+      },
+      {
+        "seed": 960409,
+        "geometry": "straight",
+        "side": 0,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 46
+      },
+      {
+        "seed": 960409,
+        "geometry": "straight",
+        "side": 1,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 42
+      },
+      {
+        "seed": 960410,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 28
+      },
+      {
+        "seed": 960410,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 29
+      },
+      {
+        "seed": 960411,
+        "geometry": "straight",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 45
+      },
+      {
+        "seed": 960411,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 45
+      },
+      {
+        "seed": 960412,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 37
+      },
+      {
+        "seed": 960412,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 35
+      },
+      {
+        "seed": 960413,
+        "geometry": "straight",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 58
+      },
+      {
+        "seed": 960413,
+        "geometry": "straight",
+        "side": 1,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 43
+      },
+      {
+        "seed": 960414,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 39
+      },
+      {
+        "seed": 960414,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 38
+      },
+      {
+        "seed": 960415,
+        "geometry": "straight",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 43
+      },
+      {
+        "seed": 960415,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 32
+      },
+      {
+        "seed": 960416,
+        "geometry": "queen",
+        "side": 0,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 28
+      },
+      {
+        "seed": 960416,
+        "geometry": "queen",
+        "side": 1,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 19
+      },
+      {
+        "seed": 960417,
+        "geometry": "straight",
+        "side": 0,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 43
+      },
+      {
+        "seed": 960417,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 93
+      },
+      {
+        "seed": 960418,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 36
+      },
+      {
+        "seed": 960418,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 20
+      },
+      {
+        "seed": 960419,
+        "geometry": "straight",
+        "side": 0,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 55
+      },
+      {
+        "seed": 960419,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 67
+      },
+      {
+        "seed": 960420,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 29
+      },
+      {
+        "seed": 960420,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 31
+      },
+      {
+        "seed": 960421,
+        "geometry": "straight",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 50
+      },
+      {
+        "seed": 960421,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 43
+      },
+      {
+        "seed": 960422,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 69
+      },
+      {
+        "seed": 960422,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 35
+      },
+      {
+        "seed": 960423,
+        "geometry": "straight",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 30
+      },
+      {
+        "seed": 960423,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 47
+      }
+    ]
+  },
+  {
+    "candidate": "tactical",
+    "baseline": "native",
+    "depth": 5,
+    "seed": 960500,
+    "pairs": 12,
+    "wins": 14,
+    "losses": 2,
+    "draws": 8,
+    "capped": 0,
+    "results": [
+      {
+        "seed": 960500,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 25
+      },
+      {
+        "seed": 960500,
+        "geometry": "queen",
+        "side": 1,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 28
+      },
+      {
+        "seed": 960501,
+        "geometry": "straight",
+        "side": 0,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 22
+      },
+      {
+        "seed": 960501,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 26
+      },
+      {
+        "seed": 960502,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 39
+      },
+      {
+        "seed": 960502,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 39
+      },
+      {
+        "seed": 960503,
+        "geometry": "straight",
+        "side": 0,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 54
+      },
+      {
+        "seed": 960503,
+        "geometry": "straight",
+        "side": 1,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 21
+      },
+      {
+        "seed": 960504,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 25
+      },
+      {
+        "seed": 960504,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 30
+      },
+      {
+        "seed": 960505,
+        "geometry": "straight",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 27
+      },
+      {
+        "seed": 960505,
+        "geometry": "straight",
+        "side": 1,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 36
+      },
+      {
+        "seed": 960506,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 46
+      },
+      {
+        "seed": 960506,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 33
+      },
+      {
+        "seed": 960507,
+        "geometry": "straight",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 28
+      },
+      {
+        "seed": 960507,
+        "geometry": "straight",
+        "side": 1,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 40
+      },
+      {
+        "seed": 960508,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 39
+      },
+      {
+        "seed": 960508,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 40
+      },
+      {
+        "seed": 960509,
+        "geometry": "straight",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 29
+      },
+      {
+        "seed": 960509,
+        "geometry": "straight",
+        "side": 1,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 51
+      },
+      {
+        "seed": 960510,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 25
+      },
+      {
+        "seed": 960510,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 29
+      },
+      {
+        "seed": 960511,
+        "geometry": "straight",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 44
+      },
+      {
+        "seed": 960511,
+        "geometry": "straight",
+        "side": 1,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 19
+      }
+    ]
+  },
+  {
+    "candidate": "nnue",
+    "baseline": "native",
+    "depth": 3,
+    "seed": 960300,
+    "pairs": 20,
+    "wins": 12,
+    "losses": 19,
+    "draws": 9,
+    "capped": 0,
+    "results": [
+      {
+        "seed": 960300,
+        "geometry": "queen",
+        "side": 0,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 25
+      },
+      {
+        "seed": 960300,
+        "geometry": "queen",
+        "side": 1,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 34
+      },
+      {
+        "seed": 960301,
+        "geometry": "straight",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 46
+      },
+      {
+        "seed": 960301,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 43
+      },
+      {
+        "seed": 960302,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 23
+      },
+      {
+        "seed": 960302,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 50
+      },
+      {
+        "seed": 960303,
+        "geometry": "straight",
+        "side": 0,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 46
+      },
+      {
+        "seed": 960303,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 26
+      },
+      {
+        "seed": 960304,
+        "geometry": "queen",
+        "side": 0,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 18
+      },
+      {
+        "seed": 960304,
+        "geometry": "queen",
+        "side": 1,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 31
+      },
+      {
+        "seed": 960305,
+        "geometry": "straight",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 41
+      },
+      {
+        "seed": 960305,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 26
+      },
+      {
+        "seed": 960306,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 29
+      },
+      {
+        "seed": 960306,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 25
+      },
+      {
+        "seed": 960307,
+        "geometry": "straight",
+        "side": 0,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 51
+      },
+      {
+        "seed": 960307,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 32
+      },
+      {
+        "seed": 960308,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 47
+      },
+      {
+        "seed": 960308,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 41
+      },
+      {
+        "seed": 960309,
+        "geometry": "straight",
+        "side": 0,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 27
+      },
+      {
+        "seed": 960309,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 22
+      },
+      {
+        "seed": 960310,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 25
+      },
+      {
+        "seed": 960310,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 31
+      },
+      {
+        "seed": 960311,
+        "geometry": "straight",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 28
+      },
+      {
+        "seed": 960311,
+        "geometry": "straight",
+        "side": 1,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 59
+      },
+      {
+        "seed": 960312,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 31
+      },
+      {
+        "seed": 960312,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 35
+      },
+      {
+        "seed": 960313,
+        "geometry": "straight",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 34
+      },
+      {
+        "seed": 960313,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 34
+      },
+      {
+        "seed": 960314,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 17
+      },
+      {
+        "seed": 960314,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 13
+      },
+      {
+        "seed": 960315,
+        "geometry": "straight",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 39
+      },
+      {
+        "seed": 960315,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 42
+      },
+      {
+        "seed": 960316,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 20
+      },
+      {
+        "seed": 960316,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 22
+      },
+      {
+        "seed": 960317,
+        "geometry": "straight",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 26
+      },
+      {
+        "seed": 960317,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 41
+      },
+      {
+        "seed": 960318,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 29
+      },
+      {
+        "seed": 960318,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 31
+      },
+      {
+        "seed": 960319,
+        "geometry": "straight",
+        "side": 0,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 47
+      },
+      {
+        "seed": 960319,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 46
+      }
+    ]
+  },
+  {
+    "candidate": "mcts",
+    "baseline": "native",
+    "depth": 2,
+    "seed": 960200,
+    "pairs": 12,
+    "wins": 10,
+    "losses": 10,
+    "draws": 4,
+    "capped": 0,
+    "results": [
+      {
+        "seed": 960200,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 29
+      },
+      {
+        "seed": 960200,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 31
+      },
+      {
+        "seed": 960201,
+        "geometry": "straight",
+        "side": 0,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 44
+      },
+      {
+        "seed": 960201,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 37
+      },
+      {
+        "seed": 960202,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 27
+      },
+      {
+        "seed": 960202,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 23
+      },
+      {
+        "seed": 960203,
+        "geometry": "straight",
+        "side": 0,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 20
+      },
+      {
+        "seed": 960203,
+        "geometry": "straight",
+        "side": 1,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 40
+      },
+      {
+        "seed": 960204,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 29
+      },
+      {
+        "seed": 960204,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 33
+      },
+      {
+        "seed": 960205,
+        "geometry": "straight",
+        "side": 0,
+        "winner": null,
+        "reason": "threefold repetition",
+        "plies": 37
+      },
+      {
+        "seed": 960205,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 42
+      },
+      {
+        "seed": 960206,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 38
+      },
+      {
+        "seed": 960206,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 21
+      },
+      {
+        "seed": 960207,
+        "geometry": "straight",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 32
+      },
+      {
+        "seed": 960207,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 32
+      },
+      {
+        "seed": 960208,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 41
+      },
+      {
+        "seed": 960208,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 36
+      },
+      {
+        "seed": 960209,
+        "geometry": "straight",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 34
+      },
+      {
+        "seed": 960209,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 39
+      },
+      {
+        "seed": 960210,
+        "geometry": "queen",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 37
+      },
+      {
+        "seed": 960210,
+        "geometry": "queen",
+        "side": 1,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 43
+      },
+      {
+        "seed": 960211,
+        "geometry": "straight",
+        "side": 0,
+        "winner": 1,
+        "reason": "goal",
+        "plies": 37
+      },
+      {
+        "seed": 960211,
+        "geometry": "straight",
+        "side": 1,
+        "winner": 0,
+        "reason": "goal",
+        "plies": 44
+      }
+    ]
+  }
+]

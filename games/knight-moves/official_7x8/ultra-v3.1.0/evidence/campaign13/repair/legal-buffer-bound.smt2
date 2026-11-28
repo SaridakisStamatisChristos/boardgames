@@ -1,0 +1,6 @@
+(set-option :timeout 10000)
+(set-logic QF_LIA)
+(declare-const a Int)(declare-const b Int)(declare-const c Int)(declare-const d Int)(declare-const p Int)
+(assert (and (<= 0 a 8)(<= 0 b 8)(<= 0 c 8)(<= 0 d 8)(<= 0 p 4)))
+(assert (>= (+ a b c d p) 40))
+(check-sat)

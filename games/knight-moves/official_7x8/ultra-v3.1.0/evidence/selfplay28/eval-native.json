@@ -1,0 +1,41 @@
+{
+  "pairs": 4,
+  "expectedPairs": 4,
+  "complete": true,
+  "games": 8,
+  "wins": 0,
+  "losses": 8,
+  "draws": 0,
+  "caps": 0,
+  "score": 0,
+  "eloDifference": null,
+  "eloBoundary": "negative infinity",
+  "positive": 0,
+  "negative": 4,
+  "tied": 0,
+  "oneSidedPairedSignP": 1,
+  "pairedScore95Hoeffding": [
+    0,
+    0.6790507578703098
+  ],
+  "overruns": 0,
+  "decisions": 190,
+  "search": [
+    {
+      "decisions": 93,
+      "meanMs": 12.246356677419355,
+      "meanNodes": 830.2688172043011,
+      "meanDepth": 7.053763440860215
+    },
+    {
+      "decisions": 97,
+      "meanMs": 9.76057101030929,
+      "meanNodes": 35852.71134020619,
+      "meanDepth": 4.56701030927835
+    }
+  ],
+  "opponent": "native",
+  "eligibleForReplication": false,
+  "promoted": false,
+  "warning": "Single prespecified evaluation only. Independent replication required; no automatic promotion."
+}

@@ -1,0 +1,7 @@
+ultra.js 50 / 326 { survived: 7, killed: 34, timeout: 9 }
+ultra.js 100 / 326 { survived: 9, killed: 59, timeout: 32 }
+ultra.js 150 / 326 { survived: 12, killed: 81, timeout: 57 }
+ultra.js 200 / 326 { survived: 13, killed: 91, timeout: 96 }
+ultra.js 250 / 326 { survived: 29, killed: 104, timeout: 117 }
+ultra.js 300 / 326 { survived: 37, killed: 115, timeout: 148 }
+ultra.js { survived: 42, killed: 127, timeout: 157 }

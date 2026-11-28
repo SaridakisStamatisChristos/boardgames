@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: config rejects invalid types, ranges, modes, unknown engines and duplicate openings
+ok 1 - config rejects invalid types, ranges, modes, unknown engines and duplicate openings
+  ---
+  duration_ms: 1.160731
+  type: 'test'
+  ...
+# Subtest: schedule covers all engine pairs, both geometries and first players; disjoint reservations
+ok 2 - schedule covers all engine pairs, both geometries and first players; disjoint reservations
+  ---
+  duration_ms: 7.13767
+  type: 'test'
+  ...
+# Subtest: paired sign tail known values and large n
+ok 3 - paired sign tail known values and large n
+  ---
+  duration_ms: 0.52253
+  type: 'test'
+  ...
+# Subtest: checkpoints resume without overwriting first completed pair, exact replay and color swap
+ok 4 - checkpoints resume without overwriting first completed pair, exact replay and color swap
+  ---
+  duration_ms: 17.620722
+  type: 'test'
+  ...
+# Subtest: interrupted pair not committed, resume succeeds, stale lock blocks
+ok 5 - interrupted pair not committed, resume succeeds, stale lock blocks
+  ---
+  duration_ms: 11.44563
+  type: 'test'
+  ...
+# Subtest: detects malformed replay, metrics, winner, prefix, side, manifest, unexpected file and summary
+ok 6 - detects malformed replay, metrics, winner, prefix, side, manifest, unexpected file and summary
+  ---
+  duration_ms: 22.356022
+  type: 'test'
+  ...
+# Subtest: promotion requires paired wins, full schedule, timed duel, no caps or overrun
+ok 7 - promotion requires paired wins, full schedule, timed duel, no caps or overrun
+  ---
+  duration_ms: 0.695865
+  type: 'test'
+  ...
+# Subtest: all eleven profiles produce legal real decisions; fixed depth completion enforced
+ok 8 - all eleven profiles produce legal real decisions; fixed depth completion enforced
+  ---
+  duration_ms: 203.32195
+  type: 'test'
+  ...
+# Subtest: empty, tied and all-loss summaries use explicit undefined/boundary ratings
+ok 9 - empty, tied and all-loss summaries use explicit undefined/boundary ratings
+  ---
+  duration_ms: 0.327052
+  type: 'test'
+  ...
+# Subtest: invalid limits and missing summary recovery, CLI validates arguments
+ok 10 - invalid limits and missing summary recovery, CLI validates arguments
+  ---
+  duration_ms: 217.059199
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 542.523772

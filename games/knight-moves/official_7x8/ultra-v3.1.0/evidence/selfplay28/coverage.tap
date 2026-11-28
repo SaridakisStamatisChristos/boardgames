@@ -1,0 +1,86 @@
+TAP version 13
+# Subtest: frozen geometry-balanced splits and unique canonical openings
+ok 1 - frozen geometry-balanced splits and unique canonical openings
+  ---
+  duration_ms: 5496.40065
+  type: 'test'
+  ...
+# Subtest: 10,000-game plan contains 10,000 unique openings
+ok 2 - 10,000-game plan contains 10,000 unique openings
+  ---
+  duration_ms: 1001.481771
+  type: 'test'
+  ...
+# Subtest: config rejects invalid bounds and unknown fields
+ok 3 - config rejects invalid bounds and unknown fields
+  ---
+  duration_ms: 0.614375
+  type: 'test'
+  ...
+# Subtest: real native and neural teacher decisions reproduce deterministic records
+ok 4 - real native and neural teacher decisions reproduce deterministic records
+  ---
+  duration_ms: 227.046476
+  type: 'test'
+  ...
+# Subtest: atomic resume, changed configuration, teacher and corrupted shards fail closed
+ok 5 - atomic resume, changed configuration, teacher and corrupted shards fail closed
+  ---
+  duration_ms: 653.291406
+  type: 'test'
+  ...
+# Subtest: candidate inference and training provenance, fresh tournament openings
+ok 6 - candidate inference and training provenance, fresh tournament openings
+  ---
+  duration_ms: 150.0366
+  type: 'test'
+  ...
+# Subtest: candidate/report tampering is rejected
+ok 7 - candidate/report tampering is rejected
+  ---
+  duration_ms: 8.369566
+  type: 'test'
+  ...
+# Subtest: evaluation resumes recorded pairs and rejects malformed records and locks
+ok 8 - evaluation resumes recorded pairs and rejects malformed records and locks
+  ---
+  duration_ms: 353.705079
+  type: 'test'
+  ...
+# Subtest: new campaign partial creation, capped game, invalid audit and interrupted teacher
+ok 9 - new campaign partial creation, capped game, invalid audit and interrupted teacher
+  ---
+  duration_ms: 89.875829
+  type: 'test'
+  ...
+# Subtest: real candidate evaluation creation, cap and resume
+ok 10 - real candidate evaluation creation, cap and resume
+  ---
+  duration_ms: 225.484533
+  type: 'test'
+  ...
+# Subtest: training shard and teacher tampering independently rejected by evaluation
+ok 11 - training shard and teacher tampering independently rejected by evaluation
+  ---
+  duration_ms: 28.915538
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8341.335183
+# start of coverage report
+# --------------------------------------------------------------
+# file          | line % | branch % | funcs % | uncovered lines
+# --------------------------------------------------------------
+# evaluate28.js | 100.00 |    95.56 |   84.62 | 
+# selfplay28.js | 100.00 |    97.65 |  100.00 | 
+# --------------------------------------------------------------
+# all files     | 100.00 |    96.92 |   92.59 | 
+# --------------------------------------------------------------
+# end of coverage report

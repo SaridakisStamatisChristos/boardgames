@@ -1,0 +1,8 @@
+{"games":2,"positions":75}
+1 {'samples': 90, 'mse': 1.0076345205307007, 'accuracy': 0.45555555555555555, 'fromAccuracy': 0.022222222222222223, 'toAccuracy': 0.011111111111111112, 'kindAccuracy': 0.7111111111111111, 'policyCrossEntropy': 8.710380911827087}
+{"wins":0,"losses":1,"draws":1,"capped":0,"promotion":{"accepted":false,"positive":0,"negative":1,"tied":0,"oneSidedPairedSignP":1,"score":0.25,"rule":"No caps, distinct symmetry-canonical openings, at least 12 non-tied opening pairs, score >= 55%, one-sided paired sign p <= 0.05","verifiedRecords":true}}
+ROUND 1 REJECTED
+{"games":2,"positions":99}
+1 {'samples': 93, 'mse': 0.563940167427063, 'accuracy': 0.48, 'fromAccuracy': 0.010752688172043012, 'toAccuracy': 0.021505376344086023, 'kindAccuracy': 0.8387096774193549, 'policyCrossEntropy': 8.648889422416687}
+{"wins":0,"losses":1,"draws":1,"capped":0,"promotion":{"accepted":false,"positive":0,"negative":1,"tied":0,"oneSidedPairedSignP":1,"score":0.25,"rule":"No caps, distinct symmetry-canonical openings, at least 12 non-tied opening pairs, score >= 55%, one-sided paired sign p <= 0.05","verifiedRecords":true}}
+ROUND 2 REJECTED

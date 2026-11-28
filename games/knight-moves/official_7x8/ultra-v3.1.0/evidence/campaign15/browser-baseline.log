@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/data/repair15/KnightMoves-Ultra-v3.0.15/test_campaign15_browser.py", line 26, in <module>
+    fail('worker.onmessage({data:{requestId:serial,type:"progress",data:{score:0.5,depth:1,nodes:1,elapsed:0,pv:[]}}})','Invalid AI response')
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/repair15/KnightMoves-Ultra-v3.0.15/test_campaign15_browser.py", line 17, in fail
+    page.evaluate(code);assert page.evaluate('paused && !worker && moves.length===0');assert expected in page.locator('#substatus').inner_text();page.click('#resume');assert page.evaluate('!!worker')
+                               ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

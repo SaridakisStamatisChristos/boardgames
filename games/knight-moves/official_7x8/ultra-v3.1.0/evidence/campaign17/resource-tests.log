@@ -1,0 +1,6 @@
+..
+----------------------------------------------------------------------
+Ran 2 tests in 1.077s
+
+OK
+{"limit_bytes": 2048, "standalone_bytes": 501927, "standalone_preserved": true, "python_model_preserved": true, "hardlink_source_preserved": true, "temp_files_after_failure": 0}

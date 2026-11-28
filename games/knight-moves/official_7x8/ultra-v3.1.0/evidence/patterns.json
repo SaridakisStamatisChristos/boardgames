@@ -1,0 +1,74 @@
+[
+  {
+    "name": "sphereProgress",
+    "winningMean": 0.17983767620674926,
+    "losingMean": -0.4540137446995175,
+    "difference": 0.6338514209062668
+  },
+  {
+    "name": "reachableProgress",
+    "winningMean": 0.22853481418197352,
+    "losingMean": -0.5720134522591022,
+    "difference": 0.8005482664410757
+  },
+  {
+    "name": "frontPiece",
+    "winningMean": -0.09326498647301723,
+    "losingMean": -0.23892381927182338,
+    "difference": 0.14565883279880615
+  },
+  {
+    "name": "totalProgress",
+    "winningMean": -0.4012530257724619,
+    "losingMean": -0.6734902763561924,
+    "difference": 0.2722372505837305
+  },
+  {
+    "name": "mobility",
+    "winningMean": 0.14580663534102237,
+    "losingMean": -0.6201199005702588,
+    "difference": 0.7659265359112811
+  },
+  {
+    "name": "links",
+    "winningMean": 0.12729602733874412,
+    "losingMean": 0.10308524638104986,
+    "difference": 0.02421078095769426
+  },
+  {
+    "name": "centrality",
+    "winningMean": 0.09668232948882244,
+    "losingMean": -0.0394794560608276,
+    "difference": 0.13616178554965003
+  },
+  {
+    "name": "receivers",
+    "winningMean": 0.04143528406663819,
+    "losingMean": -0.051761953501973976,
+    "difference": 0.09319723756861217
+  },
+  {
+    "name": "immediateThreat",
+    "winningMean": 0.044710237790118186,
+    "losingMean": -0.0538090364088317,
+    "difference": 0.09851927419894989
+  },
+  {
+    "name": "isolatedPieces",
+    "winningMean": -0.04542218425174427,
+    "losingMean": 0.04225764000584881,
+    "difference": -0.08767982425759308
+  },
+  {
+    "name": "goalRankPieces",
+    "winningMean": -0.061654563576819026,
+    "losingMean": 0.020617049276209973,
+    "difference": -0.082271612853029
+  },
+  {
+    "name": "backwardReceivers",
+    "winningMean": -0.07603588210166595,
+    "losingMean": -0.0849539406345957,
+    "difference": 0.008918058532929748
+  }
+]

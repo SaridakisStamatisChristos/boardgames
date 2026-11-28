@@ -1,0 +1,12 @@
+arbitrary-angle-pass KILLED
+ignore-enemy-blocker KILLED
+ignore-prior-root-repetition KILLED
+ignore-hard-node-limit KILLED
+wrong-terminal-mate-distance KILLED
+ignore-proof-extras KILLED
+missing-pns-frontier-is-loss KILLED
+opening-dedup-disabled KILLED
+wrong-tournament-opening-identity KILLED
+ignore-decision-trajectory KILLED
+ignore-model-digest KILLED
+ignore-timed-gate KILLED

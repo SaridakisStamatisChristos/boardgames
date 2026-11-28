@@ -1,0 +1,3 @@
+{'positions': 2975, 'searches': 321, 'mismatches': []}
+shipped certs 20 nodes 40
+{'new_certificates': 20, 'certificate_nodes': 1068, 'shortest_forced_win_distances': {'3': 17, '5': 3}, 'shipped_certificates': 20}

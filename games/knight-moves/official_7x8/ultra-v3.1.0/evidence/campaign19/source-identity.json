@@ -1,0 +1,15 @@
+{
+  "baseline": "KnightMoves-Ultra-v3.0.18.zip",
+  "changed": [
+    "KnightMoves.html",
+    "README.md",
+    "advanced.js",
+    "engine.js",
+    "native/build.sh",
+    "package.json",
+    "ultra.js",
+    "verify_release.sh"
+  ],
+  "missing": [],
+  "preserved_count": 1694
+}

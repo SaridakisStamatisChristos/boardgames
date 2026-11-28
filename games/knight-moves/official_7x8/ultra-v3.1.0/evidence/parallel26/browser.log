@@ -1,0 +1,4 @@
+PASS: 8 real parallel AI handoffs, both geometries and repetition settings, reused facade, offline
+PASS: pause cancels all workers and rejects stale replies
+PASS: short-budget serial fallback
+PASS: automatic repeated turns, no page errors or retained workers

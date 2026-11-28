@@ -37,6 +37,25 @@ const file=path.join(__dirname,"dist/capture-atlas.html"),html=fs.readFileSync(f
     await p.locator("#library").selectOption("census");assert.equal(await card(p),"4-000001");
     await p.locator("#jump").fill("380390");await p.locator("#go").click();assert.equal(await card(p),"4-380390");
     await p.locator("#analyze").click();await waitIdle(p);assert.match(await p.locator("#analysis").textContent(),/Winning sequences: [1-9]/);
+    // A real downloaded backup must transfer to a fresh browser context.
+    const downloadPromise=p.waitForEvent("download");await p.locator("#exportProgress").click();const download=await downloadPromise;
+    const backupBytes=fs.readFileSync(await download.path());assert.equal(download.suggestedFilename(),"capture-atlas-progress.json");
+    const fresh=await browser.newContext();
+    try{
+     const z=await fresh.newPage();await z.goto(url);
+     await play(z,["b4","c3","c3","c1","b1","c1"]);
+     await z.locator("#importProgress").setInputFiles({name:"progress.json",mimeType:"application/json",buffer:backupBytes});
+     await z.waitForFunction(()=>document.getElementById("backupStatus").textContent.includes("Imported 1 new clears"));
+     assert.equal(await count(z),"2 / 28000");
+     await z.locator("#importProgress").setInputFiles({name:"progress.json",mimeType:"application/json",buffer:backupBytes});
+     await z.waitForFunction(()=>document.getElementById("backupStatus").textContent.includes("Imported 0 new clears"));
+     const bad=JSON.parse(backupBytes.toString("utf8"));bad.king="invalid";
+     await z.locator("#importProgress").setInputFiles({name:"bad.json",mimeType:"application/json",buffer:Buffer.from(JSON.stringify(bad))});
+     await z.waitForFunction(()=>document.getElementById("backupStatus").textContent.includes("nothing imported"));
+     assert.equal(await count(z),"2 / 28000");
+     await z.waitForFunction(()=>document.getElementById("storage").textContent==="Progress saved.");
+     await z.reload();assert.equal(await count(z),"2 / 28000");
+    }finally{await fresh.close();}
     const layout=await p.evaluate(()=>({width:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
     assert(layout.scroll<=layout.width+1,"mobile horizontal overflow");
     assert.deepEqual(errors,[]);

@@ -18,6 +18,7 @@ const file=path.join(__dirname,"dist/capture-atlas.html"),html=fs.readFileSync(f
     const waitIdle=page=>page.waitForFunction(()=>document.getElementById("cancelWork").hidden);
     // Standalone file launch must allow manual play on all engines.
     await p.goto(pathToFileURL(file).href);
+    assert.equal(await p.evaluate(()=>globalThis.CaptureEngine.searchBackend||"reference"),process.env.CAPTURE_BACKEND||"reference");
     assert.equal(await card(p),"CA-0001");await play(p,["b4","c3","c3","c1","b1","c1"]);
     assert.match(await p.locator("#status").textContent(),/Solved!/);
     await p.locator("#restart").click();await p.locator("#hint").click();await waitIdle(p);

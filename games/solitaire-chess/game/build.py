@@ -60,7 +60,9 @@ def main():
     parser.add_argument("--output", type=Path, default=ROOT / "dist")
     parser.add_argument('--census', type=Path, help='Existing canonical four-piece CSV.gz; otherwise regenerate locally')
     parser.add_argument('--atlas-only', action='store_true', help='Skip census for a fast small build')
-    parser.add_argument('--bitboard', action='store_true', help='EXPERIMENTAL: use packed bitboard search backend')
+    backend = parser.add_mutually_exclusive_group()
+    backend.add_argument('--bitboard', action='store_true', help='Use packed bitboard search backend (default)')
+    backend.add_argument('--reference', action='store_true', help='Use the original string search backend for fallback and comparison')
     args = parser.parse_args()
     if args.atlas_only and args.census is not None:
         parser.error("--atlas-only and --census cannot be combined")
@@ -106,9 +108,11 @@ def main():
     payload = json.dumps(cards, separators=(",", ":"), ensure_ascii=True)
     template = (ROOT / "index.template.html").read_text(encoding="utf-8")
     engine = (ROOT / "engine.js").read_text(encoding="utf-8")
-    if args.bitboard:
+    if not args.reference:
         engine += "\n" + (ROOT / "experimental" / "bitboard.cjs").read_text(encoding="utf-8")
-        template = template.replace("offline edition", "offline edition · experimental bitboard")
+        template = template.replace("offline edition", "offline edition · bitboard")
+    else:
+        template = template.replace("offline edition", "offline edition · reference engine")
     for marker, value in (("/*ENGINE*/", engine),
                           ("/*UI*/", (ROOT / "ui.js").read_text(encoding="utf-8")),
                           ("/*PROGRESS*/", (ROOT / "progress.js").read_text(encoding="utf-8")),

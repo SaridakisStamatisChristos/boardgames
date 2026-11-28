@@ -140,6 +140,53 @@ def negative_controls():
         need(q==root and counts[q]==3,'live draw fixture')
     return dict(queenMirrorCounterexamplePlies=len(seq),liveDrawFixtures=2)
 
+def adaptive_queen_counterexample():
+    # These two traces are the leaves of a restricted-policy strategy tree.
+    # The independent checker regenerates all allowed defensive moves.
+    traces=[
+        [('block',1,16),('block',50,37),('block',16,31),('block',37,24),
+         ('block',31,46),('block',24,11),('block',46,55),('block',11,6),
+         ('block',2,15),('block',51,36),('pass',3,55)],
+        [('block',1,16),('block',54,39),('block',16,31),('block',39,24),
+         ('block',31,46),('block',24,9),('block',2,15),('block',53,40),
+         ('block',46,55),('block',9,0),('pass',3,55)]
+    ]
+    def move_id(m): return m['kind'],m['from'],m['to']
+    def symmetric(q):
+        b,balls,t,g=q
+        return t==0 and any(set(map(f,b[0]))==set(b[1]) and f(balls[0])==balls[1]
+                            for f in (reflect,lambda x:55-x))
+    nodes=edges=defensive_nodes=leaves=0
+    def visit(q,paths,history,depth):
+        nonlocal nodes,edges,defensive_nodes,leaves
+        nodes+=1
+        if goal(0,q[1][0]):
+            need(all(not p for p in paths) and depth==11,'wrong goal or length')
+            leaves+=1
+            return
+        need(not goal(1,q[1][1]) and history[q]<3 and depth<11,'defender win, draw or cutoff')
+        legal={move_id(m):step(q,m) for m in moves(q)}
+        groups={}
+        for p in paths:
+            need(bool(p),'unfinished strategy')
+            groups.setdefault(p[0],[]).append(p[1:])
+        if q[2]==0:
+            need(symmetric(q) and len(groups)==1 and set(groups)<=set(legal),'invalid first-player witness')
+        else:
+            defensive_nodes+=1
+            # A terminal black win is always allowed, even if not symmetric.
+            allowed={m for m,z in legal.items() if goal(1,z[1][1]) or symmetric(z)}
+            need(bool(allowed) and set(groups)==allowed,'incomplete restricted defensive replies')
+        for m,ps in groups.items():
+            z=legal[m];next_history=history.copy();next_history[z]+=1;edges+=1
+            visit(z,ps,next_history,depth+1)
+    root=initial('queen',0)
+    visit(root,traces,Counter({root:1}),0)
+    need(leaves==2,'missing adaptive strategy leaf')
+    return dict(adaptiveQueenPolicyRefuted=True,adaptiveProofNodes=nodes,
+                adaptiveProofEdges=edges,adaptiveDefensiveNodes=defensive_nodes,
+                adaptiveQueenWinPlies=11,adaptiveProofLeaves=leaves)
+
 if __name__=='__main__':
     print(json.dumps(dict(mobilityPlacements=mobility(),**lemmas(),**board_regressions(),
-                          **negative_controls()),sort_keys=True))
+                          **negative_controls(),**adaptive_queen_counterexample()),sort_keys=True))

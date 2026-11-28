@@ -30,7 +30,14 @@ function campaign(engine,progress,verify){
  ["progress","drop-idempotence","if(data[byte]&mask)return false;",""],
  ["progress","wrong-census-count","else census++;","else atlas++;"],
  ["progress","discard-merge","&~data[j]","&0"],
- ["progress","accept-out-of-range","n<=380390","n<=380391"]
+ ["progress","accept-out-of-range","n<=380390","n<=380391"],
+ ["engine","unsafe-solver-budget","!Number.isSafeInteger(budget)","!Number.isInteger(budget)"],
+ ["engine","unbounded-generator-retries","||attempts>10000",""],
+ ["engine","wrong-replay-mover",'if(b[a]!==match[1])throw Error("Wrong moving piece");',''],
+ ["engine","incomplete-replay-accepted",'if(count(b)!==1)throw Error("Incomplete solution");',''],
+ ["engine","reject-terminal-empty-replay",'if(count(b)===1&&sequence.trim()==="")return b;',''],
+ ["progress","accept-invalid-hex","||!/^[0-9a-f]+$/.test(s)",""],
+ ["progress","accept-padding-bits","||i>=N",""]
  ];
  const load=s=>{const m={exports:{}};new Function("module",s)(m);return m.exports;};
  const baseline=verify(load(engine),load(progress));
@@ -49,7 +56,7 @@ function campaign(engine,progress,verify){
 if(typeof module==="object")module.exports=campaign;
 if(typeof require==="function"&&require.main===module){
  const fs=require("node:fs"),path=require("node:path"),read=p=>fs.readFileSync(path.join(__dirname,p),"utf8");
- const r=campaign(read("engine.js"),read("progress.js"),require("./property-suite.cjs"));
+ const r=campaign(read("engine.js"),read("progress.js"),(E,P)=>{const stats=require("./property-suite.cjs")(E,P);require("./boundary-test.cjs")(E,P);return stats;});
  console.log(JSON.stringify(r,null,2));
  if(r.killed!==r.total)process.exitCode=1;
 }

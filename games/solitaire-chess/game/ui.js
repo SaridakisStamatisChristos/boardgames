@@ -70,6 +70,38 @@ globalThis.addEventListener("storage",e=>{
   if(cleared[k].encode()!==e.newValue)persist(k);
  }
 });
+// Export the session union (including unsaved clears). Import is monotonic,
+// validates both modes before changing either, and uses the ordinary save path.
+$("exportProgress").onclick=()=>{
+ let url,link;
+ try{
+  for(const k of Object.keys(cleared)){
+   try{if(cleared[k].merge(localStorage.getItem(key(k))))renderClears();}catch{}
+  }
+  const payload=P.exportBackup(cleared.classic.encode(),cleared.king.encode());
+  url=URL.createObjectURL(new Blob([payload],{type:"application/json"}));
+  link=document.createElement("a");link.href=url;link.download="capture-atlas-progress.json";document.body.append(link);link.click();
+  $("backupStatus").textContent="Progress backup prepared.";
+ }catch{$("backupStatus").textContent="Could not export progress.";}
+ finally{if(link)link.remove();if(url)setTimeout(()=>URL.revokeObjectURL(url),1000);}
+};
+$("importProgress").onchange=async()=>{
+ const input=$("importProgress"),file=input.files?.[0];input.value="";
+ if(!file)return;
+ try{
+  if(file.size>P.maxBackupBytes)throw Error("Oversized backup");
+  const backup=P.readBackup(await file.text());
+  let added=0;
+  for(const k of Object.keys(cleared)){
+   const before=cleared[k].count("atlas")+cleared[k].count("census");
+   const changed=cleared[k].merge(backup[k]);
+   added+=cleared[k].count("atlas")+cleared[k].count("census")-before;
+   if(changed||dirty.has(k))persist(k);
+  }
+  renderClears();
+  $("backupStatus").textContent="Imported "+added+" new clears; existing progress preserved.";
+ }catch{$("backupStatus").textContent="Invalid or incompatible progress backup; nothing imported.";}
+};
 let task=null;
 function cancelTask(){
  if(!task)return;

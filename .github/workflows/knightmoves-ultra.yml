@@ -68,3 +68,14 @@ jobs:
           name: knightmoves-external40-summary
           path: ${{ runner.temp }}/knightmoves-external40/summary.json
           if-no-files-found: warn
+      - name: Disk retrograde proofs and crash recovery
+        run: node --test test_retrograde40.js
+      - name: Disk retrograde scaling and independent certificate audit
+        run: node campaign_retrograde40.js "$RUNNER_TEMP/knightmoves-retrograde40"
+      - name: Preserve retrograde campaign evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: knightmoves-retrograde40-summary
+          path: ${{ runner.temp }}/knightmoves-retrograde40/summary.json
+          if-no-files-found: warn

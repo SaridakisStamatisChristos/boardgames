@@ -1,17 +1,74 @@
-# Quixo Ultra v1.0.5 — Browser controller hardening
+# Quixo Ultra — Offline game and verified engines
 
-## Current release
+## Current verification baseline (v1.0.5 lineage)
+
+Open `Quixo-Ultra.html` in a browser to play offline. The project includes local play, an AI opponent, 132 verified Academy puzzles, position analysis Studio, and Tournament Lab. The standalone HTML is generated from the source with `python build.py`; verify exact reconstruction using `python build.py --check`.
+
+The current production bundle retains its existing version identifier. This documentation refresh does not create a new tag or change production source.
+
+### Verified evidence
+
+The complete [CI run 46175861581](https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/46175861581), at head `d6efac98309658cc188d51f6f6cb12a5ae31967e`, passed all 13 jobs.
+
+| Gate | Verified result |
+| --- | --- |
+| Core Node tests | 124/124 on Linux and Windows |
+| Core coverage | 100% lines/functions; 98.30% branches |
+| Integrated browser protocol | 99/99 scenarios |
+| Curated UI mutants | 32/32 detected |
+| Strict UI AST sample | 12/12 detected |
+| Double-fault tests | 2/2 detected |
+| Full fixed UI AST inventory | 835/844 detected (98.93% raw), nine survivors, zero other outcomes |
+| Prior-detection regression | Zero lost detections |
+| Finite equivalence-support lemmas | 262,303 checks passed |
+| Native browser matrix | Chromium, Firefox and WebKit passed |
+| Memory checks | Renderer heap and Linux process-tree PSS bounded checks passed |
+
+The nine surviving UI mutations are individually documented analytical equivalence candidates in [the round-5 review](repair-ui-verification-round5.md), not automatically excluded or machine-certified whole-program equivalences. The raw mutation score includes all 844 candidates. The verified historical status ledger `evidence/ui-inventory-round5-baseline.json` retains all 844 IDs and all nine survivors. The full-campaign regression gate protects the 835 detected IDs against regression on the identical source, bundle and mutation generator.
+
+The original 838-candidate core mutation campaign is separate: 811 detected, 27 historically analytically classified equivalent. `verify_inherited_mutation.py` validates that archived evidence and the unchanged measured current core modules; it is not a new execution of the 838 mutants on the current UI bundle. Bounded memory and browser tests do not establish unlimited leak freedom or universal correctness.
+
+### Verification commands
+
+Use Node 22.16.0, TypeScript 5.8.3, Python 3.13 and Playwright 1.57.0. Install the required browser executables on a supported platform. Browser CI uses Ubuntu 24.04; core CI also runs Windows.
+
+```sh
+python build.py --check
+python verify_release.py --mutations
+python verify_inherited_mutation.py
+python bounded_process_test.py
+python browser_regression.py
+python ui_edge_context_test.py
+python ui_protocol_test.py --output evidence/ui-protocol-final.json
+python ui_double_fault.py
+python ui_mutation.py
+python ui_ast_snapshot_test.py
+python ui_ast_regression_test.py
+node ui_equivalence_lemmas.js
+python ui_ast_mutation.py --per-file 4 --strict
+python browser_heap_test.py
+python browser_process_test.py
+```
+
+The full UI AST campaign is opt-in via the `quixo-full-ui-ast` pull request label or workflow dispatch input `full_ui_ast=true`. Each of eight shards can also be executed with `python ui_ast_mutation.py --all --shard 0/8 --output evidence/ui-inventory-0.json` (replace the shard index for shards 1–7). CI reconciles every ID and compares it against the source-bound baseline. The native browser matrix can be enforced with `QUIXO_REQUIRE_ALL_BROWSERS=1` when running `python browser_matrix_test.py`.
+
+Read [round 4](repair-ui-verification-round4.md) and [round 5](repair-ui-verification-round5.md) for the latest detailed test and evidence scopes. The verified baseline above is tied to the cited CI head; any successor commit needs its own checks.
+
+## Historical development notes (v1.0.5 before extended UI verification)
+
+The following original release notes are preserved as historical evidence, not current gate status.
+
 
 Five regression-reproduced defects were repaired in the Studio and Tournament controllers: false proof metadata, wrong color-pair progress order, silent-worker indefinite pending, inconsistent timing metrics, and an empty final game list when the worker emitted a valid result without progress. Additional validation rejects over-budget tactical results. The tournament watchdog now cancels after five minutes without a completed-game progress event (including a tactics run with no intermediate events); it renews on valid progress and is cleared on cancellation/completion. Long legitimate searches may need smaller batches. The final tournament game list is rebuilt from the validated report. All eight computational/visual modules and the puzzle dataset are unchanged.
 
-### Evidence
+### Historical evidence
 - 124/124 core Node tests passed; all eight individual branch coverage gates passed; aggregate 98.30% branch, 100% line/function coverage. `evidence/v105-core.log` contains the first invocation, whose historical mutation gate then failed correctly on changed controller hashes.
 - 12/12 deterministic browser protocol scenarios passed on the final build (`evidence/ui-protocol-final.json`). All nine prior Chromium suites passed before the final list repair (`evidence/v105-browser.log`); four relevant suites were rerun successfully after the repair (`evidence/v105-final-targeted-browser.log`).
 - 27/30 curated controller mutants detected by explicit assertions; three survive, all involving overlapping closed/epoch guards. Both separate double-guard fault injections were detected. This demonstrates redundancy in the exercised scenarios, not a proof of equivalence or complete controller mutation coverage.
 - Prior 838-candidate historical evidence was validated in an isolated snapshot using the original pinned controller inputs (`verify_inherited_mutation.py`). The original gate and hashes were not edited. This does not constitute a fresh 838-mutant execution on the revised application.
 - Linux process tree test passed; Windows execution unavailable. Chromium gameplay smoke passed; actual file/HTTP navigation remains blocked by administrator policy. Firefox/WebKit executables unavailable. Matrix evidence: `evidence/v105-matrix.log` (before final UI repair). Native storage and cross-browser certification remain open.
 
-### Verification commands
+### Historical verification commands
 `python verify_v105.py --browser --ui-mutations` runs current core, historical provenance, protocol, double-fault and browser checks. `python browser_matrix_test.py` reports individual platform statuses; use `QUIXO_REQUIRE_ALL_BROWSERS=1` to enforce strict matrix success. Install Playwright browsers on a supported local machine first. The historical `--expanded-closure` flag by itself is expected to reject the changed current controllers; use `verify_inherited_mutation.py` for that historical evidence.
 
 ## Historical development notes (v1.0.4 and earlier)

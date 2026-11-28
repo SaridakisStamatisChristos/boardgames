@@ -72,6 +72,8 @@ jobs:
       - run: python -m playwright install --with-deps chromium
       - run: python build.py --check
       - run: python browser_regression.py
+      - run: node ui_equivalence_lemmas.js
+      - run: python ui_edge_context_test.py
       - run: python ui_protocol_test.py --output evidence/ui-protocol-final.json
       - run: python ui_double_fault.py
       - run: python ui_mutation.py
@@ -155,13 +157,20 @@ jobs:
     name: Full UI AST inventory reconciliation and prior-detection regression
     needs: ui-ast-inventory
     if: ${{ needs.ui-ast-inventory.result == 'success' }}
-    runs-on: ubuntu-24.04
+    # Reconciliation is pure Python; it does not require the pinned browser image.
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
       - uses: actions/download-artifact@v4
         with:
           pattern: quixo-ui-inventory-*
           path: inventory
+      - name: List downloaded shard reports for failure diagnosis
+        run: python -c "from pathlib import Path; print('\n'.join(str(p) for p in sorted(Path('inventory').rglob('ui-inventory-*.json'))))"
       - name: Reconcile all eight shards without crediting survivors or timeouts
         run: |
           python - <<'PY'
@@ -188,7 +197,7 @@ jobs:
           print(json.dumps({'total': len(rows), 'counts': counts}, indent=2))
           PY
       - name: Reject lost prior detections on the identical mutation inventory
-        run: python Quixo-Ultra/ui_ast_regression.py Quixo-Ultra/evidence/ui-inventory-round2-baseline.json ui-inventory-summary.json --output ui-regression-summary.json
+        run: python Quixo-Ultra/ui_ast_regression.py Quixo-Ultra/evidence/ui-inventory-round5-baseline.json ui-inventory-summary.json --output ui-regression-summary.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:

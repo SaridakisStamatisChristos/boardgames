@@ -3,6 +3,7 @@ import argparse,json
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 from browser_support import launch
+from ui_boundary_test import exercise_boundaries
 ROOT=Path(__file__).resolve().parent
 JS=r'''async () => {
  const $=id=>document.getElementById(id), click=id=>$(id).click(), change=(id,v)=>{$(id).value=String(v);$(id).dispatchEvent(new Event('change'));}, check=(v,m)=>{if(!v)throw Error('ASSERT: '+m)};
@@ -101,6 +102,7 @@ def exercise(page,html):
     errors=[];page.on('pageerror',lambda e: errors.append(str(e)));page.set_content(html,timeout=5000)
     rows=page.evaluate(JS)
     if errors:rows.append({'name':'uncaught page exceptions','status':'FAIL','error':str(errors)})
+    rows.extend(exercise_boundaries(page.context,html))
     return rows
 if __name__=='__main__':
     ap=argparse.ArgumentParser();ap.add_argument('--html',type=Path,default=ROOT/'Quixo-Ultra.html');ap.add_argument('--output',type=Path);a=ap.parse_args()

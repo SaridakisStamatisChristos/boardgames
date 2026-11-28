@@ -5,6 +5,11 @@ on:
     paths:
       - 'games/solitaire-chess/game/experimental/**'
       - '.github/workflows/capture-atlas-bitboard.yml'
+  pull_request:
+    branches: ['feature/capture-atlas-game-v1']
+    paths:
+      - 'games/solitaire-chess/game/experimental/**'
+      - '.github/workflows/capture-atlas-bitboard.yml'
   workflow_dispatch:
 permissions:
   contents: read

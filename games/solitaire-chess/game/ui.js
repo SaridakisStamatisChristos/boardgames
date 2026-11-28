@@ -98,9 +98,12 @@ function verifyWitness(start,line,rule){
 }
 function verifyAnalysis(a){
  if(!a||typeof a.complete!=="boolean"||!Number.isInteger(a.visited)||a.visited<1||a.visited>50000||a.legalFirst!==E.moves(board(),keep).length)throw Error("Invalid analysis result");
- if(!a.complete)return;
+ if(!a.complete){if(a.visited!==50000)throw Error("Invalid incomplete analysis result");return;}
  if(typeof a.solutions!=="string"||!/^\d{1,40}$/.test(a.solutions)||typeof a.terminalPaths!=="string"||!/^\d{1,40}$/.test(a.terminalPaths)||BigInt(a.solutions)>BigInt(a.terminalPaths)||BigInt(a.terminalPaths)<1n||!Number.isInteger(a.winningFirst)||a.winningFirst<0||a.winningFirst>a.legalFirst||!Number.isFinite(a.randomWinProbability)||a.randomWinProbability<0||a.randomWinProbability>1+1e-12||!["Unsolvable","Forgiving","Moderate","Demanding","Severe"].includes(a.difficulty))throw Error("Invalid analysis result");
- if((BigInt(a.solutions)===0n)!==(a.randomWinProbability===0)|| (BigInt(a.solutions)===0n)!==(a.difficulty==="Unsolvable"))throw Error("Inconsistent analysis result");
+ const wins=BigInt(a.solutions),leaves=BigInt(a.terminalPaths),p=a.randomWinProbability;
+ const expected=wins===0n?"Unsolvable":p>=0.5?"Forgiving":p>=0.1?"Moderate":p>=0.01?"Demanding":"Severe";
+ if((wins===0n)!==(p===0)||a.difficulty!==expected||(a.legalFirst>0&&(wins===0n)!==(a.winningFirst===0))||BigInt(a.winningFirst)>wins||(wins===leaves&&Math.abs(p-1)>1e-12))throw Error("Inconsistent analysis result");
+ if(a.legalFirst===0&&(a.visited!==1||leaves!==1n||wins!==(E.count(board())===1?1n:0n)))throw Error("Invalid terminal analysis result");
 }
 function pool(){const tier=Number($("tier").value);return library==="atlas"?cards.map((c,i)=>i).filter(i=>!tier||cards[i].n===tier):Array.from({length:size()},(_,i)=>i);}
 function switchLibrary(next){

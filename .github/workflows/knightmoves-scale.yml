@@ -1,0 +1,69 @@
+name: KnightMoves Ultra — certified scale campaign
+on:
+  pull_request:
+    paths:
+      - 'games/knight-moves/official_7x8/ultra-v3.1.0/**'
+      - '.github/workflows/knightmoves-scale.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'games/knight-moves/official_7x8/ultra-v3.1.0/**'
+      - '.github/workflows/knightmoves-scale.yml'
+  workflow_dispatch:
+    inputs:
+      preset:
+        description: Campaign resource budget
+        type: choice
+        options: [ci, extended]
+        default: ci
+permissions:
+  contents: read
+jobs:
+  campaign:
+    name: Certified campaign (${{ matrix.geometry }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        geometry: [queen, straight]
+    defaults:
+      run:
+        working-directory: games/knight-moves/official_7x8/ultra-v3.1.0
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Campaign ledger, restart and corruption regressions
+        if: matrix.geometry == 'queen'
+        run: python -m unittest -v test_certified_campaign40
+      - name: Certified solving with explicit checkpoint and independent audit
+        env:
+          GEOMETRY: ${{ matrix.geometry }}
+          PRESET: ${{ inputs.preset || 'ci' }}
+        run: |
+          python certified_campaign40.py "$RUNNER_TEMP/knightmoves-scale" --geometry "$GEOMETRY" --preset "$PRESET" --max-cases 1
+          python certified_campaign40.py "$RUNNER_TEMP/knightmoves-scale" --geometry "$GEOMETRY" --preset "$PRESET"
+      - name: Verify completed campaign and retained evidence
+        run: |
+          python certified_campaign40.py "$RUNNER_TEMP/knightmoves-scale" --verify
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          s=json.loads((Path(os.environ['RUNNER_TEMP'])/'knightmoves-scale'/'summary.json').read_text())
+          assert s['planned']==s['completed']
+          assert s['board'] and s['live'] and s['liveCertified']>0
+          print(json.dumps(s,sort_keys=True))
+          PY
+      - name: Preserve complete certified campaign evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: knightmoves-scale-${{ matrix.geometry }}
+          path: ${{ runner.temp }}/knightmoves-scale/
+          if-no-files-found: warn
+          retention-days: 30

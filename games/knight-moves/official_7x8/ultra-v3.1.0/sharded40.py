@@ -98,7 +98,7 @@ def initialize(graph,root,s):
     require(0<=s<n and digest(graph)==cfg['graph'],'shard or graph mismatch')
     target=shard_path(root,s)
     if target.exists():
-        with closing(connect(target,True)) as db:
+        with closing(connect(target)) as db:
             require(db.execute('SELECT provenance FROM checkpoint').fetchone()==(canonical([cfg,s]),),'shard provenance mismatch')
         return
     fd,tmp=tempfile.mkstemp(dir=root,prefix='.shard-')
@@ -239,7 +239,7 @@ def status(root):
     rounds=[]
     counts=dict(win=0,loss=0,unknown=0,draw=0)
     for s in range(cfg['shards']):
-        with closing(connect(shard_path(root,s),True)) as db:
+        with closing(connect(shard_path(root,s))) as db:
             prov,r=db.execute('SELECT * FROM checkpoint').fetchone()
             require(prov==canonical([cfg,s]),'shard provenance mismatch')
             rounds.append(r)
@@ -276,6 +276,23 @@ def run(graph,root,shards,max_rounds=1000,workers=None,max_pages=262144,max_bund
     return status(root)
 
 def main():
+    # Individual operations permit manual file transfer between isolated workers.
+    if len(sys.argv)>1 and sys.argv[1] in ('prepare','init','emit','apply','status'):
+        op=sys.argv[1]
+        a=sys.argv[2:]
+        if op=='prepare' and len(a)==3:
+            print(canonical(prepare(a[0],a[1],int(a[2]))))
+        elif op=='init' and len(a)==3:
+            initialize(a[0],a[1],int(a[2]))
+        elif op=='emit' and len(a)==3:
+            print(canonical(emit(a[0],int(a[1]),int(a[2]))))
+        elif op=='apply' and len(a)==3:
+            apply(a[0],int(a[1]),int(a[2]))
+        elif op=='status' and len(a)==1:
+            print(canonical(status(a[0])))
+        else:
+            raise ValueError('invalid worker command')
+        return
     parser=argparse.ArgumentParser()
     parser.add_argument('graph')
     parser.add_argument('root')
@@ -285,7 +302,13 @@ def main():
     parser.add_argument('--max-pages',type=int,default=262144)
     parser.add_argument('--max-bundle-bytes',type=int,default=268435456)
     args=parser.parse_args()
-    print(canonical(run(args.graph,args.root,args.shards,args.rounds,args.workers,args.max_pages,args.max_bundle_bytes)))
+    result=run(args.graph,args.root,args.shards,args.rounds,args.workers,args.max_pages,args.max_bundle_bytes)
+    if result['done']:
+        from audit_sharded40 import audit
+        verified=audit(args.graph,args.root)
+        require(all(verified[k]==v for k,v in result.items()),'independent audit mismatch')
+        result=verified
+    print(canonical(result))
 
 if __name__=='__main__':
     main()

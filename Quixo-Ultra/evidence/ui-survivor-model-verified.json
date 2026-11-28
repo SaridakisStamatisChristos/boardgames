@@ -1,0 +1,118 @@
+{
+  "scope": "Archived exact JSON output from source-bound model and native Chromium differential CI, not a new execution or adjusted mutation score.",
+  "run_id": 46185241943,
+  "job_id": 141103566065,
+  "head_sha": "6064169b0c6ffb3d6af894508f4f37052928f8e9",
+  "merge_sha": "8b6b25fc2c8bc6ae435e788bde8d104923cb7425",
+  "model": {
+    "startupReads": [
+      false,
+      false
+    ],
+    "puzzle": {
+      "states": 52,
+      "transitions": 988,
+      "guardVisits": 24
+    },
+    "studio": {
+      "states": 54,
+      "transitions": 2106,
+      "predicateChecks": 316
+    },
+    "navigation": {
+      "checks": 9,
+      "traceWitness": {
+        "start": "studio",
+        "to": "game",
+        "original": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "mutated": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      }
+    },
+    "scope": "finite abstract event-transition product, not whole-JavaScript equivalence"
+  },
+  "browser": {
+    "scope": "selected differential browser traces, not mutation kills or whole-program proofs",
+    "results": [
+      {
+        "id": "app-70",
+        "equal_event_boundary_snapshots": 3
+      },
+      {
+        "id": "app-78",
+        "equal_event_boundary_snapshots": 22
+      },
+      {
+        "id": "studio-ui-209",
+        "equal_event_boundary_snapshots": 9
+      },
+      {
+        "id": "studio-ui-10",
+        "equal_event_boundary_snapshots": 9,
+        "dom_trace_counterexamples": [
+          {
+            "original": {
+              "from": "Studio",
+              "to": "Game",
+              "oldValues": [
+                ""
+              ]
+            },
+            "mutant": {
+              "from": "Studio",
+              "to": "Game",
+              "oldValues": [
+                "",
+                ""
+              ]
+            }
+          },
+          {
+            "original": {
+              "from": "Studio",
+              "to": "Tournament",
+              "oldValues": [
+                "",
+                null
+              ]
+            },
+            "mutant": {
+              "from": "Studio",
+              "to": "Tournament",
+              "oldValues": [
+                "",
+                ""
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "raw_inventory": {
+    "run_id": 46180433755,
+    "head_sha": "64ad2cffd15e25e81a5f06afbf7cad5a28f6cd07",
+    "detected": 835,
+    "survived": 9,
+    "total": 844,
+    "lost": 0
+  },
+  "bundle_sha256": "e4cec5a305dede2a67c528599f8792ac96ac1840fee97b9c3b35af9ad71725f1"
+}

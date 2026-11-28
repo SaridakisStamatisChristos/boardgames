@@ -1,0 +1,14 @@
+{
+  "file": "advanced.js",
+  "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+  "population": 370,
+  "counts": {
+    "survived": 184,
+    "killed": 147,
+    "timeout": 38,
+    "invalid-mutant": 1
+  },
+  "baseline": {
+    "result": "survived"
+  }
+}

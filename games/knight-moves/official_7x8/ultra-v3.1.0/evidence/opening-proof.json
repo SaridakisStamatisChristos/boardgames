@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "rule": "no repetition adjudication",
+  "state": {
+    "blocks": [
+      [
+        3,
+        5,
+        17,
+        29,
+        32
+      ],
+      [
+        1,
+        50,
+        52,
+        53,
+        54
+      ]
+    ],
+    "balls": [
+      3,
+      52
+    ],
+    "turn": 1,
+    "geometry": "queen"
+  },
+  "depth": 5,
+  "result": "unknown",
+  "visited": 10000,
+  "cutoff": true,
+  "entries": {}
+}

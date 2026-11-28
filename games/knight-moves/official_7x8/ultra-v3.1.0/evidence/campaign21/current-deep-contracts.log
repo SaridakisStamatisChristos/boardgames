@@ -1,0 +1,7 @@
+
+> knight-moves-ultra@3.0.20 test:deep
+> node test_campaign19_deep_contracts.js && node test_campaign19_validation.js && node test_campaign20_contracts.js
+
+all three deep contract lanes passed
+validation oracle passed 693 2337
+campaign20 contracts passed

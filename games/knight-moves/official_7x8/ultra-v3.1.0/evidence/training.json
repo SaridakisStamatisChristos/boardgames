@@ -1,0 +1,16 @@
+{
+  "trainGames": 288,
+  "testGames": 96,
+  "train": {
+    "samples": 11432,
+    "mse": 0.7694462615856353,
+    "heuristicMSE": 0.8325322833429187,
+    "decisiveAccuracy": 0.6358194774346794
+  },
+  "test": {
+    "samples": 3746,
+    "mse": 0.8366055627780342,
+    "heuristicMSE": 0.8335985050614222,
+    "decisiveAccuracy": 0.5945459994006592
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "certificates": 40,
+  "graphs": 40,
+  "states": 1108,
+  "probes": 1108,
+  "checkedEdges": 10527,
+  "rankMismatches": 0
+}

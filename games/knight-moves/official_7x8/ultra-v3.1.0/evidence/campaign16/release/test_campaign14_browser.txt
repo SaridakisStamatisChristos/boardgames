@@ -1,0 +1,1 @@
+PASS: terminal scoring, repetition, undo, review, pondering/hints, missing identity, stale events, worker cleanup exceptions, failed apply, telemetry, and saved-match defaults.

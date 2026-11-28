@@ -1,0 +1,1 @@
+PASS: default native; real certified browser worker, legal proof move, fallback and turn handoff; zero page errors

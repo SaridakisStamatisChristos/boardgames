@@ -1,0 +1,2 @@
+ultra=0
+legacy=0

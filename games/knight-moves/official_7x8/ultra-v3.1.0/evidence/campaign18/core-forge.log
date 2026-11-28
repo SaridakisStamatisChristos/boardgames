@@ -1,0 +1,8 @@
+advanced.js 50 / 370 { survived: 3, killed: 43, timeout: 3, 'invalid-mutant': 1 }
+advanced.js 100 / 370 { survived: 14, killed: 79, timeout: 6, 'invalid-mutant': 1 }
+advanced.js 150 / 370 { survived: 47, killed: 93, timeout: 9, 'invalid-mutant': 1 }
+advanced.js 200 / 370 { survived: 83, killed: 105, timeout: 11, 'invalid-mutant': 1 }
+advanced.js 250 / 370 { survived: 118, killed: 111, timeout: 20, 'invalid-mutant': 1 }
+advanced.js 300 / 370 { survived: 141, killed: 126, timeout: 32, 'invalid-mutant': 1 }
+advanced.js 350 / 370 { survived: 169, killed: 144, timeout: 36, 'invalid-mutant': 1 }
+advanced.js { survived: 184, killed: 147, timeout: 38, 'invalid-mutant': 1 }

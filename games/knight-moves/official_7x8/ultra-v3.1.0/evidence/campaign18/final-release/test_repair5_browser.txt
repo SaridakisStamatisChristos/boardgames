@@ -1,0 +1,1 @@
+PASS: cached worker reuse; stale done/error rejected even when legal; current reply accepted; missing request identity fails safely.

@@ -1,0 +1,13 @@
+{
+  "file": "ultra.js",
+  "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+  "population": 326,
+  "counts": {
+    "survived": 42,
+    "killed": 127,
+    "timeout": 157
+  },
+  "baseline": {
+    "result": "survived"
+  }
+}

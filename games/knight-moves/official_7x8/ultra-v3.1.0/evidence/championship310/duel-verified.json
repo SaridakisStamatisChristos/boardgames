@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "manifestDigest": "63544e5295291f7cb71ebfe4dfda3e1138b45f8092424a7f75cf80e7e150144b",
+  "complete": true,
+  "completedPairs": 16,
+  "totalPairs": 16,
+  "matches": [
+    {
+      "candidate": "certified",
+      "baseline": "native",
+      "pairs": 16,
+      "expectedPairs": 16,
+      "complete": true,
+      "games": 32,
+      "wins": 13,
+      "losses": 19,
+      "draws": 0,
+      "caps": 0,
+      "score": 0.40625,
+      "eloDifference": -65.92409945839687,
+      "eloBoundary": null,
+      "positive": 1,
+      "negative": 4,
+      "tied": 11,
+      "oneSidedPairedSignP": 0.9687499999999998,
+      "pairedScore95Hoeffding": [
+        0.06672462106484511,
+        0.7457753789351549
+      ],
+      "overruns": 0,
+      "decisions": 1149,
+      "search": [
+        {
+          "decisions": 573,
+          "meanMs": 12.343794392670175,
+          "meanNodes": 50995.57766143107,
+          "meanDepth": 5.2408376963350785
+        },
+        {
+          "decisions": 576,
+          "meanMs": 13.076702562499998,
+          "meanNodes": 54282.661458333336,
+          "meanDepth": 5.279513888888889
+        }
+      ],
+      "promotion": false
+    }
+  ],
+  "standings": [
+    {
+      "engine": "certified",
+      "wins": 13,
+      "losses": 19,
+      "draws": 0,
+      "caps": 0,
+      "score": 0.40625
+    },
+    {
+      "engine": "native",
+      "wins": 19,
+      "losses": 13,
+      "draws": 0,
+      "caps": 0,
+      "score": 0.59375
+    }
+  ]
+}

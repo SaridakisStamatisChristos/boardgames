@@ -1,0 +1,12 @@
+'use strict';
+// Independent layer-by-layer fixed-point oracle for the supplied graph. Deliberately
+// does not use a parent queue or propagate labels in the implementation's order.
+const A=require('node:assert/strict'),E=require('./engine'),S=require('./solve'),fs=require('node:fs');
+const parse=k=>{let [g,t,b,a,c]=k.split(':');return E.state([a.split(',').map(Number),c.split(',').map(Number)],b.split(',').map(Number),+t,g);};
+let certs=require('./independent-campaign13/tactical-certificates.json').map(c=>c.cert||c.certificate||c);let extra=require('./evidence/ultra-puzzle-proofs.json');if(Array.isArray(extra))certs.push(...extra.map(c=>c.cert||c.certificate||c).filter(c=>c.entries&&c.state));
+let results={certificates:0,graphs:0,states:0,probes:0,checkedEdges:0,rankMismatches:0};
+function check(c){A(S.verify(c));const entries={};for(const [k,v] of Object.entries(c.entries)){const key=k.split('@')[0];if(entries[key])A.equal(entries[key],v.value);entries[key]=v.value;}
+ const states=new Map(Object.keys(entries).map(k=>[k,parse(k)])),edges=new Map(),values=new Map();for(const [k,s] of states){let o=E.outcome(s);edges.set(k,E.legal(s).map(m=>E.key(E.apply(s,m))));if(o)values.set(k,{value:o.winner===s.turn?'win':'loss',distance:0});}
+ for(let layer=1;layer<=states.size;layer++){let next=[];for(const [k,ks] of edges){if(values.has(k))continue;let children=ks.map(x=>values.get(x));let losing=children.filter(x=>x?.value==='loss');if(losing.length)next.push([k,{value:'win',distance:1+Math.min(...losing.map(x=>x.distance))}]);else if(children.length&&children.every(x=>x?.value==='win'))next.push([k,{value:'loss',distance:1+Math.max(...children.map(x=>x.distance))}]);}if(!next.length)break;for(const [k,v] of next)values.set(k,v);}
+ let table={version:1,rule:'no repetition adjudication',entries,closed:false};let probes=[...states.keys()];for(const k of probes){let expected=values.get(k),q=states.get(k),r=S.probe(q,table);A(expected);A.equal(r.value,expected.value);A.equal(r.distance,expected.distance);if(r.move){let child=values.get(E.key(E.apply(q,r.move)));A(child);A.equal(child.distance+1,r.distance);A.notEqual(child.value,r.value);}else A.equal(r.distance,0);for(const x of r.children){const v=values.get(E.key(E.apply(q,x.move)));A.equal(x.child,v?.value??'unknown');A.equal(x.distance,v?.distance??null);results.checkedEdges++;}results.probes++;}results.certificates++;results.graphs++;results.states+=states.size;}
+for(const c of certs)check(c);console.log(JSON.stringify(results,null,2));

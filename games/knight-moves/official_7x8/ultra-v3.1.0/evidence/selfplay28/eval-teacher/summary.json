@@ -1,0 +1,41 @@
+{
+  "pairs": 4,
+  "expectedPairs": 4,
+  "complete": true,
+  "games": 8,
+  "wins": 2,
+  "losses": 6,
+  "draws": 0,
+  "caps": 0,
+  "score": 0.25,
+  "eloDifference": -190.84850188786498,
+  "eloBoundary": null,
+  "positive": 1,
+  "negative": 3,
+  "tied": 0,
+  "oneSidedPairedSignP": 0.9374999999999999,
+  "pairedScore95Hoeffding": [
+    0,
+    0.9290507578703098
+  ],
+  "overruns": 0,
+  "decisions": 312,
+  "search": [
+    {
+      "decisions": 155,
+      "meanMs": 12.031060993548405,
+      "meanNodes": 840.0387096774193,
+      "meanDepth": 8.04516129032258
+    },
+    {
+      "decisions": 157,
+      "meanMs": 11.704403439490438,
+      "meanNodes": 756.5796178343949,
+      "meanDepth": 7.840764331210191
+    }
+  ],
+  "opponent": "teacher",
+  "eligibleForReplication": false,
+  "promoted": false,
+  "warning": "Single prespecified evaluation only. Independent replication required; no automatic promotion."
+}

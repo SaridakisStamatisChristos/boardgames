@@ -1,0 +1,197 @@
+{
+  "mutants": 21,
+  "killed": 21,
+  "survived": 0,
+  "errors": 0,
+  "results": [
+    {
+      "name": "arbitrary-angle-pass",
+      "file": "engine.js",
+      "pattern": "exhaustive isolated",
+      "state": "KILLED",
+      "status": 1,
+      "stdout": "TAP version 13\n# Subtest: exhaustive isolated passing geometry and blocking across directed square pairs\nnot ok 1 - exhaustive isolated passing geometry and blocking across directed square pairs\n  ---\n  duration_ms: 4.747661\n  type: 'test'\n  location: '/tmp/km-mutation-deRvx0/test_repair7.js:5:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    queen 0->9, blocker 1\n    \n    true !== false\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: false\n  actual: true\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair7.js:14:6)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 196.593809\n",
+      "stderr": ""
+    },
+    {
+      "name": "ignore-enemy-blocker",
+      "file": "engine.js",
+      "pattern": "exhaustive isolated",
+      "state": "KILLED",
+      "status": 1,
+      "stdout": "TAP version 13\n# Subtest: exhaustive isolated passing geometry and blocking across directed square pairs\nnot ok 1 - exhaustive isolated passing geometry and blocking across directed square pairs\n  ---\n  duration_ms: 15.460392\n  type: 'test'\n  location: '/tmp/km-mutation-deRvx0/test_repair7.js:5:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    queen 0->2, blocker 1\n    \n    true !== false\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: false\n  actual: true\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair7.js:14:6)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 537.813368\n",
+      "stderr": ""
+    },
+    {
+      "name": "ignore-prior-root-repetition",
+      "file": "engine.js",
+      "pattern": "exact search frontier",
+      "state": "KILLED",
+      "status": 1,
+      "stdout": "TAP version 13\n# Subtest: exact search frontier wins, repetition and hard node limit contracts\nnot ok 1 - exact search frontier wins, repetition and hard node limit contracts\n  ---\n  duration_ms: 35.61232\n  type: 'test'\n  location: '/tmp/km-mutation-deRvx0/test_repair7.js:19:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly equal:\n    + actual - expected\n    \n    + {\n    +   from: 1,\n    +   kind: 'block',\n    +   to: 16\n    + }\n    - null\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: ~\n  actual:\n    kind: 'block'\n    from: 1\n    to: 16\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair7.js:23:86)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 195.622014\n",
+      "stderr": ""
+    },
+    {
+      "name": "ignore-hard-node-limit",
+      "file": "engine.js",
+      "pattern": "exact search frontier",
+      "state": "KILLED",
+      "status": 1,
+      "stdout": "TAP version 13\n# Subtest: exact search frontier wins, repetition and hard node limit contracts\nnot ok 1 - exact search frontier wins, repetition and hard node limit contracts\n  ---\n  duration_ms: 41.709419\n  type: 'test'\n  location: '/tmp/km-mutation-deRvx0/test_repair7.js:19:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    The expression evaluated to a falsy value:\n    \n      A(r.nodes<=limit)\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: true\n  actual: false\n  operator: '=='\n  stack: |-\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair7.js:24:78)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 160.629254\n",
+      "stderr": ""
+    },
+    {
+      "name": "wrong-terminal-mate-distance",
+      "file": "advanced.js",
+      "pattern": "exact search frontier",
+      "state": "KILLED",
+      "status": 1,
+      "stdout": "TAP version 13\n# Subtest: exact search frontier wins, repetition and hard node limit contracts\nnot ok 1 - exact search frontier wins, repetition and hard node limit contracts\n  ---\n  duration_ms: 193.65139\n  type: 'test'\n  location: '/tmp/km-mutation-deRvx0/test_repair7.js:19:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly equal:\n    \n    100000 !== 99999\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: 99999\n  actual: 100000\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair7.js:21:41)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 970.910449\n",
+      "stderr": ""
+    },
+    {
+      "name": "ignore-proof-extras",
+      "file": "solve.js",
+      "pattern": "proof certificate",
+      "state": "KILLED",
+      "status": 1,
+      "stdout": "TAP version 13\n# Subtest: proof certificate rejects disconnected claims and exhausted budgets remain unknown\nnot ok 1 - proof certificate rejects disconnected claims and exhausted budgets remain unknown\n  ---\n  duration_ms: 25.676923\n  type: 'test'\n  location: '/tmp/km-mutation-deRvx0/test_repair7.js:27:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    The expression evaluated to a falsy value:\n    \n      A(!S.verify(c))\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: true\n  actual: false\n  operator: '=='\n  stack: |-\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair7.js:29:65)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 303.176712\n",
+      "stderr": ""
+    },
+    {
+      "name": "missing-pns-frontier-is-loss",
+      "file": "proof_number.js",
+      "pattern": "proof certificate",
+      "state": "KILLED",
+      "status": 1,
+      "stdout": "TAP version 13\n# Subtest: proof certificate rejects disconnected claims and exhausted budgets remain unknown\nnot ok 1 - proof certificate rejects disconnected claims and exhausted budgets remain unknown\n  ---\n  duration_ms: 9.10176\n  type: 'test'\n  location: '/tmp/km-mutation-deRvx0/test_repair7.js:27:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Got unwanted exception.\n    Actual message: \"Cannot read properties of null (reading 'some')\"\n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  actual:\n  error: \"Cannot read properties of null (reading 'some')\"\n  name: 'TypeError'\n  stack: |-\n    copy (/tmp/km-mutation-deRvx0/proof_number.js:7:307)\n    proofNumber (/tmp/km-mutation-deRvx0/proof_number.js:7:459)\n    /tmp/km-mutation-deRvx0/test_repair7.js:30:70\n    getActual (node:assert:531:5)\n    Function.doesNotThrow (node:assert:697:32)\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair7.js:30:50)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  operator: 'doesNotThrow'\n  stack: |-\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair7.js:30:50)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 162.094755\n",
+      "stderr": ""
+    },
+    {
+      "name": "opening-dedup-disabled",
+      "file": "research.js",
+      "pattern": "ordinary paired tournaments",
+      "state": "KILLED",
+      "status": 1,
+      "stdout": "TAP version 13\n# Subtest: ordinary paired tournaments reserve unique canonical openings and tuning holds out new openings\nnot ok 1 - ordinary paired tournaments reserve unique canonical openings and tuning holds out new openings\n  ---\n  duration_ms: 321.166739\n  type: 'test'\n  location: '/tmp/km-mutation-deRvx0/test_repair7.js:32:1'\n  failureType: 'testCodeFailure'\n  error: 'Invalid opening plan'\n  code: 'ERR_TEST_FAILURE'\n  stack: |-\n    Object.duel (/tmp/km-mutation-deRvx0/research.js:26:1201)\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair7.js:33:20)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 489.825586\n",
+      "stderr": ""
+    },
+    {
+      "name": "wrong-tournament-opening-identity",
+      "file": "research.js",
+      "pattern": "ordinary paired tournaments",
+      "state": "KILLED",
+      "status": 1,
+      "stdout": "TAP version 13\n# Subtest: ordinary paired tournaments reserve unique canonical openings and tuning holds out new openings\nnot ok 1 - ordinary paired tournaments reserve unique canonical openings and tuning holds out new openings\n  ---\n  duration_ms: 1926.863053\n  type: 'test'\n  location: '/tmp/km-mutation-deRvx0/test_repair7.js:32:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly equal:\n    \n    1 !== 1000\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: 1000\n  actual: 1\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair7.js:34:40)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 2131.353446\n",
+      "stderr": ""
+    },
+    {
+      "name": "ignore-decision-trajectory",
+      "file": "league.js",
+      "pattern": "model decision replay",
+      "state": "KILLED",
+      "status": 1,
+      "stdout": "TAP version 13\n# Subtest: model decision replay rejects valid trajectories generated by a different engine\nnot ok 1 - model decision replay rejects valid trajectories generated by a different engine\n  ---\n  duration_ms: 647.663185\n  type: 'test'\n  location: '/tmp/km-mutation-deRvx0/test_repair7.js:46:1'\n  failureType: 'testCodeFailure'\n  error: 'Missing expected exception.'\n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected:\n  operator: 'throws'\n  stack: |-\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair7.js:48:334)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 1042.945501\n",
+      "stderr": ""
+    },
+    {
+      "name": "ignore-model-digest",
+      "file": "league.js",
+      "pattern": "model decision replay",
+      "state": "KILLED",
+      "status": 1,
+      "stdout": "TAP version 13\n# Subtest: model decision replay rejects valid trajectories generated by a different engine\nnot ok 1 - model decision replay rejects valid trajectories generated by a different engine\n  ---\n  duration_ms: 1038.753681\n  type: 'test'\n  location: '/tmp/km-mutation-deRvx0/test_repair7.js:46:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    The input did not match the regular expression /digest mismatch/. Input:\n    \n    '/tmp/km-mutation-deRvx0/league.js:25\\n' +\n      \"  if(actual.moves.length!==rec.moves.length||actual.winner!==rec.winner||actual.reason!==rec.reason||actual.moves.some((m,j)=>id(m)!==id(rec.moves[j])))throw Error('Model decision replay mismatch at game '+i);\\n\" +\n      '                                                                                                                                                        ^\\n' +\n      '\\n' +\n      'Error: Model decision replay mismatch at game 0\\n' +\n      '    at verifyDecisions (/tmp/km-mutation-deRvx0/league.js:25:159)\\n' +\n      '    at Object.<anonymous> (/tmp/km-mutation-deRvx0/league.js:31:1222)\\n' +\n      '    at Module._compile (node:internal/modules/cjs/loader:1730:14)\\n' +\n      '    at Object..js (node:internal/modules/cjs/loader:1895:10)\\n' +\n      '    at Module.load (node:internal/modules/cjs/loader:1465:32)\\n' +\n      '    at Function._load (node:internal/modules/cjs/loader:1282:12)\\n' +\n      '    at TracingChannel.traceSync (node:diagnostics_channel:322:14)\\n' +\n      '    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)\\n' +\n      '    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)\\n' +\n      '    at node:internal/main/run_main_module:36:49\\n' +\n      '\\n' +\n      'Node.js v22.16.0\\n'\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected:\n  actual: |-\n    /tmp/km-mutation-deRvx0/league.js:25\n      if(actual.moves.length!==rec.moves.length||actual.winner!==rec.winner||actual.reason!==rec.reason||actual.moves.some((m,j)=>id(m)!==id(rec.moves[j])))throw Error('Model decision replay mismatch at game '+i);\n                                                                                                                                                            ^\n    \n    Error: Model decision replay mismatch at game 0\n        at verifyDecisions (/tmp/km-mutation-deRvx0/league.js:25:159)\n        at Object.<anonymous> (/tmp/km-mutation-deRvx0/league.js:31:1222)\n        at Module._compile (node:internal/modules/cjs/loader:1730:14)\n        at Object..js (node:internal/modules/cjs/loader:1895:10)\n        at Module.load (node:internal/modules/cjs/loader:1465:32)\n        at Function._load (node:internal/modules/cjs/loader:1282:12)\n        at TracingChannel.traceSync (node:diagnostics_channel:322:14)\n        at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)\n        at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)\n        at node:internal/main/run_main_module:36:49\n    \n    Node.js v22.16.0\n    \n  operator: 'match'\n  stack: |-\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair7.js:51:219)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 1189.6829\n",
+      "stderr": ""
+    },
+    {
+      "name": "ignore-timed-gate",
+      "file": "league.js",
+      "pattern": "model decision replay",
+      "state": "KILLED",
+      "status": 1,
+      "stdout": "TAP version 13\n# Subtest: model decision replay rejects valid trajectories generated by a different engine\nnot ok 1 - model decision replay rejects valid trajectories generated by a different engine\n  ---\n  duration_ms: 934.335383\n  type: 'test'\n  location: '/tmp/km-mutation-deRvx0/test_repair7.js:46:1'\n  failureType: 'testCodeFailure'\n  error: 'Missing expected exception.'\n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  operator: 'throws'\n  stack: |-\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair7.js:49:241)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 1133.818959\n",
+      "stderr": ""
+    },
+    {
+      "name": "ignore-later-training-positions",
+      "file": "league.js",
+      "pattern": "gate excludes later",
+      "state": "KILLED",
+      "status": 1,
+      "stdout": "TAP version 13\n# Subtest: gate excludes later positions in completed training games, including symmetry\nnot ok 1 - gate excludes later positions in completed training games, including symmetry\n  ---\n  duration_ms: 212.057717\n  type: 'test'\n  location: '/tmp/km-mutation-deRvx0/test_repair8.js:4:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    The expression evaluated to a falsy value:\n    \n      A(q.openingPlan[0].seed>seed)\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: true\n  actual: false\n  operator: '=='\n  stack: |-\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair8.js:7:116)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 360.518745\n",
+      "stderr": ""
+    },
+    {
+      "name": "ignore-draw-in-replay",
+      "file": "engine.js",
+      "pattern": "shared replay stops",
+      "state": "KILLED",
+      "status": 1,
+      "stdout": "TAP version 13\n# Subtest: shared replay stops at threefold adjudication, permits final draw and optional no-draw games\nnot ok 1 - shared replay stops at threefold adjudication, permits final draw and optional no-draw games\n  ---\n  duration_ms: 4.562999\n  type: 'test'\n  location: '/tmp/km-mutation-deRvx0/test_repair8.js:10:1'\n  failureType: 'testCodeFailure'\n  error: 'Missing expected exception.'\n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected:\n  operator: 'throws'\n  stack: |-\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair8.js:11:430)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 132.036492\n",
+      "stderr": ""
+    },
+    {
+      "name": "allow-undisclosed-unequal-time",
+      "file": "research.js",
+      "pattern": "timed experiments reject",
+      "state": "KILLED",
+      "status": 1,
+      "stdout": "TAP version 13\n# Subtest: timed experiments reject undisclosed unequal limits and report actual per-agent controls\nnot ok 1 - timed experiments reject undisclosed unequal limits and report actual per-agent controls\n  ---\n  duration_ms: 26.548908\n  type: 'test'\n  location: '/tmp/km-mutation-deRvx0/test_repair8.js:13:1'\n  failureType: 'testCodeFailure'\n  error: 'Missing expected exception.'\n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected:\n  operator: 'throws'\n  stack: |-\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair8.js:14:119)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 183.000068\n",
+      "stderr": ""
+    },
+    {
+      "name": "ignore-file-aliases",
+      "file": "io_guard.js",
+      "pattern": "CLI output alias guards",
+      "state": "KILLED",
+      "status": 1,
+      "stdout": "TAP version 13\n# Subtest: CLI output alias guards preserve inputs through literal paths, hardlinks, and symlinks\nnot ok 1 - CLI output alias guards preserve inputs through literal paths, hardlinks, and symlinks\n  ---\n  duration_ms: 311.554915\n  type: 'test'\n  location: '/tmp/km-mutation-deRvx0/test_repair8.js:19:1'\n  failureType: 'testCodeFailure'\n  error: 'league.js'\n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: 0\n  actual: 0\n  operator: 'notStrictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair8.js:21:169)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 452.21879\n",
+      "stderr": ""
+    },
+    {
+      "name": "discard-match-history-in-cli-search",
+      "file": "cli.js",
+      "pattern": "CLI search respects",
+      "state": "KILLED",
+      "status": 1,
+      "stdout": "TAP version 13\n# Subtest: CLI search respects adjudicated match histories; proof search remains board-only\nnot ok 1 - CLI search respects adjudicated match histories; proof search remains board-only\n  ---\n  duration_ms: 129.742895\n  type: 'test'\n  location: '/tmp/km-mutation-deRvx0/test_repair8.js:27:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly equal:\n    + actual - expected\n    \n    + {\n    +   from: 1,\n    +   kind: 'block',\n    +   to: 16\n    + }\n    - null\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: ~\n  actual:\n    kind: 'block'\n    from: 1\n    to: 16\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair8.js:28:864)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 250.686092\n",
+      "stderr": ""
+    },
+    {
+      "name": "undefined-profile-overrides",
+      "file": "research.js",
+      "pattern": "undefined profile fields",
+      "state": "KILLED",
+      "status": 1,
+      "stdout": "TAP version 13\n# Subtest: undefined profile fields cannot override declared search controls\nnot ok 1 - undefined profile fields cannot override declared search controls\n  ---\n  duration_ms: 48.257765\n  type: 'test'\n  location: '/tmp/km-mutation-deRvx0/test_repair9.js:4:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly deep-equal:\n    + actual - expected\n    \n      [\n    +   5\n    -   1\n      ]\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected:\n    0: 1\n  actual:\n    0: 5\n  operator: 'deepStrictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair9.js:6:146)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 236.389398\n",
+      "stderr": ""
+    },
+    {
+      "name": "noncanonical-book-lookup",
+      "file": "lab.js",
+      "pattern": "opening book canonicalizes",
+      "state": "KILLED",
+      "status": 1,
+      "stdout": "TAP version 13\n# Subtest: opening book canonicalizes piece ordering without modifying caller state\nnot ok 1 - opening book canonicalizes piece ordering without modifying caller state\n  ---\n  duration_ms: 3.780047\n  type: 'test'\n  location: '/tmp/km-mutation-deRvx0/test_repair9.js:10:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly deep-equal:\n    + actual - expected\n    \n    + null\n    - {\n    -   from: 3,\n    -   kind: 'pass',\n    -   path: [\n    -     3,\n    -     1\n    -   ],\n    -   to: 1\n    - }\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected:\n    kind: 'pass'\n    from: 3\n    to: 1\n    path:\n      0: 3\n      1: 1\n  actual: ~\n  operator: 'deepStrictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair9.js:11:254)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 213.76169\n",
+      "stderr": ""
+    },
+    {
+      "name": "ignore-gate-per-engine-controls",
+      "file": "league.js",
+      "pattern": "model decision replay rejects contradictory",
+      "state": "KILLED",
+      "status": 1,
+      "stdout": "TAP version 13\n# Subtest: model decision replay rejects contradictory per-engine control metadata\nnot ok 1 - model decision replay rejects contradictory per-engine control metadata\n  ---\n  duration_ms: 546.967559\n  type: 'test'\n  location: '/tmp/km-mutation-deRvx0/test_repair9.js:13:1'\n  failureType: 'testCodeFailure'\n  error: 'Missing expected exception.'\n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected:\n  operator: 'throws'\n  stack: |-\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair9.js:15:382)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 711.766283\n",
+      "stderr": ""
+    },
+    {
+      "name": "discard-ultra-cli-history",
+      "file": "ultra_cli.js",
+      "pattern": "Ultra CLI accepts match exports",
+      "state": "KILLED",
+      "status": 1,
+      "stdout": "TAP version 13\n# Subtest: Ultra CLI accepts match exports and adjudicates repetition in every profile\nnot ok 1 - Ultra CLI accepts match exports and adjudicates repetition in every profile\n  ---\n  duration_ms: 112.295026\n  type: 'test'\n  location: '/tmp/km-mutation-deRvx0/test_repair9.js:17:1'\n  failureType: 'testCodeFailure'\n  error: |-\n    forge\n    + actual - expected\n    \n    + {\n    +   from: 1,\n    +   kind: 'block',\n    +   to: 16\n    + }\n    - null\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: ~\n  actual:\n    kind: 'block'\n    from: 1\n    to: 16\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (/tmp/km-mutation-deRvx0/test_repair9.js:18:740)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 0\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 488.919647\n",
+      "stderr": ""
+    }
+  ]
+}

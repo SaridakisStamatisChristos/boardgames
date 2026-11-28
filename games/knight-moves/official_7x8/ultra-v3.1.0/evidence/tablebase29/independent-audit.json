@@ -1,0 +1,46 @@
+{
+  "board": {
+    "certified": 1282,
+    "labels": {
+      "win": 795,
+      "loss": 487
+    },
+    "checked_edges": 16609
+  },
+  "deep_board": {
+    "certified": 6540,
+    "labels": {
+      "win": 3440,
+      "loss": 3100
+    },
+    "checked_edges": 69780
+  },
+  "live": {
+    "queries": 64,
+    "labels": {
+      "win": 30,
+      "loss": 16,
+      "unknown": 18
+    },
+    "proof_nodes": 1368,
+    "proof_edges": 1322
+  },
+  "source_games": 16,
+  "extended": {
+    "unknown": 18
+  },
+  "counterexample": {
+    "fresh": {
+      "nodes": 33,
+      "edges": 32,
+      "result": "loss"
+    },
+    "repeated": {
+      "nodes": 32,
+      "edges": 31,
+      "result": "draw"
+    }
+  },
+  "independent_minimax_checks": 192,
+  "status": "PASS"
+}

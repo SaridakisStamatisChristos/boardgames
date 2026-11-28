@@ -1,0 +1,46 @@
+FFF
+======================================================================
+FAIL: test_failed_second_rename_after_actual_publication_rolls_back_both (__main__.NativePublication.test_failed_second_rename_after_actual_publication_rolls_back_both)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/km19/KnightMoves-Ultra-v3.0.18/test_campaign19_build.py", line 28, in test_failed_second_rename_after_actual_publication_rolls_back_both
+    q=self.run_build('printf new-native > "$out"','printf new-wasm > "$out"');self.assertNotEqual(q.returncode,0);self.preserved()
+                                                                                                                  ~~~~~~~~~~~~~~^^
+  File "/tmp/km19/KnightMoves-Ultra-v3.0.18/test_campaign19_build.py", line 21, in preserved
+    self.assertEqual({n:(self.d/n).read_bytes() for n in self.old},self.old)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'kni[16 chars]revious-knight-native', 'knight.wasm': b'new-wasm'} != {'kni[16 chars]revious-knight-native', 'knight.wasm': b'previous-knight.wasm'}
+- {'knight-native': b'previous-knight-native', 'knight.wasm': b'new-wasm'}
+?                                             ----------------------------
+
++ {'knight-native': b'previous-knight-native',
++  'knight.wasm': b'previous-knight.wasm'}
+
+======================================================================
+FAIL: test_second_writer_cannot_publish_while_first_build_holds_lock (__main__.NativePublication.test_second_writer_cannot_publish_while_first_build_holds_lock)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/km19/KnightMoves-Ultra-v3.0.18/test_campaign19_build.py", line 38, in test_second_writer_cannot_publish_while_first_build_holds_lock
+    q=self.run_build('printf second-native > "$out"','printf second-wasm > "$out"');self.assertNotEqual(q.returncode,0);self.assertEqual({n:(self.d/n).read_bytes() for n in self.old},self.old)
+                                                                                    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+AssertionError: 0 == 0
+
+======================================================================
+FAIL: test_signal_after_first_rename_rolls_back (__main__.NativePublication.test_signal_after_first_rename_rolls_back)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/km19/KnightMoves-Ultra-v3.0.18/test_campaign19_build.py", line 25, in test_signal_after_first_rename_rolls_back
+    q=self.run_build('printf new-native > "$out"','printf new-wasm > "$out"');self.assertNotEqual(q.returncode,0);self.preserved()
+                                                                                                                  ~~~~~~~~~~~~~~^^
+  File "/tmp/km19/KnightMoves-Ultra-v3.0.18/test_campaign19_build.py", line 21, in preserved
+    self.assertEqual({n:(self.d/n).read_bytes() for n in self.old},self.old)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'knight-native': b'new-native', 'knight.wasm': b'previous-knight.wasm'} != {'knight-native': b'previous-knight-native', 'knight.wasm': b[18 chars]asm'}
+- {'knight-native': b'new-native', 'knight.wasm': b'previous-knight.wasm'}
++ {'knight-native': b'previous-knight-native',
++  'knight.wasm': b'previous-knight.wasm'}
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.087s
+
+FAILED (failures=3)

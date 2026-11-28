@@ -1,0 +1,39 @@
+{
+  "seed": 20261127,
+  "trainGames": 445,
+  "validationGames": 79,
+  "testGames": 32,
+  "trainRows": 34288,
+  "epochs": 20,
+  "selectedEpoch": 11,
+  "initialValidation": {
+    "samples": 3194,
+    "mse": 0.9152361154556274,
+    "accuracy": 0.5385923155389324,
+    "fromAccuracy": 0.011897307451471509,
+    "toAccuracy": 0.018472135253600502,
+    "kindAccuracy": 0.7420162805259862,
+    "policyCrossEntropy": 8.702720284461975
+  },
+  "validation": {
+    "samples": 3194,
+    "mse": 0.8392761945724487,
+    "accuracy": 0.6232573954437266,
+    "fromAccuracy": 0.3913587977457733,
+    "toAccuracy": 0.2329367564182843,
+    "kindAccuracy": 0.8227927363807138,
+    "policyCrossEntropy": 4.9524683356285095
+  },
+  "test": {
+    "samples": 1213,
+    "mse": 0.8425739407539368,
+    "accuracy": 0.587378640776699,
+    "fromAccuracy": 0.32728771640560594,
+    "toAccuracy": 0.16323165704863973,
+    "kindAccuracy": 0.786479802143446,
+    "policyCrossEntropy": 5.470584660768509
+  },
+  "parameters": 16483,
+  "source": "evidence/combined-games.json",
+  "testSource": "evidence/policy-holdout.json"
+}

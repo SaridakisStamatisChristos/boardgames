@@ -1,0 +1,8 @@
+{
+  "boards": 2400,
+  "transitions": 9548,
+  "transforms": 4774,
+  "invalid": 9548,
+  "searches": 360,
+  "proofs": 60
+}

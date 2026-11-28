@@ -1,0 +1,82 @@
+{
+  "engine.js": {
+    "candidate": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+    "baseline": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+    "identical": true
+  },
+  "advanced.js": {
+    "candidate": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+    "baseline": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+    "identical": true
+  },
+  "ultra.js": {
+    "candidate": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+    "baseline": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+    "identical": true
+  },
+  "solve.js": {
+    "candidate": "fc4089633b1f0934f41d57fd77e0869adc102307df2f579b09e6536cbb8ba31b",
+    "baseline": "fc4089633b1f0934f41d57fd77e0869adc102307df2f579b09e6536cbb8ba31b",
+    "identical": true
+  },
+  "proof_number.js": {
+    "candidate": "ad56923731519b47e79248d4b9a9e6ac6bed44df8ea6b9b6cbc9a26066bda612",
+    "baseline": "ad56923731519b47e79248d4b9a9e6ac6bed44df8ea6b9b6cbc9a26066bda612",
+    "identical": true
+  },
+  "ui.js": {
+    "candidate": "a5579574af0025350fbded5b398c5bb29fb149e171ce7fd7d08ba187781d3deb",
+    "baseline": "a5579574af0025350fbded5b398c5bb29fb149e171ce7fd7d08ba187781d3deb",
+    "identical": true
+  },
+  "native/engine.cpp": {
+    "candidate": "4328ef53114f1fa38712c67942c0309482590857a595829baffe2caebcd79b07",
+    "baseline": "4328ef53114f1fa38712c67942c0309482590857a595829baffe2caebcd79b07",
+    "identical": true
+  },
+  "native/knight.wasm": {
+    "candidate": "e6712ea84716156bb8a1e873633ea958a316e25f69163f9720a6862625a3b294",
+    "baseline": "e6712ea84716156bb8a1e873633ea958a316e25f69163f9720a6862625a3b294",
+    "identical": true
+  },
+  "native/knight-native": {
+    "candidate": "5b7aba01fc1eef1861f37fdcdcd7011ac8008db8b5b48cf347e4b304ed53280d",
+    "baseline": "5b7aba01fc1eef1861f37fdcdcd7011ac8008db8b5b48cf347e4b304ed53280d",
+    "identical": true
+  },
+  "native/model.h": {
+    "candidate": "5d7db6a152675861b13504ea5c9c8e411d405e17ee045d2204d035aca5c03891",
+    "baseline": "5d7db6a152675861b13504ea5c9c8e411d405e17ee045d2204d035aca5c03891",
+    "identical": true
+  },
+  "model.json": {
+    "candidate": "00170142c284a7a56393a166c5a470fd25be172ae7997ef587f5f480496c5cde",
+    "baseline": "00170142c284a7a56393a166c5a470fd25be172ae7997ef587f5f480496c5cde",
+    "identical": true
+  },
+  "opening-book.json": {
+    "candidate": "eb1b67f04750ace09de902b9867f8f3e8209ffe793333c690aae049a47a1c898",
+    "baseline": "eb1b67f04750ace09de902b9867f8f3e8209ffe793333c690aae049a47a1c898",
+    "identical": true
+  },
+  "train_policy.py": {
+    "candidate": "cdcb2f4ad436633e6677287357b374d5c48ace1dc48fc7077ea1ee707e775b10",
+    "baseline": "cdcb2f4ad436633e6677287357b374d5c48ace1dc48fc7077ea1ee707e775b10",
+    "identical": true
+  },
+  "run_league.py": {
+    "candidate": "3bb02ea27ad45b475a5b85ed52d365c98b53bdc00c9655870f110e97a683f075",
+    "baseline": "3bb02ea27ad45b475a5b85ed52d365c98b53bdc00c9655870f110e97a683f075",
+    "identical": true
+  },
+  "game_records.py": {
+    "candidate": "cf67c9c3049182f2a4bbb1bf82ba361bc53ba91d9b238934a664da977c3b7336",
+    "baseline": "cf67c9c3049182f2a4bbb1bf82ba361bc53ba91d9b238934a664da977c3b7336",
+    "identical": true
+  },
+  "gatecheck.py": {
+    "candidate": "22e6f33ea56bb506e91a60147a27443177ed9a2545cc04e72dbe48f14391b514",
+    "baseline": "22e6f33ea56bb506e91a60147a27443177ed9a2545cc04e72dbe48f14391b514",
+    "identical": true
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "distinct_jobs": 102,
+  "counts": {
+    "JavaScript": {
+      "killed": 67,
+      "survived": 1
+    },
+    "C++": {
+      "killed": 12
+    },
+    "Python": {
+      "killed": 13,
+      "survived": 1
+    },
+    "Browser": {
+      "killed": 7,
+      "survived": 1
+    }
+  },
+  "survivors": [
+    {
+      "file": "league.js",
+      "start": 2315
+    },
+    {
+      "file": "gatecheck.py",
+      "start": 5753
+    },
+    {
+      "file": "ui.js",
+      "start": 3089
+    }
+  ],
+  "initial_and_matched_replays": true,
+  "full_population": 3399,
+  "not_exhaustive": true
+}

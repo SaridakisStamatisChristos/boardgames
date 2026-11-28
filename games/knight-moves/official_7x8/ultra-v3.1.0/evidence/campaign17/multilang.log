@@ -1,0 +1,36 @@
+jobs 34
+native/engine.cpp 10786 survived
+native/engine.cpp 11177 survived
+native/engine.cpp 10761 survived
+native/engine.cpp 9806 killed
+native/engine.cpp 10998 survived
+native/engine.cpp 2438 killed
+native/engine.cpp 7827 survived
+native/engine.cpp 11004 killed
+native/engine.cpp 10867 survived
+native/engine.cpp 1954 killed
+native/engine.cpp 6150 survived
+native/engine.cpp 9711 survived
+game_records.py 2303 killed
+game_records.py 748 killed
+game_records.py 2852 killed
+game_records.py 5620 killed
+game_records.py 508 killed
+game_records.py 2770 killed
+gatecheck.py 4824 killed
+gatecheck.py 5753 survived
+gatecheck.py 5298 killed
+gatecheck.py 6166 survived
+gatecheck.py 3592 killed
+gatecheck.py 6216 killed
+atomic_write.py 289 killed
+atomic_write.py 770 killed
+ui.js 5568 killed
+ui.js 3089 survived
+ui.js 5939 killed
+ui.js 13941 survived
+ui.js 5255 survived
+ui.js 14001 survived
+ui.js 4820 killed
+ui.js 5366 survived
+{'native': {'survived': 8, 'killed': 4}, 'python': {'killed': 12, 'survived': 2}, 'browser': {'killed': 3, 'survived': 5}}

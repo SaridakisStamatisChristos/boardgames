@@ -1,0 +1,88 @@
+TAP version 13
+# Subtest: Native legal endpoints and classical evaluation equal reference across 8000 reachable positions
+ok 1 - Native legal endpoints and classical evaluation equal reference across 8000 reachable positions
+  ---
+  duration_ms: 442.172559
+  type: 'test'
+  ...
+# Subtest: Native depth-three search matches independent brute force, move scores and repetition histories
+ok 2 - Native depth-three search matches independent brute force, move scores and repetition histories
+  ---
+  duration_ms: 1692.374357
+  type: 'test'
+  ...
+# Subtest: All returned principal variations legal, terminal states and budgets handled
+ok 3 - All returned principal variations legal, terminal states and budgets handled
+  ---
+  duration_ms: 31.709448
+  type: 'test'
+  ...
+# Subtest: Native rejects malformed state, options, history and weights; history does not leak between calls
+ok 4 - Native rejects malformed state, options, history and weights; history does not leak between calls
+  ---
+  duration_ms: 0.697608
+  type: 'test'
+  ...
+# Subtest: Graph and neural modes: independent depth-two minimax verifies incremental accumulator and aspiration
+ok 5 - Graph and neural modes: independent depth-two minimax verifies incremental accumulator and aspiration
+  ---
+  duration_ms: 631.965207
+  type: 'test'
+  ...
+# Subtest: Threat-extension search equals independently expanded frontier
+ok 6 - Threat-extension search equals independently expanded frontier
+  ---
+  duration_ms: 27.205327
+  type: 'test'
+  ...
+# Subtest: Reported illegal arbitrary-angle pass rejected natively under both geometries
+ok 7 - Reported illegal arbitrary-angle pass rejected natively under both geometries
+  ---
+  duration_ms: 0.83525
+  type: 'test'
+  ...
+# Subtest: Policy normalized, model rejects nonfinite inputs, MCTS bounded and legal
+ok 8 - Policy normalized, model rejects nonfinite inputs, MCTS bounded and legal
+  ---
+  duration_ms: 166.611063
+  type: 'test'
+  ...
+# Subtest: MCTS avoids direct one-turn loss if a safe alternative exists
+ok 9 - MCTS avoids direct one-turn loss if a safe alternative exists
+  ---
+  duration_ms: 24.127275
+  type: 'test'
+  ...
+# Subtest: PNS certificates, cutoff unknown, independent verification and corrupt proof rejection
+ok 10 - PNS certificates, cutoff unknown, independent verification and corrupt proof rejection
+  ---
+  duration_ms: 223.015144
+  type: 'test'
+  ...
+# Subtest: Combinatorial rank roundtrip and symmetry canonicalization on 2000 positions
+ok 11 - Combinatorial rank roundtrip and symmetry canonicalization on 2000 positions
+  ---
+  duration_ms: 235.612538
+  type: 'test'
+  ...
+# Subtest: Native parallel exact root search matches serial and reports timeout honestly
+ok 12 - Native parallel exact root search matches serial and reports timeout honestly
+  ---
+  duration_ms: 551.095664
+  type: 'test'
+  ...
+# Subtest: Mixed-depth agents use their own budget, research records verify and book/puzzles are legal
+ok 13 - Mixed-depth agents use their own budget, research records verify and book/puzzles are legal
+  ---
+  duration_ms: 21.005209
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4163.767769

@@ -1,0 +1,13 @@
+{
+  "file": "engine.js",
+  "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+  "population": 516,
+  "counts": {
+    "survived": 239,
+    "killed": 267,
+    "timeout": 10
+  },
+  "baseline": {
+    "result": "survived"
+  }
+}

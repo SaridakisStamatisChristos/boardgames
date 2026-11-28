@@ -1,0 +1,1 @@
+validation mutation outcomes { survived: 39, killed: 9 }

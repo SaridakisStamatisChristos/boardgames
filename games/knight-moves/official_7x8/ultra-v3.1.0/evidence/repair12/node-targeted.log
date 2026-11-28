@@ -1,0 +1,22 @@
+TAP version 13
+# Subtest: benchmark rejects a bad nonmedian score and an incomplete nonmedian depth
+ok 1 - benchmark rejects a bad nonmedian score and an incomplete nonmedian depth
+  ---
+  duration_ms: 2483.451392
+  type: 'test'
+  ...
+# Subtest: benchmark rejects malformed native records and illegal native move encodings
+ok 2 - benchmark rejects malformed native records and illegal native move encodings
+  ---
+  duration_ms: 2458.852376
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5012.965078

@@ -1,0 +1,4 @@
+PASS: stale import cannot overwrite a restarted match or newer import
+PASS: changing opponent and difficulty cancels old search and uses new settings
+PASS: enabling pondering takes effect immediately without making a human move
+PASS: unexpected no-move reply becomes recoverable pause

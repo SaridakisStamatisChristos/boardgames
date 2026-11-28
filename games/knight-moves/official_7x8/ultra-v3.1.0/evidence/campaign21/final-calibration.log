@@ -1,0 +1,7 @@
+classic-order { historical: { result: 'survived' }, current: { result: 'survived' } }
+forge-pack { historical: { result: 'survived' }, current: { result: 'survived' } }
+forge-deadline { historical: { result: 'survived' }, current: { result: 'survived' } }
+forge-trace { historical: { result: 'survived' }, current: { result: 'survived' } }
+forge-stale { historical: { result: 'survived' }, current: { result: 'survived' } }
+ultra-native-guard { historical: { result: 'survived' }, current: { result: 'survived' } }
+ultra-mcts { historical: { result: 'survived' }, current: { result: 'survived' } }

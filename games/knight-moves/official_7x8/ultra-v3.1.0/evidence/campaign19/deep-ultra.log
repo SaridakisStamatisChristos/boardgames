@@ -1,0 +1,10 @@
+calibration ultra.js [
+  { result: 'survived', elapsed: 205.689719 },
+  { result: 'survived', elapsed: 164.16635900000003 },
+  { result: 'survived', elapsed: 183.821569 }
+] 1029
+ultra.js 25 / 120 { survived: 21, killed: 4 }
+ultra.js 50 / 120 { survived: 31, killed: 19 }
+ultra.js 75 / 120 { survived: 42, killed: 33 }
+ultra.js 100 / 120 { survived: 61, killed: 39 }
+ultra.js { survived: 73, killed: 46, timeout: 1 }

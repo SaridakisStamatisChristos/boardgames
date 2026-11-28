@@ -1,0 +1,31 @@
+{
+  "file": "engine.js",
+  "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+  "jobs": 114,
+  "calibration": [
+    {
+      "result": "survived",
+      "elapsed": 15.853100000000005
+    },
+    {
+      "result": "survived",
+      "elapsed": 14.207701999999998
+    },
+    {
+      "result": "survived",
+      "elapsed": 10.447087999999994
+    }
+  ],
+  "deadline": 500,
+  "counts": {
+    "survived": 97,
+    "timeout": 1,
+    "killed": 16
+  },
+  "transitions": {
+    "survived->survived": 97,
+    "inconclusive-timeout->timeout": 1,
+    "survived->killed": 13,
+    "inconclusive-timeout->killed": 3
+  }
+}

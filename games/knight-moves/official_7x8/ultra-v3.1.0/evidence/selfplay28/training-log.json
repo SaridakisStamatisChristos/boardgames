@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "seed": 28028,
+  "epochs": 12,
+  "selectedEpoch": 2,
+  "manifestSHA256": "aee6d7ce8bdf4f750ec0e6d5f0caef4202352fd3c16e69d9dc52901465723a3d",
+  "results": {
+    "goal": 95,
+    "threefold repetition": 5
+  },
+  "splitGames": {
+    "train": 80,
+    "validation": 10,
+    "test": 10
+  },
+  "baselineValidation": {
+    "rows": 343,
+    "mse": 0.5328443099041374,
+    "policyCrossEntropy": 4.746605564484443,
+    "decisiveAccuracy": 0.8355704697986577,
+    "headAccuracy": [
+      0.3760932944606414,
+      0.2653061224489796,
+      0.8396501457725948
+    ]
+  },
+  "validation": {
+    "rows": 343,
+    "mse": 0.5202309967129988,
+    "policyCrossEntropy": 4.702158697144978,
+    "decisiveAccuracy": 0.8053691275167785,
+    "headAccuracy": [
+      0.39941690962099125,
+      0.2653061224489796,
+      0.8454810495626822
+    ]
+  },
+  "baselineTest": {
+    "rows": 349,
+    "mse": 0.5727206560807105,
+    "policyCrossEntropy": 4.5752499096714665,
+    "decisiveAccuracy": 0.8037383177570093,
+    "headAccuracy": [
+      0.4383954154727794,
+      0.27507163323782235,
+      0.8567335243553008
+    ]
+  },
+  "test": {
+    "rows": 349,
+    "mse": 0.5217575685342608,
+    "policyCrossEntropy": 4.5497677428674566,
+    "decisiveAccuracy": 0.8161993769470405,
+    "headAccuracy": [
+      0.4269340974212034,
+      0.2521489971346705,
+      0.8510028653295129
+    ]
+  },
+  "steps": 252,
+  "parameters": 16483,
+  "numpy": "2.3.5",
+  "trainerSHA256": "8a494b36adcbb326e4f1a1bbbdde97d3dc1a0027b26613c9ce77a805d4b46d3f",
+  "candidateSHA256": "73f91993f9e7803e69039c2c8589442a61c03949fde3765e1d56389506737208"
+}

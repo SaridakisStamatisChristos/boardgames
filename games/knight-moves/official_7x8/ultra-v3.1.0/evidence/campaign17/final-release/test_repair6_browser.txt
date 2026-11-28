@@ -1,0 +1,1 @@
+PASS: throwing active and idle worker termination; stale messages rejected; restart/pause/resume recovered.

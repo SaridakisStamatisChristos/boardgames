@@ -1,0 +1,11 @@
+{
+  "result": "unknown",
+  "states": 200,
+  "closed": false,
+  "counts": {
+    "win": 0,
+    "loss": 0,
+    "draw": 0,
+    "unknown": 200
+  }
+}

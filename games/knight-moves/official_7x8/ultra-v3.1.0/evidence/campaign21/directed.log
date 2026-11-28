@@ -1,0 +1,26 @@
+classic-tables { historical: { result: 'survived' }, current: { result: 'survived' } }
+classic-input { historical: { result: 'survived' }, current: { result: 'survived' } }
+classic-rules { historical: { result: 'survived' }, current: { result: 'survived' } }
+classic-policy { historical: { result: 'survived' }, current: { result: 'survived' } }
+classic-search { historical: { result: 'survived' }, current: { result: 'survived' } }
+classic-cache { historical: { result: 'survived' }, current: { result: 'survived' } }
+forge-tables { historical: { result: 'survived' }, current: { result: 'survived' } }
+forge-model { historical: { result: 'survived' }, current: { result: 'survived' } }
+forge-search { historical: { result: 'survived' }, current: { result: 'survived' } }
+forge-cache { historical: { result: 'survived' }, current: { result: 'survived' } }
+forge-policy { historical: { result: 'survived' }, current: { result: 'survived' } }
+ultra-mcts { historical: { result: 'survived' }, current: { result: 'survived' } }
+ultra-input { historical: { result: 'survived' }, current: { result: 'survived' } }
+20 { survived: 10, killed: 9, timeout: 1 }
+40 { survived: 16, killed: 23, timeout: 1 }
+60 { survived: 21, killed: 38, timeout: 1 }
+80 { survived: 26, killed: 53, timeout: 1 }
+100 { survived: 35, killed: 63, timeout: 2 }
+120 { survived: 38, killed: 77, timeout: 5 }
+140 { survived: 40, killed: 95, timeout: 5 }
+160 { survived: 44, killed: 111, timeout: 5 }
+180 { survived: 58, killed: 117, timeout: 5 }
+200 { survived: 73, killed: 122, timeout: 5 }
+220 { survived: 77, killed: 138, timeout: 5 }
+240 { survived: 81, killed: 154, timeout: 5 }
+{ survived: 89, killed: 157, timeout: 6 }

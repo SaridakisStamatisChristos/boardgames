@@ -1,0 +1,57 @@
+{
+  "engine.js": {
+    "previous": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+    "current": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb",
+    "identical": true
+  },
+  "advanced.js": {
+    "previous": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+    "current": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121",
+    "identical": true
+  },
+  "ultra.js": {
+    "previous": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+    "current": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+    "identical": true
+  },
+  "native/engine.cpp": {
+    "previous": "4328ef53114f1fa38712c67942c0309482590857a595829baffe2caebcd79b07",
+    "current": "4328ef53114f1fa38712c67942c0309482590857a595829baffe2caebcd79b07",
+    "identical": true
+  },
+  "native/knight.wasm": {
+    "previous": "e6712ea84716156bb8a1e873633ea958a316e25f69163f9720a6862625a3b294",
+    "current": "e6712ea84716156bb8a1e873633ea958a316e25f69163f9720a6862625a3b294",
+    "identical": true
+  },
+  "native/knight-native": {
+    "previous": "5b7aba01fc1eef1861f37fdcdcd7011ac8008db8b5b48cf347e4b304ed53280d",
+    "current": "5b7aba01fc1eef1861f37fdcdcd7011ac8008db8b5b48cf347e4b304ed53280d",
+    "identical": true
+  },
+  "model.json": {
+    "previous": "00170142c284a7a56393a166c5a470fd25be172ae7997ef587f5f480496c5cde",
+    "current": "00170142c284a7a56393a166c5a470fd25be172ae7997ef587f5f480496c5cde",
+    "identical": true
+  },
+  "policy-model.json": {
+    "previous": "db6a5433c4ba90d9df0062e665e546191c8f5dad74f80a249c43bf26ad5cfc29",
+    "current": "db6a5433c4ba90d9df0062e665e546191c8f5dad74f80a249c43bf26ad5cfc29",
+    "identical": true
+  },
+  "opening-book.json": {
+    "previous": "eb1b67f04750ace09de902b9867f8f3e8209ffe793333c690aae049a47a1c898",
+    "current": "eb1b67f04750ace09de902b9867f8f3e8209ffe793333c690aae049a47a1c898",
+    "identical": true
+  },
+  "solve.js": {
+    "previous": "fc4089633b1f0934f41d57fd77e0869adc102307df2f579b09e6536cbb8ba31b",
+    "current": "fc4089633b1f0934f41d57fd77e0869adc102307df2f579b09e6536cbb8ba31b",
+    "identical": true
+  },
+  "proof_number.js": {
+    "previous": "ad56923731519b47e79248d4b9a9e6ac6bed44df8ea6b9b6cbc9a26066bda612",
+    "current": "ad56923731519b47e79248d4b9a9e6ac6bed44df8ea6b9b6cbc9a26066bda612",
+    "identical": true
+  }
+}

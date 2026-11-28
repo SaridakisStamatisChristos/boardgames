@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: engine and advanced: both terminal colors, tactical scores, exact child values and cached variations
+ok 1 - engine and advanced: both terminal colors, tactical scores, exact child values and cached variations
+  ---
+  duration_ms: 291.284464
+  type: 'test'
+  ...
+# Subtest: proof_number and solve: bounded budget, both terminal colors, forced certificates and valid ranks
+ok 2 - proof_number and solve: bounded budget, both terminal colors, forced certificates and valid ranks
+  ---
+  duration_ms: 8.542323
+  type: 'test'
+  ...
+# Subtest: lab research league: invalid controls, paired evidence, training labels and actual opening assignments
+ok 3 - lab research league: invalid controls, paired evidence, training labels and actual opening assignments
+  ---
+  duration_ms: 81.663549
+  type: 'test'
+  ...
+# Subtest: CLI and ultra_cli: invalid hybrid match markers, history-aware and plain parallel paths, defaults and graph tuning
+ok 4 - CLI and ultra_cli: invalid hybrid match markers, history-aware and plain parallel paths, defaults and graph tuning
+  ---
+  duration_ms: 2193.080789
+  type: 'test'
+  ...
+# Subtest: native_parallel and parallel: real terminal and live workers, invalid controls and exact score
+ok 5 - native_parallel and parallel: real terminal and live workers, invalid controls and exact score
+  ---
+  duration_ms: 231.923465
+  type: 'test'
+  ...
+# Subtest: benchmark checker rejects vacuous and nonintegral evidence
+ok 6 - benchmark checker rejects vacuous and nonintegral evidence
+  ---
+  duration_ms: 0.764311
+  type: 'test'
+  ...
+# Subtest: parallel worker reply validation rejects fractional score and incomplete duplicate replies
+ok 7 - parallel worker reply validation rejects fractional score and incomplete duplicate replies
+  ---
+  duration_ms: 6.869417
+  type: 'test'
+  ...
+# Subtest: benchmark programs preserve corpus, backend ordering, real trial counts and failure propagation
+ok 8 - benchmark programs preserve corpus, backend ordering, real trial counts and failure propagation
+  ---
+  duration_ms: 3768.1566
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 6705.623236

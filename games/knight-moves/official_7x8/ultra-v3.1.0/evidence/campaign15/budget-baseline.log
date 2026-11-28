@@ -1,0 +1,25 @@
+solve {
+  version: 1,
+  rule: 'no repetition adjudication',
+  state: {
+    blocks: [ [Array], [Array] ],
+    balls: [ 49, 55 ],
+    turn: 1,
+    geometry: 'queen'
+  },
+  depth: 0,
+  result: 'loss',
+  visited: 1,
+  cutoff: false,
+  entries: {
+    'queen:1:49,55:0,8,16,49,51:1,2,3,4,55@0': { value: 'loss', terminal: true }
+  }
+}
+retrograde {
+  version: 1,
+  rule: 'no repetition adjudication',
+  result: 'loss',
+  states: 1,
+  closed: true,
+  counts: { win: 0, loss: 1, draw: 0, unknown: 0 }
+}

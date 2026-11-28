@@ -1,0 +1,11 @@
+engine.js 50 / 516 { survived: 13, killed: 36, timeout: 1 }
+engine.js 100 / 516 { survived: 31, killed: 68, timeout: 1 }
+engine.js 150 / 516 { survived: 40, killed: 109, timeout: 1 }
+engine.js 200 / 516 { survived: 61, killed: 138, timeout: 1 }
+engine.js 250 / 516 { survived: 73, killed: 176, timeout: 1 }
+engine.js 300 / 516 { survived: 95, killed: 204, timeout: 1 }
+engine.js 350 / 516 { survived: 112, killed: 232, timeout: 6 }
+engine.js 400 / 516 { survived: 154, killed: 240, timeout: 6 }
+engine.js 450 / 516 { survived: 184, killed: 258, timeout: 8 }
+engine.js 500 / 516 { survived: 223, killed: 267, timeout: 10 }
+engine.js { survived: 239, killed: 267, timeout: 10 }

@@ -1,0 +1,18 @@
+{
+  "g++ -O0,-D_GLIBCXX_ASSERTIONS": {
+    "positions": 107,
+    "version": "g++ (Debian 14.2.0-19) 14.2.0"
+  },
+  "g++ -O3": {
+    "positions": 107,
+    "version": "g++ (Debian 14.2.0-19) 14.2.0"
+  },
+  "clang++ -O2,-D_GLIBCXX_ASSERTIONS": {
+    "positions": 107,
+    "version": "clang version 17.0.0 (https://github.com/swiftlang/llvm-project.git 10999b6d034fe318f3d56c83bddb6572593a8bb0)"
+  },
+  "clang++ -O3": {
+    "positions": 107,
+    "version": "clang version 17.0.0 (https://github.com/swiftlang/llvm-project.git 10999b6d034fe318f3d56c83bddb6572593a8bb0)"
+  }
+}

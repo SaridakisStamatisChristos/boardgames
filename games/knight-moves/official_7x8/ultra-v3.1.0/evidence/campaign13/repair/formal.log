@@ -1,0 +1,1 @@
+{'solver': '4.13.3.0', 'scope': 'abstract mathematical invariants, not full source refinement', 'obligations': {'failsoft-1': 'unsat', 'failsoft-2': 'unsat', 'failsoft-4': 'unsat', 'failsoft-8': 'unsat', 'failsoft-induction-step': 'unsat', 'mate-distance': 'unsat', 'metadata-injective': 'unsat', 'legal-buffer-bound': 'unsat'}}

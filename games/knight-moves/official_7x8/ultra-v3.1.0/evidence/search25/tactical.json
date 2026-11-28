@@ -1,0 +1,7218 @@
+{
+  "seed": 719023,
+  "rounds": 3,
+  "summary": [
+    {
+      "candidate": "baseline",
+      "nodes": 262007,
+      "ms": 96.28196700000015,
+      "wins": 0,
+      "losses": 0,
+      "geoSpeed": 1
+    },
+    {
+      "candidate": "/tmp/km25/KnightMoves-Ultra-v3.0.24/native/knight.wasm",
+      "nodes": 232027,
+      "ms": 90.79824100000016,
+      "wins": 17,
+      "losses": 1,
+      "geoSpeed": 1.049721904300104
+    }
+  ],
+  "rows": [
+    {
+      "id": "straight-0-2-2",
+      "history": 3,
+      "s": {
+        "blocks": [
+          [
+            1,
+            3,
+            4,
+            5,
+            7
+          ],
+          [
+            40,
+            50,
+            51,
+            52,
+            54
+          ]
+        ],
+        "balls": [
+          3,
+          52
+        ],
+        "turn": 0,
+        "geometry": "straight"
+      },
+      "h": [
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              40,
+              50,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        }
+      ],
+      "mode": 2,
+      "depth": 5,
+      "res": [
+        {
+          "move": 470,
+          "score": 62,
+          "depth": 5,
+          "nodes": 11025,
+          "hits": 585,
+          "stopped": false,
+          "pv": [
+            470,
+            2585,
+            338,
+            1610,
+            1183
+          ],
+          "reused": false,
+          "ms": 4.390568000000002
+        },
+        {
+          "move": 470,
+          "score": 62,
+          "depth": 5,
+          "nodes": 9708,
+          "hits": 372,
+          "stopped": false,
+          "pv": [
+            470,
+            2585,
+            338,
+            1610,
+            1183
+          ],
+          "reused": false,
+          "ms": 4.094763
+        }
+      ],
+      "samples": [
+        [
+          {
+            "move": 470,
+            "score": 62,
+            "depth": 5,
+            "nodes": 11025,
+            "hits": 585,
+            "stopped": false,
+            "pv": [
+              470,
+              2585,
+              338,
+              1610,
+              1183
+            ],
+            "reused": false,
+            "ms": 4.394032999999993
+          },
+          {
+            "move": 470,
+            "score": 62,
+            "depth": 5,
+            "nodes": 11025,
+            "hits": 585,
+            "stopped": false,
+            "pv": [
+              470,
+              2585,
+              338,
+              1610,
+              1183
+            ],
+            "reused": false,
+            "ms": 4.390568000000002
+          },
+          {
+            "move": 470,
+            "score": 62,
+            "depth": 5,
+            "nodes": 11025,
+            "hits": 585,
+            "stopped": false,
+            "pv": [
+              470,
+              2585,
+              338,
+              1610,
+              1183
+            ],
+            "reused": false,
+            "ms": 4.191315000000003
+          }
+        ],
+        [
+          {
+            "move": 470,
+            "score": 62,
+            "depth": 5,
+            "nodes": 9708,
+            "hits": 372,
+            "stopped": false,
+            "pv": [
+              470,
+              2585,
+              338,
+              1610,
+              1183
+            ],
+            "reused": false,
+            "ms": 4.327845999999994
+          },
+          {
+            "move": 470,
+            "score": 62,
+            "depth": 5,
+            "nodes": 9708,
+            "hits": 372,
+            "stopped": false,
+            "pv": [
+              470,
+              2585,
+              338,
+              1610,
+              1183
+            ],
+            "reused": false,
+            "ms": 3.9642399999999895
+          },
+          {
+            "move": 470,
+            "score": 62,
+            "depth": 5,
+            "nodes": 9708,
+            "hits": 372,
+            "stopped": false,
+            "pv": [
+              470,
+              2585,
+              338,
+              1610,
+              1183
+            ],
+            "reused": false,
+            "ms": 4.094763
+          }
+        ]
+      ]
+    },
+    {
+      "id": "straight-0-12-2",
+      "history": 13,
+      "s": {
+        "blocks": [
+          [
+            2,
+            3,
+            10,
+            20,
+            30
+          ],
+          [
+            22,
+            36,
+            41,
+            51,
+            52
+          ]
+        ],
+        "balls": [
+          3,
+          52
+        ],
+        "turn": 0,
+        "geometry": "straight"
+      },
+      "h": [
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              40,
+              50,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              3,
+              4,
+              5,
+              7,
+              10
+            ],
+            [
+              40,
+              50,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              3,
+              4,
+              5,
+              7,
+              10
+            ],
+            [
+              40,
+              45,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              10
+            ],
+            [
+              40,
+              45,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              10
+            ],
+            [
+              31,
+              45,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              5,
+              10,
+              17
+            ],
+            [
+              31,
+              45,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              5,
+              10,
+              17
+            ],
+            [
+              31,
+              41,
+              45,
+              51,
+              52
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              10,
+              17,
+              20
+            ],
+            [
+              31,
+              41,
+              45,
+              51,
+              52
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              10,
+              17,
+              20
+            ],
+            [
+              22,
+              41,
+              45,
+              51,
+              52
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              10,
+              20,
+              30
+            ],
+            [
+              22,
+              41,
+              45,
+              51,
+              52
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              10,
+              20,
+              30
+            ],
+            [
+              22,
+              36,
+              41,
+              51,
+              52
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        }
+      ],
+      "mode": 2,
+      "depth": 5,
+      "res": [
+        {
+          "move": 1965,
+          "score": 91,
+          "depth": 5,
+          "nodes": 24257,
+          "hits": 205,
+          "stopped": false,
+          "pv": [
+            1965,
+            1417,
+            663,
+            3302,
+            145
+          ],
+          "reused": false,
+          "ms": 9.029613000000012
+        },
+        {
+          "move": 1965,
+          "score": 91,
+          "depth": 5,
+          "nodes": 20630,
+          "hits": 229,
+          "stopped": false,
+          "pv": [
+            1965,
+            1417,
+            663,
+            3302,
+            145
+          ],
+          "reused": false,
+          "ms": 7.973767000000009
+        }
+      ],
+      "samples": [
+        [
+          {
+            "move": 1965,
+            "score": 91,
+            "depth": 5,
+            "nodes": 24257,
+            "hits": 205,
+            "stopped": false,
+            "pv": [
+              1965,
+              1417,
+              663,
+              3302,
+              145
+            ],
+            "reused": false,
+            "ms": 9.073498
+          },
+          {
+            "move": 1965,
+            "score": 91,
+            "depth": 5,
+            "nodes": 24257,
+            "hits": 205,
+            "stopped": false,
+            "pv": [
+              1965,
+              1417,
+              663,
+              3302,
+              145
+            ],
+            "reused": false,
+            "ms": 9.029613000000012
+          },
+          {
+            "move": 1965,
+            "score": 91,
+            "depth": 5,
+            "nodes": 24257,
+            "hits": 205,
+            "stopped": false,
+            "pv": [
+              1965,
+              1417,
+              663,
+              3302,
+              145
+            ],
+            "reused": false,
+            "ms": 8.48927599999999
+          }
+        ],
+        [
+          {
+            "move": 1965,
+            "score": 91,
+            "depth": 5,
+            "nodes": 20630,
+            "hits": 229,
+            "stopped": false,
+            "pv": [
+              1965,
+              1417,
+              663,
+              3302,
+              145
+            ],
+            "reused": false,
+            "ms": 7.890284000000008
+          },
+          {
+            "move": 1965,
+            "score": 91,
+            "depth": 5,
+            "nodes": 20630,
+            "hits": 229,
+            "stopped": false,
+            "pv": [
+              1965,
+              1417,
+              663,
+              3302,
+              145
+            ],
+            "reused": false,
+            "ms": 7.973767000000009
+          },
+          {
+            "move": 1965,
+            "score": 91,
+            "depth": 5,
+            "nodes": 20630,
+            "hits": 229,
+            "stopped": false,
+            "pv": [
+              1965,
+              1417,
+              663,
+              3302,
+              145
+            ],
+            "reused": false,
+            "ms": 8.056700000000006
+          }
+        ]
+      ]
+    },
+    {
+      "id": "straight-0-22-2",
+      "history": 23,
+      "s": {
+        "blocks": [
+          [
+            3,
+            10,
+            33,
+            43,
+            45
+          ],
+          [
+            29,
+            35,
+            41,
+            42,
+            52
+          ]
+        ],
+        "balls": [
+          3,
+          52
+        ],
+        "turn": 0,
+        "geometry": "straight"
+      },
+      "h": [
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              40,
+              50,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              3,
+              4,
+              5,
+              7,
+              10
+            ],
+            [
+              40,
+              50,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              3,
+              4,
+              5,
+              7,
+              10
+            ],
+            [
+              40,
+              45,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              10
+            ],
+            [
+              40,
+              45,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              10
+            ],
+            [
+              31,
+              45,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              5,
+              10,
+              17
+            ],
+            [
+              31,
+              45,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              5,
+              10,
+              17
+            ],
+            [
+              31,
+              41,
+              45,
+              51,
+              52
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              10,
+              17,
+              20
+            ],
+            [
+              31,
+              41,
+              45,
+              51,
+              52
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              10,
+              17,
+              20
+            ],
+            [
+              22,
+              41,
+              45,
+              51,
+              52
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              10,
+              20,
+              30
+            ],
+            [
+              22,
+              41,
+              45,
+              51,
+              52
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              10,
+              20,
+              30
+            ],
+            [
+              22,
+              36,
+              41,
+              51,
+              52
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              10,
+              30,
+              33
+            ],
+            [
+              22,
+              36,
+              41,
+              51,
+              52
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              10,
+              30,
+              33
+            ],
+            [
+              22,
+              41,
+              49,
+              51,
+              52
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              10,
+              33,
+              43
+            ],
+            [
+              22,
+              41,
+              49,
+              51,
+              52
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              10,
+              33,
+              43
+            ],
+            [
+              22,
+              41,
+              44,
+              51,
+              52
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              3,
+              10,
+              17,
+              33,
+              43
+            ],
+            [
+              22,
+              41,
+              44,
+              51,
+              52
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              3,
+              10,
+              17,
+              33,
+              43
+            ],
+            [
+              35,
+              41,
+              44,
+              51,
+              52
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              3,
+              10,
+              30,
+              33,
+              43
+            ],
+            [
+              35,
+              41,
+              44,
+              51,
+              52
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              3,
+              10,
+              30,
+              33,
+              43
+            ],
+            [
+              35,
+              41,
+              42,
+              44,
+              52
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              3,
+              10,
+              33,
+              43,
+              45
+            ],
+            [
+              35,
+              41,
+              42,
+              44,
+              52
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              3,
+              10,
+              33,
+              43,
+              45
+            ],
+            [
+              29,
+              35,
+              41,
+              42,
+              52
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        }
+      ],
+      "mode": 2,
+      "depth": 5,
+      "res": [
+        {
+          "move": 4331,
+          "score": 573,
+          "depth": 5,
+          "nodes": 19865,
+          "hits": 0,
+          "stopped": false,
+          "pv": [
+            4331,
+            2290,
+            2158,
+            1872,
+            200
+          ],
+          "reused": false,
+          "ms": 4.928311000000008
+        },
+        {
+          "move": 4331,
+          "score": 573,
+          "depth": 5,
+          "nodes": 16896,
+          "hits": 0,
+          "stopped": false,
+          "pv": [
+            4331,
+            2290,
+            2158,
+            1872,
+            200
+          ],
+          "reused": false,
+          "ms": 4.958055000000002
+        }
+      ],
+      "samples": [
+        [
+          {
+            "move": 4331,
+            "score": 573,
+            "depth": 5,
+            "nodes": 19865,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              4331,
+              2290,
+              2158,
+              1872,
+              200
+            ],
+            "reused": false,
+            "ms": 4.8283440000000155
+          },
+          {
+            "move": 4331,
+            "score": 573,
+            "depth": 5,
+            "nodes": 19865,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              4331,
+              2290,
+              2158,
+              1872,
+              200
+            ],
+            "reused": false,
+            "ms": 5.126493000000011
+          },
+          {
+            "move": 4331,
+            "score": 573,
+            "depth": 5,
+            "nodes": 19865,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              4331,
+              2290,
+              2158,
+              1872,
+              200
+            ],
+            "reused": false,
+            "ms": 4.928311000000008
+          }
+        ],
+        [
+          {
+            "move": 4331,
+            "score": 573,
+            "depth": 5,
+            "nodes": 16896,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              4331,
+              2290,
+              2158,
+              1872,
+              200
+            ],
+            "reused": false,
+            "ms": 4.958055000000002
+          },
+          {
+            "move": 4331,
+            "score": 573,
+            "depth": 5,
+            "nodes": 16896,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              4331,
+              2290,
+              2158,
+              1872,
+              200
+            ],
+            "reused": false,
+            "ms": 4.610313000000019
+          },
+          {
+            "move": 4331,
+            "score": 573,
+            "depth": 5,
+            "nodes": 16896,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              4331,
+              2290,
+              2158,
+              1872,
+              200
+            ],
+            "reused": false,
+            "ms": 5.198488999999995
+          }
+        ]
+      ]
+    },
+    {
+      "id": "straight-1-3-2",
+      "history": null,
+      "s": {
+        "blocks": [
+          [
+            2,
+            3,
+            4,
+            5,
+            14
+          ],
+          [
+            45,
+            50,
+            51,
+            52,
+            53
+          ]
+        ],
+        "balls": [
+          2,
+          52
+        ],
+        "turn": 1,
+        "geometry": "straight"
+      },
+      "h": null,
+      "mode": 2,
+      "depth": 5,
+      "res": [
+        {
+          "move": 3237,
+          "score": 106,
+          "depth": 5,
+          "nodes": 9259,
+          "hits": 596,
+          "stopped": false,
+          "pv": [
+            3237,
+            919,
+            2392,
+            4247,
+            7448
+          ],
+          "reused": false,
+          "ms": 3.6726710000000082
+        },
+        {
+          "move": 3237,
+          "score": 106,
+          "depth": 5,
+          "nodes": 8984,
+          "hits": 616,
+          "stopped": false,
+          "pv": [
+            3237,
+            919,
+            2392,
+            4247,
+            7448
+          ],
+          "reused": false,
+          "ms": 3.759067999999985
+        }
+      ],
+      "samples": [
+        [
+          {
+            "move": 3237,
+            "score": 106,
+            "depth": 5,
+            "nodes": 9259,
+            "hits": 596,
+            "stopped": false,
+            "pv": [
+              3237,
+              919,
+              2392,
+              4247,
+              7448
+            ],
+            "reused": false,
+            "ms": 3.6726710000000082
+          },
+          {
+            "move": 3237,
+            "score": 106,
+            "depth": 5,
+            "nodes": 9259,
+            "hits": 596,
+            "stopped": false,
+            "pv": [
+              3237,
+              919,
+              2392,
+              4247,
+              7448
+            ],
+            "reused": false,
+            "ms": 3.766048000000012
+          },
+          {
+            "move": 3237,
+            "score": 106,
+            "depth": 5,
+            "nodes": 9259,
+            "hits": 596,
+            "stopped": false,
+            "pv": [
+              3237,
+              919,
+              2392,
+              4247,
+              7448
+            ],
+            "reused": false,
+            "ms": 3.619992999999994
+          }
+        ],
+        [
+          {
+            "move": 3237,
+            "score": 106,
+            "depth": 5,
+            "nodes": 8984,
+            "hits": 616,
+            "stopped": false,
+            "pv": [
+              3237,
+              919,
+              2392,
+              4247,
+              7448
+            ],
+            "reused": false,
+            "ms": 3.759067999999985
+          },
+          {
+            "move": 3237,
+            "score": 106,
+            "depth": 5,
+            "nodes": 8984,
+            "hits": 616,
+            "stopped": false,
+            "pv": [
+              3237,
+              919,
+              2392,
+              4247,
+              7448
+            ],
+            "reused": false,
+            "ms": 3.676136000000014
+          },
+          {
+            "move": 3237,
+            "score": 106,
+            "depth": 5,
+            "nodes": 8984,
+            "hits": 616,
+            "stopped": false,
+            "pv": [
+              3237,
+              919,
+              2392,
+              4247,
+              7448
+            ],
+            "reused": false,
+            "ms": 4.117295999999982
+          }
+        ]
+      ]
+    },
+    {
+      "id": "straight-1-13-2",
+      "history": null,
+      "s": {
+        "blocks": [
+          [
+            2,
+            4,
+            8,
+            20,
+            29
+          ],
+          [
+            21,
+            22,
+            44,
+            51,
+            52
+          ]
+        ],
+        "balls": [
+          2,
+          52
+        ],
+        "turn": 1,
+        "geometry": "straight"
+      },
+      "h": null,
+      "mode": 2,
+      "depth": 5,
+      "res": [
+        {
+          "move": 1425,
+          "score": 163,
+          "depth": 5,
+          "nodes": 10961,
+          "hits": 750,
+          "stopped": false,
+          "pv": [
+            1425,
+            1894,
+            2865,
+            535,
+            7445
+          ],
+          "reused": false,
+          "ms": 3.6110499999999774
+        },
+        {
+          "move": 1425,
+          "score": 163,
+          "depth": 5,
+          "nodes": 9498,
+          "hits": 777,
+          "stopped": false,
+          "pv": [
+            1425,
+            1894,
+            2865,
+            535,
+            7445
+          ],
+          "reused": false,
+          "ms": 3.2586009999999987
+        }
+      ],
+      "samples": [
+        [
+          {
+            "move": 1425,
+            "score": 163,
+            "depth": 5,
+            "nodes": 10961,
+            "hits": 750,
+            "stopped": false,
+            "pv": [
+              1425,
+              1894,
+              2865,
+              535,
+              7445
+            ],
+            "reused": false,
+            "ms": 3.626622999999995
+          },
+          {
+            "move": 1425,
+            "score": 163,
+            "depth": 5,
+            "nodes": 10961,
+            "hits": 750,
+            "stopped": false,
+            "pv": [
+              1425,
+              1894,
+              2865,
+              535,
+              7445
+            ],
+            "reused": false,
+            "ms": 3.6110499999999774
+          },
+          {
+            "move": 1425,
+            "score": 163,
+            "depth": 5,
+            "nodes": 10961,
+            "hits": 750,
+            "stopped": false,
+            "pv": [
+              1425,
+              1894,
+              2865,
+              535,
+              7445
+            ],
+            "reused": false,
+            "ms": 3.388982999999996
+          }
+        ],
+        [
+          {
+            "move": 1425,
+            "score": 163,
+            "depth": 5,
+            "nodes": 9498,
+            "hits": 777,
+            "stopped": false,
+            "pv": [
+              1425,
+              1894,
+              2865,
+              535,
+              7445
+            ],
+            "reused": false,
+            "ms": 3.2586009999999987
+          },
+          {
+            "move": 1425,
+            "score": 163,
+            "depth": 5,
+            "nodes": 9498,
+            "hits": 777,
+            "stopped": false,
+            "pv": [
+              1425,
+              1894,
+              2865,
+              535,
+              7445
+            ],
+            "reused": false,
+            "ms": 3.3238870000000134
+          },
+          {
+            "move": 1425,
+            "score": 163,
+            "depth": 5,
+            "nodes": 9498,
+            "hits": 777,
+            "stopped": false,
+            "pv": [
+              1425,
+              1894,
+              2865,
+              535,
+              7445
+            ],
+            "reused": false,
+            "ms": 3.1548179999999775
+          }
+        ]
+      ]
+    },
+    {
+      "id": "straight-1-23-2",
+      "history": null,
+      "s": {
+        "blocks": [
+          [
+            2,
+            4,
+            20,
+            33,
+            42
+          ],
+          [
+            15,
+            22,
+            38,
+            44,
+            52
+          ]
+        ],
+        "balls": [
+          20,
+          52
+        ],
+        "turn": 1,
+        "geometry": "straight"
+      },
+      "h": null,
+      "mode": 2,
+      "depth": 5,
+      "res": [
+        {
+          "move": 1425,
+          "score": 29,
+          "depth": 5,
+          "nodes": 13227,
+          "hits": 676,
+          "stopped": false,
+          "pv": [
+            1425,
+            2158,
+            2855,
+            2975,
+            7462
+          ],
+          "reused": false,
+          "ms": 3.712748999999974
+        },
+        {
+          "move": 1425,
+          "score": 29,
+          "depth": 5,
+          "nodes": 12883,
+          "hits": 675,
+          "stopped": false,
+          "pv": [
+            1425,
+            2158,
+            2855,
+            2975,
+            7462
+          ],
+          "reused": false,
+          "ms": 3.9559980000000223
+        }
+      ],
+      "samples": [
+        [
+          {
+            "move": 1425,
+            "score": 29,
+            "depth": 5,
+            "nodes": 13227,
+            "hits": 676,
+            "stopped": false,
+            "pv": [
+              1425,
+              2158,
+              2855,
+              2975,
+              7462
+            ],
+            "reused": false,
+            "ms": 3.6784490000000005
+          },
+          {
+            "move": 1425,
+            "score": 29,
+            "depth": 5,
+            "nodes": 13227,
+            "hits": 676,
+            "stopped": false,
+            "pv": [
+              1425,
+              2158,
+              2855,
+              2975,
+              7462
+            ],
+            "reused": false,
+            "ms": 3.8439329999999927
+          },
+          {
+            "move": 1425,
+            "score": 29,
+            "depth": 5,
+            "nodes": 13227,
+            "hits": 676,
+            "stopped": false,
+            "pv": [
+              1425,
+              2158,
+              2855,
+              2975,
+              7462
+            ],
+            "reused": false,
+            "ms": 3.712748999999974
+          }
+        ],
+        [
+          {
+            "move": 1425,
+            "score": 29,
+            "depth": 5,
+            "nodes": 12883,
+            "hits": 675,
+            "stopped": false,
+            "pv": [
+              1425,
+              2158,
+              2855,
+              2975,
+              7462
+            ],
+            "reused": false,
+            "ms": 3.9559980000000223
+          },
+          {
+            "move": 1425,
+            "score": 29,
+            "depth": 5,
+            "nodes": 12883,
+            "hits": 675,
+            "stopped": false,
+            "pv": [
+              1425,
+              2158,
+              2855,
+              2975,
+              7462
+            ],
+            "reused": false,
+            "ms": 4.05920100000003
+          },
+          {
+            "move": 1425,
+            "score": 29,
+            "depth": 5,
+            "nodes": 12883,
+            "hits": 675,
+            "stopped": false,
+            "pv": [
+              1425,
+              2158,
+              2855,
+              2975,
+              7462
+            ],
+            "reused": false,
+            "ms": 3.9234500000000025
+          }
+        ]
+      ]
+    },
+    {
+      "id": "straight-2-4-2",
+      "history": 5,
+      "s": {
+        "blocks": [
+          [
+            1,
+            3,
+            4,
+            5,
+            7
+          ],
+          [
+            38,
+            50,
+            51,
+            52,
+            54
+          ]
+        ],
+        "balls": [
+          1,
+          54
+        ],
+        "turn": 0,
+        "geometry": "straight"
+      },
+      "h": [
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              38,
+              50,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              38,
+              50,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              38,
+              50,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            54
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        }
+      ],
+      "mode": 2,
+      "depth": 5,
+      "res": [
+        {
+          "move": 470,
+          "score": 11,
+          "depth": 5,
+          "nodes": 10284,
+          "hits": 66,
+          "stopped": false,
+          "pv": [
+            470,
+            2455,
+            1445,
+            1480,
+            2414
+          ],
+          "reused": false,
+          "ms": 3.9910300000000234
+        },
+        {
+          "move": 470,
+          "score": 11,
+          "depth": 5,
+          "nodes": 9429,
+          "hits": 7,
+          "stopped": false,
+          "pv": [
+            470,
+            2455,
+            1445,
+            1480,
+            2414
+          ],
+          "reused": false,
+          "ms": 3.874558000000036
+        }
+      ],
+      "samples": [
+        [
+          {
+            "move": 470,
+            "score": 11,
+            "depth": 5,
+            "nodes": 10284,
+            "hits": 66,
+            "stopped": false,
+            "pv": [
+              470,
+              2455,
+              1445,
+              1480,
+              2414
+            ],
+            "reused": false,
+            "ms": 3.9910300000000234
+          },
+          {
+            "move": 470,
+            "score": 11,
+            "depth": 5,
+            "nodes": 10284,
+            "hits": 66,
+            "stopped": false,
+            "pv": [
+              470,
+              2455,
+              1445,
+              1480,
+              2414
+            ],
+            "reused": false,
+            "ms": 4.047652999999968
+          },
+          {
+            "move": 470,
+            "score": 11,
+            "depth": 5,
+            "nodes": 10284,
+            "hits": 66,
+            "stopped": false,
+            "pv": [
+              470,
+              2455,
+              1445,
+              1480,
+              2414
+            ],
+            "reused": false,
+            "ms": 3.8762909999999806
+          }
+        ],
+        [
+          {
+            "move": 470,
+            "score": 11,
+            "depth": 5,
+            "nodes": 9429,
+            "hits": 7,
+            "stopped": false,
+            "pv": [
+              470,
+              2455,
+              1445,
+              1480,
+              2414
+            ],
+            "reused": false,
+            "ms": 3.9260739999999714
+          },
+          {
+            "move": 470,
+            "score": 11,
+            "depth": 5,
+            "nodes": 9429,
+            "hits": 7,
+            "stopped": false,
+            "pv": [
+              470,
+              2455,
+              1445,
+              1480,
+              2414
+            ],
+            "reused": false,
+            "ms": 3.7084429999999884
+          },
+          {
+            "move": 470,
+            "score": 11,
+            "depth": 5,
+            "nodes": 9429,
+            "hits": 7,
+            "stopped": false,
+            "pv": [
+              470,
+              2455,
+              1445,
+              1480,
+              2414
+            ],
+            "reused": false,
+            "ms": 3.874558000000036
+          }
+        ]
+      ]
+    },
+    {
+      "id": "straight-2-14-2",
+      "history": 15,
+      "s": {
+        "blocks": [
+          [
+            1,
+            9,
+            10,
+            12,
+            21
+          ],
+          [
+            23,
+            43,
+            50,
+            51,
+            54
+          ]
+        ],
+        "balls": [
+          1,
+          51
+        ],
+        "turn": 0,
+        "geometry": "straight"
+      },
+      "h": [
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              38,
+              50,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              38,
+              50,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              38,
+              50,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            54
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              4,
+              5,
+              7,
+              12
+            ],
+            [
+              38,
+              50,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            54
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              4,
+              5,
+              7,
+              12
+            ],
+            [
+              23,
+              50,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            54
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              4,
+              7,
+              10,
+              12
+            ],
+            [
+              23,
+              50,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            54
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              4,
+              7,
+              10,
+              12
+            ],
+            [
+              23,
+              43,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            54
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              4,
+              10,
+              12,
+              16
+            ],
+            [
+              23,
+              43,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            54
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              4,
+              10,
+              12,
+              16
+            ],
+            [
+              23,
+              43,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            51
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              4,
+              10,
+              12,
+              21
+            ],
+            [
+              23,
+              43,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            51
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              4,
+              10,
+              12,
+              21
+            ],
+            [
+              23,
+              43,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            54
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              9,
+              10,
+              12,
+              21
+            ],
+            [
+              23,
+              43,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            54
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              9,
+              10,
+              12,
+              21
+            ],
+            [
+              23,
+              43,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            51
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        }
+      ],
+      "mode": 2,
+      "depth": 5,
+      "res": [
+        {
+          "move": 1380,
+          "score": 4,
+          "depth": 5,
+          "nodes": 13200,
+          "hits": 186,
+          "stopped": false,
+          "pv": [
+            1380,
+            1480,
+            771,
+            2782,
+            600
+          ],
+          "reused": false,
+          "ms": 4.590212000000008
+        },
+        {
+          "move": 1380,
+          "score": 4,
+          "depth": 5,
+          "nodes": 10301,
+          "hits": 0,
+          "stopped": false,
+          "pv": [
+            1380,
+            1480,
+            771,
+            2782,
+            600
+          ],
+          "reused": false,
+          "ms": 4.007112999999947
+        }
+      ],
+      "samples": [
+        [
+          {
+            "move": 1380,
+            "score": 4,
+            "depth": 5,
+            "nodes": 13200,
+            "hits": 186,
+            "stopped": false,
+            "pv": [
+              1380,
+              1480,
+              771,
+              2782,
+              600
+            ],
+            "reused": false,
+            "ms": 4.432511000000034
+          },
+          {
+            "move": 1380,
+            "score": 4,
+            "depth": 5,
+            "nodes": 13200,
+            "hits": 186,
+            "stopped": false,
+            "pv": [
+              1380,
+              1480,
+              771,
+              2782,
+              600
+            ],
+            "reused": false,
+            "ms": 4.70312899999999
+          },
+          {
+            "move": 1380,
+            "score": 4,
+            "depth": 5,
+            "nodes": 13200,
+            "hits": 186,
+            "stopped": false,
+            "pv": [
+              1380,
+              1480,
+              771,
+              2782,
+              600
+            ],
+            "reused": false,
+            "ms": 4.590212000000008
+          }
+        ],
+        [
+          {
+            "move": 1380,
+            "score": 4,
+            "depth": 5,
+            "nodes": 10301,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1380,
+              1480,
+              771,
+              2782,
+              600
+            ],
+            "reused": false,
+            "ms": 4.141080000000045
+          },
+          {
+            "move": 1380,
+            "score": 4,
+            "depth": 5,
+            "nodes": 10301,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1380,
+              1480,
+              771,
+              2782,
+              600
+            ],
+            "reused": false,
+            "ms": 4.007112999999947
+          },
+          {
+            "move": 1380,
+            "score": 4,
+            "depth": 5,
+            "nodes": 10301,
+            "hits": 0,
+            "stopped": false,
+            "pv": [
+              1380,
+              1480,
+              771,
+              2782,
+              600
+            ],
+            "reused": false,
+            "ms": 3.8212800000000016
+          }
+        ]
+      ]
+    },
+    {
+      "id": "straight-2-24-2",
+      "history": 25,
+      "s": {
+        "blocks": [
+          [
+            1,
+            15,
+            27,
+            29,
+            36
+          ],
+          [
+            23,
+            33,
+            50,
+            51,
+            54
+          ]
+        ],
+        "balls": [
+          1,
+          23
+        ],
+        "turn": 0,
+        "geometry": "straight"
+      },
+      "h": [
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              38,
+              50,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              38,
+              50,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            52
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              38,
+              50,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            54
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              4,
+              5,
+              7,
+              12
+            ],
+            [
+              38,
+              50,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            54
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              4,
+              5,
+              7,
+              12
+            ],
+            [
+              23,
+              50,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            54
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              4,
+              7,
+              10,
+              12
+            ],
+            [
+              23,
+              50,
+              51,
+              52,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            54
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              4,
+              7,
+              10,
+              12
+            ],
+            [
+              23,
+              43,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            54
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              4,
+              10,
+              12,
+              16
+            ],
+            [
+              23,
+              43,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            54
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              4,
+              10,
+              12,
+              16
+            ],
+            [
+              23,
+              43,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            51
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              4,
+              10,
+              12,
+              21
+            ],
+            [
+              23,
+              43,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            51
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              4,
+              10,
+              12,
+              21
+            ],
+            [
+              23,
+              43,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            54
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              9,
+              10,
+              12,
+              21
+            ],
+            [
+              23,
+              43,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            54
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              9,
+              10,
+              12,
+              21
+            ],
+            [
+              23,
+              43,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            51
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              10,
+              12,
+              21,
+              24
+            ],
+            [
+              23,
+              43,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            51
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              10,
+              12,
+              21,
+              24
+            ],
+            [
+              23,
+              38,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            51
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              12,
+              15,
+              21,
+              24
+            ],
+            [
+              23,
+              38,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            51
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              12,
+              15,
+              21,
+              24
+            ],
+            [
+              23,
+              38,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            50
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              12,
+              15,
+              21,
+              29
+            ],
+            [
+              23,
+              38,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            50
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              12,
+              15,
+              21,
+              29
+            ],
+            [
+              23,
+              33,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            50
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              15,
+              21,
+              27,
+              29
+            ],
+            [
+              23,
+              33,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            50
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              15,
+              21,
+              27,
+              29
+            ],
+            [
+              23,
+              33,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            54
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              15,
+              27,
+              29,
+              36
+            ],
+            [
+              23,
+              33,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            54
+          ],
+          "turn": 1,
+          "geometry": "straight"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              15,
+              27,
+              29,
+              36
+            ],
+            [
+              23,
+              33,
+              50,
+              51,
+              54
+            ]
+          ],
+          "balls": [
+            1,
+            23
+          ],
+          "turn": 0,
+          "geometry": "straight"
+        }
+      ],
+      "mode": 2,
+      "depth": 5,
+      "res": [
+        {
+          "move": 4196,
+          "score": 133,
+          "depth": 5,
+          "nodes": 15856,
+          "hits": 29,
+          "stopped": false,
+          "pv": [
+            4196,
+            2130,
+            1768,
+            1161,
+            80
+          ],
+          "reused": false,
+          "ms": 5.860404000000017
+        },
+        {
+          "move": 4196,
+          "score": 133,
+          "depth": 5,
+          "nodes": 14873,
+          "hits": 29,
+          "stopped": false,
+          "pv": [
+            4196,
+            2130,
+            1768,
+            1161,
+            80
+          ],
+          "reused": false,
+          "ms": 5.94111300000003
+        }
+      ],
+      "samples": [
+        [
+          {
+            "move": 4196,
+            "score": 133,
+            "depth": 5,
+            "nodes": 15856,
+            "hits": 29,
+            "stopped": false,
+            "pv": [
+              4196,
+              2130,
+              1768,
+              1161,
+              80
+            ],
+            "reused": false,
+            "ms": 5.754848000000038
+          },
+          {
+            "move": 4196,
+            "score": 133,
+            "depth": 5,
+            "nodes": 15856,
+            "hits": 29,
+            "stopped": false,
+            "pv": [
+              4196,
+              2130,
+              1768,
+              1161,
+              80
+            ],
+            "reused": false,
+            "ms": 5.869686999999999
+          },
+          {
+            "move": 4196,
+            "score": 133,
+            "depth": 5,
+            "nodes": 15856,
+            "hits": 29,
+            "stopped": false,
+            "pv": [
+              4196,
+              2130,
+              1768,
+              1161,
+              80
+            ],
+            "reused": false,
+            "ms": 5.860404000000017
+          }
+        ],
+        [
+          {
+            "move": 4196,
+            "score": 133,
+            "depth": 5,
+            "nodes": 14873,
+            "hits": 29,
+            "stopped": false,
+            "pv": [
+              4196,
+              2130,
+              1768,
+              1161,
+              80
+            ],
+            "reused": false,
+            "ms": 5.94111300000003
+          },
+          {
+            "move": 4196,
+            "score": 133,
+            "depth": 5,
+            "nodes": 14873,
+            "hits": 29,
+            "stopped": false,
+            "pv": [
+              4196,
+              2130,
+              1768,
+              1161,
+              80
+            ],
+            "reused": false,
+            "ms": 5.773076000000003
+          },
+          {
+            "move": 4196,
+            "score": 133,
+            "depth": 5,
+            "nodes": 14873,
+            "hits": 29,
+            "stopped": false,
+            "pv": [
+              4196,
+              2130,
+              1768,
+              1161,
+              80
+            ],
+            "reused": false,
+            "ms": 6.110562000000016
+          }
+        ]
+      ]
+    },
+    {
+      "id": "queen-0-2-2",
+      "history": 3,
+      "s": {
+        "blocks": [
+          [
+            1,
+            2,
+            3,
+            5,
+            9
+          ],
+          [
+            45,
+            51,
+            52,
+            53,
+            54
+          ]
+        ],
+        "balls": [
+          3,
+          52
+        ],
+        "turn": 0,
+        "geometry": "queen"
+      },
+      "h": [
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              5,
+              9
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              5,
+              9
+            ],
+            [
+              45,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        }
+      ],
+      "mode": 2,
+      "depth": 5,
+      "res": [
+        {
+          "move": 338,
+          "score": 78,
+          "depth": 5,
+          "nodes": 16468,
+          "hits": 42,
+          "stopped": false,
+          "pv": [
+            338,
+            2910,
+            1183,
+            7454,
+            4319
+          ],
+          "reused": false,
+          "ms": 6.414539999999988
+        },
+        {
+          "move": 338,
+          "score": 78,
+          "depth": 5,
+          "nodes": 15291,
+          "hits": 317,
+          "stopped": false,
+          "pv": [
+            338,
+            2910,
+            1183,
+            7454,
+            4319
+          ],
+          "reused": false,
+          "ms": 6.187967000000015
+        }
+      ],
+      "samples": [
+        [
+          {
+            "move": 338,
+            "score": 78,
+            "depth": 5,
+            "nodes": 16468,
+            "hits": 42,
+            "stopped": false,
+            "pv": [
+              338,
+              2910,
+              1183,
+              7454,
+              4319
+            ],
+            "reused": false,
+            "ms": 6.414539999999988
+          },
+          {
+            "move": 338,
+            "score": 78,
+            "depth": 5,
+            "nodes": 16468,
+            "hits": 42,
+            "stopped": false,
+            "pv": [
+              338,
+              2910,
+              1183,
+              7454,
+              4319
+            ],
+            "reused": false,
+            "ms": 6.662514999999985
+          },
+          {
+            "move": 338,
+            "score": 78,
+            "depth": 5,
+            "nodes": 16468,
+            "hits": 42,
+            "stopped": false,
+            "pv": [
+              338,
+              2910,
+              1183,
+              7454,
+              4319
+            ],
+            "reused": false,
+            "ms": 6.339469000000008
+          }
+        ],
+        [
+          {
+            "move": 338,
+            "score": 78,
+            "depth": 5,
+            "nodes": 15291,
+            "hits": 317,
+            "stopped": false,
+            "pv": [
+              338,
+              2910,
+              1183,
+              7454,
+              4319
+            ],
+            "reused": false,
+            "ms": 6.187967000000015
+          },
+          {
+            "move": 338,
+            "score": 78,
+            "depth": 5,
+            "nodes": 15291,
+            "hits": 317,
+            "stopped": false,
+            "pv": [
+              338,
+              2910,
+              1183,
+              7454,
+              4319
+            ],
+            "reused": false,
+            "ms": 5.940711999999962
+          },
+          {
+            "move": 338,
+            "score": 78,
+            "depth": 5,
+            "nodes": 15291,
+            "hits": 317,
+            "stopped": false,
+            "pv": [
+              338,
+              2910,
+              1183,
+              7454,
+              4319
+            ],
+            "reused": false,
+            "ms": 6.200384999999983
+          }
+        ]
+      ]
+    },
+    {
+      "id": "queen-0-12-2",
+      "history": 13,
+      "s": {
+        "blocks": [
+          [
+            2,
+            3,
+            10,
+            19,
+            21
+          ],
+          [
+            25,
+            45,
+            52,
+            53,
+            54
+          ]
+        ],
+        "balls": [
+          3,
+          54
+        ],
+        "turn": 0,
+        "geometry": "queen"
+      },
+      "h": [
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              5,
+              9
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              5,
+              9
+            ],
+            [
+              45,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              45,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              45,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            54
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              16
+            ],
+            [
+              45,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            54
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              16
+            ],
+            [
+              42,
+              45,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            54
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              10,
+              16
+            ],
+            [
+              42,
+              45,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            54
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              10,
+              16
+            ],
+            [
+              29,
+              45,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            54
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              10,
+              21
+            ],
+            [
+              29,
+              45,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            54
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              10,
+              21
+            ],
+            [
+              38,
+              45,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            54
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              10,
+              19,
+              21
+            ],
+            [
+              38,
+              45,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            54
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              10,
+              19,
+              21
+            ],
+            [
+              25,
+              45,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            54
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        }
+      ],
+      "mode": 2,
+      "depth": 5,
+      "res": [
+        {
+          "move": 1240,
+          "score": 68,
+          "depth": 5,
+          "nodes": 23096,
+          "hits": 279,
+          "stopped": false,
+          "pv": [
+            1240,
+            1612,
+            659,
+            2910,
+            4309
+          ],
+          "reused": false,
+          "ms": 9.517051000000038
+        },
+        {
+          "move": 1240,
+          "score": 68,
+          "depth": 5,
+          "nodes": 18274,
+          "hits": 347,
+          "stopped": false,
+          "pv": [
+            1240,
+            1612,
+            659,
+            2910,
+            4309
+          ],
+          "reused": false,
+          "ms": 8.21117700000002
+        }
+      ],
+      "samples": [
+        [
+          {
+            "move": 1240,
+            "score": 68,
+            "depth": 5,
+            "nodes": 23096,
+            "hits": 279,
+            "stopped": false,
+            "pv": [
+              1240,
+              1612,
+              659,
+              2910,
+              4309
+            ],
+            "reused": false,
+            "ms": 9.271609000000012
+          },
+          {
+            "move": 1240,
+            "score": 68,
+            "depth": 5,
+            "nodes": 23096,
+            "hits": 279,
+            "stopped": false,
+            "pv": [
+              1240,
+              1612,
+              659,
+              2910,
+              4309
+            ],
+            "reused": false,
+            "ms": 9.517051000000038
+          },
+          {
+            "move": 1240,
+            "score": 68,
+            "depth": 5,
+            "nodes": 23096,
+            "hits": 279,
+            "stopped": false,
+            "pv": [
+              1240,
+              1612,
+              659,
+              2910,
+              4309
+            ],
+            "reused": false,
+            "ms": 9.732208000000014
+          }
+        ],
+        [
+          {
+            "move": 1240,
+            "score": 68,
+            "depth": 5,
+            "nodes": 18274,
+            "hits": 347,
+            "stopped": false,
+            "pv": [
+              1240,
+              1612,
+              659,
+              2910,
+              4309
+            ],
+            "reused": false,
+            "ms": 8.21117700000002
+          },
+          {
+            "move": 1240,
+            "score": 68,
+            "depth": 5,
+            "nodes": 18274,
+            "hits": 347,
+            "stopped": false,
+            "pv": [
+              1240,
+              1612,
+              659,
+              2910,
+              4309
+            ],
+            "reused": false,
+            "ms": 7.961419000000092
+          },
+          {
+            "move": 1240,
+            "score": 68,
+            "depth": 5,
+            "nodes": 18274,
+            "hits": 347,
+            "stopped": false,
+            "pv": [
+              1240,
+              1612,
+              659,
+              2910,
+              4309
+            ],
+            "reused": false,
+            "ms": 8.566190000000006
+          }
+        ]
+      ]
+    },
+    {
+      "id": "queen-0-22-2",
+      "history": 23,
+      "s": {
+        "blocks": [
+          [
+            3,
+            5,
+            6,
+            11,
+            30
+          ],
+          [
+            16,
+            37,
+            41,
+            44,
+            54
+          ]
+        ],
+        "balls": [
+          5,
+          54
+        ],
+        "turn": 0,
+        "geometry": "queen"
+      },
+      "h": [
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              5,
+              9
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              5,
+              9
+            ],
+            [
+              45,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              45,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              45,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            54
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              16
+            ],
+            [
+              45,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            54
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              16
+            ],
+            [
+              42,
+              45,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            54
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              10,
+              16
+            ],
+            [
+              42,
+              45,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            54
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              10,
+              16
+            ],
+            [
+              29,
+              45,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            54
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              10,
+              21
+            ],
+            [
+              29,
+              45,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            54
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              10,
+              21
+            ],
+            [
+              38,
+              45,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            54
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              10,
+              19,
+              21
+            ],
+            [
+              38,
+              45,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            54
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              10,
+              19,
+              21
+            ],
+            [
+              25,
+              45,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            54
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              5,
+              19,
+              21
+            ],
+            [
+              25,
+              45,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            54
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              5,
+              19,
+              21
+            ],
+            [
+              25,
+              37,
+              45,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            54
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              5,
+              19,
+              21
+            ],
+            [
+              25,
+              37,
+              45,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            5,
+            54
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              5,
+              19,
+              21
+            ],
+            [
+              25,
+              32,
+              37,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            5,
+            54
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              5,
+              6,
+              21
+            ],
+            [
+              25,
+              32,
+              37,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            5,
+            54
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              5,
+              6,
+              21
+            ],
+            [
+              16,
+              32,
+              37,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            5,
+            54
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              5,
+              6,
+              30
+            ],
+            [
+              16,
+              32,
+              37,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            5,
+            54
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              5,
+              6,
+              30
+            ],
+            [
+              16,
+              37,
+              41,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            5,
+            54
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              3,
+              5,
+              6,
+              11,
+              30
+            ],
+            [
+              16,
+              37,
+              41,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            5,
+            54
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              3,
+              5,
+              6,
+              11,
+              30
+            ],
+            [
+              16,
+              37,
+              41,
+              44,
+              54
+            ]
+          ],
+          "balls": [
+            5,
+            54
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        }
+      ],
+      "mode": 2,
+      "depth": 5,
+      "res": [
+        {
+          "move": 728,
+          "score": 110,
+          "depth": 5,
+          "nodes": 15962,
+          "hits": 323,
+          "stopped": false,
+          "pv": [
+            728,
+            2650,
+            1569,
+            2418,
+            4446
+          ],
+          "reused": false,
+          "ms": 6.4244750000000295
+        },
+        {
+          "move": 728,
+          "score": 110,
+          "depth": 5,
+          "nodes": 14862,
+          "hits": 332,
+          "stopped": false,
+          "pv": [
+            728,
+            2650,
+            1569,
+            2418,
+            4446
+          ],
+          "reused": false,
+          "ms": 5.901595000000043
+        }
+      ],
+      "samples": [
+        [
+          {
+            "move": 728,
+            "score": 110,
+            "depth": 5,
+            "nodes": 15962,
+            "hits": 323,
+            "stopped": false,
+            "pv": [
+              728,
+              2650,
+              1569,
+              2418,
+              4446
+            ],
+            "reused": false,
+            "ms": 6.4244750000000295
+          },
+          {
+            "move": 728,
+            "score": 110,
+            "depth": 5,
+            "nodes": 15962,
+            "hits": 323,
+            "stopped": false,
+            "pv": [
+              728,
+              2650,
+              1569,
+              2418,
+              4446
+            ],
+            "reused": false,
+            "ms": 6.4725049999999555
+          },
+          {
+            "move": 728,
+            "score": 110,
+            "depth": 5,
+            "nodes": 15962,
+            "hits": 323,
+            "stopped": false,
+            "pv": [
+              728,
+              2650,
+              1569,
+              2418,
+              4446
+            ],
+            "reused": false,
+            "ms": 5.950737000000004
+          }
+        ],
+        [
+          {
+            "move": 728,
+            "score": 110,
+            "depth": 5,
+            "nodes": 14862,
+            "hits": 332,
+            "stopped": false,
+            "pv": [
+              728,
+              2650,
+              1569,
+              2418,
+              4446
+            ],
+            "reused": false,
+            "ms": 6.193795000000023
+          },
+          {
+            "move": 728,
+            "score": 110,
+            "depth": 5,
+            "nodes": 14862,
+            "hits": 332,
+            "stopped": false,
+            "pv": [
+              728,
+              2650,
+              1569,
+              2418,
+              4446
+            ],
+            "reused": false,
+            "ms": 5.74588499999993
+          },
+          {
+            "move": 728,
+            "score": 110,
+            "depth": 5,
+            "nodes": 14862,
+            "hits": 332,
+            "stopped": false,
+            "pv": [
+              728,
+              2650,
+              1569,
+              2418,
+              4446
+            ],
+            "reused": false,
+            "ms": 5.901595000000043
+          }
+        ]
+      ]
+    },
+    {
+      "id": "queen-1-3-2",
+      "history": null,
+      "s": {
+        "blocks": [
+          [
+            1,
+            2,
+            3,
+            5,
+            9
+          ],
+          [
+            50,
+            51,
+            52,
+            53,
+            54
+          ]
+        ],
+        "balls": [
+          1,
+          51
+        ],
+        "turn": 1,
+        "geometry": "queen"
+      },
+      "h": null,
+      "mode": 2,
+      "depth": 5,
+      "res": [
+        {
+          "move": 3430,
+          "score": 80,
+          "depth": 5,
+          "nodes": 8483,
+          "hits": 434,
+          "stopped": false,
+          "pv": [
+            3430,
+            338,
+            2455,
+            1185,
+            7383
+          ],
+          "reused": false,
+          "ms": 3.0607299999999213
+        },
+        {
+          "move": 3430,
+          "score": 80,
+          "depth": 5,
+          "nodes": 8572,
+          "hits": 485,
+          "stopped": false,
+          "pv": [
+            3430,
+            338,
+            2455,
+            1185,
+            7383
+          ],
+          "reused": false,
+          "ms": 3.307132000000024
+        }
+      ],
+      "samples": [
+        [
+          {
+            "move": 3430,
+            "score": 80,
+            "depth": 5,
+            "nodes": 8483,
+            "hits": 434,
+            "stopped": false,
+            "pv": [
+              3430,
+              338,
+              2455,
+              1185,
+              7383
+            ],
+            "reused": false,
+            "ms": 3.0607299999999213
+          },
+          {
+            "move": 3430,
+            "score": 80,
+            "depth": 5,
+            "nodes": 8483,
+            "hits": 434,
+            "stopped": false,
+            "pv": [
+              3430,
+              338,
+              2455,
+              1185,
+              7383
+            ],
+            "reused": false,
+            "ms": 3.0203500000000076
+          },
+          {
+            "move": 3430,
+            "score": 80,
+            "depth": 5,
+            "nodes": 8483,
+            "hits": 434,
+            "stopped": false,
+            "pv": [
+              3430,
+              338,
+              2455,
+              1185,
+              7383
+            ],
+            "reused": false,
+            "ms": 3.1309929999999895
+          }
+        ],
+        [
+          {
+            "move": 3430,
+            "score": 80,
+            "depth": 5,
+            "nodes": 8572,
+            "hits": 485,
+            "stopped": false,
+            "pv": [
+              3430,
+              338,
+              2455,
+              1185,
+              7383
+            ],
+            "reused": false,
+            "ms": 3.307132000000024
+          },
+          {
+            "move": 3430,
+            "score": 80,
+            "depth": 5,
+            "nodes": 8572,
+            "hits": 485,
+            "stopped": false,
+            "pv": [
+              3430,
+              338,
+              2455,
+              1185,
+              7383
+            ],
+            "reused": false,
+            "ms": 3.0172149999999647
+          },
+          {
+            "move": 3430,
+            "score": 80,
+            "depth": 5,
+            "nodes": 8572,
+            "hits": 485,
+            "stopped": false,
+            "pv": [
+              3430,
+              338,
+              2455,
+              1185,
+              7383
+            ],
+            "reused": false,
+            "ms": 3.4311549999999897
+          }
+        ]
+      ]
+    },
+    {
+      "id": "queen-1-13-2",
+      "history": null,
+      "s": {
+        "blocks": [
+          [
+            1,
+            3,
+            5,
+            24,
+            26
+          ],
+          [
+            19,
+            40,
+            41,
+            50,
+            51
+          ]
+        ],
+        "balls": [
+          3,
+          51
+        ],
+        "turn": 1,
+        "geometry": "queen"
+      },
+      "h": null,
+      "mode": 2,
+      "depth": 5,
+      "res": [
+        {
+          "move": 3237,
+          "score": 99,
+          "depth": 5,
+          "nodes": 16365,
+          "hits": 1077,
+          "stopped": false,
+          "pv": [
+            3237,
+            1695,
+            7379,
+            4319,
+            3302
+          ],
+          "reused": false,
+          "ms": 5.7741470000000845
+        },
+        {
+          "move": 3237,
+          "score": 99,
+          "depth": 5,
+          "nodes": 11987,
+          "hits": 659,
+          "stopped": false,
+          "pv": [
+            3237,
+            1695,
+            7379,
+            4319,
+            3302
+          ],
+          "reused": false,
+          "ms": 4.6282489999999825
+        }
+      ],
+      "samples": [
+        [
+          {
+            "move": 3237,
+            "score": 99,
+            "depth": 5,
+            "nodes": 16365,
+            "hits": 1077,
+            "stopped": false,
+            "pv": [
+              3237,
+              1695,
+              7379,
+              4319,
+              3302
+            ],
+            "reused": false,
+            "ms": 5.863217999999961
+          },
+          {
+            "move": 3237,
+            "score": 99,
+            "depth": 5,
+            "nodes": 16365,
+            "hits": 1077,
+            "stopped": false,
+            "pv": [
+              3237,
+              1695,
+              7379,
+              4319,
+              3302
+            ],
+            "reused": false,
+            "ms": 5.748718999999937
+          },
+          {
+            "move": 3237,
+            "score": 99,
+            "depth": 5,
+            "nodes": 16365,
+            "hits": 1077,
+            "stopped": false,
+            "pv": [
+              3237,
+              1695,
+              7379,
+              4319,
+              3302
+            ],
+            "reused": false,
+            "ms": 5.7741470000000845
+          }
+        ],
+        [
+          {
+            "move": 3237,
+            "score": 99,
+            "depth": 5,
+            "nodes": 11987,
+            "hits": 659,
+            "stopped": false,
+            "pv": [
+              3237,
+              1695,
+              7379,
+              4319,
+              3302
+            ],
+            "reused": false,
+            "ms": 4.762255999999979
+          },
+          {
+            "move": 3237,
+            "score": 99,
+            "depth": 5,
+            "nodes": 11987,
+            "hits": 659,
+            "stopped": false,
+            "pv": [
+              3237,
+              1695,
+              7379,
+              4319,
+              3302
+            ],
+            "reused": false,
+            "ms": 4.497855999999956
+          },
+          {
+            "move": 3237,
+            "score": 99,
+            "depth": 5,
+            "nodes": 11987,
+            "hits": 659,
+            "stopped": false,
+            "pv": [
+              3237,
+              1695,
+              7379,
+              4319,
+              3302
+            ],
+            "reused": false,
+            "ms": 4.6282489999999825
+          }
+        ]
+      ]
+    },
+    {
+      "id": "queen-1-23-2",
+      "history": null,
+      "s": {
+        "blocks": [
+          [
+            1,
+            3,
+            13,
+            16,
+            20
+          ],
+          [
+            25,
+            27,
+            28,
+            41,
+            51
+          ]
+        ],
+        "balls": [
+          1,
+          51
+        ],
+        "turn": 1,
+        "geometry": "queen"
+      },
+      "h": null,
+      "mode": 2,
+      "depth": 5,
+      "res": [
+        {
+          "move": 7387,
+          "score": 264,
+          "depth": 5,
+          "nodes": 10786,
+          "hits": 584,
+          "stopped": false,
+          "pv": [
+            7387,
+            1055,
+            1610,
+            1305,
+            2650
+          ],
+          "reused": false,
+          "ms": 3.6955649999999878
+        },
+        {
+          "move": 7387,
+          "score": 264,
+          "depth": 5,
+          "nodes": 10290,
+          "hits": 418,
+          "stopped": false,
+          "pv": [
+            7387,
+            1055,
+            1610,
+            1305,
+            2650
+          ],
+          "reused": false,
+          "ms": 3.8339690000000246
+        }
+      ],
+      "samples": [
+        [
+          {
+            "move": 7387,
+            "score": 264,
+            "depth": 5,
+            "nodes": 10786,
+            "hits": 584,
+            "stopped": false,
+            "pv": [
+              7387,
+              1055,
+              1610,
+              1305,
+              2650
+            ],
+            "reused": false,
+            "ms": 3.5806460000000015
+          },
+          {
+            "move": 7387,
+            "score": 264,
+            "depth": 5,
+            "nodes": 10786,
+            "hits": 584,
+            "stopped": false,
+            "pv": [
+              7387,
+              1055,
+              1610,
+              1305,
+              2650
+            ],
+            "reused": false,
+            "ms": 3.7662689999999657
+          },
+          {
+            "move": 7387,
+            "score": 264,
+            "depth": 5,
+            "nodes": 10786,
+            "hits": 584,
+            "stopped": false,
+            "pv": [
+              7387,
+              1055,
+              1610,
+              1305,
+              2650
+            ],
+            "reused": false,
+            "ms": 3.6955649999999878
+          }
+        ],
+        [
+          {
+            "move": 7387,
+            "score": 264,
+            "depth": 5,
+            "nodes": 10290,
+            "hits": 418,
+            "stopped": false,
+            "pv": [
+              7387,
+              1055,
+              1610,
+              1305,
+              2650
+            ],
+            "reused": false,
+            "ms": 3.84499500000004
+          },
+          {
+            "move": 7387,
+            "score": 264,
+            "depth": 5,
+            "nodes": 10290,
+            "hits": 418,
+            "stopped": false,
+            "pv": [
+              7387,
+              1055,
+              1610,
+              1305,
+              2650
+            ],
+            "reused": false,
+            "ms": 3.751306999999997
+          },
+          {
+            "move": 7387,
+            "score": 264,
+            "depth": 5,
+            "nodes": 10290,
+            "hits": 418,
+            "stopped": false,
+            "pv": [
+              7387,
+              1055,
+              1610,
+              1305,
+              2650
+            ],
+            "reused": false,
+            "ms": 3.8339690000000246
+          }
+        ]
+      ]
+    },
+    {
+      "id": "queen-2-4-2",
+      "history": 5,
+      "s": {
+        "blocks": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            50,
+            51,
+            52,
+            53,
+            54
+          ]
+        ],
+        "balls": [
+          3,
+          52
+        ],
+        "turn": 0,
+        "geometry": "queen"
+      },
+      "h": [
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              38,
+              50,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              38,
+              50,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        }
+      ],
+      "mode": 2,
+      "depth": 5,
+      "res": [
+        {
+          "move": 80,
+          "score": 110,
+          "depth": 5,
+          "nodes": 12280,
+          "hits": 45,
+          "stopped": false,
+          "pv": [
+            80,
+            3302,
+            1055,
+            2457,
+            2028
+          ],
+          "reused": false,
+          "ms": 4.732010999999943
+        },
+        {
+          "move": 80,
+          "score": 110,
+          "depth": 5,
+          "nodes": 10546,
+          "hits": 38,
+          "stopped": false,
+          "pv": [
+            80,
+            3302,
+            1055,
+            2457,
+            2028
+          ],
+          "reused": false,
+          "ms": 4.18595700000003
+        }
+      ],
+      "samples": [
+        [
+          {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 4.658463000000097
+          },
+          {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 4.752562000000012
+          },
+          {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 12280,
+            "hits": 45,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 4.732010999999943
+          }
+        ],
+        [
+          {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 10546,
+            "hits": 38,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 4.214639000000034
+          },
+          {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 10546,
+            "hits": 38,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 4.102434000000017
+          },
+          {
+            "move": 80,
+            "score": 110,
+            "depth": 5,
+            "nodes": 10546,
+            "hits": 38,
+            "stopped": false,
+            "pv": [
+              80,
+              3302,
+              1055,
+              2457,
+              2028
+            ],
+            "reused": false,
+            "ms": 4.18595700000003
+          }
+        ]
+      ]
+    },
+    {
+      "id": "queen-2-14-2",
+      "history": 15,
+      "s": {
+        "blocks": [
+          [
+            2,
+            3,
+            4,
+            5,
+            25
+          ],
+          [
+            31,
+            32,
+            44,
+            50,
+            52
+          ]
+        ],
+        "balls": [
+          25,
+          52
+        ],
+        "turn": 0,
+        "geometry": "queen"
+      },
+      "h": [
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              38,
+              50,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              38,
+              50,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              16
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              16
+            ],
+            [
+              41,
+              50,
+              51,
+              52,
+              53
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              25
+            ],
+            [
+              41,
+              50,
+              51,
+              52,
+              53
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              25
+            ],
+            [
+              32,
+              50,
+              51,
+              52,
+              53
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              12
+            ],
+            [
+              32,
+              50,
+              51,
+              52,
+              53
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              12
+            ],
+            [
+              32,
+              36,
+              50,
+              52,
+              53
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              25
+            ],
+            [
+              32,
+              36,
+              50,
+              52,
+              53
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              25
+            ],
+            [
+              31,
+              32,
+              50,
+              52,
+              53
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              25
+            ],
+            [
+              31,
+              32,
+              50,
+              52,
+              53
+            ]
+          ],
+          "balls": [
+            25,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              25
+            ],
+            [
+              31,
+              32,
+              44,
+              50,
+              52
+            ]
+          ],
+          "balls": [
+            25,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        }
+      ],
+      "mode": 2,
+      "depth": 5,
+      "res": [
+        {
+          "move": 5698,
+          "score": -67,
+          "depth": 5,
+          "nodes": 19952,
+          "hits": 341,
+          "stopped": false,
+          "pv": [
+            5698,
+            7455,
+            1634,
+            2067,
+            4258
+          ],
+          "reused": false,
+          "ms": 8.526311000000078
+        },
+        {
+          "move": 5698,
+          "score": -67,
+          "depth": 5,
+          "nodes": 18537,
+          "hits": 570,
+          "stopped": false,
+          "pv": [
+            5698,
+            7455,
+            1634,
+            2067,
+            4258
+          ],
+          "reused": false,
+          "ms": 8.376280999999949
+        }
+      ],
+      "samples": [
+        [
+          {
+            "move": 5698,
+            "score": -67,
+            "depth": 5,
+            "nodes": 19952,
+            "hits": 341,
+            "stopped": false,
+            "pv": [
+              5698,
+              7455,
+              1634,
+              2067,
+              4258
+            ],
+            "reused": false,
+            "ms": 8.67510100000004
+          },
+          {
+            "move": 5698,
+            "score": -67,
+            "depth": 5,
+            "nodes": 19952,
+            "hits": 341,
+            "stopped": false,
+            "pv": [
+              5698,
+              7455,
+              1634,
+              2067,
+              4258
+            ],
+            "reused": false,
+            "ms": 8.526311000000078
+          },
+          {
+            "move": 5698,
+            "score": -67,
+            "depth": 5,
+            "nodes": 19952,
+            "hits": 341,
+            "stopped": false,
+            "pv": [
+              5698,
+              7455,
+              1634,
+              2067,
+              4258
+            ],
+            "reused": false,
+            "ms": 8.096908999999982
+          }
+        ],
+        [
+          {
+            "move": 5698,
+            "score": -67,
+            "depth": 5,
+            "nodes": 18537,
+            "hits": 570,
+            "stopped": false,
+            "pv": [
+              5698,
+              7455,
+              1634,
+              2067,
+              4258
+            ],
+            "reused": false,
+            "ms": 8.388098000000014
+          },
+          {
+            "move": 5698,
+            "score": -67,
+            "depth": 5,
+            "nodes": 18537,
+            "hits": 570,
+            "stopped": false,
+            "pv": [
+              5698,
+              7455,
+              1634,
+              2067,
+              4258
+            ],
+            "reused": false,
+            "ms": 8.376280999999949
+          },
+          {
+            "move": 5698,
+            "score": -67,
+            "depth": 5,
+            "nodes": 18537,
+            "hits": 570,
+            "stopped": false,
+            "pv": [
+              5698,
+              7455,
+              1634,
+              2067,
+              4258
+            ],
+            "reused": false,
+            "ms": 7.9967909999999165
+          }
+        ]
+      ]
+    },
+    {
+      "id": "queen-2-24-2",
+      "history": 25,
+      "s": {
+        "blocks": [
+          [
+            3,
+            7,
+            18,
+            22,
+            25
+          ],
+          [
+            27,
+            37,
+            38,
+            40,
+            52
+          ]
+        ],
+        "balls": [
+          18,
+          52
+        ],
+        "turn": 0,
+        "geometry": "queen"
+      },
+      "h": [
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            [
+              38,
+              50,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              38,
+              50,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              16
+            ],
+            [
+              50,
+              51,
+              52,
+              53,
+              54
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              16
+            ],
+            [
+              41,
+              50,
+              51,
+              52,
+              53
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              25
+            ],
+            [
+              41,
+              50,
+              51,
+              52,
+              53
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              25
+            ],
+            [
+              32,
+              50,
+              51,
+              52,
+              53
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              12
+            ],
+            [
+              32,
+              50,
+              51,
+              52,
+              53
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              12
+            ],
+            [
+              32,
+              36,
+              50,
+              52,
+              53
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              25
+            ],
+            [
+              32,
+              36,
+              50,
+              52,
+              53
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              25
+            ],
+            [
+              31,
+              32,
+              50,
+              52,
+              53
+            ]
+          ],
+          "balls": [
+            3,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              25
+            ],
+            [
+              31,
+              32,
+              50,
+              52,
+              53
+            ]
+          ],
+          "balls": [
+            25,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              4,
+              5,
+              25
+            ],
+            [
+              31,
+              32,
+              44,
+              50,
+              52
+            ]
+          ],
+          "balls": [
+            25,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              5,
+              17,
+              25
+            ],
+            [
+              31,
+              32,
+              44,
+              50,
+              52
+            ]
+          ],
+          "balls": [
+            25,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              5,
+              17,
+              25
+            ],
+            [
+              31,
+              32,
+              37,
+              44,
+              52
+            ]
+          ],
+          "balls": [
+            25,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              5,
+              22,
+              25
+            ],
+            [
+              31,
+              32,
+              37,
+              44,
+              52
+            ]
+          ],
+          "balls": [
+            25,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              5,
+              22,
+              25
+            ],
+            [
+              27,
+              31,
+              37,
+              44,
+              52
+            ]
+          ],
+          "balls": [
+            25,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              18,
+              22,
+              25
+            ],
+            [
+              27,
+              31,
+              37,
+              44,
+              52
+            ]
+          ],
+          "balls": [
+            25,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              18,
+              22,
+              25
+            ],
+            [
+              27,
+              31,
+              37,
+              52,
+              53
+            ]
+          ],
+          "balls": [
+            25,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              18,
+              22,
+              25
+            ],
+            [
+              27,
+              31,
+              37,
+              52,
+              53
+            ]
+          ],
+          "balls": [
+            18,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              2,
+              3,
+              18,
+              22,
+              25
+            ],
+            [
+              27,
+              37,
+              40,
+              52,
+              53
+            ]
+          ],
+          "balls": [
+            18,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              3,
+              7,
+              18,
+              22,
+              25
+            ],
+            [
+              27,
+              37,
+              40,
+              52,
+              53
+            ]
+          ],
+          "balls": [
+            18,
+            52
+          ],
+          "turn": 1,
+          "geometry": "queen"
+        },
+        {
+          "blocks": [
+            [
+              3,
+              7,
+              18,
+              22,
+              25
+            ],
+            [
+              27,
+              37,
+              38,
+              40,
+              52
+            ]
+          ],
+          "balls": [
+            18,
+            52
+          ],
+          "turn": 0,
+          "geometry": "queen"
+        }
+      ],
+      "mode": 2,
+      "depth": 5,
+      "res": [
+        {
+          "move": 5273,
+          "score": 37,
+          "depth": 5,
+          "nodes": 10681,
+          "hits": 48,
+          "stopped": false,
+          "pv": [
+            5273,
+            1740,
+            1185,
+            2392,
+            2158
+          ],
+          "reused": false,
+          "ms": 4.350529000000051
+        },
+        {
+          "move": 5273,
+          "score": 37,
+          "depth": 5,
+          "nodes": 10466,
+          "hits": 149,
+          "stopped": false,
+          "pv": [
+            5273,
+            1740,
+            1185,
+            2392,
+            2158
+          ],
+          "reused": false,
+          "ms": 4.3428780000000415
+        }
+      ],
+      "samples": [
+        [
+          {
+            "move": 5273,
+            "score": 37,
+            "depth": 5,
+            "nodes": 10681,
+            "hits": 48,
+            "stopped": false,
+            "pv": [
+              5273,
+              1740,
+              1185,
+              2392,
+              2158
+            ],
+            "reused": false,
+            "ms": 4.2719339999999875
+          },
+          {
+            "move": 5273,
+            "score": 37,
+            "depth": 5,
+            "nodes": 10681,
+            "hits": 48,
+            "stopped": false,
+            "pv": [
+              5273,
+              1740,
+              1185,
+              2392,
+              2158
+            ],
+            "reused": false,
+            "ms": 4.429625999999985
+          },
+          {
+            "move": 5273,
+            "score": 37,
+            "depth": 5,
+            "nodes": 10681,
+            "hits": 48,
+            "stopped": false,
+            "pv": [
+              5273,
+              1740,
+              1185,
+              2392,
+              2158
+            ],
+            "reused": false,
+            "ms": 4.350529000000051
+          }
+        ],
+        [
+          {
+            "move": 5273,
+            "score": 37,
+            "depth": 5,
+            "nodes": 10466,
+            "hits": 149,
+            "stopped": false,
+            "pv": [
+              5273,
+              1740,
+              1185,
+              2392,
+              2158
+            ],
+            "reused": false,
+            "ms": 4.404589000000101
+          },
+          {
+            "move": 5273,
+            "score": 37,
+            "depth": 5,
+            "nodes": 10466,
+            "hits": 149,
+            "stopped": false,
+            "pv": [
+              5273,
+              1740,
+              1185,
+              2392,
+              2158
+            ],
+            "reused": false,
+            "ms": 4.228360000000066
+          },
+          {
+            "move": 5273,
+            "score": 37,
+            "depth": 5,
+            "nodes": 10466,
+            "hits": 149,
+            "stopped": false,
+            "pv": [
+              5273,
+              1740,
+              1185,
+              2392,
+              2158
+            ],
+            "reused": false,
+            "ms": 4.3428780000000415
+          }
+        ]
+      ]
+    }
+  ]
+}

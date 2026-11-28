@@ -1,0 +1,1 @@
+PASS: repeated sphere moves, both geometries, route extension, undo, cancel and explicit finish; no browser errors

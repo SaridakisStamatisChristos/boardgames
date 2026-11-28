@@ -1,0 +1,2 @@
+PASS: sanitized native CLI, 302 output records
+PASS: original max-history native regression

@@ -1,0 +1,10 @@
+test_bounded_batches_and_tamper (test_train28.TrainerTests.test_bounded_batches_and_tamper) ... ok
+test_candidate_metrics_match_archived_report (test_train28.TrainerTests.test_candidate_metrics_match_archived_report) ... ok
+test_feature_mirror_and_normalized_targets (test_train28.TrainerTests.test_feature_mirror_and_normalized_targets) ... ok
+test_invalid_model_and_shapes (test_train28.TrainerTests.test_invalid_model_and_shapes) ... ok
+test_invalid_training_budget (test_train28.TrainerTests.test_invalid_training_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.032s
+
+OK

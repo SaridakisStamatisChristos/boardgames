@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: mate-distance cache normalization: exact depth four and chosen child
+ok 1 - mate-distance cache normalization: exact depth four and chosen child
+  ---
+  duration_ms: 1685.624755
+  type: 'test'
+  ...
+# Subtest: history restoration across siblings and iterations
+ok 2 - history restoration across siblings and iterations
+  ---
+  duration_ms: 51.219307
+  type: 'test'
+  ...
+# Subtest: MCTS history must not terminate every nonterminal rollout
+ok 3 - MCTS history must not terminate every nonterminal rollout
+  ---
+  duration_ms: 38.200402
+  type: 'test'
+  ...
+# Subtest: legacy budget and parallel controls rejected at API boundary
+ok 4 - legacy budget and parallel controls rejected at API boundary
+  ---
+  duration_ms: 0.796304
+  type: 'test'
+  ...
+# Subtest: promotion summary rejects invalid winner even with valid reason
+ok 5 - promotion summary rejects invalid winner even with valid reason
+  ---
+  duration_ms: 1.656723
+  type: 'test'
+  ...
+# Subtest: deterministic decision replay checks actual records and count
+ok 6 - deterministic decision replay checks actual records and count
+  ---
+  duration_ms: 65.739434
+  type: 'test'
+  ...
+# Subtest: league generation reports exact total number of positions
+ok 7 - league generation reports exact total number of positions
+  ---
+  duration_ms: 133.198074
+  type: 'test'
+  ...
+# Subtest: proof budget rejects unsafe integer resource limits
+ok 8 - proof budget rejects unsafe integer resource limits
+  ---
+  duration_ms: 0.530198
+  type: 'test'
+  ...
+# Subtest: CLI terminal serial history, successful proof verification, default output files
+ok 9 - CLI terminal serial history, successful proof verification, default output files
+  ---
+  duration_ms: 267.402934
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2327.013139

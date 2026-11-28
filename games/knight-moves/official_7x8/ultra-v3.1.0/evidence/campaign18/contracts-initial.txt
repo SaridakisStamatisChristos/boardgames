@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: contract: canonical board validation, route identity, blockers and exact reference history
+ok 1 - contract: canonical board validation, route identity, blockers and exact reference history
+  ---
+  duration_ms: 7.143031
+  type: 'test'
+  ...
+# Subtest: contract: independent corpus rules, canonical indices and exact searches
+ok 2 - contract: independent corpus rules, canonical indices and exact searches
+  ---
+  duration_ms: 120.075508
+  type: 'test'
+  ...
+# Subtest: contract: Forge neural forward calculation and monotonic elapsed telemetry
+ok 3 - contract: Forge neural forward calculation and monotonic elapsed telemetry
+  ---
+  duration_ms: 0.842542
+  type: 'test'
+  ...
+# Subtest: contract: native adapter, model features, policy prediction and deterministic MCTS behavior
+ok 4 - contract: native adapter, model features, policy prediction and deterministic MCTS behavior
+  ---
+  duration_ms: 39.680459
+  type: 'test'
+  ...
+# Subtest: contract: proof solvers, shortest/longest certified policy and symmetry
+ok 5 - contract: proof solvers, shortest/longest certified policy and symmetry
+  ---
+  duration_ms: 10.507288
+  type: 'test'
+  ...
+# Subtest: contract: laboratory and tournament budgets, deterministic prefixes and truthful result counts
+ok 6 - contract: laboratory and tournament budgets, deterministic prefixes and truthful result counts
+  ---
+  duration_ms: 3.196754
+  type: 'test'
+  ...
+# Subtest: contract: atomic output flush and lossless file identity metadata
+ok 7 - contract: atomic output flush and lossless file identity metadata
+  ---
+  duration_ms: 3.174872
+  type: 'test'
+  ...
+# Subtest: contract: CLI numeric errors, defaults, raw-state parallel, timed output and retrograde artifacts
+ok 8 - contract: CLI numeric errors, defaults, raw-state parallel, timed output and retrograde artifacts
+  ---
+  duration_ms: 641.327513
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 951.041228

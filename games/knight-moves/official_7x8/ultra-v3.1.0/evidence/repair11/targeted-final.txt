@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: CLI default filenames operate in an isolated working directory, including omitted position and proof output
+ok 1 - CLI default filenames operate in an isolated working directory, including omitted position and proof output
+  ---
+  duration_ms: 1467.680698
+  type: 'test'
+  ...
+# Subtest: actual worker entrypoints reject bad requests and recover; terminal, frontier and mate scoring agree with serial search
+ok 2 - actual worker entrypoints reject bad requests and recover; terminal, frontier and mate scoring agree with serial search
+  ---
+  duration_ms: 88.383067
+  type: 'test'
+  ...
+# Subtest: callback failures propagate; terminal queries, move notation, and invalid board validation
+ok 3 - callback failures propagate; terminal queries, move notation, and invalid board validation
+  ---
+  duration_ms: 10.941943
+  type: 'test'
+  ...
+# Subtest: proof verification covers a real forced loss and rejects tampered terminal claims
+ok 4 - proof verification covers a real forced loss and rejects tampered terminal claims
+  ---
+  duration_ms: 114.756121
+  type: 'test'
+  ...
+# Subtest: training and promotion reject inconsistent evidence and preserve meaningful draw labels
+ok 5 - training and promotion reject inconsistent evidence and preserve meaningful draw labels
+  ---
+  duration_ms: 23.119005
+  type: 'test'
+  ...
+# Subtest: malformed match markers must not fall through to raw-state CLI parsing
+ok 6 - malformed match markers must not fall through to raw-state CLI parsing
+  ---
+  duration_ms: 318.335361
+  type: 'test'
+  ...
+# Subtest: real parallel worker rejects malformed envelopes and invalid controls without dying
+ok 7 - real parallel worker rejects malformed envelopes and invalid controls without dying
+  ---
+  duration_ms: 101.060182
+  type: 'test'
+  ...
+# Subtest: self-play fails closed on missing move and interrupted deterministic search
+ok 8 - self-play fails closed on missing move and interrupted deterministic search
+  ---
+  duration_ms: 2.397419
+  type: 'test'
+  ...
+# Subtest: parallel cleanup survives synchronous and rejected worker termination
+ok 9 - parallel cleanup survives synchronous and rejected worker termination
+  ---
+  duration_ms: 4.757222
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2210.743811

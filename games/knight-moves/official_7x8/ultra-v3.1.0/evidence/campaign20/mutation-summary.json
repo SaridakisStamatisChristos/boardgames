@@ -1,0 +1,33 @@
+{
+  "historical_population": 1212,
+  "prior_detected": 902,
+  "new_detected": 57,
+  "cumulative_detected": 959,
+  "remaining": 252,
+  "latest_replay": {
+    "survived": 246,
+    "timeout": 6,
+    "killed": 57
+  },
+  "by_file": {
+    "engine.js": {
+      "survived": 97,
+      "timeout": 1,
+      "killed": 16
+    },
+    "advanced.js": {
+      "survived": 90,
+      "timeout": 4,
+      "killed": 29
+    },
+    "ultra.js": {
+      "survived": 59,
+      "killed": 12,
+      "timeout": 1
+    }
+  },
+  "notes": [
+    "All replayed mutants are pinned to historical source v3.0.18. Earlier kills not rerun.",
+    "Survival of new lane does not resolve a prior timeout in a different lane. No timeouts count as kills."
+  ]
+}

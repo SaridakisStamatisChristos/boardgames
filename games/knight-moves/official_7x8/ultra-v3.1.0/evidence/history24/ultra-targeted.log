@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: Native depth-three search matches independent brute force, move scores and repetition histories
+ok 1 - Native depth-three search matches independent brute force, move scores and repetition histories
+  ---
+  duration_ms: 1842.402424
+  type: 'test'
+  ...
+# Subtest: All returned principal variations legal, terminal states and budgets handled
+ok 2 - All returned principal variations legal, terminal states and budgets handled
+  ---
+  duration_ms: 19.170115
+  type: 'test'
+  ...
+# Subtest: Native rejects malformed state, options, history and weights; history does not leak between calls
+ok 3 - Native rejects malformed state, options, history and weights; history does not leak between calls
+  ---
+  duration_ms: 0.561394
+  type: 'test'
+  ...
+# Subtest: Graph and neural modes: independent depth-two minimax verifies incremental accumulator and aspiration
+ok 4 - Graph and neural modes: independent depth-two minimax verifies incremental accumulator and aspiration
+  ---
+  duration_ms: 536.694379
+  type: 'test'
+  ...
+# Subtest: Policy normalized, model rejects nonfinite inputs, MCTS bounded and legal
+ok 5 - Policy normalized, model rejects nonfinite inputs, MCTS bounded and legal
+  ---
+  duration_ms: 170.97904
+  type: 'test'
+  ...
+# Subtest: Native parallel exact root search matches serial and reports timeout honestly
+ok 6 - Native parallel exact root search matches serial and reports timeout honestly
+  ---
+  duration_ms: 511.974909
+  type: 'test'
+  ...
+# Subtest: Persistent TT retains exact scores and invalidates on evaluation profile, graph weights and repetition change
+ok 7 - Persistent TT retains exact scores and invalidates on evaluation profile, graph weights and repetition change
+  ---
+  duration_ms: 14.762425
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3223.964336

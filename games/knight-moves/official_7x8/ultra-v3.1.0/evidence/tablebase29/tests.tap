@@ -1,0 +1,75 @@
+TAP version 13
+# Subtest: terminal closure and open frontier never becomes draw
+ok 1 - terminal closure and open frontier never becomes draw
+  ---
+  duration_ms: 2.924049
+  type: 'test'
+  ...
+# Subtest: rank proofs: complete universal loss, existential win, no global distance claim
+ok 2 - rank proofs: complete universal loss, existential win, no global distance claim
+  ---
+  duration_ms: 16.895172
+  type: 'test'
+  ...
+# Subtest: real repeated history changes forced loss into draw
+ok 3 - real repeated history changes forced loss into draw
+  ---
+  duration_ms: 21.584624
+  type: 'test'
+  ...
+# Subtest: reject forged tables, circular proofs, false closure and malformed keys
+ok 4 - reject forged tables, circular proofs, false closure and malformed keys
+  ---
+  duration_ms: 16.329267
+  type: 'test'
+  ...
+# Subtest: reject malformed or incomplete live certificates and histories
+ok 5 - reject malformed or incomplete live certificates and histories
+  ---
+  duration_ms: 7.261232
+  type: 'test'
+  ...
+# Subtest: budgets, repeated queries and input ownership
+ok 6 - budgets, repeated queries and input ownership
+  ---
+  duration_ms: 2.281803
+  type: 'test'
+  ...
+# Subtest: differential bounded minimax across both geometries and real positions
+ok 7 - differential bounded minimax across both geometries and real positions
+  ---
+  duration_ms: 1083.924369
+  type: 'test'
+  ...
+# Subtest: CLI build, verify, lookup, live proof and safe output
+ok 8 - CLI build, verify, lookup, live proof and safe output
+  ---
+  duration_ms: 397.301043
+  type: 'test'
+  ...
+# Subtest: terminal side-to-move win, bad terminal claims and rank hint branch
+ok 9 - terminal side-to-move win, bad terminal claims and rank hint branch
+  ---
+  duration_ms: 258.486293
+  type: 'test'
+  ...
+(node:7374) ExperimentalWarning: glob is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1901.506
+# start of coverage report
+# ---------------------------------------------------------------
+# file           | line % | branch % | funcs % | uncovered lines
+# ---------------------------------------------------------------
+# tablebase29.js | 100.00 |    95.76 |   95.12 | 
+# ---------------------------------------------------------------
+# all files      | 100.00 |    95.76 |   95.12 | 
+# ---------------------------------------------------------------
+# end of coverage report

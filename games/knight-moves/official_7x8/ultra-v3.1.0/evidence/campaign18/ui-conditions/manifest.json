@@ -1,0 +1,1952 @@
+[
+  {
+    "id": 0,
+    "start": 77,
+    "end": 82,
+    "line": 2,
+    "column": 63,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "p===0"
+  },
+  {
+    "id": 1,
+    "start": 601,
+    "end": 614,
+    "line": 4,
+    "column": 41,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "review===null"
+  },
+  {
+    "id": 2,
+    "start": 648,
+    "end": 661,
+    "line": 4,
+    "column": 88,
+    "kind": "||",
+    "nullish": false,
+    "expression": "mode==='auto'"
+  },
+  {
+    "id": 3,
+    "start": 663,
+    "end": 677,
+    "line": 4,
+    "column": 103,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "mode==='human'"
+  },
+  {
+    "id": 4,
+    "start": 792,
+    "end": 804,
+    "line": 6,
+    "column": 32,
+    "kind": "||",
+    "nullish": false,
+    "expression": "E.outcome(s)"
+  },
+  {
+    "id": 5,
+    "start": 807,
+    "end": 834,
+    "line": 6,
+    "column": 47,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "drawRule&&repetitions(s)>=3"
+  },
+  {
+    "id": 6,
+    "start": 807,
+    "end": 815,
+    "line": 6,
+    "column": 47,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "drawRule"
+  },
+  {
+    "id": 7,
+    "start": 915,
+    "end": 933,
+    "line": 7,
+    "column": 28,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "searchTimer!==null"
+  },
+  {
+    "id": 8,
+    "start": 1010,
+    "end": 1012,
+    "line": 8,
+    "column": 29,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "!w"
+  },
+  {
+    "id": 9,
+    "start": 1247,
+    "end": 1262,
+    "line": 9,
+    "column": 143,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "cached!==active"
+  },
+  {
+    "id": 10,
+    "start": 1529,
+    "end": 1548,
+    "line": 10,
+    "column": 213,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "idleWorker===cached"
+  },
+  {
+    "id": 11,
+    "start": 2598,
+    "end": 2648,
+    "line": 16,
+    "column": 51,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "mode==='human'&&pos().turn===human&&moves.length>1"
+  },
+  {
+    "id": 12,
+    "start": 2598,
+    "end": 2632,
+    "line": 16,
+    "column": 51,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "mode==='human'&&pos().turn===human"
+  },
+  {
+    "id": 13,
+    "start": 2598,
+    "end": 2612,
+    "line": 16,
+    "column": 51,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "mode==='human'"
+  },
+  {
+    "id": 14,
+    "start": 2659,
+    "end": 2680,
+    "line": 16,
+    "column": 112,
+    "kind": "WhileStatement",
+    "nullish": false,
+    "expression": "count--&&moves.length"
+  },
+  {
+    "id": 15,
+    "start": 2659,
+    "end": 2666,
+    "line": 16,
+    "column": 112,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "count--"
+  },
+  {
+    "id": 16,
+    "start": 2730,
+    "end": 2743,
+    "line": 16,
+    "column": 183,
+    "kind": "||",
+    "nullish": false,
+    "expression": "mode==='auto'"
+  },
+  {
+    "id": 17,
+    "start": 2875,
+    "end": 2891,
+    "line": 17,
+    "column": 53,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "i===moves.length"
+  },
+  {
+    "id": 18,
+    "start": 3060,
+    "end": 3099,
+    "line": 19,
+    "column": 23,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "worker||paused||review!==null||result()"
+  },
+  {
+    "id": 19,
+    "start": 3060,
+    "end": 3089,
+    "line": 19,
+    "column": 23,
+    "kind": "||",
+    "nullish": false,
+    "expression": "worker||paused||review!==null"
+  },
+  {
+    "id": 20,
+    "start": 3060,
+    "end": 3074,
+    "line": 19,
+    "column": 23,
+    "kind": "||",
+    "nullish": false,
+    "expression": "worker||paused"
+  },
+  {
+    "id": 21,
+    "start": 3060,
+    "end": 3066,
+    "line": 19,
+    "column": 23,
+    "kind": "||",
+    "nullish": false,
+    "expression": "worker"
+  },
+  {
+    "id": 22,
+    "start": 3110,
+    "end": 3126,
+    "line": 19,
+    "column": 73,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "isAI(pos().turn)"
+  },
+  {
+    "id": 23,
+    "start": 3157,
+    "end": 3253,
+    "line": 19,
+    "column": 120,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "ponder&&mode==='human'&&!drawRule&&['native','strategic','tactical','nnue'].includes(engineMode)"
+  },
+  {
+    "id": 24,
+    "start": 3157,
+    "end": 3190,
+    "line": 19,
+    "column": 120,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "ponder&&mode==='human'&&!drawRule"
+  },
+  {
+    "id": 25,
+    "start": 3157,
+    "end": 3179,
+    "line": 19,
+    "column": 120,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "ponder&&mode==='human'"
+  },
+  {
+    "id": 26,
+    "start": 3157,
+    "end": 3163,
+    "line": 19,
+    "column": 120,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "ponder"
+  },
+  {
+    "id": 27,
+    "start": 3312,
+    "end": 3343,
+    "line": 20,
+    "column": 32,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "worker||result()||review!==null"
+  },
+  {
+    "id": 28,
+    "start": 3312,
+    "end": 3328,
+    "line": 20,
+    "column": 32,
+    "kind": "||",
+    "nullish": false,
+    "expression": "worker||result()"
+  },
+  {
+    "id": 29,
+    "start": 3312,
+    "end": 3318,
+    "line": 20,
+    "column": 32,
+    "kind": "||",
+    "nullish": false,
+    "expression": "worker"
+  },
+  {
+    "id": 30,
+    "start": 3429,
+    "end": 3444,
+    "line": 20,
+    "column": 149,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "kind==='ponder'"
+  },
+  {
+    "id": 31,
+    "start": 4252,
+    "end": 4262,
+    "line": 21,
+    "column": 16,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "idleWorker"
+  },
+  {
+    "id": 32,
+    "start": 4453,
+    "end": 4456,
+    "line": 21,
+    "column": 217,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "url"
+  },
+  {
+    "id": 33,
+    "start": 4593,
+    "end": 4606,
+    "line": 22,
+    "column": 27,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "kind==='hint'"
+  },
+  {
+    "id": 34,
+    "start": 4634,
+    "end": 4649,
+    "line": 22,
+    "column": 68,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "kind==='ponder'"
+  },
+  {
+    "id": 35,
+    "start": 4721,
+    "end": 4732,
+    "line": 23,
+    "column": 25,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "id!==serial"
+  },
+  {
+    "id": 36,
+    "start": 4752,
+    "end": 4758,
+    "line": 23,
+    "column": 56,
+    "kind": "||",
+    "nullish": false,
+    "expression": "e.data"
+  },
+  {
+    "id": 37,
+    "start": 4766,
+    "end": 4825,
+    "line": 23,
+    "column": 70,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "Number.isSafeInteger(reply.requestId)&&reply.requestId!==id"
+  },
+  {
+    "id": 38,
+    "start": 4766,
+    "end": 4803,
+    "line": 23,
+    "column": 70,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "Number.isSafeInteger(reply.requestId)"
+  },
+  {
+    "id": 39,
+    "start": 4836,
+    "end": 4856,
+    "line": 23,
+    "column": 140,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "reply.requestId!==id"
+  },
+  {
+    "id": 40,
+    "start": 4976,
+    "end": 4990,
+    "line": 23,
+    "column": 280,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "type==='error'"
+  },
+  {
+    "id": 41,
+    "start": 5020,
+    "end": 5042,
+    "line": 23,
+    "column": 324,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "typeof data==='string'"
+  },
+  {
+    "id": 42,
+    "start": 5132,
+    "end": 5661,
+    "line": 23,
+    "column": 436,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "!['progress','done'].includes(type)||!data||!Number.isSafeInteger(data.nodes)||data.nodes<0||!Number.isFinite(data.elapsed)||data.elapsed<0||!Number.isSafeInteger(data.score)||Math.abs(data.score)>E.MATE||!Number.isInteger(data.depth)||data.depth<0||data.depth>(data.backend==='MCTS'?95:32)||data.backend!==undefined&&typeof data.backend!=='string'||!Array.isArray(data.pv)||data.pv.length>32||Array.from(data.pv).some(m=>m===undefined)||['book','selective','cacheReused'].some(k=>data[k]!==undefined&&typeof data[k]!=='boolean')"
+  },
+  {
+    "id": 43,
+    "start": 5132,
+    "end": 5568,
+    "line": 23,
+    "column": 436,
+    "kind": "||",
+    "nullish": false,
+    "expression": "!['progress','done'].includes(type)||!data||!Number.isSafeInteger(data.nodes)||data.nodes<0||!Number.isFinite(data.elapsed)||data.elapsed<0||!Number.isSafeInteger(data.score)||Math.abs(data.score)>E.MATE||!Number.isInteger(data.depth)||data.depth<0||data.depth>(data.backend==='MCTS'?95:32)||data.backend!==undefined&&typeof data.backend!=='string'||!Array.isArray(data.pv)||data.pv.length>32||Array.from(data.pv).some(m=>m===undefined)"
+  },
+  {
+    "id": 44,
+    "start": 5132,
+    "end": 5524,
+    "line": 23,
+    "column": 436,
+    "kind": "||",
+    "nullish": false,
+    "expression": "!['progress','done'].includes(type)||!data||!Number.isSafeInteger(data.nodes)||data.nodes<0||!Number.isFinite(data.elapsed)||data.elapsed<0||!Number.isSafeInteger(data.score)||Math.abs(data.score)>E.MATE||!Number.isInteger(data.depth)||data.depth<0||data.depth>(data.backend==='MCTS'?95:32)||data.backend!==undefined&&typeof data.backend!=='string'||!Array.isArray(data.pv)||data.pv.length>32"
+  },
+  {
+    "id": 45,
+    "start": 5132,
+    "end": 5505,
+    "line": 23,
+    "column": 436,
+    "kind": "||",
+    "nullish": false,
+    "expression": "!['progress','done'].includes(type)||!data||!Number.isSafeInteger(data.nodes)||data.nodes<0||!Number.isFinite(data.elapsed)||data.elapsed<0||!Number.isSafeInteger(data.score)||Math.abs(data.score)>E.MATE||!Number.isInteger(data.depth)||data.depth<0||data.depth>(data.backend==='MCTS'?95:32)||data.backend!==undefined&&typeof data.backend!=='string'||!Array.isArray(data.pv)"
+  },
+  {
+    "id": 46,
+    "start": 5132,
+    "end": 5480,
+    "line": 23,
+    "column": 436,
+    "kind": "||",
+    "nullish": false,
+    "expression": "!['progress','done'].includes(type)||!data||!Number.isSafeInteger(data.nodes)||data.nodes<0||!Number.isFinite(data.elapsed)||data.elapsed<0||!Number.isSafeInteger(data.score)||Math.abs(data.score)>E.MATE||!Number.isInteger(data.depth)||data.depth<0||data.depth>(data.backend==='MCTS'?95:32)||data.backend!==undefined&&typeof data.backend!=='string'"
+  },
+  {
+    "id": 47,
+    "start": 5132,
+    "end": 5422,
+    "line": 23,
+    "column": 436,
+    "kind": "||",
+    "nullish": false,
+    "expression": "!['progress','done'].includes(type)||!data||!Number.isSafeInteger(data.nodes)||data.nodes<0||!Number.isFinite(data.elapsed)||data.elapsed<0||!Number.isSafeInteger(data.score)||Math.abs(data.score)>E.MATE||!Number.isInteger(data.depth)||data.depth<0||data.depth>(data.backend==='MCTS'?95:32)"
+  },
+  {
+    "id": 48,
+    "start": 5132,
+    "end": 5380,
+    "line": 23,
+    "column": 436,
+    "kind": "||",
+    "nullish": false,
+    "expression": "!['progress','done'].includes(type)||!data||!Number.isSafeInteger(data.nodes)||data.nodes<0||!Number.isFinite(data.elapsed)||data.elapsed<0||!Number.isSafeInteger(data.score)||Math.abs(data.score)>E.MATE||!Number.isInteger(data.depth)||data.depth<0"
+  },
+  {
+    "id": 49,
+    "start": 5132,
+    "end": 5366,
+    "line": 23,
+    "column": 436,
+    "kind": "||",
+    "nullish": false,
+    "expression": "!['progress','done'].includes(type)||!data||!Number.isSafeInteger(data.nodes)||data.nodes<0||!Number.isFinite(data.elapsed)||data.elapsed<0||!Number.isSafeInteger(data.score)||Math.abs(data.score)>E.MATE||!Number.isInteger(data.depth)"
+  },
+  {
+    "id": 50,
+    "start": 5132,
+    "end": 5335,
+    "line": 23,
+    "column": 436,
+    "kind": "||",
+    "nullish": false,
+    "expression": "!['progress','done'].includes(type)||!data||!Number.isSafeInteger(data.nodes)||data.nodes<0||!Number.isFinite(data.elapsed)||data.elapsed<0||!Number.isSafeInteger(data.score)||Math.abs(data.score)>E.MATE"
+  },
+  {
+    "id": 51,
+    "start": 5132,
+    "end": 5306,
+    "line": 23,
+    "column": 436,
+    "kind": "||",
+    "nullish": false,
+    "expression": "!['progress','done'].includes(type)||!data||!Number.isSafeInteger(data.nodes)||data.nodes<0||!Number.isFinite(data.elapsed)||data.elapsed<0||!Number.isSafeInteger(data.score)"
+  },
+  {
+    "id": 52,
+    "start": 5132,
+    "end": 5271,
+    "line": 23,
+    "column": 436,
+    "kind": "||",
+    "nullish": false,
+    "expression": "!['progress','done'].includes(type)||!data||!Number.isSafeInteger(data.nodes)||data.nodes<0||!Number.isFinite(data.elapsed)||data.elapsed<0"
+  },
+  {
+    "id": 53,
+    "start": 5132,
+    "end": 5255,
+    "line": 23,
+    "column": 436,
+    "kind": "||",
+    "nullish": false,
+    "expression": "!['progress','done'].includes(type)||!data||!Number.isSafeInteger(data.nodes)||data.nodes<0||!Number.isFinite(data.elapsed)"
+  },
+  {
+    "id": 54,
+    "start": 5132,
+    "end": 5223,
+    "line": 23,
+    "column": 436,
+    "kind": "||",
+    "nullish": false,
+    "expression": "!['progress','done'].includes(type)||!data||!Number.isSafeInteger(data.nodes)||data.nodes<0"
+  },
+  {
+    "id": 55,
+    "start": 5132,
+    "end": 5209,
+    "line": 23,
+    "column": 436,
+    "kind": "||",
+    "nullish": false,
+    "expression": "!['progress','done'].includes(type)||!data||!Number.isSafeInteger(data.nodes)"
+  },
+  {
+    "id": 56,
+    "start": 5132,
+    "end": 5174,
+    "line": 23,
+    "column": 436,
+    "kind": "||",
+    "nullish": false,
+    "expression": "!['progress','done'].includes(type)||!data"
+  },
+  {
+    "id": 57,
+    "start": 5132,
+    "end": 5167,
+    "line": 23,
+    "column": 436,
+    "kind": "||",
+    "nullish": false,
+    "expression": "!['progress','done'].includes(type)"
+  },
+  {
+    "id": 58,
+    "start": 5394,
+    "end": 5415,
+    "line": 23,
+    "column": 698,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "data.backend==='MCTS'"
+  },
+  {
+    "id": 59,
+    "start": 5424,
+    "end": 5448,
+    "line": 23,
+    "column": 728,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "data.backend!==undefined"
+  },
+  {
+    "id": 60,
+    "start": 5613,
+    "end": 5632,
+    "line": 23,
+    "column": 917,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "data[k]!==undefined"
+  },
+  {
+    "id": 61,
+    "start": 5935,
+    "end": 5952,
+    "line": 23,
+    "column": 1239,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "type==='progress'"
+  },
+  {
+    "id": 62,
+    "start": 5957,
+    "end": 5972,
+    "line": 23,
+    "column": 1261,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "kind!=='ponder'"
+  },
+  {
+    "id": 63,
+    "start": 6011,
+    "end": 6021,
+    "line": 23,
+    "column": 1315,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "!data.move"
+  },
+  {
+    "id": 64,
+    "start": 6174,
+    "end": 6288,
+    "line": 23,
+    "column": 1478,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "data.pv.length&&(data.pv[0].kind!==data.move.kind||data.pv[0].from!==data.move.from||data.pv[0].to!==data.move.to)"
+  },
+  {
+    "id": 65,
+    "start": 6174,
+    "end": 6188,
+    "line": 23,
+    "column": 1478,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "data.pv.length"
+  },
+  {
+    "id": 66,
+    "start": 6191,
+    "end": 6257,
+    "line": 23,
+    "column": 1495,
+    "kind": "||",
+    "nullish": false,
+    "expression": "data.pv[0].kind!==data.move.kind||data.pv[0].from!==data.move.from"
+  },
+  {
+    "id": 67,
+    "start": 6191,
+    "end": 6223,
+    "line": 23,
+    "column": 1495,
+    "kind": "||",
+    "nullish": false,
+    "expression": "data.pv[0].kind!==data.move.kind"
+  },
+  {
+    "id": 68,
+    "start": 6457,
+    "end": 6472,
+    "line": 23,
+    "column": 1761,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "kind==='ponder'"
+  },
+  {
+    "id": 69,
+    "start": 6519,
+    "end": 6532,
+    "line": 23,
+    "column": 1823,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "kind==='hint'"
+  },
+  {
+    "id": 70,
+    "start": 6720,
+    "end": 6731,
+    "line": 24,
+    "column": 23,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "id!==serial"
+  },
+  {
+    "id": 71,
+    "start": 6839,
+    "end": 6850,
+    "line": 24,
+    "column": 142,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "id!==serial"
+  },
+  {
+    "id": 72,
+    "start": 6987,
+    "end": 6998,
+    "line": 24,
+    "column": 290,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "id!==serial"
+  },
+  {
+    "id": 73,
+    "start": 7299,
+    "end": 7318,
+    "line": 24,
+    "column": 602,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "engineMode==='mcts'"
+  },
+  {
+    "id": 74,
+    "start": 7326,
+    "end": 7363,
+    "line": 24,
+    "column": 629,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "Object.hasOwn(nativeModes,engineMode)"
+  },
+  {
+    "id": 75,
+    "start": 7518,
+    "end": 7525,
+    "line": 24,
+    "column": 821,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "useBook"
+  },
+  {
+    "id": 76,
+    "start": 7549,
+    "end": 7557,
+    "line": 24,
+    "column": 852,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "drawRule"
+  },
+  {
+    "id": 77,
+    "start": 7707,
+    "end": 7731,
+    "line": 26,
+    "column": 28,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "review===null&&!result()"
+  },
+  {
+    "id": 78,
+    "start": 7707,
+    "end": 7720,
+    "line": 26,
+    "column": 28,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "review===null"
+  },
+  {
+    "id": 79,
+    "start": 7775,
+    "end": 7787,
+    "line": 27,
+    "column": 22,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "!humanTurn()"
+  },
+  {
+    "id": 80,
+    "start": 7837,
+    "end": 7843,
+    "line": 27,
+    "column": 84,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "worker"
+  },
+  {
+    "id": 81,
+    "start": 7876,
+    "end": 7880,
+    "line": 27,
+    "column": 123,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "path"
+  },
+  {
+    "id": 82,
+    "start": 7918,
+    "end": 7934,
+    "line": 27,
+    "column": 165,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "next.includes(x)"
+  },
+  {
+    "id": 83,
+    "start": 7952,
+    "end": 7996,
+    "line": 27,
+    "column": 199,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "E.goal(p,x)||!E.passTargets(s,p,path).length"
+  },
+  {
+    "id": 84,
+    "start": 7952,
+    "end": 7963,
+    "line": 27,
+    "column": 199,
+    "kind": "||",
+    "nullish": false,
+    "expression": "E.goal(p,x)"
+  },
+  {
+    "id": 85,
+    "start": 8035,
+    "end": 8048,
+    "line": 27,
+    "column": 282,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "path.length>1"
+  },
+  {
+    "id": 86,
+    "start": 8149,
+    "end": 8164,
+    "line": 28,
+    "column": 4,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "selected!==null"
+  },
+  {
+    "id": 87,
+    "start": 8191,
+    "end": 8226,
+    "line": 28,
+    "column": 46,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "m.kind==='block'&&m.from===selected"
+  },
+  {
+    "id": 88,
+    "start": 8191,
+    "end": 8207,
+    "line": 28,
+    "column": 46,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "m.kind==='block'"
+  },
+  {
+    "id": 89,
+    "start": 8241,
+    "end": 8242,
+    "line": 28,
+    "column": 96,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "m"
+  },
+  {
+    "id": 90,
+    "start": 8267,
+    "end": 8290,
+    "line": 29,
+    "column": 4,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "s.blocks[p].includes(x)"
+  },
+  {
+    "id": 91,
+    "start": 8295,
+    "end": 8309,
+    "line": 29,
+    "column": 32,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "x===s.balls[p]"
+  },
+  {
+    "id": 92,
+    "start": 8429,
+    "end": 8463,
+    "line": 30,
+    "column": 25,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "!humanTurn()||!path||path.length<2"
+  },
+  {
+    "id": 93,
+    "start": 8429,
+    "end": 8448,
+    "line": 30,
+    "column": 25,
+    "kind": "||",
+    "nullish": false,
+    "expression": "!humanTurn()||!path"
+  },
+  {
+    "id": 94,
+    "start": 8429,
+    "end": 8441,
+    "line": 30,
+    "column": 25,
+    "kind": "||",
+    "nullish": false,
+    "expression": "!humanTurn()"
+  },
+  {
+    "id": 95,
+    "start": 8602,
+    "end": 8621,
+    "line": 31,
+    "column": 62,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "s?.backend==='MCTS'"
+  },
+  {
+    "id": 96,
+    "start": 8669,
+    "end": 8679,
+    "line": 31,
+    "column": 129,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "s?.backend"
+  },
+  {
+    "id": 97,
+    "start": 8692,
+    "end": 8703,
+    "line": 31,
+    "column": 152,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "s.selective"
+  },
+  {
+    "id": 98,
+    "start": 8731,
+    "end": 8744,
+    "line": 31,
+    "column": 191,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "s.cacheReused"
+  },
+  {
+    "id": 99,
+    "start": 8801,
+    "end": 8802,
+    "line": 31,
+    "column": 261,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "s"
+  },
+  {
+    "id": 100,
+    "start": 8838,
+    "end": 8839,
+    "line": 31,
+    "column": 298,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "s"
+  },
+  {
+    "id": 101,
+    "start": 8891,
+    "end": 8892,
+    "line": 31,
+    "column": 351,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "s"
+  },
+  {
+    "id": 102,
+    "start": 8952,
+    "end": 8959,
+    "line": 31,
+    "column": 412,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "s?.book"
+  },
+  {
+    "id": 103,
+    "start": 8967,
+    "end": 8968,
+    "line": 31,
+    "column": 427,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "s"
+  },
+  {
+    "id": 104,
+    "start": 8970,
+    "end": 8993,
+    "line": 31,
+    "column": 430,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "Math.abs(s.score)>99000"
+  },
+  {
+    "id": 105,
+    "start": 8995,
+    "end": 9004,
+    "line": 31,
+    "column": 455,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "s.score>0"
+  },
+  {
+    "id": 106,
+    "start": 9006,
+    "end": 9017,
+    "line": 31,
+    "column": 466,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "s.selective"
+  },
+  {
+    "id": 107,
+    "start": 9055,
+    "end": 9066,
+    "line": 31,
+    "column": 515,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "s.selective"
+  },
+  {
+    "id": 108,
+    "start": 9102,
+    "end": 9120,
+    "line": 31,
+    "column": 562,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "s.backend==='MCTS'"
+  },
+  {
+    "id": 109,
+    "start": 9201,
+    "end": 9214,
+    "line": 31,
+    "column": 661,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "s?.pv?.length"
+  },
+  {
+    "id": 110,
+    "start": 9348,
+    "end": 9352,
+    "line": 32,
+    "column": 63,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "live"
+  },
+  {
+    "id": 111,
+    "start": 9399,
+    "end": 9403,
+    "line": 32,
+    "column": 114,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "live"
+  },
+  {
+    "id": 112,
+    "start": 9433,
+    "end": 9439,
+    "line": 32,
+    "column": 148,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "active"
+  },
+  {
+    "id": 113,
+    "start": 9441,
+    "end": 9445,
+    "line": 32,
+    "column": 156,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "path"
+  },
+  {
+    "id": 114,
+    "start": 9470,
+    "end": 9485,
+    "line": 32,
+    "column": 185,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "selected!==null"
+  },
+  {
+    "id": 115,
+    "start": 9507,
+    "end": 9523,
+    "line": 32,
+    "column": 222,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "m.kind==='block'"
+  },
+  {
+    "id": 116,
+    "start": 9577,
+    "end": 9581,
+    "line": 32,
+    "column": 292,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "live"
+  },
+  {
+    "id": 117,
+    "start": 9624,
+    "end": 9628,
+    "line": 32,
+    "column": 339,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "hint"
+  },
+  {
+    "id": 118,
+    "start": 9630,
+    "end": 9639,
+    "line": 32,
+    "column": 345,
+    "kind": "||",
+    "nullish": false,
+    "expression": "hint.path"
+  },
+  {
+    "id": 119,
+    "start": 9684,
+    "end": 9688,
+    "line": 32,
+    "column": 399,
+    "kind": "||",
+    "nullish": false,
+    "expression": "path"
+  },
+  {
+    "id": 120,
+    "start": 9777,
+    "end": 9781,
+    "line": 32,
+    "column": 492,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "flip"
+  },
+  {
+    "id": 121,
+    "start": 9821,
+    "end": 9825,
+    "line": 32,
+    "column": 536,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "flip"
+  },
+  {
+    "id": 122,
+    "start": 10301,
+    "end": 10309,
+    "line": 33,
+    "column": 442,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "owner>=0"
+  },
+  {
+    "id": 123,
+    "start": 10312,
+    "end": 10333,
+    "line": 33,
+    "column": 453,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "live&&path&&owner===p"
+  },
+  {
+    "id": 124,
+    "start": 10312,
+    "end": 10322,
+    "line": 33,
+    "column": 453,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "live&&path"
+  },
+  {
+    "id": 125,
+    "start": 10312,
+    "end": 10316,
+    "line": 33,
+    "column": 453,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "live"
+  },
+  {
+    "id": 126,
+    "start": 10424,
+    "end": 10431,
+    "line": 33,
+    "column": 565,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "(r+c)%2"
+  },
+  {
+    "id": 127,
+    "start": 10449,
+    "end": 10461,
+    "line": 33,
+    "column": 590,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "r===0||r===7"
+  },
+  {
+    "id": 128,
+    "start": 10449,
+    "end": 10454,
+    "line": 33,
+    "column": 590,
+    "kind": "||",
+    "nullish": false,
+    "expression": "r===0"
+  },
+  {
+    "id": 129,
+    "start": 10478,
+    "end": 10492,
+    "line": 33,
+    "column": 619,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "targets.has(x)"
+  },
+  {
+    "id": 130,
+    "start": 10508,
+    "end": 10538,
+    "line": 33,
+    "column": 649,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "selected===x||path?.at(-1)===x"
+  },
+  {
+    "id": 131,
+    "start": 10508,
+    "end": 10520,
+    "line": 33,
+    "column": 649,
+    "kind": "||",
+    "nullish": false,
+    "expression": "selected===x"
+  },
+  {
+    "id": 132,
+    "start": 10556,
+    "end": 10572,
+    "line": 33,
+    "column": 697,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "pathCells.has(x)"
+  },
+  {
+    "id": 133,
+    "start": 10587,
+    "end": 10645,
+    "line": 33,
+    "column": 728,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "last&&(last.from===x||last.to===x||last.path?.includes(x))"
+  },
+  {
+    "id": 134,
+    "start": 10587,
+    "end": 10591,
+    "line": 33,
+    "column": 728,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "last"
+  },
+  {
+    "id": 135,
+    "start": 10594,
+    "end": 10620,
+    "line": 33,
+    "column": 735,
+    "kind": "||",
+    "nullish": false,
+    "expression": "last.from===x||last.to===x"
+  },
+  {
+    "id": 136,
+    "start": 10594,
+    "end": 10607,
+    "line": 33,
+    "column": 735,
+    "kind": "||",
+    "nullish": false,
+    "expression": "last.from===x"
+  },
+  {
+    "id": 137,
+    "start": 10659,
+    "end": 10675,
+    "line": 33,
+    "column": 800,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "hintCells.has(x)"
+  },
+  {
+    "id": 138,
+    "start": 10727,
+    "end": 10735,
+    "line": 33,
+    "column": 868,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "owner>=0"
+  },
+  {
+    "id": 139,
+    "start": 10753,
+    "end": 10757,
+    "line": 33,
+    "column": 894,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "ball"
+  },
+  {
+    "id": 140,
+    "start": 10789,
+    "end": 10803,
+    "line": 33,
+    "column": 930,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "targets.has(x)"
+  },
+  {
+    "id": 141,
+    "start": 10866,
+    "end": 10874,
+    "line": 33,
+    "column": 1007,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "owner>=0"
+  },
+  {
+    "id": 142,
+    "start": 10943,
+    "end": 10952,
+    "line": 33,
+    "column": 1084,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "owner===0"
+  },
+  {
+    "id": 143,
+    "start": 10976,
+    "end": 10980,
+    "line": 33,
+    "column": 1117,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "ball"
+  },
+  {
+    "id": 144,
+    "start": 11080,
+    "end": 11094,
+    "line": 33,
+    "column": 1221,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "targets.has(x)"
+  },
+  {
+    "id": 145,
+    "start": 11217,
+    "end": 11236,
+    "line": 34,
+    "column": 4,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "focused!==undefined"
+  },
+  {
+    "id": 146,
+    "start": 11354,
+    "end": 11359,
+    "line": 35,
+    "column": 37,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "p===0"
+  },
+  {
+    "id": 147,
+    "start": 11402,
+    "end": 11403,
+    "line": 35,
+    "column": 85,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "o"
+  },
+  {
+    "id": 148,
+    "start": 11405,
+    "end": 11420,
+    "line": 35,
+    "column": 88,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "o.winner===null"
+  },
+  {
+    "id": 149,
+    "start": 11453,
+    "end": 11466,
+    "line": 35,
+    "column": 136,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "review!==null"
+  },
+  {
+    "id": 150,
+    "start": 11496,
+    "end": 11503,
+    "line": 35,
+    "column": 179,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "isAI(p)"
+  },
+  {
+    "id": 151,
+    "start": 11560,
+    "end": 11561,
+    "line": 35,
+    "column": 243,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "o"
+  },
+  {
+    "id": 152,
+    "start": 11562,
+    "end": 11579,
+    "line": 35,
+    "column": 245,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "o.reason==='goal'"
+  },
+  {
+    "id": 153,
+    "start": 11625,
+    "end": 11631,
+    "line": 35,
+    "column": 308,
+    "kind": "||",
+    "nullish": false,
+    "expression": "notice"
+  },
+  {
+    "id": 154,
+    "start": 11635,
+    "end": 11648,
+    "line": 35,
+    "column": 318,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "review!==null"
+  },
+  {
+    "id": 155,
+    "start": 11694,
+    "end": 11700,
+    "line": 35,
+    "column": 377,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "paused"
+  },
+  {
+    "id": 156,
+    "start": 11731,
+    "end": 11735,
+    "line": 35,
+    "column": 414,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "path"
+  },
+  {
+    "id": 157,
+    "start": 11789,
+    "end": 11795,
+    "line": 35,
+    "column": 472,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "active"
+  },
+  {
+    "id": 158,
+    "start": 11910,
+    "end": 11924,
+    "line": 36,
+    "column": 22,
+    "kind": "||",
+    "nullish": false,
+    "expression": "!active||!path"
+  },
+  {
+    "id": 159,
+    "start": 11910,
+    "end": 11917,
+    "line": 36,
+    "column": 22,
+    "kind": "||",
+    "nullish": false,
+    "expression": "!active"
+  },
+  {
+    "id": 160,
+    "start": 11966,
+    "end": 11971,
+    "line": 36,
+    "column": 78,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "!path"
+  },
+  {
+    "id": 161,
+    "start": 12041,
+    "end": 12081,
+    "line": 36,
+    "column": 153,
+    "kind": "||",
+    "nullish": false,
+    "expression": "!active||!!worker&&workerKind!=='ponder'"
+  },
+  {
+    "id": 162,
+    "start": 12041,
+    "end": 12048,
+    "line": 36,
+    "column": 153,
+    "kind": "||",
+    "nullish": false,
+    "expression": "!active"
+  },
+  {
+    "id": 163,
+    "start": 12050,
+    "end": 12058,
+    "line": 36,
+    "column": 162,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "!!worker"
+  },
+  {
+    "id": 164,
+    "start": 12113,
+    "end": 12119,
+    "line": 36,
+    "column": 225,
+    "kind": "||",
+    "nullish": false,
+    "expression": "paused"
+  },
+  {
+    "id": 165,
+    "start": 12156,
+    "end": 12163,
+    "line": 36,
+    "column": 268,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "!worker"
+  },
+  {
+    "id": 166,
+    "start": 12192,
+    "end": 12198,
+    "line": 36,
+    "column": 304,
+    "kind": "??",
+    "nullish": true,
+    "expression": "review"
+  },
+  {
+    "id": 167,
+    "start": 12306,
+    "end": 12312,
+    "line": 36,
+    "column": 418,
+    "kind": "??",
+    "nullish": true,
+    "expression": "review"
+  },
+  {
+    "id": 168,
+    "start": 12377,
+    "end": 12407,
+    "line": 36,
+    "column": 489,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "$('geometry').value===geometry"
+  },
+  {
+    "id": 169,
+    "start": 12430,
+    "end": 12448,
+    "line": 36,
+    "column": 542,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "geometry==='queen'"
+  },
+  {
+    "id": 170,
+    "start": 12826,
+    "end": 12839,
+    "line": 38,
+    "column": 45,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "!moves.length"
+  },
+  {
+    "id": 171,
+    "start": 13041,
+    "end": 13069,
+    "line": 38,
+    "column": 260,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "(review??moves.length)===i+1"
+  },
+  {
+    "id": 172,
+    "start": 13042,
+    "end": 13048,
+    "line": 38,
+    "column": 261,
+    "kind": "??",
+    "nullish": true,
+    "expression": "review"
+  },
+  {
+    "id": 173,
+    "start": 13163,
+    "end": 13184,
+    "line": 38,
+    "column": 382,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "positions[i].turn===0"
+  },
+  {
+    "id": 174,
+    "start": 13316,
+    "end": 13329,
+    "line": 38,
+    "column": 535,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "review===null"
+  },
+  {
+    "id": 175,
+    "start": 13428,
+    "end": 13440,
+    "line": 39,
+    "column": 51,
+    "kind": "||",
+    "nullish": false,
+    "expression": "rec.settings"
+  },
+  {
+    "id": 176,
+    "start": 13555,
+    "end": 13605,
+    "line": 39,
+    "column": 178,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "['human','hotseat','auto'].includes(settings.mode)"
+  },
+  {
+    "id": 177,
+    "start": 13634,
+    "end": 13652,
+    "line": 39,
+    "column": 257,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "settings.human===1"
+  },
+  {
+    "id": 178,
+    "start": 13663,
+    "end": 13699,
+    "line": 39,
+    "column": 286,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "Object.hasOwn(levels,settings.level)"
+  },
+  {
+    "id": 179,
+    "start": 13735,
+    "end": 13857,
+    "line": 39,
+    "column": 358,
+    "kind": "ConditionalExpression",
+    "nullish": false,
+    "expression": "['native','strategic','tactical','selective','nnue','mcts','optimized','hybrid','reference'].includes(settings.engineMode)"
+  },
+  {
+    "id": 180,
+    "start": 14521,
+    "end": 14542,
+    "line": 40,
+    "column": 193,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "workerKind==='ponder'"
+  },
+  {
+    "id": 181,
+    "start": 14786,
+    "end": 14792,
+    "line": 40,
+    "column": 458,
+    "kind": "??",
+    "nullish": true,
+    "expression": "review"
+  },
+  {
+    "id": 182,
+    "start": 14866,
+    "end": 14872,
+    "line": 40,
+    "column": 538,
+    "kind": "??",
+    "nullish": true,
+    "expression": "review"
+  },
+  {
+    "id": 183,
+    "start": 15449,
+    "end": 15479,
+    "line": 40,
+    "column": 1121,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "!ponder&&workerKind==='ponder'"
+  },
+  {
+    "id": 184,
+    "start": 15449,
+    "end": 15456,
+    "line": 40,
+    "column": 1121,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "!ponder"
+  },
+  {
+    "id": 185,
+    "start": 15895,
+    "end": 15897,
+    "line": 41,
+    "column": 376,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "!f"
+  },
+  {
+    "id": 186,
+    "start": 15972,
+    "end": 15993,
+    "line": 41,
+    "column": 453,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "ticket===importSerial"
+  },
+  {
+    "id": 187,
+    "start": 16027,
+    "end": 16037,
+    "line": 41,
+    "column": 508,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "f.size>2e6"
+  },
+  {
+    "id": 188,
+    "start": 16103,
+    "end": 16113,
+    "line": 41,
+    "column": 584,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "!current()"
+  },
+  {
+    "id": 189,
+    "start": 16211,
+    "end": 16220,
+    "line": 41,
+    "column": 692,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "current()"
+  },
+  {
+    "id": 190,
+    "start": 16318,
+    "end": 16334,
+    "line": 42,
+    "column": 43,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "e.key==='Escape'"
+  },
+  {
+    "id": 191,
+    "start": 16382,
+    "end": 16439,
+    "line": 42,
+    "column": 107,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "e.key==='Enter'&&e.target===document.body&&path?.length>1"
+  },
+  {
+    "id": 192,
+    "start": 16382,
+    "end": 16423,
+    "line": 42,
+    "column": 107,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "e.key==='Enter'&&e.target===document.body"
+  },
+  {
+    "id": 193,
+    "start": 16382,
+    "end": 16397,
+    "line": 42,
+    "column": 107,
+    "kind": "&&",
+    "nullish": false,
+    "expression": "e.key==='Enter'"
+  },
+  {
+    "id": 194,
+    "start": 16524,
+    "end": 16530,
+    "line": 43,
+    "column": 67,
+    "kind": "IfStatement",
+    "nullish": false,
+    "expression": "stored"
+  }
+]

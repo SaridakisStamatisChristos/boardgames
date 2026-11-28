@@ -1,0 +1,3 @@
+witness engine.js && 8658 22 26
+witness engine.js goal(1,s.balls[1]) 2468 -603 -792
+examined 90 found 2

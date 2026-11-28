@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/km22/KnightMoves-Ultra-v3.0.21/test_v3022_movement.py", line 53, in <module>
+    square(a);square(b);commit(legal(s)[a,b],s,i);assert f'Player {2-s["turn"]}' in page.locator('#turn').inner_text()
+                        ~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/km22/KnightMoves-Ultra-v3.0.21/test_v3022_movement.py", line 43, in commit
+    assert page.evaluate('moves.length')==n+1,'receiver click must commit exactly one move'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: receiver click must commit exactly one move

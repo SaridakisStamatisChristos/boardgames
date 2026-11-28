@@ -1,0 +1,28 @@
+global { historical: { result: 'survived' }, current: { result: 'survived' } }
+queue { historical: { result: 'survived' }, current: { result: 'survived' } }
+clock { historical: { result: 'survived' }, current: { result: 'survived' } }
+pv { historical: { result: 'survived' }, current: { result: 'survived' } }
+[
+  [
+    0,
+    'killed',
+    "Cannot set properties of undefined (setting 'KnightEngine')"
+  ],
+  [
+    1,
+    'killed',
+    "Cannot set properties of undefined (setting 'KnightEngine')"
+  ],
+  [
+    2,
+    'killed',
+    "Cannot set properties of undefined (setting 'KnightEngine')"
+  ],
+  [
+    16,
+    'killed',
+    'contract: terminal pass endpoint must not be queued'
+  ],
+  [ 41, 'killed', 'performance is not defined' ],
+  [ 86, 'killed', "Cannot read properties of null (reading 'kind')" ]
+]

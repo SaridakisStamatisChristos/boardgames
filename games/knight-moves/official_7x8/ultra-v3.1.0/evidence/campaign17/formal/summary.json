@@ -1,0 +1,13 @@
+{
+  "source_sha256": "4328ef53114f1fa38712c67942c0309482590857a595829baffe2caebcd79b07",
+  "z3": "4.13.3.0",
+  "results": {
+    "native-block-occupancy": "unsat",
+    "native-block-unchanged-other-squares": "unsat",
+    "native-board-mask": "unsat",
+    "native-pass-carrier": "unsat",
+    "native-move-codec": "unsat",
+    "native-move-injective": "unsat"
+  },
+  "scope": "translation of named native expressions under stated valid-move preconditions; no whole-program C++ proof"
+}

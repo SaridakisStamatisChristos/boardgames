@@ -1,0 +1,87 @@
+classic-order { historical: { result: 'survived' }, current: { result: 'survived' } }
+forge-pack { historical: { result: 'survived' }, current: { result: 'survived' } }
+forge-deadline { historical: { result: 'survived' }, current: { result: 'survived' } }
+forge-trace { historical: { result: 'survived' }, current: { result: 'survived' } }
+forge-stale { historical: { result: 'survived' }, current: { result: 'survived' } }
+ultra-native-guard { historical: { result: 'survived' }, current: { result: 'survived' } }
+ultra-mcts { historical: { result: 'survived' }, current: { result: 'survived' } }
+[
+  [
+    3,
+    'killed',
+    'contract: stable knight enumeration policy actual=[14,16,10] expected=[16,10,14]'
+  ],
+  [
+    4,
+    'killed',
+    'contract: stable knight enumeration policy actual=[2,22,16] expected=[22,16,2]'
+  ],
+  [ 83, 'killed', 'contract: root order violates descending priority' ],
+  [
+    103,
+    'killed',
+    'contract: avoid repacking an already packed position actual=1 expected=0'
+  ],
+  [ 111, 'killed', 'Symbol()' ],
+  [
+    167,
+    'killed',
+    'contract: PVS window contract actual=[199999,200000] expected=[-200000,200000]'
+  ],
+  [
+    170,
+    'killed',
+    'contract: recursive ply increment actual=0 expected=2'
+  ],
+  [
+    172,
+    'killed',
+    'contract: same child re-search actual="65596,0,0,125829632,3,52,0,queen" expected="65596,0,0,125829248,3,52,0,queen"'
+  ],
+  [
+    173,
+    'killed',
+    'contract: full re-search window and ply actual=[-200000,104,0,0] expected=[-200000,104,0,2]'
+  ],
+  [
+    178,
+    'killed',
+    'contract: cumulative history bonus actual=4 expected=8'
+  ],
+  [
+    186,
+    'killed',
+    'contract: stale-depth cache entry is not used in PV actual=3 expected=1'
+  ],
+  [
+    187,
+    'killed',
+    'contract: stale-depth cache entry is not used in PV actual=3 expected=1'
+  ],
+  [
+    198,
+    'killed',
+    'contract: expected Invalid position got Invalid typed array length: -1'
+  ],
+  [
+    222,
+    'killed',
+    'contract: winning transition is safe actual=false expected=true'
+  ],
+  [
+    225,
+    'killed',
+    'contract: history without a repeated child does not make an unsafe move safe actual=true expected=false'
+  ],
+  [
+    245,
+    'killed',
+    'contract: cached MCTS child must not be reconstructed'
+  ],
+  [
+    247,
+    'killed',
+    'contract: terminal adjudication precedes repetition actual=[{"move":{"kind":"pass","from":38,"to":14,"path":[38,14]},"n":90,"value":-0.011111111111111112},{"move":{"kind":"block","from":6,"to":19},"n":1,"value":-1},{"move":{"kind":"block","from":13,"to":26},"n":1,"value":-1},{"move":{"kind":"block","from":13,"to":18},"n":1,"value":-1},{"move":{"kind":"block","from":13,"to":4},"n":1,"value":-1},{"move":{"kind":"block","from":14,"to":29},"n":1,"value":-1},{"move":{"kind":"block","from":14,"to":1},"n":1,"value":-1},{"move":{"kind":"block","from":14,"to":9},"n":1,"value":-1},{"move":{"kind":"block","from":51,"to":46},"n":1,"value":-1},{"move":{"kind":"block","from":51,"to":36},"n":1,"value":-1},{"move":{"kind":"block","from":51,"to":42},"n":1,"value":-1}] expected=[{"move":{"kind":"pass","from":38,"to":14,"path":[38,14]},"n":10,"value":-1},{"move":{"kind":"block","from":6,"to":19},"n":9,"value":-1},{"move":{"kind":"block","from":13,"to":26},"n":9,"value":-1},{"move":{"kind":"block","from":13,"to":18},"n":9,"value":-1},{"move":{"kind":"block","from":13,"to":4},"n":9,"value":-1},{"move":{"kind":"block","from":14,"to":29},"n":9,"value":-1},{"move":{"kind":"block","from":14,"to":1},"n":9,"value":-1},{"move":{"kind":"block","from":14,"to":9},"n":9,"value":-1},{"move":{"kind":"block","from":51,"to":46},"n":9,"value":-1},{"move":{"kind":"block","from":51,"to":36},"n":9,"value":-1},{"move":{"kind":"block","from":51,"to":42},"n":9,"value":-1}]'
+  ],
+  [ 250, 'killed', 'contract: finite zero-simulation score' ]
+]

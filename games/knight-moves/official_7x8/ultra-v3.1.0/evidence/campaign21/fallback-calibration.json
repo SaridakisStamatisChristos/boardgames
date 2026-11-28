@@ -1,0 +1,34 @@
+{
+  "global": {
+    "historical": {
+      "result": "survived"
+    },
+    "current": {
+      "result": "survived"
+    }
+  },
+  "queue": {
+    "historical": {
+      "result": "survived"
+    },
+    "current": {
+      "result": "survived"
+    }
+  },
+  "clock": {
+    "historical": {
+      "result": "survived"
+    },
+    "current": {
+      "result": "survived"
+    }
+  },
+  "pv": {
+    "historical": {
+      "result": "survived"
+    },
+    "current": {
+      "result": "survived"
+    }
+  }
+}

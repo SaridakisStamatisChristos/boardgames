@@ -1,0 +1,32 @@
+{
+  "mutants": 3,
+  "killed": 3,
+  "survived": 0,
+  "errors": 0,
+  "results": [
+    {
+      "name": "ignore-python-deterministic-gate",
+      "state": "KILLED",
+      "controlStatus": 0,
+      "mutantStatus": 1,
+      "controlOutput": ".\n----------------------------------------------------------------------\nRan 1 test in 0.074s\n\nOK\n",
+      "mutantOutput": "F\n======================================================================\nFAIL: test_deterministic_gate_metadata (test_gatecheck.GateTests.test_deterministic_gate_metadata)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/km9-python-mutation-xt50edcq/test_gatecheck.py\", line 22, in test_deterministic_gate_metadata\n    with self.assertRaises(ValueError):self.verify(z)\n         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 1 test in 0.038s\n\nFAILED (failures=1)\n"
+    },
+    {
+      "name": "ignore-python-per-engine-controls",
+      "state": "KILLED",
+      "controlStatus": 0,
+      "mutantStatus": 1,
+      "controlOutput": ".\n----------------------------------------------------------------------\nRan 1 test in 0.028s\n\nOK\n",
+      "mutantOutput": "F\n======================================================================\nFAIL: test_deterministic_gate_metadata (test_gatecheck.GateTests.test_deterministic_gate_metadata)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/km9-python-mutation-xt50edcq/test_gatecheck.py\", line 22, in test_deterministic_gate_metadata\n    with self.assertRaises(ValueError):self.verify(z)\n         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 1 test in 0.032s\n\nFAILED (failures=1)\n"
+    },
+    {
+      "name": "dedup-before-seed-reservation-check",
+      "state": "KILLED",
+      "controlStatus": 1,
+      "mutantStatus": 0,
+      "controlOutput": "Traceback (most recent call last):\n  File \"/tmp/km9-python-mutation-xt50edcq/run_league.py\", line 16, in <module>\n    if r<a.rounds and (offset<a.games or 75000<=offset<100000):raise ValueError('Base dataset overlaps campaign seed range')\n                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Base dataset overlaps campaign seed range\n",
+      "mutantOutput": "{\"games\":2,\"positions\":73}\n1 {'samples': 86, 'mse': 0.9693136811256409, 'accuracy': 0.5930232558139535, 'fromAccuracy': 0.05813953488372093, 'toAccuracy': 0.023255813953488372, 'kindAccuracy': 0.7790697674418605, 'policyCrossEntropy': 8.620836079120636}\n{\"wins\":0,\"losses\":1,\"draws\":1,\"capped\":0,\"promotion\":{\"accepted\":false,\"positive\":0,\"negative\":1,\"tied\":0,\"oneSidedPairedSignP\":1,\"score\":0.25,\"rule\":\"No caps, distinct symmetry-canonical openings, at least 12 non-tied opening pairs, score >= 55%, one-sided paired sign p <= 0.05\",\"verifiedRecords\":true}}\nROUND 1 REJECTED\n"
+    }
+  ]
+}

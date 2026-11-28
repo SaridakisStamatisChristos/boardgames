@@ -1,0 +1,48 @@
+instrumented decisions 195
+test_browser.py 1
+ ~~~~~~~~~~^
+        self._impl_obj.set_input_files(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        )
+        ^
+    )
+    ^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_locator.py", line 623, in set_input_files
+    return await self._frame.set_input_files(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_frame.py", line 803, in set_input_files
+    converted = await convert_input_files(files, self.page.context)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_set_input_files_helpers.py", line 75, in convert_input_files
+    (local_paths, local_directory) = resolve_paths_and_directory_for_input_files(
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        cast(Sequence[Union[str, Path]], items)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_set_input_files_helpers.py", line 148, in resolve_paths_and_directory_for_input_files
+    item_stat = os.stat(item)  # Raises FileNotFoundError if doesn't exist
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/km18-ui-33h0z41d/reported-match.json'
+
+test_forge_browser.py 0
+test_ultra_browser.py 0
+test_repair_browser.py 0
+test_adversarial_browser.py 0
+test_repair3_browser.py 0
+test_repair4_browser.py 0
+test_repair5_browser.py 0
+test_repair6_browser.py 0
+test_repair10_browser.py 0
+test_repair12_browser.py 0
+test_campaign14_browser.py 0
+test_campaign15_browser.py 0
+test_campaign16_browser.py 0
+test_campaign17_browser.py 0
+condition outcomes 381 / 390 97.6923076923077

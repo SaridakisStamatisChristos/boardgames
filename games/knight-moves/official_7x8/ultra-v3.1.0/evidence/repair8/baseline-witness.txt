@@ -1,0 +1,7 @@
+gate selects training position at ply 8: true
+replay accepts post-repetition move: 9
+league overwrites its own input: true
+asymmetric time control reported as single budget: 1 25 1
+actual completed game witness 387 goal 39 ply 5 15950572273 15950572273 ply 4 1386297277
+selects actual completed training position: true
+CLI recommends move at adjudicated repetition: true

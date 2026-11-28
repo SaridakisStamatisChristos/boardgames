@@ -1,0 +1,106 @@
+{
+  "classic-tables": {
+    "historical": {
+      "result": "survived"
+    },
+    "current": {
+      "result": "survived"
+    }
+  },
+  "classic-input": {
+    "historical": {
+      "result": "survived"
+    },
+    "current": {
+      "result": "survived"
+    }
+  },
+  "classic-rules": {
+    "historical": {
+      "result": "survived"
+    },
+    "current": {
+      "result": "survived"
+    }
+  },
+  "classic-policy": {
+    "historical": {
+      "result": "survived"
+    },
+    "current": {
+      "result": "survived"
+    }
+  },
+  "classic-search": {
+    "historical": {
+      "result": "survived"
+    },
+    "current": {
+      "result": "survived"
+    }
+  },
+  "classic-cache": {
+    "historical": {
+      "result": "survived"
+    },
+    "current": {
+      "result": "survived"
+    }
+  },
+  "forge-tables": {
+    "historical": {
+      "result": "survived"
+    },
+    "current": {
+      "result": "survived"
+    }
+  },
+  "forge-model": {
+    "historical": {
+      "result": "survived"
+    },
+    "current": {
+      "result": "survived"
+    }
+  },
+  "forge-search": {
+    "historical": {
+      "result": "survived"
+    },
+    "current": {
+      "result": "survived"
+    }
+  },
+  "forge-cache": {
+    "historical": {
+      "result": "survived"
+    },
+    "current": {
+      "result": "survived"
+    }
+  },
+  "forge-policy": {
+    "historical": {
+      "result": "survived"
+    },
+    "current": {
+      "result": "survived"
+    }
+  },
+  "ultra-mcts": {
+    "historical": {
+      "result": "survived"
+    },
+    "current": {
+      "result": "survived"
+    }
+  },
+  "ultra-input": {
+    "historical": {
+      "result": "survived"
+    },
+    "current": {
+      "result": "survived"
+    }
+  }
+}

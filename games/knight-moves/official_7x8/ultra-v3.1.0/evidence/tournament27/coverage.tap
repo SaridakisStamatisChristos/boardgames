@@ -1,0 +1,81 @@
+TAP version 13
+# Subtest: config rejects invalid types, ranges, modes, unknown engines and duplicate openings
+ok 1 - config rejects invalid types, ranges, modes, unknown engines and duplicate openings
+  ---
+  duration_ms: 1.222201
+  type: 'test'
+  ...
+# Subtest: schedule covers all engine pairs, both geometries and first players; disjoint reservations
+ok 2 - schedule covers all engine pairs, both geometries and first players; disjoint reservations
+  ---
+  duration_ms: 9.173611
+  type: 'test'
+  ...
+# Subtest: paired sign tail known values and large n
+ok 3 - paired sign tail known values and large n
+  ---
+  duration_ms: 0.909381
+  type: 'test'
+  ...
+# Subtest: checkpoints resume without overwriting first completed pair, exact replay and color swap
+ok 4 - checkpoints resume without overwriting first completed pair, exact replay and color swap
+  ---
+  duration_ms: 21.078579
+  type: 'test'
+  ...
+# Subtest: interrupted pair not committed, resume succeeds, stale lock blocks
+ok 5 - interrupted pair not committed, resume succeeds, stale lock blocks
+  ---
+  duration_ms: 12.660511
+  type: 'test'
+  ...
+# Subtest: detects malformed replay, metrics, winner, prefix, side, manifest, unexpected file and summary
+ok 6 - detects malformed replay, metrics, winner, prefix, side, manifest, unexpected file and summary
+  ---
+  duration_ms: 25.436402
+  type: 'test'
+  ...
+# Subtest: promotion requires paired wins, full schedule, timed duel, no caps or overrun
+ok 7 - promotion requires paired wins, full schedule, timed duel, no caps or overrun
+  ---
+  duration_ms: 0.633524
+  type: 'test'
+  ...
+# Subtest: all eleven profiles produce legal real decisions; fixed depth completion enforced
+ok 8 - all eleven profiles produce legal real decisions; fixed depth completion enforced
+  ---
+  duration_ms: 236.581405
+  type: 'test'
+  ...
+# Subtest: empty, tied and all-loss summaries use explicit undefined/boundary ratings
+ok 9 - empty, tied and all-loss summaries use explicit undefined/boundary ratings
+  ---
+  duration_ms: 0.321504
+  type: 'test'
+  ...
+# Subtest: invalid limits and missing summary recovery, CLI validates arguments
+ok 10 - invalid limits and missing summary recovery, CLI validates arguments
+  ---
+  duration_ms: 260.759467
+  type: 'test'
+  ...
+(node:5191) ExperimentalWarning: glob is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 648.25163
+# start of coverage report
+# ----------------------------------------------------------------
+# file            | line % | branch % | funcs % | uncovered lines
+# ----------------------------------------------------------------
+# tournament27.js | 100.00 |    96.48 |   97.67 | 
+# ----------------------------------------------------------------
+# all files       | 100.00 |    96.48 |   97.67 | 
+# ----------------------------------------------------------------
+# end of coverage report

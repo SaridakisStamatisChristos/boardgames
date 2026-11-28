@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "distinctCanonicalOpenings": 1140,
+  "campaigns": {
+    "pilot": {
+      "games": 100,
+      "moves": 3910,
+      "supervised": 3374,
+      "visitRows": 342,
+      "goal": 95,
+      "threefold repetition": 5,
+      "splits": {
+        "train": 80,
+        "validation": 10,
+        "test": 10
+      }
+    },
+    "scale": {
+      "games": 1000,
+      "moves": 37175,
+      "supervised": 31514,
+      "visitRows": 3221,
+      "goal": 983,
+      "threefold repetition": 17,
+      "splits": {
+        "train": 800,
+        "validation": 100,
+        "test": 100
+      }
+    },
+    "eval-teacher": {
+      "games": 8,
+      "moves": 344,
+      "search_decisions": 312,
+      "status": "PASS"
+    },
+    "eval-native": {
+      "games": 8,
+      "moves": 222,
+      "search_decisions": 190,
+      "status": "PASS"
+    },
+    "scale-eval-teacher": {
+      "games": 32,
+      "moves": 1760,
+      "search_decisions": 1632,
+      "status": "PASS"
+    },
+    "scale-eval-native": {
+      "games": 32,
+      "moves": 917,
+      "search_decisions": 789,
+      "status": "PASS"
+    }
+  }
+}

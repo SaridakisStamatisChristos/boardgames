@@ -1,0 +1,98 @@
+[
+  {
+    "path": "/mnt/data/kmcampaign/KnightMoves-Ultra-v3.0.13/advanced.js",
+    "coveredBranchPercent": 95.4337899543379,
+    "totalBranchCount": 219,
+    "coveredLinePercent": 100
+  },
+  {
+    "path": "/mnt/data/kmcampaign/KnightMoves-Ultra-v3.0.13/benchmark_check.js",
+    "coveredBranchPercent": 100,
+    "totalBranchCount": 25,
+    "coveredLinePercent": 100
+  },
+  {
+    "path": "/mnt/data/kmcampaign/KnightMoves-Ultra-v3.0.13/benchmark_ultra.js",
+    "coveredBranchPercent": 90.32258064516128,
+    "totalBranchCount": 31,
+    "coveredLinePercent": 100
+  },
+  {
+    "path": "/mnt/data/kmcampaign/KnightMoves-Ultra-v3.0.13/benchmark.js",
+    "coveredBranchPercent": 82.35294117647058,
+    "totalBranchCount": 17,
+    "coveredLinePercent": 100
+  },
+  {
+    "path": "/mnt/data/kmcampaign/KnightMoves-Ultra-v3.0.13/cli.js",
+    "coveredBranchPercent": 54.54545454545454,
+    "totalBranchCount": 22,
+    "coveredLinePercent": 100
+  },
+  {
+    "path": "/mnt/data/kmcampaign/KnightMoves-Ultra-v3.0.13/engine.js",
+    "coveredBranchPercent": 90.57971014492753,
+    "totalBranchCount": 276,
+    "coveredLinePercent": 100
+  },
+  {
+    "path": "/mnt/data/kmcampaign/KnightMoves-Ultra-v3.0.13/io_guard.js",
+    "coveredBranchPercent": 100,
+    "totalBranchCount": 12,
+    "coveredLinePercent": 100
+  },
+  {
+    "path": "/mnt/data/kmcampaign/KnightMoves-Ultra-v3.0.13/lab.js",
+    "coveredBranchPercent": 87.73584905660378,
+    "totalBranchCount": 212,
+    "coveredLinePercent": 100
+  },
+  {
+    "path": "/mnt/data/kmcampaign/KnightMoves-Ultra-v3.0.13/league.js",
+    "coveredBranchPercent": 80.37383177570094,
+    "totalBranchCount": 107,
+    "coveredLinePercent": 100
+  },
+  {
+    "path": "/mnt/data/kmcampaign/KnightMoves-Ultra-v3.0.13/native_parallel.js",
+    "coveredBranchPercent": 87.87878787878788,
+    "totalBranchCount": 66,
+    "coveredLinePercent": 100
+  },
+  {
+    "path": "/mnt/data/kmcampaign/KnightMoves-Ultra-v3.0.13/parallel.js",
+    "coveredBranchPercent": 95.38461538461539,
+    "totalBranchCount": 65,
+    "coveredLinePercent": 100
+  },
+  {
+    "path": "/mnt/data/kmcampaign/KnightMoves-Ultra-v3.0.13/proof_number.js",
+    "coveredBranchPercent": 90.81632653061224,
+    "totalBranchCount": 98,
+    "coveredLinePercent": 100
+  },
+  {
+    "path": "/mnt/data/kmcampaign/KnightMoves-Ultra-v3.0.13/research.js",
+    "coveredBranchPercent": 87.58620689655172,
+    "totalBranchCount": 145,
+    "coveredLinePercent": 100
+  },
+  {
+    "path": "/mnt/data/kmcampaign/KnightMoves-Ultra-v3.0.13/solve.js",
+    "coveredBranchPercent": 90.54054054054053,
+    "totalBranchCount": 148,
+    "coveredLinePercent": 100
+  },
+  {
+    "path": "/mnt/data/kmcampaign/KnightMoves-Ultra-v3.0.13/ultra_cli.js",
+    "coveredBranchPercent": 56.25,
+    "totalBranchCount": 16,
+    "coveredLinePercent": 100
+  },
+  {
+    "path": "/mnt/data/kmcampaign/KnightMoves-Ultra-v3.0.13/ultra.js",
+    "coveredBranchPercent": 87.42514970059881,
+    "totalBranchCount": 167,
+    "coveredLinePercent": 100
+  }
+]

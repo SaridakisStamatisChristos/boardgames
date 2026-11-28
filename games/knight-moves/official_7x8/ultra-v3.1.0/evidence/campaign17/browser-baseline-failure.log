@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/tmp/km17/KnightMoves-Ultra-v3.0.16/test_campaign17_browser.py", line 14, in <module>
+    assert page.evaluate('paused && !worker && moves.length===0'),variant
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {pv:Array(1)}

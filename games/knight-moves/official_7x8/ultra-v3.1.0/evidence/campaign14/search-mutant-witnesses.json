@@ -1,0 +1,168 @@
+{
+  "examined": 90,
+  "found": [
+    {
+      "file": "engine.js",
+      "baseline_start": 8658,
+      "depth": 4,
+      "state": {
+        "blocks": [
+          [
+            1,
+            4,
+            18,
+            33,
+            45
+          ],
+          [
+            10,
+            38,
+            52,
+            53,
+            54
+          ]
+        ],
+        "balls": [
+          1,
+          54
+        ],
+        "turn": 0,
+        "geometry": "straight"
+      },
+      "expected": 22,
+      "observed": 26
+    },
+    {
+      "file": "engine.js",
+      "baseline_start": 2468,
+      "depth": 4,
+      "state": {
+        "blocks": [
+          [
+            1,
+            2,
+            32,
+            37,
+            44
+          ],
+          [
+            18,
+            38,
+            45,
+            53,
+            54
+          ]
+        ],
+        "balls": [
+          37,
+          38
+        ],
+        "turn": 1,
+        "geometry": "queen"
+      },
+      "expected": -603,
+      "observed": -792
+    }
+  ],
+  "unresolved": [
+    {
+      "file": "engine.js",
+      "start": 7875,
+      "end": 7876,
+      "text": "-",
+      "operator": "+",
+      "original": "+",
+      "baseline_start": 7875,
+      "baseline_end": 7876,
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb"
+    },
+    {
+      "file": "engine.js",
+      "start": 7923,
+      "end": 7936,
+      "text": "false",
+      "operator": "force-false",
+      "original": "v< -MATE+1000",
+      "baseline_start": 7923,
+      "baseline_end": 7936,
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb"
+    },
+    {
+      "file": "advanced.js",
+      "start": 5655,
+      "end": 5666,
+      "text": "false",
+      "operator": "force-false",
+      "original": "v>MATE-1000",
+      "baseline_start": 5655,
+      "baseline_end": 5666,
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121"
+    },
+    {
+      "file": "engine.js",
+      "start": 9043,
+      "end": 9044,
+      "text": "+",
+      "operator": "-",
+      "original": "-",
+      "baseline_start": 9043,
+      "baseline_end": 9044,
+      "source_sha256": "c424aaa3b991049b30268434fcf226085e6c071fa2cc002fc769ca560e1860eb"
+    },
+    {
+      "file": "advanced.js",
+      "start": 6796,
+      "end": 6797,
+      "text": "false",
+      "operator": "force-false",
+      "original": "n",
+      "baseline_start": 6796,
+      "baseline_end": 6797,
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121"
+    },
+    {
+      "file": "advanced.js",
+      "start": 8116,
+      "end": 8117,
+      "text": " ",
+      "operator": "!",
+      "original": "!",
+      "baseline_start": 8116,
+      "baseline_end": 8117,
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121"
+    },
+    {
+      "file": "advanced.js",
+      "start": 4234,
+      "end": 4235,
+      "text": "/",
+      "operator": "*",
+      "original": "*",
+      "baseline_start": 4234,
+      "baseline_end": 4235,
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121"
+    },
+    {
+      "file": "advanced.js",
+      "start": 6163,
+      "end": 6175,
+      "text": "false",
+      "operator": "force-false",
+      "original": "goal(p,m.to)",
+      "baseline_start": 6163,
+      "baseline_end": 6175,
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121"
+    },
+    {
+      "file": "advanced.js",
+      "start": 5330,
+      "end": 5332,
+      "text": "&&",
+      "operator": "||",
+      "original": "||",
+      "baseline_start": 5330,
+      "baseline_end": 5332,
+      "source_sha256": "c1986f31493f94cdde2c47d812c0e5f272de4a481cc8007b58fdc2a2c58d5121"
+    }
+  ]
+}

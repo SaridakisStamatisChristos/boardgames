@@ -1,0 +1,1 @@
+const R=require('./research');const entries=[],seen=new Set();for(let i=1;entries.length<128;i++){let seed=i*65537,geometry=i%2?'queen':'straight',first=(i>>1)%2,opening=R.openingKey(seed,geometry,first);if(!seen.has(opening)){seen.add(opening);entries.push({seed,geometry,first,opening});}}exports.openingFixture=i=>entries[i];

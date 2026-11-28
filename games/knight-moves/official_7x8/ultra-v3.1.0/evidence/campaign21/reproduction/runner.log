@@ -1,0 +1,55 @@
+New evidence directory: /tmp/km21-reproduction
+{ survived: 89, killed: 157, timeout: 6 }
+{ killed: 52, survived: 19 }
+]
+]
+{
+  "historical_population": 1212,
+  "previous_cumulative_detected": 959,
+  "campaign_population": 252,
+  "new_detected": 233,
+  "scoped_classified": 19,
+  "unclassified": 0,
+  "historical_syntax_invalid": 1,
+  "historical_cumulative_detected": 1192,
+  "classified_categories": {
+    "unreachable-nonterminal-no-move": 5,
+    "algebraic-equivalence": 2,
+    "equivalent-terminal-condition": 2,
+    "dead-helper": 6,
+    "equivalent-terminal-safety-fallback": 1,
+    "equivalent-draw-adjudication": 3
+  },
+  "lanes": {
+    "directed": {
+      "survived": 89,
+      "killed": 157,
+      "timeout": 6
+    },
+    "precision": {
+      "killed": 52,
+      "survived": 19
+    },
+    "final": {
+      "killed": 18
+    },
+    "fallback": {
+      "killed": 6
+    }
+  },
+  "by_file": {
+    "engine.js": {
+      "detected": 93,
+      "scoped-classified": 5
+    },
+    "advanced.js": {
+      "detected": 90,
+      "scoped-classified": 4
+    },
+    "ultra.js": {
+      "scoped-classified": 10,
+      "detected": 50
+    }
+  },
+  "disclaimer": "Historical source-pinned cohort only; prior kills were not rerun. Detections include white-box contracts, stable ordering/performance policies and explicit injected faults; scoped classifications are not kills or machine-checked general program equivalence."
+}

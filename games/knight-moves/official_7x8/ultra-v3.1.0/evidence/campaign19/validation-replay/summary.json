@@ -1,0 +1,22 @@
+{
+  "jobs": 48,
+  "counts": {
+    "survived": 39,
+    "killed": 9
+  },
+  "calibration": [
+    {
+      "result": "survived",
+      "elapsed": 44.861868
+    },
+    {
+      "result": "survived",
+      "elapsed": 42.766688
+    },
+    {
+      "result": "survived",
+      "elapsed": 44.100474000000006
+    }
+  ],
+  "deadline": 500
+}

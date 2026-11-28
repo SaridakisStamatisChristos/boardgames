@@ -1,0 +1,25 @@
+{
+  "file": "ultra.js",
+  "source_sha256": "27ee5a91e2c673eb49026eeff3d867583921463c588d8362e1bb2c9f1fd6384f",
+  "population": 199,
+  "counts": {
+    "survived": 119,
+    "killed": 79,
+    "timeout": 1
+  },
+  "calibration": [
+    {
+      "result": "survived",
+      "elapsed": 422.13223000000005
+    },
+    {
+      "result": "survived",
+      "elapsed": 240.157785
+    },
+    {
+      "result": "survived",
+      "elapsed": 239.75620000000004
+    }
+  ],
+  "deadline": 2111
+}

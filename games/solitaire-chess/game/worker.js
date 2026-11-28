@@ -1,7 +1,10 @@
 "use strict";
 self.onmessage=e=>{
  try{
-  const {kind,board,keep,n}=e.data,E=globalThis.CaptureEngine;
+  const request=e.data,E=globalThis.CaptureEngine;
+  if(!request||typeof request!=="object"||Array.isArray(request))throw Error("Invalid request");
+  const {kind,board,keep,n}=request;
+  if(typeof keep!=="boolean")throw Error("Invalid rule mode");
   let result;
   if(kind==="solve")result=E.solve(board,keep,100000);
   else if(kind==="analyze")result=E.analyze(board,keep,50000);

@@ -15,32 +15,47 @@
   }
   const sq=i=>{if(!validIndex(i))throw Error("Invalid square");return "abcd"[i%4]+(1+Math.floor(i/4));};
   const index=s=>{if(typeof s!=="string"||! /^[a-d][1-4]$/.test(s))throw Error("Invalid square");return (Number(s[1])-1)*4+"abcd".indexOf(s[0]);};
-  function legalRaw(b,a,t,keepKing=false){
-    if(!validIndex(a)||!validIndex(t)||a===t||b[a]==="."||b[t]==="."||(keepKing&&b[t]==="K"))return false;
+  // Geometry is immutable and independent of occupancy. null = unreachable,
+  // [] = direct capture, nonempty array = intervening squares.
+  function geometry(piece,a,t){
+    if(a===t)return null;
     const dx=t%4-a%4,dy=Math.floor(t/4)-Math.floor(a/4),x=Math.abs(dx),y=Math.abs(dy);
     const diag=x===y&&x>0,straight=(x===0)!==(y===0);
-    switch(b[a]){
-      case "N":return x*y===2;
-      case "P":return x===1&&dy===1;
-      case "K":return Math.max(x,y)===1;
-      case "Q":if(!diag&&!straight)return false;break;
-      case "R":if(!straight)return false;break;
-      case "B":if(!diag)return false;break;
-      default:return false;
+    switch(piece){
+      case "N":return x*y===2?[]:null;
+      case "P":return x===1&&dy===1?[]:null;
+      case "K":return Math.max(x,y)===1?[]:null;
+      case "Q":if(!diag&&!straight)return null;break;
+      case "R":if(!straight)return null;break;
+      case "B":if(!diag)return null;break;
+      default:return null;
     }
-    const step=Math.sign(dx)+4*Math.sign(dy);
-    for(let i=a+step;i!==t;i+=step)if(b[i]!==".")return false;
+    const step=Math.sign(dx)+4*Math.sign(dy),path=[];
+    for(let i=a+step;i!==t;i+=step)path.push(i);
+    return path;
+  }
+  const paths=Object.create(null),targets=Object.create(null);
+  for(const piece of Object.keys(limits)){
+    paths[piece]=Array.from({length:16},(_,a)=>Array.from({length:16},(_,t)=>geometry(piece,a,t)));
+    targets[piece]=paths[piece].map(row=>row.map((path,t)=>path===null?-1:t).filter(t=>t>=0));
+  }
+  function legalRaw(b,a,t,keepKing=false){
+    if(!validIndex(a)||!validIndex(t)||a===t||b[a]==="."||b[t]==="."||(keepKing&&b[t]==="K"))return false;
+    const path=paths[b[a]][a][t];if(path===null)return false;
+    for(const i of path)if(b[i]!==".")return false;
     return true;
   }
   function legal(b,a,t,keepKing=false){try{validate(b);}catch{return false;}return legalRaw(b,a,t,keepKing);}
-  function moves(b,keepKing=false){
-    validate(b);const out=[];
-    for(let a=0;a<16;a++)if(b[a]!==".")for(let t=0;t<16;t++)if(legalRaw(b,a,t,keepKing))out.push([a,t]);
+  function movesRaw(b,keepKing=false){
+    const out=[];
+    for(let a=0;a<16;a++)if(b[a]!==".")for(const t of targets[b[a]][a])if(legalRaw(b,a,t,keepKing))out.push([a,t]);
     return out;
   }
+  function moves(b,keepKing=false){validate(b);return movesRaw(b,keepKing);}
+  function applyRaw(b,a,t){const next=[...b];next[t]=next[a];next[a]=".";return next.join("");}
   function apply(b,a,t,keepKing=false){
     validate(b);if(!legalRaw(b,a,t,keepKing))throw Error("Illegal capture");
-    const next=[...b];next[t]=next[a];next[a]=".";return next.join("");
+    return applyRaw(b,a,t);
   }
   function solve(b,keepKing=false,budget=Infinity){
     validate(b);if(budget!==Infinity&&(!Number.isSafeInteger(budget)||budget<1))throw Error("Invalid search budget");const memo=new Map();let visited=0;
@@ -48,7 +63,7 @@
       if(count(s)===1)return [];
       if(memo.has(s))return memo.get(s);
       if(++visited>budget)throw Error("Search budget reached; result unknown");
-      for(const m of moves(s,keepKing)){const tail=visit(apply(s,...m,keepKing));if(tail!==null){const result=[m,...tail];memo.set(s,result);return result;}}
+      for(const m of movesRaw(s,keepKing)){const tail=visit(applyRaw(s,...m));if(tail!==null){const result=[m,...tail];memo.set(s,result);return result;}}
       memo.set(s,null);return null;
     }
     return visit(b);
@@ -77,13 +92,13 @@
       if(++visited>budget)throw limit;
       if(count(s)===1){memo.set(s,{wins:1n,leaves:1n,p:1});return memo.get(s);}
       let wins=0n,leaves=0n,probability=0;
-      const options=moves(s,keepKing);
-      for(const m of options){const child=visit(apply(s,...m,keepKing));wins+=child.wins;leaves+=child.leaves;probability+=child.p;}
+      const options=movesRaw(s,keepKing);
+      for(const m of options){const child=visit(applyRaw(s,...m));wins+=child.wins;leaves+=child.leaves;probability+=child.p;}
       const out={wins,leaves:options.length?leaves:1n,p:options.length?probability/options.length:0};memo.set(s,out);return out;
     }
-    const options=moves(b,keepKing);
+    const options=movesRaw(b,keepKing);
     try{
-      const root=visit(b),winning=options.filter(m=>memo.get(apply(b,...m,keepKing)).wins>0n).length;
+      const root=visit(b),winning=options.filter(m=>memo.get(applyRaw(b,...m)).wins>0n).length;
       // Uniform legal-move probability (floating point), computed in the same DAG pass.
       const chance=root.p;
       return {complete:true,solutions:root.wins.toString(),terminalPaths:root.leaves.toString(),legalFirst:options.length,winningFirst:winning,visited,randomWinProbability:chance,

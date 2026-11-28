@@ -2,6 +2,11 @@
 const fs=require("node:fs"),path=require("node:path"),verify=require("./recovery-test.cjs");
 function campaign(source){
  const cases=[
+ ["migration-bypasses-union","for(const k of migrationWrites)persist(k);","for(const k of migrationWrites)localStorage.setItem(key(k),cleared[k].encode());"],
+ ["delete-changed-legacy","if(localStorage.getItem(store)===legacyRaw)localStorage.removeItem(store);","localStorage.removeItem(store);"],
+ ["accept-premature-incomplete","if(a.visited!==50000)throw Error(\"Invalid incomplete analysis result\");",""],
+ ["accept-wrong-difficulty","||a.difficulty!==expected",""],
+ ["accept-inconsistent-first","||(a.legalFirst>0&&(wins===0n)!==(a.winningFirst===0))",""],
  ["truncated-solver-witness","verifyWitness(board(),path,keep);",""],
  ["unproven-generation","verifyWitness(g.board,g.line,keep);",""],
  ["invalid-analysis","verifyAnalysis(a);",""],

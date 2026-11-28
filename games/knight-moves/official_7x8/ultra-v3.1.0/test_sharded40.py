@@ -7,7 +7,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
-from contextlib import closing
+from contextlib import closing, ExitStack
 from pathlib import Path
 from sharded40 import prepare,initialize,emit,apply,run,status,bundle,shard_path,read_bundle
 from audit_sharded40 import audit
@@ -22,10 +22,11 @@ def build(file,geometry='queen',limit=600,depth=3,terminal=False):
     let r=new Retrograde(file);console.log(JSON.stringify(r.run()));r.close();"""
     return json.loads(subprocess.check_output(['node','-e',code,str(file),geometry,str(limit),str(depth),str(int(terminal))],cwd=HERE,text=True))
 def comparison(graph,root,n):
-    with closing(sqlite3.connect(graph)) as db:
+    with ExitStack() as stack:
+        db=stack.enter_context(closing(sqlite3.connect(graph)))
+        shards=[stack.enter_context(closing(sqlite3.connect(shard_path(root,s)))) for s in range(n)]
         for i,v,r in db.execute('SELECT id,label,rank FROM retro_labels'):
-            with closing(sqlite3.connect(shard_path(root,i//2%n))) as z:
-                got=z.execute('SELECT label,rank FROM labels WHERE id=?',(i,)).fetchone()
+            got=shards[i//2%n].execute('SELECT label,rank FROM labels WHERE id=?',(i,)).fetchone()
             if v:
                 assert got==(v,r),(i,got,v,r)
             else:

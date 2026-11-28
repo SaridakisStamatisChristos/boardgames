@@ -76,7 +76,7 @@ def atomic_json(path,value):
 def prepare(graph,root,shards,max_pages=262144,max_bundle_bytes=268435456):
     require(type(shards) is int and 1<=shards<=16,'invalid shard count')
     require(type(max_pages) is int and 32<=max_pages<=1073741823,'invalid page budget')
-    require(type(max_bundle_bytes) is int and max_bundle_bytes>=1024,'invalid bundle budget')
+    require(type(max_bundle_bytes) is int and max_bundle_bytes>=1,'invalid bundle budget')
     root=Path(root)
     root.mkdir(parents=True,exist_ok=True)
     require(not Path(str(graph)+'-journal').exists() and not Path(str(graph)+'-wal').exists(),'graph must be quiescent')

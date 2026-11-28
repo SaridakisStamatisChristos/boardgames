@@ -4,8 +4,14 @@ on:
     branches: [main, 'feature/quixo-ultra-*']
     paths: ['Quixo-Ultra/**', '.github/workflows/quixo-ultra.yml']
   pull_request:
+    types: [opened, synchronize, reopened, labeled]
     paths: ['Quixo-Ultra/**', '.github/workflows/quixo-ultra.yml']
   workflow_dispatch:
+    inputs:
+      full_ui_ast:
+        description: Run the full UI AST mutation inventory (diagnostic)
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -31,6 +37,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
+      - name: Clear checked-in evidence before running current checks
+        run: python -c "from pathlib import Path; [Path(p).unlink(missing_ok=True) for p in ('evidence/final-core.txt','evidence/final-coverage.json','mutation-results.json')]"
       - run: python verify_release.py --mutations
       - run: python verify_inherited_mutation.py
       - run: python bounded_process_test.py
@@ -55,12 +63,21 @@ jobs:
         with:
           python-version: '3.13'
       - run: python -m pip install playwright==1.57.0
+      - name: Clear checked-in browser reports before executing tests
+        run: python -c "from pathlib import Path; [Path(p).unlink(missing_ok=True) for p in ('evidence/browser-regression-chromium.json','evidence/ui-protocol-final.json','evidence/ui-double-fault.json','evidence/ui-mutation.json','evidence/ui-ast.json','evidence/heap.json','evidence/browser-process.json')]"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - run: npm install --global typescript@5.8.3
       - run: python -m playwright install --with-deps chromium
       - run: python build.py --check
       - run: python browser_regression.py
       - run: python ui_protocol_test.py --output evidence/ui-protocol-final.json
       - run: python ui_double_fault.py
+      - run: python ui_mutation.py
+      - run: python ui_ast_mutation.py --per-file 4 --strict
       - run: python browser_heap_test.py
+      - run: python browser_process_test.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -69,7 +86,10 @@ jobs:
             Quixo-Ultra/evidence/browser-regression-chromium.json
             Quixo-Ultra/evidence/ui-protocol-final.json
             Quixo-Ultra/evidence/ui-double-fault.json
+            Quixo-Ultra/evidence/ui-mutation.json
+            Quixo-Ultra/evidence/ui-ast.json
             Quixo-Ultra/evidence/heap.json
+            Quixo-Ultra/evidence/browser-process.json
             Quixo-Ultra/screenshots/
   native-matrix:
     name: Three browser engines and native persistence
@@ -84,6 +104,8 @@ jobs:
         with:
           python-version: '3.13'
       - run: python -m pip install playwright==1.57.0
+      - name: Clear checked-in matrix report
+        run: python -c "from pathlib import Path; Path('evidence/browser-matrix.json').unlink(missing_ok=True)"
       - run: python -m playwright install --with-deps chromium firefox webkit
       - run: python build.py --check
       - run: python browser_matrix_test.py
@@ -94,3 +116,75 @@ jobs:
         with:
           name: quixo-native-matrix
           path: Quixo-Ultra/evidence/browser-matrix.json
+
+  ui-ast-inventory:
+    name: Full UI AST inventory shard ${{ matrix.shard }}
+    if: ${{ (github.event_name == 'pull_request' && contains(github.event.pull_request.labels.*.name, 'quixo-full-ui-ast')) || (github.event_name == 'workflow_dispatch' && inputs.full_ui_ast) }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 65
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    defaults:
+      run:
+        working-directory: Quixo-Ultra
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - run: npm install --global typescript@5.8.3
+      - run: python -m pip install playwright==1.57.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python build.py --check
+      - run: python ui_ast_mutation.py --all --shard ${{ matrix.shard }}/8 --output evidence/ui-inventory-${{ matrix.shard }}.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quixo-ui-inventory-${{ matrix.shard }}
+          path: Quixo-Ultra/evidence/ui-inventory-${{ matrix.shard }}.json
+          if-no-files-found: error
+  ui-ast-inventory-summary:
+    name: Full UI AST inventory reconciliation (not a closure gate)
+    needs: ui-ast-inventory
+    if: ${{ needs.ui-ast-inventory.result == 'success' }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: quixo-ui-inventory-*
+          path: inventory
+      - name: Reconcile all eight shards without crediting survivors or timeouts
+        run: |
+          python - <<'PY'
+          import collections, json, pathlib
+          files = sorted(pathlib.Path('inventory').rglob('ui-inventory-*.json'))
+          assert len(files) == 8, files
+          reports = [json.loads(p.read_text(encoding='utf-8')) for p in files]
+          first = reports[0]
+          expected = first['manifest']['selected']
+          assert len(expected) == first['manifest']['available']
+          assert {r['shard'] for r in reports} == {f'{i}/8' for i in range(8)}
+          rows = []
+          for r in reports:
+              assert r['complete']
+              for k in ('manifest', 'sourceHashes', 'bundleHash', 'testHash'):
+                  assert r[k] == first[k], k
+              i = int(r['shard'].split('/')[0])
+              assert [x['id'] for x in r['rows']] == [x['id'] for x in expected[i::8]]
+              rows.extend(r['rows'])
+          assert len(rows) == len(expected) == len({x['id'] for x in rows})
+          counts = dict(collections.Counter(x['status'] for x in rows))
+          report = {'scope': 'Complete inventory execution; not mutation closure', 'total': len(rows), 'counts': counts, 'rows': rows, 'sourceHashes': first['sourceHashes'], 'bundleHash': first['bundleHash'], 'testHash': first['testHash']}
+          pathlib.Path('ui-inventory-summary.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')
+          print(json.dumps({'total': len(rows), 'counts': counts}, indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quixo-ui-inventory-summary
+          path: ui-inventory-summary.json

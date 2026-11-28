@@ -1,0 +1,54 @@
+"""Independent, bounded UI AST mutation runner. No equivalence or timeout credit."""
+import argparse, collections, hashlib, json, subprocess, sys, tempfile
+from pathlib import Path
+from bounded_process import run
+ROOT=Path(__file__).resolve().parent
+FILES=('app.js','studio-ui.js','tournament-ui.js')
+
+def child(path):
+    from playwright.sync_api import sync_playwright
+    from browser_support import launch
+    from ui_protocol_test import exercise
+    with sync_playwright() as p:
+        browser=launch(p,'chromium');page=browser.new_page(reduced_motion='reduce')
+        rows=exercise(page,path.read_text(encoding='utf-8'));browser.close()
+    print(json.dumps(rows))
+
+def checked_run(args,cwd,timeout):
+    return run(args,cwd=cwd,timeout=timeout,capture_output=True,text=True,encoding='utf-8',errors='replace')
+
+def main():
+    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--child',type=Path);ap.add_argument('--per-file',type=int,default=4);ap.add_argument('--all',action='store_true');ap.add_argument('--shard',default='0/1');ap.add_argument('--strict',action='store_true');ap.add_argument('--output',type=Path,default=ROOT/'evidence/ui-ast.json');a=ap.parse_args()
+    if a.child:return child(a.child)
+    i,n=map(int,a.shard.split('/'));assert 0<=i<n and a.per_file>0
+    src={f:(ROOT/f).read_bytes() for f in FILES};html=(ROOT/'Quixo-Ultra.html').read_text(encoding='utf-8')
+    manifest=checked_run(['node','ui_ast_candidates.js',str(100000 if a.all else a.per_file)],ROOT,30);manifest.check_returncode();manifest=json.loads(manifest.stdout);all_selected=manifest['selected'];selected=all_selected[i::n];assert selected and len({m['id'] for m in all_selected})==len(all_selected)
+    def evaluate(path):
+        r=checked_run([sys.executable,str(Path(__file__).resolve()),'--child',str(path)],ROOT,30)
+        if r.returncode:return None,r.stderr[-2500:]
+        try:return json.loads(r.stdout),None
+        except ValueError:return None,r.stdout[-2500:]
+    baseline,error=evaluate(ROOT/'Quixo-Ultra.html');assert baseline and not error and all(x['status']=='PASS' for x in baseline),(baseline,error)
+    names=[r['name'] for r in baseline];assert len(names)==len(set(names))
+    rows=[];report={'scope':'AST-selected UI controller mutations; assertion detection only; survivors and infrastructure errors retained','manifest':{**manifest,'selected':all_selected},'sourceHashes':{f:hashlib.sha256(b).hexdigest() for f,b in src.items()},'bundleHash':hashlib.sha256((ROOT/'Quixo-Ultra.html').read_bytes()).hexdigest(),'testHash':hashlib.sha256((ROOT/'ui_protocol_test.py').read_bytes()).hexdigest(),'shard':a.shard,'baseline':baseline,'rows':rows}
+    a.output.parent.mkdir(parents=True,exist_ok=True)
+    for m in selected:
+        row=dict(m);s=src[m['file']].decode('utf-8');u=s.encode('utf-16-le');start,end=m['start']*2,m['end']*2
+        assert u[start:end].decode('utf-16-le')==m['old'],m
+        changed=(u[:start]+m['replacement'].encode('utf-16-le')+u[end:]).decode('utf-16-le');token='<script>'+s+'</script>';assert html.count(token)==1
+        try:
+            with tempfile.TemporaryDirectory(prefix='quixo-ui-ast-') as tmp:
+                d=Path(tmp);js=d/'mutant.js';js.write_text(changed,encoding='utf-8');syntax=checked_run(['node','--check',str(js)],ROOT,5)
+                if syntax.returncode:row.update(status='invalid',error=syntax.stderr[-1500:])
+                else:
+                    h=d/'mutant.html';h.write_text(html.replace(token,'<script>'+changed+'</script>',1),encoding='utf-8');tests,error=evaluate(h)
+                    if error or not tests:row.update(status='inconclusive',error=error)
+                    elif [x['name'] for x in tests if x['name']!='uncaught page exceptions']!=names:row.update(status='inconclusive',tests=tests)
+                    else:
+                        failures=[x for x in tests if x['status']!='PASS'];row.update(status='detected' if any(x.get('error','').startswith('Error: ASSERT: ') for x in failures) else 'runtime-error' if failures else 'survived',failures=failures)
+        except subprocess.TimeoutExpired:row['status']='timeout'
+        rows.append(row);report['counts']=dict(collections.Counter(r['status'] for r in rows));report['complete']=len(rows)==len(selected)
+        temp=a.output.with_suffix('.tmp');temp.write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8');temp.replace(a.output);print(m['id'],m['family'],row['status'],flush=True)
+    print(report['counts']);assert len(rows)==len(selected)
+    if a.strict and any(r['status']!='detected' for r in rows):raise SystemExit(1)
+if __name__=='__main__':main()

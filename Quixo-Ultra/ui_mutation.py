@@ -40,7 +40,9 @@ MUTATIONS={
 ('valid progress refused','p.completed!==$(\'tournamentMeter\').value+1','p.completed===$(\'tournamentMeter\').value+1'),
 ('cancel release','worker?.terminate();worker=null;if(url)URL.revokeObjectURL(url);','worker?.terminate();worker=null;'),
 ('cancel guard','function cancel(){if(worker){','function cancel(){if(false){'),
-('valid report refused','return same(r.summary,T.summarize(r.games,c.seed));','return false;'),
+('valid report refused','return same(r.summary,T.summarize(r.games,c.seed))&&same(r.openings,T.openings(c));','return false;'),
+('seed binding','&&same(r.openings,T.openings(c))',''),
+('progress move cap',"!Array.isArray(g.moves)||g.moves.length>c.maxPlies||!['line','move-limit','no-legal-move'].includes(g.reason)","!Array.isArray(g.moves)||!['line','move-limit','no-legal-move'].includes(g.reason)"),
 ('final game list missing',"$('tournamentGames').replaceChildren();for(const g of r.games)appendGame(g);","$('tournamentGames').replaceChildren();"),
 ]}
 def main():
@@ -58,5 +60,5 @@ def main():
                 finally:page.close()
                 rows.append(row);print(row['id'],name,row['status'],flush=True)
         b.close()
-    result={'scope':'curated single-location UI controller mutations; not full AST inventory','sourceHashes':hashes,'baseline':baseline,'counts':dict(collections.Counter(r['status'] for r in rows)),'rows':rows};(ROOT/'evidence/ui-mutation.json').write_text(json.dumps(result,indent=2)+'\n');print(result['counts'])
+    result={'scope':'curated single-location UI controller mutations; not full AST inventory','sourceHashes':hashes,'baseline':baseline,'counts':dict(collections.Counter(r['status'] for r in rows)),'rows':rows};(ROOT/'evidence/ui-mutation.json').write_text(json.dumps(result,indent=2)+'\n');print(result['counts']);assert len(rows)==sum(map(len,MUTATIONS.values())) and all(r['status']=='detected' for r in rows),result['counts']
 if __name__=='__main__':main()

@@ -2,6 +2,8 @@
 const fs=require("node:fs"),path=require("node:path"),verify=require("./recovery-test.cjs");
 function campaign(source){
  const cases=[
+ ["missing-save-pending-feedback",'if(!$("storage").textContent.includes("retained in this session"))$("storage").textContent="Saving progress…";',''],
+ ["scan-cleared-census",'if(cleared[mode()].count("census")===censusCount){notice="All census puzzles are cleared.";render();return;}',''],
  ["unbounded-lock-queue","if(pendingSaves.has(k))return;",""],
  ["cleanup-aborts-cancellation","try{t.worker.terminate();}catch{/* cleanup must not prevent UI recovery */}","t.worker.terminate();"],
  ["accept-nonstring-error",'&&(e.data.ok||typeof e.data.error==="string")',''],

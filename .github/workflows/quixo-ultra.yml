@@ -44,7 +44,7 @@ jobs:
             Quixo-Ultra/mutation-results.json
   chromium:
     name: Chromium regression, protocol and heap
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
     defaults:
       run:
@@ -73,7 +73,7 @@ jobs:
             Quixo-Ultra/screenshots/
   native-matrix:
     name: Three browser engines and native persistence
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     defaults:
       run:

@@ -25,7 +25,21 @@ function makeProgress(){
    }
   };
  }
- return {create,index};
+ // Portable backup contract is independent of browser, file origin and edition.
+ const format="capture-atlas-progress",catalog="atlas-3ec49f8e53dbefd60bb3d8090546c42c05f06ee30f7715f83bbd165bcd585a85+census-64ff7b9f3988f84b80acdb9c3a5eb550c5dd22b90a6a918b8e57cdb95f3480d8";
+ const maxBackupBytes=220000;
+ function validSnapshot(s){return typeof s==="string"&&s.length===bytes*2&&/^[0-9a-f]+$/.test(s)&&(parseInt(s.slice(-2),16)&0xc0)===0;}
+ function exportBackup(classic,king){
+  if(!validSnapshot(classic)||!validSnapshot(king))throw Error("Invalid progress snapshot");
+  return JSON.stringify({format,version:1,catalog,classic,king});
+ }
+ function readBackup(text){
+  if(typeof text!=="string"||text.length>maxBackupBytes)throw Error("Invalid or oversized progress backup");
+  const b=JSON.parse(text);
+  if(!b||typeof b!=="object"||Array.isArray(b)||b.format!==format||b.version!==1||b.catalog!==catalog||Object.keys(b).length!==5||!validSnapshot(b.classic)||!validSnapshot(b.king))throw Error("Incompatible or invalid progress backup");
+  return {classic:b.classic,king:b.king};
+ }
+ return {create,index,exportBackup,readBackup,maxBackupBytes};
 }
 const P=makeProgress();if(typeof module==="object"&&module.exports)module.exports=P;else root.CaptureProgress=P;
 })(globalThis);

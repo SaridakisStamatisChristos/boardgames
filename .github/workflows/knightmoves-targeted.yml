@@ -1,0 +1,38 @@
+name: KnightMoves Ultra — targeted strategy search
+on:
+  pull_request:
+    paths:
+      - 'games/knight-moves/official_7x8/ultra-v3.1.0/**'
+      - '.github/workflows/knightmoves-targeted.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: games/knight-moves/official_7x8/ultra-v3.1.0
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Targeted strategy and adversarial certificate regressions
+        run: node --test test_targeted_pns40.js
+      - name: Targeted strategy ablation
+        run: node campaign_targeted_pns40.js "$RUNNER_TEMP/knightmoves-targeted40"
+      - name: Independent strategy replay and exhaustive threshold oracle
+        run: python audit_targeted_pns40.py campaign "$RUNNER_TEMP/knightmoves-targeted40/proofs.json"
+      - name: Preserve complete strategy evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: knightmoves-targeted40-evidence
+          path: ${{ runner.temp }}/knightmoves-targeted40/
+          if-no-files-found: warn
+          retention-days: 30

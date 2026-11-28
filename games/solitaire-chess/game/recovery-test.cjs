@@ -67,6 +67,12 @@ const interleaved=harness([[legacyKey,JSON.stringify({classic:["CA-0002"]})]],fa
  if(k==="capture-atlas-v2-classic"&&!changed){changed=true;v.set(k,concurrent.encode());}
 });
 const union=P.create();union.merge(interleaved.values.get("capture-atlas-v2-classic"));assert(union.has("CA-0001")&&union.has("CA-0002"),"migration must re-read current snapshot");
+// Do not delete a legacy record that an older tab updated during migration.
+const newer=JSON.stringify({classic:["CA-0002"],king:["CA-0001"]});let legacyChanged=false;
+const concurrentLegacy=harness([[legacyKey,JSON.stringify({classic:["CA-0002"]})]],false,null,(k,v)=>{
+ if(k==="capture-atlas-v2-classic"&&!legacyChanged){legacyChanged=true;v.set(legacyKey,newer);}
+});
+assert.equal(concurrentLegacy.values.get(legacyKey),newer);
 const invalid=harness(),u=invalid.$;
 for(const result of [
  {complete:false,visited:1,legalFirst:2},

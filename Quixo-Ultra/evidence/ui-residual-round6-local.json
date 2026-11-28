@@ -1,0 +1,128 @@
+{
+  "scope": "Standalone supplemental real-Chromium residual suite, not integrated campaign",
+  "baseline_run": 46151212774,
+  "baselinePassed": 5,
+  "sourceHashes": {
+    "app.js": "6862410c2501fe8c4301b01e7780947d27bd9c59108063ea8297cdc9cdd9faa7",
+    "studio-ui.js": "2144d8d5cf8f563c59762aebeff09b95851769788eb5ea8ed240a5e5bb1fbddd",
+    "tournament-ui.js": "2b947cf548fbfed29f86ff65801b262cb78be53824fd89bcd7471e91bde83f86"
+  },
+  "bundleHash": "e4cec5a305dede2a67c528599f8792ac96ac1840fee97b9c3b35af9ad71725f1",
+  "generatorHash": "8d197e5aeea4fc51daf99a7cdbec16041ddccbb00d2745835f11455d1c35ee4f",
+  "testBlob": "4d035aa99304498a4155966800a6588a9f27ef0d",
+  "counts": {
+    "detected": 5,
+    "survived": 21
+  },
+  "rows": [
+    {
+      "id": "app-211",
+      "status": "survived"
+    },
+    {
+      "id": "app-54",
+      "status": "survived"
+    },
+    {
+      "id": "app-59",
+      "status": "survived"
+    },
+    {
+      "id": "app-70",
+      "status": "survived"
+    },
+    {
+      "id": "app-78",
+      "status": "survived"
+    },
+    {
+      "id": "studio-ui-10",
+      "status": "survived"
+    },
+    {
+      "id": "studio-ui-181",
+      "status": "survived"
+    },
+    {
+      "id": "studio-ui-205",
+      "status": "detected",
+      "assertion": "Error: ASSERT: accepted partial ranking exceeding requested depth"
+    },
+    {
+      "id": "studio-ui-209",
+      "status": "survived"
+    },
+    {
+      "id": "studio-ui-253",
+      "status": "survived"
+    },
+    {
+      "id": "studio-ui-271",
+      "status": "detected",
+      "assertion": "Error: ASSERT: accepted terminal PV beyond declared depth"
+    },
+    {
+      "id": "studio-ui-287",
+      "status": "detected",
+      "assertion": "Error: ASSERT: accepted fractional completed depth"
+    },
+    {
+      "id": "studio-ui-95",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-124",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-142",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-148",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-154",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-158",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-165",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-175",
+      "status": "detected",
+      "assertion": "Error: ASSERT: accepted swapped pair colors"
+    },
+    {
+      "id": "tournament-ui-176",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-191",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-204",
+      "status": "detected",
+      "assertion": "Error: ASSERT: accepted valid-range but wrong opening pair"
+    },
+    {
+      "id": "tournament-ui-211",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-76",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-99",
+      "status": "survived"
+    }
+  ]
+}

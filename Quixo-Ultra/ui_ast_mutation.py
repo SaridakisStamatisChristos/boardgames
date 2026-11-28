@@ -5,7 +5,7 @@ from bounded_process import run
 from ui_lifecycle_probe import PROBE_NAMES, probe_detected
 ROOT=Path(__file__).resolve().parent
 FILES=('app.js','studio-ui.js','tournament-ui.js')
-INPUTS=(*FILES,'Quixo-Ultra.html','ui_ast_candidates.js','ui_ast_mutation.py','ui_protocol_test.py','ui_boundary_test.py','ui_lifecycle_probe.py','browser_support.py','bounded_process.py')
+INPUTS=(*FILES,'Quixo-Ultra.html','ui_ast_candidates.js','ui_ast_mutation.py','ui_protocol_test.py','ui_boundary_test.py','ui_lifecycle_probe.py','ui_residual_test.py','browser_support.py','bounded_process.py')
 
 def capture_inputs(root,snapshot):
     hashes={}

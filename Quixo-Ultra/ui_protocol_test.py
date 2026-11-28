@@ -5,6 +5,7 @@ from playwright.sync_api import sync_playwright
 from browser_support import launch
 from ui_boundary_test import exercise_boundaries
 from ui_lifecycle_probe import exercise_probes, probe_detected
+from ui_residual_test import exercise_residual
 ROOT=Path(__file__).resolve().parent
 JS=r'''async () => {
  const $=id=>document.getElementById(id), click=id=>$(id).click(), change=(id,v)=>{$(id).value=String(v);$(id).dispatchEvent(new Event('change'));}, check=(v,m)=>{if(!v)throw Error('ASSERT: '+m)};
@@ -111,6 +112,7 @@ def exercise(page,html,*,early_probe=False):
     # Run supplemental contracts in a separate, explicitly owned context.
     with browser.new_context(reduced_motion='reduce') as boundary_context:
         rows.extend(exercise_boundaries(boundary_context,html))
+    rows.extend(exercise_residual(browser,html))
     return rows
 if __name__=='__main__':
     ap=argparse.ArgumentParser();ap.add_argument('--html',type=Path,default=ROOT/'Quixo-Ultra.html');ap.add_argument('--output',type=Path);a=ap.parse_args()

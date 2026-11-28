@@ -1,5 +1,6 @@
 """Deterministic real-DOM controller tests with injected worker responses and virtual timers."""
-import argparse,json
+import argparse,json,re
+from ui_edge_contracts import exercise_edges, JS as EDGE_JS
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 from browser_support import launch
@@ -101,6 +102,11 @@ def exercise(page,html):
     errors=[];page.on('pageerror',lambda e: errors.append(str(e)));page.set_content(html,timeout=5000)
     rows=page.evaluate(JS)
     if errors:rows.append({'name':'uncaught page exceptions','status':'FAIL','error':str(errors)})
+    try:
+        rows.extend(exercise_edges(page.context,html))
+    except Exception as e:
+        # Keep names stable for the AST ledger; infrastructure failure is not an assertion kill.
+        rows.extend({'name':name,'status':'FAIL','error':'Edge suite execution error: '+str(e)} for name in re.findall(r"test\('([^']+)',",EDGE_JS))
     return rows
 if __name__=='__main__':
     ap=argparse.ArgumentParser();ap.add_argument('--html',type=Path,default=ROOT/'Quixo-Ultra.html');ap.add_argument('--output',type=Path);a=ap.parse_args()

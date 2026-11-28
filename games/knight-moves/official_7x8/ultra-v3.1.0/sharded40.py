@@ -237,19 +237,23 @@ def apply(root,s,r,fault=None):
 def status(root):
     cfg=manifest(root)
     rounds=[]
+    frontiers=[]
     counts=dict(win=0,loss=0,unknown=0,draw=0)
     for s in range(cfg['shards']):
         with closing(connect(shard_path(root,s))) as db:
             prov,r=db.execute('SELECT * FROM checkpoint').fetchone()
             require(prov==canonical([cfg,s]),'shard provenance mismatch')
             rounds.append(r)
+            frontiers.append(db.execute('SELECT count(*) FROM labels WHERE label<>0 AND rank=?',(r,)).fetchone()[0])
             for label,count in db.execute('SELECT label,count(*) FROM labels GROUP BY label'):
                 counts[('unknown','win','loss')[label]]+=count
     require(sum(counts.values())==cfg['states'] and max(rounds)-min(rounds)<=1,'invalid global checkpoint')
     r=min(rounds)
     done=False
     if len(set(rounds))==1 and all(bundle(root,r,s).exists() for s in range(cfg['shards'])):
-        done=not any(read_bundle(root,r,s)['frontier'] for s in range(cfg['shards']))
+        published=[read_bundle(root,r,s)['frontier'] for s in range(cfg['shards'])]
+        require(published==frontiers,'published frontier disagrees with shard state')
+        done=not any(frontiers)
     if done and cfg['closed']:
         counts['draw'],counts['unknown']=counts['unknown'],0
     return dict(round=r,rounds=rounds,done=done,closed=cfg['closed'],counts=counts)

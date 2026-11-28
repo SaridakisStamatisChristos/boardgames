@@ -64,7 +64,7 @@ jobs:
           python-version: '3.13'
       - run: python -m pip install playwright==1.57.0
       - name: Clear checked-in browser reports before executing tests
-        run: python -c "from pathlib import Path; [Path(p).unlink(missing_ok=True) for p in ('evidence/browser-regression-chromium.json','evidence/ui-protocol-final.json','evidence/ui-double-fault.json','evidence/ui-mutation.json','evidence/ui-ast.json','evidence/heap.json','evidence/browser-process.json')]"
+        run: python -c "from pathlib import Path; [Path(p).unlink(missing_ok=True) for p in ('evidence/browser-regression-chromium.json','evidence/ui-protocol-final.json','evidence/ui-double-fault.json','evidence/ui-mutation.json','evidence/ui-ast.json','evidence/heap.json','evidence/browser-process.json','evidence/ui-navigation-audit.json','evidence/ui-catalog-invariants.json')]"
       - uses: actions/setup-node@v4
         with:
           node-version: '22.16.0'
@@ -78,6 +78,8 @@ jobs:
       - run: python ui_ast_snapshot_test.py
       - run: python ui_lifecycle_probe_test.py
       - run: node ui_residual_invariants.js
+      - run: node ui_catalog_invariants.js > evidence/ui-catalog-invariants.json
+      - run: python ui_navigation_audit.py --output evidence/ui-navigation-audit.json
       - run: python ui_ast_regression_test.py
       - run: python ui_ast_mutation.py --per-file 4 --strict
       - run: python browser_heap_test.py
@@ -94,6 +96,8 @@ jobs:
             Quixo-Ultra/evidence/ui-ast.json
             Quixo-Ultra/evidence/heap.json
             Quixo-Ultra/evidence/browser-process.json
+            Quixo-Ultra/evidence/ui-navigation-audit.json
+            Quixo-Ultra/evidence/ui-catalog-invariants.json
             Quixo-Ultra/screenshots/
   native-matrix:
     name: Three browser engines and native persistence
@@ -190,7 +194,7 @@ jobs:
           print(json.dumps({'total': len(rows), 'counts': counts}, indent=2))
           PY
       - name: Reject lost prior detections on the identical mutation inventory
-        run: python Quixo-Ultra/ui_ast_regression.py Quixo-Ultra/evidence/ui-inventory-round5-baseline.json ui-inventory-summary.json --output ui-regression-summary.json
+        run: python Quixo-Ultra/ui_ast_regression.py Quixo-Ultra/evidence/ui-inventory-round6-baseline.json ui-inventory-summary.json --output ui-regression-summary.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:

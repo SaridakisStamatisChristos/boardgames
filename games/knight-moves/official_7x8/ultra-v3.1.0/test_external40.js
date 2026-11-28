@@ -78,3 +78,22 @@ test('limits, resource exhaustion, terminal closure, symmetry stabilizer',t=>{
  A.equal(py(file+'.terminal').status,0);
  A.equal(Q.orbit(E.initial('queen')).length,2);
 });
+
+test('CLI independently audits before publishing and resumes exact committed prefix',t=>{
+ const file=temp(t),rs=roots('straight'),input=file+'.json';
+ fs.writeFileSync(input,JSON.stringify(rs));
+ const invoke=budget=>spawnSync(process.execPath,['external_cli40.js',file,input,'2','100',String(budget),'262144'],{cwd:__dirname,encoding:'utf8'});
+ let p=invoke(3);A.equal(p.status,0,p.stderr);A.equal(JSON.parse(p.stdout.trim().split('\n').at(-1)).explored,3);
+ p=invoke(100);A.equal(p.status,0,p.stderr);A.equal(JSON.parse(p.stdout.trim().split('\n').at(-1)).pending,0);
+ const db=new DatabaseSync(file);db.exec('DELETE FROM edges WHERE (part,src,dst) IN (SELECT part,src,dst FROM edges LIMIT 1)');db.close();
+ p=invoke(1);A.notEqual(p.status,0);A.equal(p.stdout.trim(),'');
+});
+test('committed transaction survives immediate child process exit',t=>{
+ const file=temp(t),rs=roots('queen'),opts={depth:2,limit:200};
+ const g=new Graph(file,rs,opts);g.close();
+ const p=spawnSync(process.execPath,['-e','const {Graph}=require("./external40");const [file,rs,opts]=JSON.parse(process.argv[1]);const g=new Graph(file,rs,opts);g.step({batch:3});process.exit(78);',JSON.stringify([file,rs,opts])],{cwd:__dirname,encoding:'utf8'});
+ A.equal(p.status,78,p.stderr);
+ const resumed=new Graph(file,rs,opts);A.equal(resumed.stats().explored,3);resumed.close();
+ const expected=file+'.expected';const other=new Graph(expected,rs,opts);other.step({batch:3});other.close();
+ A.deepEqual(snapshot(file),snapshot(expected));A.equal(py(file).status,0);
+});

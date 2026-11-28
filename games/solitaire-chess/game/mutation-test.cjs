@@ -9,7 +9,7 @@ function campaign(engine,progress,verify){
  ["engine","knight-geometry","x*y===2","x*y===1"],
  ["engine","pawn-direction","dy===1","dy===-1"],
  ["engine","king-distance","Math.max(x,y)===1","Math.max(x,y)<=2"],
- ["engine","queen-no-diagonal","if(!diag&&!straight)return false","if(!straight)return false"],
+ ["engine","queen-no-diagonal","if(!diag&&!straight)return null","if(!straight)return null"],
  ["engine","rook-diagonal","case \"R\":if(!straight)","case \"R\":if(!straight&&!diag)"],
  ["engine","bishop-straight","case \"B\":if(!diag)","case \"B\":if(!diag&&!straight)"],
  ["engine","ignore-blocker",'if(b[i]!==".")return false;','if(false)return false;'],

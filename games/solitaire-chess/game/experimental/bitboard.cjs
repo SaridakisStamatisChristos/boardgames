@@ -1,6 +1,7 @@
 "use strict";
 // Experimental solver: 16-bit occupancy and two 24-bit lanes of 3-bit piece codes.
 // Each key lo + hi*2^24 is exact (48 bits). Ordering is identical to engine.js.
+(function(root){
 function makeBitboard(E){
  const pieces=".KQRBNP",SHIFT=16777216;
  const bitIndex=x=>31-Math.clz32(x),shift=i=>(i&7)*3;
@@ -85,6 +86,8 @@ function makeBitboard(E){
     difficulty:root.wins===0n?"Unsolvable":chance>=0.5?"Forgiving":chance>=0.1?"Moderate":chance>=0.01?"Demanding":"Severe"};
   }catch(e){if(e!==limit)throw e;return {complete:false,visited:budget,legalFirst:movesRaw(...start.slice(0,3),keep).length};}
  }
- return Object.freeze({...E,moves,solve,analyze});
+ return Object.freeze({...E,moves,solve,analyze,searchBackend:"bitboard"});
 }
-module.exports=makeBitboard;
+if(typeof module==="object"&&module.exports)module.exports=makeBitboard;
+else root.CaptureEngine=makeBitboard(root.CaptureEngine);
+})(globalThis);

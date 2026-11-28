@@ -1,0 +1,65 @@
+name: KnightMoves Ultra — official opening research
+on:
+  pull_request:
+    paths:
+      - 'games/knight-moves/official_7x8/ultra-v3.1.0/**'
+      - '.github/workflows/knightmoves-opening.yml'
+  workflow_dispatch:
+    inputs:
+      preset:
+        description: Opening campaign budget
+        type: choice
+        options: [ci, extended]
+        default: ci
+permissions:
+  contents: read
+jobs:
+  opening:
+    name: Opening attempt (${{ matrix.geometry }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        geometry: [queen, straight]
+    defaults:
+      run:
+        working-directory: games/knight-moves/official_7x8/ultra-v3.1.0
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Opening decomposition and certificate composition tests
+        if: matrix.geometry == 'queen'
+        run: python -m unittest -v test_opening_campaign40
+      - name: Bounded opening search with per-case resume
+        env:
+          GEOMETRY: ${{ matrix.geometry }}
+          PRESET: ${{ inputs.preset || 'ci' }}
+        run: |
+          python opening_campaign40.py "$RUNNER_TEMP/knightmoves-opening" --geometry "$GEOMETRY" --preset "$PRESET" --max-cases 1
+          python opening_campaign40.py "$RUNNER_TEMP/knightmoves-opening" --geometry "$GEOMETRY" --preset "$PRESET"
+      - name: Independent opening certificate and full branch coverage verification
+        run: |
+          python opening_campaign40.py "$RUNNER_TEMP/knightmoves-opening" --verify
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          s=json.loads((Path(os.environ['RUNNER_TEMP'])/'knightmoves-opening'/'summary.json').read_text())
+          assert s['planned']==s['completed']
+          assert sum(s['branchCounts'].values())==s['legalMoves']
+          assert (s['openingBounds'][0]==s['openingBounds'][1])==(s['result']!='unknown')
+          print(json.dumps(s,sort_keys=True))
+          PY
+      - name: Preserve complete opening evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: knightmoves-opening-${{ matrix.geometry }}
+          path: ${{ runner.temp }}/knightmoves-opening/
+          if-no-files-found: warn
+          retention-days: 30

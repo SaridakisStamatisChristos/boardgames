@@ -7,7 +7,7 @@ class El{
  querySelector(){return new El()} contains(){return false} replaceChildren(){this.children=[]}
  append(...x){this.children.push(...x)} setAttribute(){} addEventListener(k,v){this.handlers[k]=v}
 }
-function harness(initial=[],initialFailure=false){
+function harness(initial=[],initialFailure=false,readFailure=null){
  const els=new Map(),$=id=>{if(!els.has(id))els.set(id,new El());return els.get(id)};
  $("catalog").textContent=JSON.stringify([{id:"CA-0001",n:4,fen:".Q../..N./..../.KP."},{id:"CA-0002",n:4,fen:".B../..Q./...R/.N.."}]);
  $("census").textContent="";
@@ -16,7 +16,7 @@ function harness(initial=[],initialFailure=false){
  new Function("globalThis","document","localStorage","Worker","URL","Blob","setTimeout","clearTimeout",source)(
   {CaptureEngine:E,CaptureProgress:P,addEventListener:(k,fn)=>event=fn},
   {getElementById:$,createElement:()=>new El(),createTextNode:x=>x,activeElement:null},
-  {getItem:k=>values.get(k)||null,setItem:(k,v)=>{writes++;if(fail)throw Error("quota");values.set(k,v)},removeItem:k=>values.delete(k)},
+  {getItem:k=>{if(k===readFailure){readFailure=null;throw Error('read failure');}return values.get(k)||null;},setItem:(k,v)=>{writes++;if(fail)throw Error("quota");values.set(k,v)},removeItem:k=>values.delete(k)},
   W,{createObjectURL:()=>"fake",revokeObjectURL(){}},class{},fn=>{timers.push(fn);return timers.length},()=>{});
  return {$,values,workers,timers,fail:v=>{fail=v},writes:()=>writes,event:e=>event(e),
   reply:result=>workers.at(-1).onmessage({data:{ok:true,result}}),
@@ -52,6 +52,15 @@ assert.equal(m("clears").textContent,"1 / 2");assert(migrated.values.has(legacyK
 m("keep").checked=false;m("keep").onchange();assert.equal(m("clears").textContent,"1 / 2");
 migrated.fail(false);m("keep").checked=true;m("keep").onchange();migrated.win();
 const restored=P.create();restored.merge(migrated.values.get("capture-atlas-v2-king"));assert(restored.has("CA-0001"));
+// A transient read failure must never overwrite a previously saved bitmap.
+const old=P.create();old.add("CA-0001");
+const readFailed=harness([[legacyKey,JSON.stringify({classic:["CA-0002"]})],["capture-atlas-v2-classic",old.encode()]],false,"capture-atlas-v2-classic");
+const snapshot=P.create();snapshot.merge(readFailed.values.get("capture-atlas-v2-classic"));
+assert(snapshot.has("CA-0001"),"migration destroyed existing progress after read failure");
+assert(readFailed.values.has(legacyKey),"legacy backup removed before safe migration");
+readFailed.$("keep").checked=false;readFailed.$("keep").onchange();readFailed.win();
+const recovered=P.create();recovered.merge(readFailed.values.get("capture-atlas-v2-classic"));
+assert(recovered.has("CA-0001")&&recovered.has("CA-0002"),"retry must recover union");
 return true;
 }
 module.exports=verify;

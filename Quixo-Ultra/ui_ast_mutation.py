@@ -4,7 +4,7 @@ from pathlib import Path
 from bounded_process import run
 ROOT=Path(__file__).resolve().parent
 FILES=('app.js','studio-ui.js','tournament-ui.js')
-INPUTS=(*FILES,'Quixo-Ultra.html','ui_ast_candidates.js','ui_ast_mutation.py','ui_protocol_test.py','ui_edge_contracts.py','browser_support.py','bounded_process.py')
+INPUTS=(*FILES,'Quixo-Ultra.html','ui_ast_candidates.js','ui_ast_mutation.py','ui_protocol_test.py','ui_edge_contracts.py','ui_final_contracts.py','browser_support.py','bounded_process.py')
 
 def capture_inputs(root,snapshot):
     hashes={}

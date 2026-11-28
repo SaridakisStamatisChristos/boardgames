@@ -1,0 +1,214 @@
+{
+  "scope": "Isolated real-DOM targeted replay, not full combined inventory; assertion-based detection only",
+  "predecessor_run": 46173349591,
+  "sourceHashes": {
+    "app.js": "6862410c2501fe8c4301b01e7780947d27bd9c59108063ea8297cdc9cdd9faa7",
+    "studio-ui.js": "2144d8d5cf8f563c59762aebeff09b95851769788eb5ea8ed240a5e5bb1fbddd",
+    "tournament-ui.js": "2b947cf548fbfed29f86ff65801b262cb78be53824fd89bcd7471e91bde83f86"
+  },
+  "bundleHash": "e4cec5a305dede2a67c528599f8792ac96ac1840fee97b9c3b35af9ad71725f1",
+  "generatorHash": "8d197e5aeea4fc51daf99a7cdbec16041ddccbb00d2745835f11455d1c35ee4f",
+  "testHash": "35f4759c5debfed2fca3f3765d3020d4e96c86477be648cecdaa74afbbd9947e",
+  "testBlobSha": "7d1d64e38613d67bc58b51a2bed46ec74400c855",
+  "baseline_scenarios": 17,
+  "baseline_passed": 17,
+  "counts": {
+    "detected": 21,
+    "survived": 9
+  },
+  "rows": [
+    {
+      "id": "app-211",
+      "status": "detected",
+      "assertionErrors": [
+        "Error: ASSERT: actual defender win did not override contradictory proof"
+      ]
+    },
+    {
+      "id": "app-224",
+      "status": "detected",
+      "assertionErrors": [
+        "Error: ASSERT: wrong failed-search diagnostic"
+      ]
+    },
+    {
+      "id": "app-52",
+      "status": "detected",
+      "assertionErrors": [
+        "Error: ASSERT: legal emergency move did not commit"
+      ]
+    },
+    {
+      "id": "app-54",
+      "status": "survived",
+      "assertionErrors": []
+    },
+    {
+      "id": "app-70",
+      "status": "survived",
+      "assertionErrors": []
+    },
+    {
+      "id": "app-78",
+      "status": "survived",
+      "assertionErrors": []
+    },
+    {
+      "id": "studio-ui-10",
+      "status": "survived",
+      "assertionErrors": []
+    },
+    {
+      "id": "studio-ui-156",
+      "status": "detected",
+      "assertionErrors": [
+        "Error: ASSERT: terminal zero-node response refused"
+      ]
+    },
+    {
+      "id": "studio-ui-181",
+      "status": "survived",
+      "assertionErrors": []
+    },
+    {
+      "id": "studio-ui-205",
+      "status": "detected",
+      "assertionErrors": [
+        "Error: ASSERT: over-depth partial ranking accepted"
+      ]
+    },
+    {
+      "id": "studio-ui-209",
+      "status": "survived",
+      "assertionErrors": []
+    },
+    {
+      "id": "studio-ui-253",
+      "status": "survived",
+      "assertionErrors": []
+    },
+    {
+      "id": "studio-ui-266",
+      "status": "detected",
+      "assertionErrors": [
+        "Error: ASSERT: focus failed to return to first legal cube"
+      ]
+    },
+    {
+      "id": "studio-ui-271",
+      "status": "detected",
+      "assertionErrors": [
+        "Error: ASSERT: overlength terminal PV accepted"
+      ]
+    },
+    {
+      "id": "studio-ui-287",
+      "status": "detected",
+      "assertionErrors": [
+        "Error: ASSERT: fractional-depth ranking accepted"
+      ]
+    },
+    {
+      "id": "studio-ui-46",
+      "status": "detected",
+      "assertionErrors": [
+        "Error: ASSERT: initial Studio is not in editor mode"
+      ]
+    },
+    {
+      "id": "studio-ui-95",
+      "status": "detected",
+      "assertionErrors": [
+        "Error: ASSERT: terminal PV triggered unnecessary rules enumeration"
+      ]
+    },
+    {
+      "id": "tournament-ui-124",
+      "status": "survived",
+      "assertionErrors": []
+    },
+    {
+      "id": "tournament-ui-142",
+      "status": "detected",
+      "assertionErrors": [
+        "Error: ASSERT: malformed report replayed too much: opening history length (11 > 0)"
+      ]
+    },
+    {
+      "id": "tournament-ui-148",
+      "status": "detected",
+      "assertionErrors": [
+        "Error: ASSERT: malformed report replayed too much: opening ID (12 > 0)"
+      ]
+    },
+    {
+      "id": "tournament-ui-154",
+      "status": "detected",
+      "assertionErrors": [
+        "Error: ASSERT: rules engine invoked after terminal position"
+      ]
+    },
+    {
+      "id": "tournament-ui-158",
+      "status": "detected",
+      "assertionErrors": [
+        "Error: ASSERT: malformed report replayed too much: opening replay mismatch (14 > 12)"
+      ]
+    },
+    {
+      "id": "tournament-ui-165",
+      "status": "detected",
+      "assertionErrors": [
+        "Error: ASSERT: malformed report replayed too much: opening count (12 > 0)"
+      ]
+    },
+    {
+      "id": "tournament-ui-176",
+      "status": "detected",
+      "assertionErrors": [
+        "Error: ASSERT: malformed report replayed too much: opening ID (12 > 0)"
+      ]
+    },
+    {
+      "id": "tournament-ui-191",
+      "status": "detected",
+      "assertionErrors": [
+        "Error: ASSERT: malformed opening ID escaped as exception: TypeError: Cannot convert object to primitive value"
+      ]
+    },
+    {
+      "id": "tournament-ui-204",
+      "status": "detected",
+      "assertionErrors": [
+        "Error: ASSERT: wrong in-range opening accepted"
+      ]
+    },
+    {
+      "id": "tournament-ui-211",
+      "status": "detected",
+      "assertionErrors": [
+        "Error: ASSERT: malformed opening ID escaped as exception: TypeError: Cannot convert object to primitive value"
+      ]
+    },
+    {
+      "id": "tournament-ui-71",
+      "status": "detected",
+      "assertionErrors": [
+        "Error: ASSERT: skipped integer progress accepted",
+        "Error: ASSERT: wrong in-range opening accepted"
+      ]
+    },
+    {
+      "id": "tournament-ui-76",
+      "status": "survived",
+      "assertionErrors": []
+    },
+    {
+      "id": "tournament-ui-99",
+      "status": "detected",
+      "assertionErrors": [
+        "Error: ASSERT: malformed report replayed too much: opening count (12 > 0)"
+      ]
+    }
+  ]
+}

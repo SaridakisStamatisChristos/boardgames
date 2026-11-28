@@ -102,7 +102,12 @@ def exercise(page,html):
     errors=[];page.on('pageerror',lambda e: errors.append(str(e)));page.set_content(html,timeout=5000)
     rows=page.evaluate(JS)
     if errors:rows.append({'name':'uncaught page exceptions','status':'FAIL','error':str(errors)})
-    rows.extend(exercise_boundaries(page.context,html))
+    # browser.new_page() owns its context and forbids a second page in it.
+    # Run supplemental contracts in a separate, explicitly owned context.
+    browser=page.context.browser
+    if browser is None:raise RuntimeError('UI protocol suite requires a browser-backed context')
+    with browser.new_context(reduced_motion='reduce') as boundary_context:
+        rows.extend(exercise_boundaries(boundary_context,html))
     return rows
 if __name__=='__main__':
     ap=argparse.ArgumentParser();ap.add_argument('--html',type=Path,default=ROOT/'Quixo-Ultra.html');ap.add_argument('--output',type=Path);a=ap.parse_args()

@@ -111,6 +111,16 @@ def campaign(file):
     seen = set()
     checked = shallow = 0
     summaries = []
+    shallow_expected = {}
+    for g in ('queen','straight'):
+        fixtures = [initial(g,0),
+            board(dict(blocks=[[1,2,3,4,52],[43,50,51,53,54]],balls=[3,50],turn=0,geometry=g)),
+            board(dict(blocks=[[1,2,3,4,52],[24,50,51,53,54]],balls=[3,50],turn=1,geometry=g)),
+            board(dict(blocks=[[1,2,3,4,52],[43,50,51,53,54]],balls=[52,50],turn=1,geometry=g))]
+        for i,q in enumerate(fixtures):
+            for p in (0,1):
+                for h in (0,1,2):
+                    shallow_expected[(f'shallow-{g}-{i}',p,h)] = q
     for row in rows:
         c = row['proof']
         s = board(c['state'])
@@ -126,13 +136,33 @@ def campaign(file):
                 need(c['value'] is False, 'opening refutation not reproduced')
             summaries.append(dict(id=row['id'], depth=c['depth'], visited=c['visited'], **result))
         else:
+            need(k in shallow_expected and s == shallow_expected[k], 'wrong shallow query')
             need(c['depth'] <= 2 and c['value'] is oracle(s,c['depth'],c['owner']),
                  'independent shallow oracle disagreement')
             shallow += 1
     expected = {(f'opening-{g}',0,h) for g in ('queen','straight') for h in (9,11,13,15,17)}
     need({k for k in seen if k[0].startswith('opening-')} == expected, 'opening campaign missing')
     need(shallow == 48 and len(rows) == 58, 'shallow campaign cardinality')
-    return dict(queries=len(rows), certified=checked, shallow=shallow, opening=summaries)
+    need(seen == expected | set(shallow_expected), 'incorrect campaign identities')
+    sample = next(row['proof'] for row in rows if row['id']=='opening-queen' and row['proof']['depth']==9)
+    return dict(queries=len(rows), certified=checked, shallow=shallow, opening=summaries, structuralTamperingRejected=structural_tampering(sample))
+
+def structural_tampering(sample):
+    import copy
+    root = sample['entries'][0]
+    need(root['key']==key(board(sample['state'])) and root['remaining']==sample['depth'] and root['move'] is None, 'expected universal root')
+    tests = []
+    c=copy.deepcopy(sample);c['entries'].pop(0);tests.append(c)
+    c=copy.deepcopy(sample);c['entries'][0]['move']=moves(board(c['state']))[0];tests.append(c)
+    c=copy.deepcopy(sample);c['entries'].append(copy.deepcopy(root));tests.append(c)
+    c=copy.deepcopy(sample);c['entries'][0]['remaining']-=1;tests.append(c)
+    c=copy.deepcopy(sample);next(e for e in c['entries'] if e['move'] is not None)['move']={'kind':'block','from':0,'to':0};tests.append(c)
+    c=copy.deepcopy(sample);c['value']=True;tests.append(c)
+    for c in tests:
+        try: audit(c)
+        except (ValueError, KeyError, TypeError): continue
+        raise AssertionError('tampered structure accepted')
+    return len(tests)
 
 def adversarial():
     import copy

@@ -134,13 +134,24 @@ class Sharded(unittest.TestCase):
         self.fail('missing nonterminal win fixture')
     def test_message_budget(self):
         build(self.graph,limit=1200)
-        self.initialize(n=1,max_bundle_bytes=1024)
-        # Force an emission over the budget by setting the limit below the actual
-        # outgoing transcript, if needed using a larger fixture.
+        # Calculate the exact required payload independently from the reference graph.
+        with closing(sqlite3.connect(self.graph)) as db:
+            rows=db.execute('SELECT e.dst,e.src,t.terminal FROM edges e JOIN states t ON t.id=e.dst WHERE t.terminal IN (1,2) ORDER BY e.dst,e.src')
+            required=sum(len((json.dumps(list(row),separators=(',',':'))+'\n').encode()) for row in rows)
+        self.assertGreater(required,1)
+        self.initialize(n=1,max_bundle_bytes=required-1)
         with self.assertRaisesRegex(ValueError,'budget'):
             emit(self.root,0,0)
         self.assertFalse(bundle(self.root,0,0).exists())
         self.assertEqual(status(self.root)['round'],0)
+        self.assertEqual(list(self.root.glob('.bundle-*')),[])
+        # Exact boundary is accepted, with every expected byte retained.
+        self.root=self.dir/'exact-budget'
+        self.initialize(n=1,max_bundle_bytes=required)
+        m=emit(self.root,0,0)
+        self.assertEqual(m['files'][0]['bytes'],required)
+        self.assertEqual(read_bundle(self.root,0,0),m)
+        print('Measured round-zero payload:',required,'bytes',flush=True)
     def test_completed_transcript_tampering(self):
         build(self.graph)
         self.finish()

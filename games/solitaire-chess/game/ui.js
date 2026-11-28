@@ -43,13 +43,14 @@ function persist(k=mode()){
  dirty.add(k);
  if(pendingSaves.has(k))return;
  pendingSaves.add(k);
+ if(!$("storage").textContent.includes("retained in this session"))$("storage").textContent="Saving progress…";
  const save=()=>{
   pendingSaves.delete(k);
   try{
    const previous=localStorage.getItem(key(k));
    if(cleared[k].merge(previous))renderClears();
    const encoded=cleared[k].encode();if(previous!==encoded)localStorage.setItem(key(k),encoded);
-   dirty.delete(k);if(!dirty.size&&$("storage").textContent.includes("retained in this session"))$("storage").textContent="Progress saved.";
+   dirty.delete(k);if(!dirty.size)$("storage").textContent="Progress saved.";
    finishMigration();
   }catch{saveFailure();}
  };
@@ -152,7 +153,7 @@ function render(){
 function travel(n){cancelTask();clearAnalysis();cursor+=n;selected=null;hintMove=null;notice="";render();}
 $("undo").onclick=()=>{if(cursor>0)travel(-1)};$("redo").onclick=()=>{if(cursor<frames.length-1)travel(1)};$("restart").onclick=()=>load(at);$("hint").onclick=()=>advise(false);$("step").onclick=()=>advise(true);
 $("prev").onclick=()=>navigate(-1);$("next").onclick=()=>navigate(1);$("random").onclick=()=>{if(library==="census"){if(censusCount>1)load((at+1+Math.floor(Math.random()*(censusCount-1)))%censusCount);return;}const p=pool().filter(i=>i!==at);if(p.length)load(p[Math.floor(Math.random()*p.length)]);};
-$("unsolved").onclick=()=>{if(library==="census"){for(let n=1;n<=censusCount;n++){const i=(at+n)%censusCount;if(!cleared[mode()].has(censusId(i))){load(i);return;}}notice="All census puzzles are cleared.";render();return;}const p=pool(),start=p.indexOf(at);for(let n=1;n<=p.length;n++){const i=p[(start+n)%p.length];if(!cleared[mode()].has(record(i).id)){load(i);return;}}notice="All puzzles in this filter are cleared.";render();};
+$("unsolved").onclick=()=>{if(library==="census"){if(cleared[mode()].count("census")===censusCount){notice="All census puzzles are cleared.";render();return;}for(let n=1;n<=censusCount;n++){const i=(at+n)%censusCount;if(!cleared[mode()].has(censusId(i))){load(i);return;}}notice="All census puzzles are cleared.";render();return;}const p=pool(),start=p.indexOf(at);for(let n=1;n<=p.length;n++){const i=p[(start+n)%p.length];if(!cleared[mode()].has(record(i).id)){load(i);return;}}notice="All puzzles in this filter are cleared.";render();};
 $("go").onclick=()=>{const n=$("jump").valueAsNumber;if(!Number.isInteger(n)||n<1||n>size()){notice="Enter a card number from 1 to "+size();render();return;}$("tier").value="0";load(n-1);};$("jump").addEventListener("keydown",e=>{if(e.key==="Enter")$("go").click();});
 $("tier").onchange=()=>{const p=pool();if(!p.includes(at))load(p[0]);else render();};$("keep").onchange=()=>{keep=$("keep").checked;load(at);};
 $("library").onchange=()=>switchLibrary($("library").value);

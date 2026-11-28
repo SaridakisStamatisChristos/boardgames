@@ -7,7 +7,7 @@ class El{
  querySelector(){return new El()} contains(){return false} replaceChildren(){this.children=[]}
  append(...x){this.children.push(...x)} setAttribute(){} addEventListener(k,v){this.handlers[k]=v}
 }
-function harness(initial=[],initialFailure=false,readFailure=null){
+function harness(initial=[],initialFailure=false,readFailure=null,afterRead=null){
  const els=new Map(),$=id=>{if(!els.has(id))els.set(id,new El());return els.get(id)};
  $("catalog").textContent=JSON.stringify([{id:"CA-0001",n:4,fen:".Q../..N./..../.KP."},{id:"CA-0002",n:4,fen:".B../..Q./...R/.N.."}]);
  $("census").textContent="";
@@ -16,7 +16,7 @@ function harness(initial=[],initialFailure=false,readFailure=null){
  new Function("globalThis","document","localStorage","Worker","URL","Blob","setTimeout","clearTimeout",source)(
   {CaptureEngine:E,CaptureProgress:P,addEventListener:(k,fn)=>event=fn},
   {getElementById:$,createElement:()=>new El(),createTextNode:x=>x,activeElement:null},
-  {getItem:k=>{if(k===readFailure){readFailure=null;throw Error('read failure');}return values.get(k)||null;},setItem:(k,v)=>{writes++;if(fail)throw Error("quota");values.set(k,v)},removeItem:k=>values.delete(k)},
+  {getItem:k=>{if(k===readFailure){readFailure=null;throw Error('read failure');}const result=values.get(k)||null;if(afterRead)afterRead(k,values);return result;},setItem:(k,v)=>{writes++;if(fail)throw Error("quota");values.set(k,v)},removeItem:k=>values.delete(k)},
   W,{createObjectURL:()=>"fake",revokeObjectURL(){}},class{},fn=>{timers.push(fn);return timers.length},()=>{});
  return {$,values,workers,timers,fail:v=>{fail=v},writes:()=>writes,event:e=>event(e),
   reply:result=>workers.at(-1).onmessage({data:{ok:true,result}}),
@@ -61,6 +61,22 @@ assert(readFailed.values.has(legacyKey),"legacy backup removed before safe migra
 readFailed.$("keep").checked=false;readFailed.$("keep").onchange();readFailed.win();
 const recovered=P.create();recovered.merge(readFailed.values.get("capture-atlas-v2-classic"));
 assert(recovered.has("CA-0001")&&recovered.has("CA-0002"),"retry must recover union");
+// A write by another tab between startup read and migration save must survive.
+const concurrent=P.create();concurrent.add("CA-0001");let changed=false;
+const interleaved=harness([[legacyKey,JSON.stringify({classic:["CA-0002"]})]],false,null,(k,v)=>{
+ if(k==="capture-atlas-v2-classic"&&!changed){changed=true;v.set(k,concurrent.encode());}
+});
+const union=P.create();union.merge(interleaved.values.get("capture-atlas-v2-classic"));assert(union.has("CA-0001")&&union.has("CA-0002"),"migration must re-read current snapshot");
+const invalid=harness(),u=invalid.$;
+for(const result of [
+ {complete:false,visited:1,legalFirst:2},
+ {complete:true,visited:5,legalFirst:2,winningFirst:0,solutions:"1",terminalPaths:"2",randomWinProbability:0.5,difficulty:"Forgiving"},
+ {complete:true,visited:5,legalFirst:2,winningFirst:1,solutions:"1",terminalPaths:"2",randomWinProbability:0.5,difficulty:"Severe"},
+ {complete:true,visited:5,legalFirst:2,winningFirst:1,solutions:"1",terminalPaths:"1",randomWinProbability:0.5,difficulty:"Forgiving"}
+]){
+ u("analyze").onclick();invalid.reply(result);assert.equal(u("analysis").textContent,"");assert.match(u("status").textContent,/Invalid calculation result/);
+}
+u("analyze").onclick();invalid.reply(E.analyze(E.parse(".Q../..N./..../.KP."),true));assert.match(u("analysis").textContent,/Winning sequences:/);
 return true;
 }
 module.exports=verify;

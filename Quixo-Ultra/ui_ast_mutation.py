@@ -2,9 +2,10 @@
 import argparse, collections, hashlib, json, subprocess, sys, tempfile
 from pathlib import Path
 from bounded_process import run
+from ui_lifecycle_probe import PROBE_NAMES, probe_detected
 ROOT=Path(__file__).resolve().parent
 FILES=('app.js','studio-ui.js','tournament-ui.js')
-INPUTS=(*FILES,'Quixo-Ultra.html','ui_ast_candidates.js','ui_ast_mutation.py','ui_protocol_test.py','browser_support.py','bounded_process.py')
+INPUTS=(*FILES,'Quixo-Ultra.html','ui_ast_candidates.js','ui_ast_mutation.py','ui_protocol_test.py','ui_boundary_test.py','ui_lifecycle_probe.py','ui_residual_test.py','browser_support.py','bounded_process.py')
 
 def capture_inputs(root,snapshot):
     hashes={}
@@ -25,7 +26,7 @@ def child(path):
     from ui_protocol_test import exercise
     with sync_playwright() as p:
         browser=launch(p,'chromium');page=browser.new_page(reduced_motion='reduce')
-        rows=exercise(page,path.read_text(encoding='utf-8'));browser.close()
+        rows=exercise(page,path.read_text(encoding='utf-8'),early_probe=True);browser.close()
     print(json.dumps(rows))
 
 def checked_run(args,cwd,timeout):
@@ -48,6 +49,7 @@ def campaign(a,snapshot,hashes):
         except ValueError:return None,r.stdout[-2500:]
     baseline,error=evaluate(snapshot/'Quixo-Ultra.html');assert baseline and not error and all(x['status']=='PASS' for x in baseline),(baseline,error)
     names=[r['name'] for r in baseline];assert len(names)==len(set(names))
+    assert names[:len(PROBE_NAMES)]==list(PROBE_NAMES) and len(names)>len(PROBE_NAMES),names
     rows=[];report={'scope':'AST-selected UI controller mutations; assertion detection only; survivors and infrastructure errors retained','manifest':{**manifest,'selected':all_selected},'sourceHashes':{f:hashes[f] for f in FILES},'bundleHash':hashes['Quixo-Ultra.html'],'testHash':hashes['ui_protocol_test.py'],'inputHashes':hashes,'shard':a.shard,'baseline':baseline,'rows':rows}
     a.output.parent.mkdir(parents=True,exist_ok=True)
     for m in selected:
@@ -61,6 +63,7 @@ def campaign(a,snapshot,hashes):
                 else:
                     h=d/'mutant.html';h.write_text(html.replace(token,'<script>'+changed+'</script>',1),encoding='utf-8');tests,error=evaluate(h)
                     if error or not tests:row.update(status='inconclusive',error=error)
+                    elif probe_detected(tests):row.update(status='detected',detection_scope='isolated-lifecycle-probe',failures=[x for x in tests if x['status']!='PASS'])
                     elif [x['name'] for x in tests if x['name']!='uncaught page exceptions']!=names:row.update(status='inconclusive',tests=tests)
                     else:
                         failures=[x for x in tests if x['status']!='PASS'];row.update(status='detected' if any(x.get('error','').startswith('Error: ASSERT: ') for x in failures) else 'runtime-error' if failures else 'survived',failures=failures)

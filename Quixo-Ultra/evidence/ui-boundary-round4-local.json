@@ -1,0 +1,499 @@
+{
+  "scope": "Local real-Chromium supplemental boundary suite; all previously open IDs; not a full combined CI replay",
+  "baseline_run": 46144757548,
+  "sourceHashes": {
+    "app.js": "6862410c2501fe8c4301b01e7780947d27bd9c59108063ea8297cdc9cdd9faa7",
+    "studio-ui.js": "2144d8d5cf8f563c59762aebeff09b95851769788eb5ea8ed240a5e5bb1fbddd",
+    "tournament-ui.js": "2b947cf548fbfed29f86ff65801b262cb78be53824fd89bcd7471e91bde83f86"
+  },
+  "bundleHash": "e4cec5a305dede2a67c528599f8792ac96ac1840fee97b9c3b35af9ad71725f1",
+  "generatorHash": "8d197e5aeea4fc51daf99a7cdbec16041ddccbb00d2745835f11455d1c35ee4f",
+  "testBlob": "096a96e7dceb50b8ef03e7963a05b3d5f44fe342",
+  "baselinePassed": 19,
+  "counts": {
+    "detected": 57,
+    "survived": 39
+  },
+  "rows": [
+    {
+      "id": "app-101",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-102",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-106",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-112",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-118",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-134",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-14",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-156",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-167",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-175",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-199",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "app-203",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "app-211",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "app-223",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "app-224",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "app-243",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "app-247",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-252",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-255",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-272",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-279",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-28",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-285",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-287",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-300",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-301",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-312",
+      "prior": "runtime-error",
+      "status": "detected"
+    },
+    {
+      "id": "app-320",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-327",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-331",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-341",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-342",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-343",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "app-45",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-46",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-51",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-52",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-54",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "app-59",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "app-62",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-70",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "app-77",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-78",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "app-82",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-83",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-92",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-94",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "app-96",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "studio-ui-10",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "studio-ui-112",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "studio-ui-120",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "studio-ui-144",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "studio-ui-149",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "studio-ui-156",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "studio-ui-181",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "studio-ui-199",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "studio-ui-205",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "studio-ui-209",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "studio-ui-22",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "studio-ui-237",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "studio-ui-247",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "studio-ui-251",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "studio-ui-253",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "studio-ui-259",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "studio-ui-266",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "studio-ui-270",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "studio-ui-271",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "studio-ui-287",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "studio-ui-39",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "studio-ui-46",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "studio-ui-52",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "studio-ui-63",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "studio-ui-67",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "studio-ui-68",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "studio-ui-70",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "studio-ui-95",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-124",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-129",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "tournament-ui-14",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "tournament-ui-142",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-148",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-154",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-158",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-165",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-175",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-176",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-182",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "tournament-ui-191",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-204",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-207",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-211",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-24",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "tournament-ui-71",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-76",
+      "prior": "survived",
+      "status": "survived"
+    },
+    {
+      "id": "tournament-ui-87",
+      "prior": "survived",
+      "status": "detected"
+    },
+    {
+      "id": "tournament-ui-99",
+      "prior": "survived",
+      "status": "survived"
+    }
+  ]
+}

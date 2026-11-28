@@ -3,6 +3,9 @@ import argparse,json
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 from browser_support import launch
+from ui_boundary_test import exercise_boundaries
+from ui_lifecycle_probe import exercise_probes, probe_detected
+from ui_residual_test import exercise_residual
 ROOT=Path(__file__).resolve().parent
 JS=r'''async () => {
  const $=id=>document.getElementById(id), click=id=>$(id).click(), change=(id,v)=>{$(id).value=String(v);$(id).dispatchEvent(new Event('change'));}, check=(v,m)=>{if(!v)throw Error('ASSERT: '+m)};
@@ -97,10 +100,19 @@ JS=r'''async () => {
  ]){const label='real generated worker source: '+name;let url=null,worker=null,deadline=null;try{const fixture=workers.find(find);check(fixture?.source instanceof Blob,'missing captured worker source '+name);const source=await fixture.source.text();check(source.includes('self.onmessage=')&&source.includes('self.postMessage'),'missing generated worker entrypoint '+name);try{new Function(source)}catch{check(false,'invalid generated worker syntax '+name)}url=oldCreate.call(URL,fixture.source);worker=new RealWorker(url);const result=await new Promise((resolve,reject)=>{deadline=realSet(()=>reject(Error('worker did not produce a result within five seconds')),5000);worker.onerror=e=>{e.preventDefault();reject(Error(e.message||'worker script error'))};worker.onmessageerror=()=>reject(Error('worker message error'));worker.onmessage=({data})=>{if(data?.error)reject(Error(data.error));else if(data?.result)resolve(data.result);};worker.postMessage(fixture.data);});check(valid(result,fixture.data),'incorrect generated worker result '+name);cases.push({name:label,status:'PASS'});}catch(e){cases.push({name:label,status:'FAIL',error:String(e)});}finally{realClear(deadline);worker?.terminate();if(url)oldRevoke.call(URL,url);}}
  window.setTimeout=realSet;window.clearTimeout=realClear;return cases;
 }'''
-def exercise(page,html):
+def exercise(page,html,*,early_probe=False):
+    browser=page.context.browser
+    if browser is None:raise RuntimeError('UI protocol suite requires a browser-backed context')
+    probes=exercise_probes(browser,html)
+    if early_probe and probe_detected(probes):return probes
     errors=[];page.on('pageerror',lambda e: errors.append(str(e)));page.set_content(html,timeout=5000)
-    rows=page.evaluate(JS)
+    rows=probes+page.evaluate(JS)
     if errors:rows.append({'name':'uncaught page exceptions','status':'FAIL','error':str(errors)})
+    # browser.new_page() owns its context and forbids a second page in it.
+    # Run supplemental contracts in a separate, explicitly owned context.
+    with browser.new_context(reduced_motion='reduce') as boundary_context:
+        rows.extend(exercise_boundaries(boundary_context,html))
+    rows.extend(exercise_residual(browser,html))
     return rows
 if __name__=='__main__':
     ap=argparse.ArgumentParser();ap.add_argument('--html',type=Path,default=ROOT/'Quixo-Ultra.html');ap.add_argument('--output',type=Path);a=ap.parse_args()

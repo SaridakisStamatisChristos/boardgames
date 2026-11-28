@@ -21,11 +21,12 @@ try{legacy=JSON.parse(localStorage.getItem(store)||"null");}
 catch{$("storage").textContent="Legacy progress could not be read; playing still works.";}
 let migrationOK=true;
 for(const k of Object.keys(cleared)){
+ let readOK=true;
  try{cleared[k].merge(localStorage.getItem(key(k)));}
- catch{migrationOK=false;$("storage").textContent="Progress storage unavailable or damaged; playing still works.";}
+ catch{readOK=false;migrationOK=false;$("storage").textContent="Progress storage unavailable or damaged; playing still works.";}
  if(Array.isArray(legacy?.[k])){
   for(const id of legacy[k])if(cleared[k].add(id))dirty.add(k);
-  if(dirty.has(k)){
+  if(dirty.has(k)&&readOK){
    try{localStorage.setItem(key(k),cleared[k].encode());dirty.delete(k);}
    catch{migrationOK=false;$("storage").textContent="Progress could not be saved; retained in this session.";}
   }

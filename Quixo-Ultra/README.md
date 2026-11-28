@@ -28,6 +28,25 @@ The nine surviving UI mutations are individually documented analytical equivalen
 
 The original 838-candidate core mutation campaign is separate: 811 detected, 27 historically analytically classified equivalent. `verify_inherited_mutation.py` validates that archived evidence and the unchanged measured current core modules; it is not a new execution of the 838 mutants on the current UI bundle. Bounded memory and browser tests do not establish unlimited leak freedom or universal correctness.
 
+### Final survivor audit (verified on merged PR #33)
+
+The complete [recovery run 46180433755](https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/46180433755) at `64ad2cffd15e25e81a5f06afbf7cad5a28f6cd07` repeated all 844 UI AST candidates, passed all 13 jobs, and preserved all 835 detected IDs with no gains or losses. The [formal follow-up run 46185241943](https://github.com/SaridakisStamatisChristos/boardgames/actions/runs/46185241943) at `6064169b0c6ffb3d6af894508f4f37052928f8e9` passed all four active jobs, including the new source-bound model and exact-mutant Chromium replay; the opt-in full inventory was skipped on that follow-up.
+
+| Survivor | Disposition |
+| --- | --- |
+| app-54 | Legal-column endpoint predicate proof |
+| app-70 | Normal synchronous initialization dataflow proof; 3 matching browser observations |
+| app-78 | Positive odd post-defender horizon invariant; 22 matching browser observations |
+| studio-ui-10 | Final navigation equivalence; 9 matching browser observations; two actual DOM mutation-record counterexamples |
+| studio-ui-181, studio-ui-253 | Valid-board terminal/no-legal-moves predicate proof |
+| studio-ui-209 | Edit/selection invariant; 9 matching browser observations; no cost-equivalence claim |
+| tournament-ui-76 | Validated integer parity proof |
+| tournament-ui-124 | Validated progress range implication proof |
+
+The checker explored 106 reachable abstract state pairs, 3,094 transitions, and nine navigation combinations. All 43 selected event-boundary browser observations matched. Native Chromium distinguished Studio-to-Game and Studio-to-Tournament intermediate hidden-attribute records; the stronger all-observations claim is refuted. No adjusted mutation score is asserted. Eight scoped proofs are not unconditional whole-program equivalences; all nine survivors remain in the raw denominator. See [the full survivor review](repair-ui-survivor-model.md) for proof premises and correspondence limits.
+
+The source-bound checker deliberately rejects source drift. Review the proof obligations before rebinding it after a production change; never replace the hashes simply to obtain a green check. These checks complement rather than replace the source-bound mutation regression gate.
+
 ### Verification commands
 
 Use Node 22.16.0, TypeScript 5.8.3, Python 3.13 and Playwright 1.57.0. Install the required browser executables on a supported platform. Browser CI uses Ubuntu 24.04; core CI also runs Windows.
@@ -45,6 +64,8 @@ python ui_mutation.py
 python ui_ast_snapshot_test.py
 python ui_ast_regression_test.py
 node ui_equivalence_lemmas.js
+node ui_survivor_model.js
+python ui_survivor_browser.py
 python ui_ast_mutation.py --per-file 4 --strict
 python browser_heap_test.py
 python browser_process_test.py

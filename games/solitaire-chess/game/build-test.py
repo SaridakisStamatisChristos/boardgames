@@ -22,6 +22,21 @@ def main():
         html = (out / "capture-atlas.html").read_bytes()
         assert (out / "census.txt").stat().st_size == 0
         assert b"/*ENGINE*/" not in html and b"/*WORKER*/" not in html
+        assert b"searchBackend:\"bitboard\"" in html and b"offline edition" in html
+        result = run(root,"--atlas-only","--reference","--output",root / "reference")
+        assert result.returncode == 0, result.stderr
+        fallback = (root / "reference/capture-atlas.html").read_bytes()
+        assert b'searchBackend:"bitboard"' not in fallback and b"reference engine" in fallback
+        result = run(root,"--atlas-only","--reference","--bitboard","--output",out)
+        assert result.returncode != 0
+        assert (out / "capture-atlas.html").read_bytes() == html
+        backend = root / "game/experimental/bitboard.cjs"
+        saved = backend.read_bytes(); backend.unlink()
+        result = run(root,"--atlas-only","--output",out)
+        assert result.returncode != 0 and (out / "capture-atlas.html").read_bytes() == html
+        result = run(root,"--atlas-only","--reference","--output",root / "reference")
+        assert result.returncode == 0, result.stderr
+        backend.write_bytes(saved)
         result = run(root,"--atlas-only","--census",root / "unused","--output",out)
         assert result.returncode != 0 and "cannot be combined" in result.stderr
         bad = root / "bad.gz"

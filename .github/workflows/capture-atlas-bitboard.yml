@@ -1,0 +1,58 @@
+name: Capture Atlas bitboard assurance
+on:
+  push:
+    branches: ['main', 'experiment/capture-atlas-bitboard']
+    paths:
+      - 'games/solitaire-chess/game/**'
+      - 'games/solitaire-chess/source/**'
+      - 'games/solitaire-chess/data/capture-atlas-28000/**'
+      - 'games/solitaire-chess/game/build.py'
+      - 'games/solitaire-chess/game/cross-browser-test.cjs'
+      - '.github/workflows/capture-atlas-bitboard.yml'
+  pull_request:
+    paths:
+      - 'games/solitaire-chess/game/**'
+      - 'games/solitaire-chess/source/**'
+      - 'games/solitaire-chess/data/capture-atlas-28000/**'
+      - '.github/workflows/capture-atlas-bitboard.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: capture-atlas-bitboard-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  differential:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python games/solitaire-chess/game/build.py
+      - run: node --experimental-test-coverage --test-coverage-lines=95 --test-coverage-branches=95 --test-coverage-functions=95 --test-coverage-include='**/bitboard.cjs' --test games/solitaire-chess/game/experimental/bitboard-coverage-test.cjs
+      - run: node games/solitaire-chess/game/experimental/bitboard-test.cjs --benchmark
+      - run: node games/solitaire-chess/game/experimental/exhaustive-test.cjs
+      - run: node games/solitaire-chess/game/experimental/bitboard-mutation-test.cjs
+      - run: python games/solitaire-chess/game/build.py --reference
+      - run: npm install --no-save --package-lock=false playwright@1.56.1
+        working-directory: games/solitaire-chess/game
+      - run: npx playwright install --with-deps chromium firefox webkit
+        working-directory: games/solitaire-chess/game
+      - run: node games/solitaire-chess/game/browser-test.cjs
+      - run: node games/solitaire-chess/game/cross-browser-test.cjs
+        env:
+          CAPTURE_BACKEND: reference
+      - uses: actions/upload-artifact@v4
+        with:
+          name: capture-atlas-reference-fallback
+          path: |
+            games/solitaire-chess/game/
+            !games/solitaire-chess/game/node_modules/**
+            games/solitaire-chess/data/capture-atlas-28000/
+            games/solitaire-chess/source/
+          if-no-files-found: error

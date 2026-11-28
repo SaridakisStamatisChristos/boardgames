@@ -1,0 +1,54 @@
+name: KnightMoves Ultra — proof laboratory
+on:
+  pull_request:
+    paths:
+      - 'games/knight-moves/official_7x8/ultra-v3.1.0/**'
+      - '.github/workflows/knightmoves-ultra.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'games/knight-moves/official_7x8/ultra-v3.1.0/**'
+      - '.github/workflows/knightmoves-ultra.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: games/knight-moves/official_7x8/ultra-v3.1.0
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Core, certified engine and quotient regressions
+        run: node --test test_engine.js test_tablebase29.js test_certified310.js test_quotient40.js
+      - name: Reproduce bounded quotient campaign
+        run: node campaign40.js "$RUNNER_TEMP/knightmoves40"
+      - name: Independent Python certificate replay
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          from audit_tablebase29 import audit_board, audit_proof
+          root = Path(os.environ['RUNNER_TEMP']) / 'knightmoves40'
+          rows = json.loads((root / 'summary.json').read_text())
+          assert len(rows) == 2
+          for row in rows:
+              result = audit_board(json.loads((root / (row['geometry']+'-expanded.json')).read_text()))
+              assert result['certified'] == row['certifiedExpanded']
+              assert row['quotientStates'] < row['baselineStates']
+              print(row, result)
+          proofs = json.loads((root / 'proofs.json').read_text())
+          assert len(proofs) == 8
+          for i, proof in enumerate(proofs):
+              result = audit_proof(proof)
+              assert result['result'] == ('loss' if i < 4 else 'draw')
+              print(result)
+          PY

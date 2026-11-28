@@ -21,9 +21,14 @@ const file=path.join(__dirname,"dist/capture-atlas.html"),html=fs.readFileSync(f
     assert.equal(await card(p),"CA-0001");await play(p,["b4","c3","c3","c1","b1","c1"]);
     assert.match(await p.locator("#status").textContent(),/Solved!/);
     await p.locator("#restart").click();await p.locator("#hint").click();await waitIdle(p);
-    const offlineStatus=await p.locator("#status").textContent();
+    const offlineStatus=await p.locator("#status").textContent();assert.match(offlineStatus,/Hint:/);
     // Cross-browser HTTP origin tests exercise actual Worker and storage.
-    await p.goto(url);await p.locator("#hint").click();await waitIdle(p);assert.match(await p.locator("#status").textContent(),/Hint:/);
+    await p.goto(url);
+    // Native keyboard activation must behave like pointer interaction.
+    const source=p.getByRole("button",{name:/^b4,/});await source.focus();await source.press("Enter");
+    const target=p.getByRole("button",{name:/^c3,/});assert.match(await target.getAttribute("class"),/target/);
+    await target.focus();await target.press("Space");assert.equal(await p.locator("#left").textContent(),"3");
+    await p.locator("#restart").click();await p.locator("#hint").click();await waitIdle(p);assert.match(await p.locator("#status").textContent(),/Hint:/);
     await p.locator("#restart").click();
     const q=await context.newPage();q.on("pageerror",e=>errors.push(String(e)));await q.goto(url);await q.locator("#next").click();
     await Promise.all([play(p,["b4","c3","c3","c1","b1","c1"]),play(q,["b1","d2","c3","d2","d2","b4"])]);

@@ -190,7 +190,7 @@ jobs:
           print(json.dumps({'total': len(rows), 'counts': counts}, indent=2))
           PY
       - name: Reject lost prior detections on the identical mutation inventory
-        run: python Quixo-Ultra/ui_ast_regression.py Quixo-Ultra/evidence/ui-inventory-round4-baseline.json ui-inventory-summary.json --output ui-regression-summary.json
+        run: python Quixo-Ultra/ui_ast_regression.py Quixo-Ultra/evidence/ui-inventory-round5-baseline.json ui-inventory-summary.json --output ui-regression-summary.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:

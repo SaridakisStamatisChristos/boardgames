@@ -1,0 +1,52 @@
+name: Capture Atlas game
+on:
+  pull_request:
+    paths:
+      - 'games/solitaire-chess/game/**'
+      - 'games/solitaire-chess/source/**'
+      - 'games/solitaire-chess/data/capture-atlas-28000/**'
+      - '.github/workflows/capture-atlas-game.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: capture-atlas-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python games/solitaire-chess/source/verify_archive.py
+      - run: python games/solitaire-chess/game/build.py
+      - run: node --check games/solitaire-chess/game/ui.js
+      - run: node --experimental-test-coverage --test-coverage-lines=95 --test-coverage-branches=95 --test-coverage-functions=95 --test-coverage-include='**/engine.js' --test-coverage-include='**/progress.js' --test games/solitaire-chess/game/test.cjs games/solitaire-chess/game/resource-test.cjs games/solitaire-chess/game/boundary-test.cjs games/solitaire-chess/game/backup-test.cjs
+      - run: node games/solitaire-chess/game/worker-test.cjs
+      - run: node games/solitaire-chess/game/recovery-test.cjs
+      - run: node games/solitaire-chess/game/state-fuzz-test.cjs
+      - run: node games/solitaire-chess/game/recovery-mutation-test.cjs
+      - run: python games/solitaire-chess/game/build-test.py
+      - run: node -e 'console.log(require("./games/solitaire-chess/game/property-suite.cjs")(require("./games/solitaire-chess/game/engine.js"),require("./games/solitaire-chess/game/progress.js"),{large:true}))'
+      - run: node games/solitaire-chess/game/mutation-test.cjs
+      - run: npm install --no-save --package-lock=false playwright@1.56.1
+        working-directory: games/solitaire-chess/game
+      - run: npx playwright install --with-deps chromium firefox webkit
+        working-directory: games/solitaire-chess/game
+      - run: node games/solitaire-chess/game/browser-test.cjs
+      - run: node games/solitaire-chess/game/cross-browser-test.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: capture-atlas-game
+          path: |
+            games/solitaire-chess/game/
+            !games/solitaire-chess/game/node_modules/**
+            games/solitaire-chess/data/capture-atlas-28000/
+            games/solitaire-chess/source/
+          if-no-files-found: error

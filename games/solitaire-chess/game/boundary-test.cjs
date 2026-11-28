@@ -35,6 +35,7 @@ function verify(E,P){
  assert.equal(p.count("atlas"),2);assert.equal(p.count("census"),2);
  assert(q.merge(p.encode()));assert(!q.merge(p.encode()));assert.equal(q.encode(),p.encode());
  assert.equal(q.merge("bad"),false);
+ const invalid=P.create(),empty=invalid.encode();assert.equal(invalid.merge("01x"+empty.slice(3)),false);assert.equal(invalid.encode(),empty);
  // Padding bits outside the actual domain must never become phantom clears.
  const padding=P.create();const raw=padding.encode();assert.equal(padding.merge(raw.slice(0,-2)+"c0"),false);
  assert.equal(padding.count("atlas"),0);assert.equal(padding.count("census"),0);assert.equal(padding.encode(),raw);

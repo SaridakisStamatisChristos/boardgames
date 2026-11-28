@@ -60,6 +60,7 @@ def main():
     parser.add_argument("--output", type=Path, default=ROOT / "dist")
     parser.add_argument('--census', type=Path, help='Existing canonical four-piece CSV.gz; otherwise regenerate locally')
     parser.add_argument('--atlas-only', action='store_true', help='Skip census for a fast small build')
+    parser.add_argument('--bitboard', action='store_true', help='EXPERIMENTAL: use packed bitboard search backend')
     args = parser.parse_args()
     if args.atlas_only and args.census is not None:
         parser.error("--atlas-only and --census cannot be combined")
@@ -104,7 +105,11 @@ def main():
             census = read_census(census_path)
     payload = json.dumps(cards, separators=(",", ":"), ensure_ascii=True)
     template = (ROOT / "index.template.html").read_text(encoding="utf-8")
-    for marker, value in (("/*ENGINE*/", (ROOT / "engine.js").read_text(encoding="utf-8")),
+    engine = (ROOT / "engine.js").read_text(encoding="utf-8")
+    if args.bitboard:
+        engine += "\n" + (ROOT / "experimental" / "bitboard.cjs").read_text(encoding="utf-8")
+        template = template.replace("offline edition", "offline edition · experimental bitboard")
+    for marker, value in (("/*ENGINE*/", engine),
                           ("/*UI*/", (ROOT / "ui.js").read_text(encoding="utf-8")),
                           ("/*PROGRESS*/", (ROOT / "progress.js").read_text(encoding="utf-8")),
                           ("/*WORKER*/", (ROOT / "worker.js").read_text(encoding="utf-8")),

@@ -1,0 +1,73 @@
+name: Quixo release package
+on:
+  pull_request:
+    paths: ['Quixo-Ultra/release/**', '.github/workflows/quixo-release-package.yml']
+  push:
+    branches: [main]
+    paths: ['Quixo-Ultra/release/**', '.github/workflows/quixo-release-package.yml']
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish verified edition as a GitHub release (main only)
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python Quixo-Ultra/release/package.py --output dist
+      - run: cd dist && sha256sum -c Quixo-Ultra-v1.0.5-verified.zip.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quixo-ultra-v1.0.5-verified
+          path: |
+            dist/Quixo-Ultra-v1.0.5-verified.zip
+            dist/Quixo-Ultra-v1.0.5-verified.zip.sha256
+          if-no-files-found: error
+  publish:
+    needs: package
+    if: github.event_name == 'workflow_dispatch' && inputs.publish == true && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: quixo-ultra-v1.0.5-verified
+          path: dist
+      - run: cd dist && sha256sum -c Quixo-Ultra-v1.0.5-verified.zip.sha256
+      - name: Publish without replacing an existing release or tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=quixo-ultra-v1.0.5-verified
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release already exists; refusing overwrite"
+            exit 1
+          fi
+          # Refuse pre-existing tags as well as existing releases.
+          if git ls-remote --exit-code --tags origin "refs/tags/$tag"; then
+            echo "Tag already exists; refusing to bind an existing tag"
+            exit 1
+          else
+            rc=$?
+            test "$rc" = 2
+          fi
+          gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Quixo Ultra v1.0.5 — Verified edition" \
+            --notes-file Quixo-Ultra/release/RELEASE-NOTES.md \
+            dist/Quixo-Ultra-v1.0.5-verified.zip dist/Quixo-Ultra-v1.0.5-verified.zip.sha256

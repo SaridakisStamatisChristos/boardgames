@@ -57,3 +57,14 @@ jobs:
         run: node campaign_packed40.js "$RUNNER_TEMP/knightmoves-packed40"
       - name: Independent packed integer and certificate audit
         run: python audit_packed40.py "$RUNNER_TEMP/knightmoves-packed40"
+      - name: External graph differential and crash recovery tests
+        run: node --test test_external40.js
+      - name: External graph scaling and independent replay
+        run: node campaign_external40.js "$RUNNER_TEMP/knightmoves-external40"
+      - name: Preserve external graph measurements
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: knightmoves-external40-summary
+          path: ${{ runner.temp }}/knightmoves-external40/summary.json
+          if-no-files-found: warn

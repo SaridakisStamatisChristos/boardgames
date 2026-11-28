@@ -41,17 +41,19 @@ JS=r'''() => {
  window.setTimeout=oldSet;window.clearTimeout=oldClear;return rows;
 }'''
 
-def exercise_edges(context,html):
-    page=context.new_page(reduced_motion='reduce') if not hasattr(context,'pages') else context.new_page()
-    errors=[];page.on('pageerror',lambda e: errors.append(str(e)))
+def exercise_edges(browser,html):
+    """Own a separate context: browser.new_page() contexts forbid sibling pages."""
+    context=browser.new_context(reduced_motion='reduce')
     try:
+        page=context.new_page()
+        errors=[];page.on('pageerror',lambda e: errors.append(str(e)))
         page.set_content(html,timeout=5000)
         rows=page.evaluate(JS)
         if errors:rows.append({'name':'uncaught page exceptions','status':'FAIL','error':str(errors)})
         return rows
-    finally:page.close()
+    finally:context.close()
 
 if __name__=='__main__':
     with sync_playwright() as p:
-        browser=launch(p);context=browser.new_context(reduced_motion='reduce');rows=exercise_edges(context,(ROOT/'Quixo-Ultra.html').read_text(encoding='utf-8'));browser.close()
+        browser=launch(p);rows=exercise_edges(browser,(ROOT/'Quixo-Ultra.html').read_text(encoding='utf-8'));browser.close()
     print(json.dumps(rows,indent=2));raise SystemExit(any(r['status']!='PASS' for r in rows))

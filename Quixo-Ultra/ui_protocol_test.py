@@ -103,7 +103,7 @@ def exercise(page,html):
     rows=page.evaluate(JS)
     if errors:rows.append({'name':'uncaught page exceptions','status':'FAIL','error':str(errors)})
     try:
-        rows.extend(exercise_edges(page.context,html))
+        rows.extend(exercise_edges(page.context.browser,html))
     except Exception as e:
         # Keep names stable for the AST ledger; infrastructure failure is not an assertion kill.
         rows.extend({'name':name,'status':'FAIL','error':'Edge suite execution error: '+str(e)} for name in re.findall(r"test\('([^']+)',",EDGE_JS))

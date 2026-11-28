@@ -1,0 +1,4 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),Q=require('./engine'),B=require('./bitboard'),P=require('./puzzles');
+test('immediate win must precede ordinary moves even with one node',()=>{const p=P.find(p=>p.plies===1);a.deepEqual(Q.bestMove(p.board,p.turn,{depth:3,budget:1}),B.bestMove(p.board,p.turn,{depth:3,budget:1}));a.equal(Q.bestMove(p.board,p.turn,{depth:3,budget:1}).score,1000000);});
+test('first ply completes without recursing past the requested horizon',()=>{const b=Array(25).fill(0),opts={depth:1,budget:100};a.deepEqual(Q.bestMove(b,1,opts),B.bestMove(b,1,opts));a.equal(Q.bestMove(b,1,opts).depth,1);});
+test('root terminal loss is scored negatively, not as a win',()=>{const p=P.find(p=>p.plies===3&&B.legalMoves(p.board,p.turn).some(m=>B.apply(p.board,p.turn,m).winner===3-p.turn));a.ok(p);const opts={depth:1,budget:1000};a.deepEqual(Q.bestMove(p.board,p.turn,opts),B.bestMove(p.board,p.turn,opts));});

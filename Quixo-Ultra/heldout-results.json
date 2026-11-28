@@ -1,0 +1,8825 @@
+{
+  "schema": "quixo-heldout-v1",
+  "seed": "0xb341d729",
+  "games": 252,
+  "positions": 2083,
+  "unknown": 0,
+  "counts": {
+    "1": 20,
+    "3": 20
+  },
+  "config": {
+    "depth": 5,
+    "budget": 2500
+  },
+  "lanes": {
+    "bitboard": {
+      "correct": 40,
+      "byTier": {
+        "1": {
+          "correct": 20,
+          "total": 20
+        },
+        "3": {
+          "correct": 20,
+          "total": 20
+        }
+      },
+      "items": [
+        {
+          "id": "holdout-1-1",
+          "plies": 1,
+          "move": {
+            "from": 3,
+            "to": 23
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-3-1",
+          "plies": 3,
+          "move": {
+            "from": 1,
+            "to": 0
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-2",
+          "plies": 3,
+          "move": {
+            "from": 2,
+            "to": 4
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-1-2",
+          "plies": 1,
+          "move": {
+            "from": 1,
+            "to": 21
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-3",
+          "plies": 1,
+          "move": {
+            "from": 1,
+            "to": 21
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-4",
+          "plies": 1,
+          "move": {
+            "from": 23,
+            "to": 3
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-5",
+          "plies": 1,
+          "move": {
+            "from": 10,
+            "to": 14
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-6",
+          "plies": 1,
+          "move": {
+            "from": 9,
+            "to": 4
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-7",
+          "plies": 1,
+          "move": {
+            "from": 2,
+            "to": 22
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-8",
+          "plies": 1,
+          "move": {
+            "from": 22,
+            "to": 2
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-9",
+          "plies": 1,
+          "move": {
+            "from": 15,
+            "to": 19
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-10",
+          "plies": 1,
+          "move": {
+            "from": 21,
+            "to": 1
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-11",
+          "plies": 1,
+          "move": {
+            "from": 24,
+            "to": 4
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-12",
+          "plies": 1,
+          "move": {
+            "from": 3,
+            "to": 23
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-13",
+          "plies": 1,
+          "move": {
+            "from": 3,
+            "to": 23
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-14",
+          "plies": 1,
+          "move": {
+            "from": 23,
+            "to": 3
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-15",
+          "plies": 1,
+          "move": {
+            "from": 1,
+            "to": 21
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-16",
+          "plies": 1,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-17",
+          "plies": 1,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-18",
+          "plies": 1,
+          "move": {
+            "from": 19,
+            "to": 15
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-19",
+          "plies": 1,
+          "move": {
+            "from": 2,
+            "to": 22
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-3-3",
+          "plies": 3,
+          "move": {
+            "from": 15,
+            "to": 19
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-1-20",
+          "plies": 1,
+          "move": {
+            "from": 9,
+            "to": 5
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-3-4",
+          "plies": 3,
+          "move": {
+            "from": 15,
+            "to": 19
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-5",
+          "plies": 3,
+          "move": {
+            "from": 10,
+            "to": 14
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-6",
+          "plies": 3,
+          "move": {
+            "from": 10,
+            "to": 14
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-7",
+          "plies": 3,
+          "move": {
+            "from": 10,
+            "to": 14
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-8",
+          "plies": 3,
+          "move": {
+            "from": 9,
+            "to": 24
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-9",
+          "plies": 3,
+          "move": {
+            "from": 1,
+            "to": 21
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-10",
+          "plies": 3,
+          "move": {
+            "from": 14,
+            "to": 4
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-11",
+          "plies": 3,
+          "move": {
+            "from": 20,
+            "to": 24
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-12",
+          "plies": 3,
+          "move": {
+            "from": 14,
+            "to": 24
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-13",
+          "plies": 3,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-14",
+          "plies": 3,
+          "move": {
+            "from": 21,
+            "to": 1
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-15",
+          "plies": 3,
+          "move": {
+            "from": 19,
+            "to": 15
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-16",
+          "plies": 3,
+          "move": {
+            "from": 3,
+            "to": 0
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-17",
+          "plies": 3,
+          "move": {
+            "from": 9,
+            "to": 5
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-18",
+          "plies": 3,
+          "move": {
+            "from": 14,
+            "to": 4
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-19",
+          "plies": 3,
+          "move": {
+            "from": 14,
+            "to": 10
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-20",
+          "plies": 3,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        }
+      ]
+    },
+    "advanced": {
+      "correct": 40,
+      "byTier": {
+        "1": {
+          "correct": 20,
+          "total": 20
+        },
+        "3": {
+          "correct": 20,
+          "total": 20
+        }
+      },
+      "items": [
+        {
+          "id": "holdout-1-1",
+          "plies": 1,
+          "move": {
+            "from": 3,
+            "to": 23
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-3-1",
+          "plies": 3,
+          "move": {
+            "from": 1,
+            "to": 0
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-2",
+          "plies": 3,
+          "move": {
+            "from": 2,
+            "to": 4
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-1-2",
+          "plies": 1,
+          "move": {
+            "from": 1,
+            "to": 21
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-3",
+          "plies": 1,
+          "move": {
+            "from": 1,
+            "to": 21
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-4",
+          "plies": 1,
+          "move": {
+            "from": 23,
+            "to": 3
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-5",
+          "plies": 1,
+          "move": {
+            "from": 10,
+            "to": 14
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-6",
+          "plies": 1,
+          "move": {
+            "from": 9,
+            "to": 4
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-7",
+          "plies": 1,
+          "move": {
+            "from": 2,
+            "to": 22
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-8",
+          "plies": 1,
+          "move": {
+            "from": 22,
+            "to": 2
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-9",
+          "plies": 1,
+          "move": {
+            "from": 15,
+            "to": 19
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-10",
+          "plies": 1,
+          "move": {
+            "from": 21,
+            "to": 1
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-11",
+          "plies": 1,
+          "move": {
+            "from": 24,
+            "to": 4
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-12",
+          "plies": 1,
+          "move": {
+            "from": 3,
+            "to": 23
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-13",
+          "plies": 1,
+          "move": {
+            "from": 3,
+            "to": 23
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-14",
+          "plies": 1,
+          "move": {
+            "from": 23,
+            "to": 3
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-15",
+          "plies": 1,
+          "move": {
+            "from": 1,
+            "to": 21
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-16",
+          "plies": 1,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-17",
+          "plies": 1,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-18",
+          "plies": 1,
+          "move": {
+            "from": 19,
+            "to": 15
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-1-19",
+          "plies": 1,
+          "move": {
+            "from": 2,
+            "to": 22
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-3-3",
+          "plies": 3,
+          "move": {
+            "from": 15,
+            "to": 19
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-1-20",
+          "plies": 1,
+          "move": {
+            "from": 9,
+            "to": 5
+          },
+          "correct": true,
+          "nodes": 0,
+          "depth": 1
+        },
+        {
+          "id": "holdout-3-4",
+          "plies": 3,
+          "move": {
+            "from": 15,
+            "to": 19
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-5",
+          "plies": 3,
+          "move": {
+            "from": 10,
+            "to": 14
+          },
+          "correct": true,
+          "nodes": 2411,
+          "depth": 5
+        },
+        {
+          "id": "holdout-3-6",
+          "plies": 3,
+          "move": {
+            "from": 10,
+            "to": 14
+          },
+          "correct": true,
+          "nodes": 1763,
+          "depth": 5
+        },
+        {
+          "id": "holdout-3-7",
+          "plies": 3,
+          "move": {
+            "from": 10,
+            "to": 14
+          },
+          "correct": true,
+          "nodes": 1291,
+          "depth": 5
+        },
+        {
+          "id": "holdout-3-8",
+          "plies": 3,
+          "move": {
+            "from": 9,
+            "to": 24
+          },
+          "correct": true,
+          "nodes": 1091,
+          "depth": 5
+        },
+        {
+          "id": "holdout-3-9",
+          "plies": 3,
+          "move": {
+            "from": 1,
+            "to": 21
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-10",
+          "plies": 3,
+          "move": {
+            "from": 14,
+            "to": 4
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-11",
+          "plies": 3,
+          "move": {
+            "from": 20,
+            "to": 24
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-12",
+          "plies": 3,
+          "move": {
+            "from": 14,
+            "to": 24
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-13",
+          "plies": 3,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-14",
+          "plies": 3,
+          "move": {
+            "from": 21,
+            "to": 1
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-15",
+          "plies": 3,
+          "move": {
+            "from": 19,
+            "to": 15
+          },
+          "correct": true,
+          "nodes": 1076,
+          "depth": 5
+        },
+        {
+          "id": "holdout-3-16",
+          "plies": 3,
+          "move": {
+            "from": 3,
+            "to": 0
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-17",
+          "plies": 3,
+          "move": {
+            "from": 9,
+            "to": 5
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-18",
+          "plies": 3,
+          "move": {
+            "from": 14,
+            "to": 4
+          },
+          "correct": true,
+          "nodes": 2500,
+          "depth": 4
+        },
+        {
+          "id": "holdout-3-19",
+          "plies": 3,
+          "move": {
+            "from": 14,
+            "to": 10
+          },
+          "correct": true,
+          "nodes": 1759,
+          "depth": 5
+        },
+        {
+          "id": "holdout-3-20",
+          "plies": 3,
+          "move": {
+            "from": 5,
+            "to": 9
+          },
+          "correct": true,
+          "nodes": 1082,
+          "depth": 5
+        }
+      ]
+    }
+  },
+  "catalog": [
+    {
+      "id": "holdout-1-1",
+      "board": [
+        2,
+        2,
+        0,
+        1,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "turn": 1,
+      "plies": 1,
+      "solution": {
+        "from": 3,
+        "to": 23
+      },
+      "history": [
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 24,
+          "to": 20
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 24,
+          "to": 20
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 0
+        }
+      ],
+      "key": "1112221022110001220121102"
+    },
+    {
+      "id": "holdout-3-1",
+      "board": [
+        2,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2,
+        0,
+        1,
+        2,
+        2
+      ],
+      "turn": 1,
+      "plies": 3,
+      "solution": {
+        "from": 1,
+        "to": 0
+      },
+      "history": [
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 5,
+          "to": 0
+        }
+      ],
+      "key": "1002210022100210100021112"
+    },
+    {
+      "id": "holdout-3-2",
+      "board": [
+        1,
+        1,
+        0,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "turn": 1,
+      "plies": 3,
+      "solution": {
+        "from": 2,
+        "to": 4
+      },
+      "history": [
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 4
+        }
+      ],
+      "key": "1101212001200002020120221"
+    },
+    {
+      "id": "holdout-1-2",
+      "board": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "turn": 1,
+      "plies": 1,
+      "solution": {
+        "from": 1,
+        "to": 21
+      },
+      "history": [
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 0
+        }
+      ],
+      "key": "1112122002100220010221112"
+    },
+    {
+      "id": "holdout-1-3",
+      "board": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        0,
+        1,
+        2,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "turn": 1,
+      "plies": 1,
+      "solution": {
+        "from": 1,
+        "to": 21
+      },
+      "history": [
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 0,
+          "to": 4
+        }
+      ],
+      "key": "1021120211120211200212112"
+    },
+    {
+      "id": "holdout-1-4",
+      "board": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        0,
+        1,
+        1,
+        2,
+        2,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "turn": 1,
+      "plies": 1,
+      "solution": {
+        "from": 23,
+        "to": 3
+      },
+      "history": [
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 21,
+          "to": 20
+        }
+      ],
+      "key": "1112121101122021000221212"
+    },
+    {
+      "id": "holdout-1-5",
+      "board": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        0,
+        2,
+        1,
+        2,
+        2,
+        0,
+        2,
+        0,
+        1,
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      "turn": 1,
+      "plies": 1,
+      "solution": {
+        "from": 10,
+        "to": 14
+      },
+      "history": [
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 24,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 0
+        }
+      ],
+      "key": "1121120122122121002222122"
+    },
+    {
+      "id": "holdout-1-6",
+      "board": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        2,
+        0,
+        0,
+        2,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "turn": 1,
+      "plies": 1,
+      "solution": {
+        "from": 9,
+        "to": 4
+      },
+      "history": [
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 24,
+          "to": 20
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 10,
+          "to": 14
+        }
+      ],
+      "key": "1101212021120011110120222"
+    },
+    {
+      "id": "holdout-1-7",
+      "board": [
+        2,
+        1,
+        0,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "turn": 1,
+      "plies": 1,
+      "solution": {
+        "from": 2,
+        "to": 22
+      },
+      "history": [
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 22
+        }
+      ],
+      "key": "1121120222200022010121012"
+    },
+    {
+      "id": "holdout-1-8",
+      "board": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        1,
+        2
+      ],
+      "turn": 1,
+      "plies": 1,
+      "solution": {
+        "from": 22,
+        "to": 2
+      },
+      "history": [
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 24
+        }
+      ],
+      "key": "1002210001200001002011212"
+    },
+    {
+      "id": "holdout-1-9",
+      "board": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        0,
+        2,
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "turn": 1,
+      "plies": 1,
+      "solution": {
+        "from": 15,
+        "to": 19
+      },
+      "history": [
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 24,
+          "to": 20
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 22,
+          "to": 24
+        }
+      ],
+      "key": "1102212102201222111222211"
+    },
+    {
+      "id": "holdout-1-10",
+      "board": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        2,
+        2
+      ],
+      "turn": 1,
+      "plies": 1,
+      "solution": {
+        "from": 21,
+        "to": 1
+      },
+      "history": [
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 24
+        }
+      ],
+      "key": "1000220000120001000211002"
+    },
+    {
+      "id": "holdout-1-11",
+      "board": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "turn": 1,
+      "plies": 1,
+      "solution": {
+        "from": 24,
+        "to": 4
+      },
+      "history": [
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 19
+        }
+      ],
+      "key": "0000120000200002000221111"
+    },
+    {
+      "id": "holdout-1-12",
+      "board": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        0,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "turn": 1,
+      "plies": 1,
+      "solution": {
+        "from": 3,
+        "to": 23
+      },
+      "history": [
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 24,
+          "to": 20
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 4
+        }
+      ],
+      "key": "1112122122100022022111212"
+    },
+    {
+      "id": "holdout-1-13",
+      "board": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        0,
+        2,
+        2,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "turn": 1,
+      "plies": 1,
+      "solution": {
+        "from": 3,
+        "to": 23
+      },
+      "history": [
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 24,
+          "to": 20
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 4
+        }
+      ],
+      "key": "1112122122220001022111212"
+    },
+    {
+      "id": "holdout-1-14",
+      "board": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        0,
+        1,
+        1,
+        2,
+        1,
+        0,
+        0,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "turn": 1,
+      "plies": 1,
+      "solution": {
+        "from": 23,
+        "to": 3
+      },
+      "history": [
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 24,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 5,
+          "to": 9
+        }
+      ],
+      "key": "1022210212100022210112112"
+    },
+    {
+      "id": "holdout-1-15",
+      "board": [
+        1,
+        0,
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        0,
+        0,
+        2,
+        2,
+        2,
+        0,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "turn": 1,
+      "plies": 1,
+      "solution": {
+        "from": 1,
+        "to": 21
+      },
+      "history": [
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 24,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 20
+        }
+      ],
+      "key": "1012112111210022201222221"
+    },
+    {
+      "id": "holdout-1-16",
+      "board": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "turn": 1,
+      "plies": 1,
+      "solution": {
+        "from": 5,
+        "to": 9
+      },
+      "history": [
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 24,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 20
+        }
+      ],
+      "key": "0001100102000012002122221"
+    },
+    {
+      "id": "holdout-1-17",
+      "board": [
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        1,
+        2,
+        2,
+        1,
+        2,
+        0,
+        1,
+        1,
+        2,
+        0,
+        0,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "turn": 1,
+      "plies": 1,
+      "solution": {
+        "from": 5,
+        "to": 9
+      },
+      "history": [
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 20,
+          "to": 0
+        }
+      ],
+      "key": "1112120012202011211221212"
+    },
+    {
+      "id": "holdout-1-18",
+      "board": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        0,
+        2,
+        2,
+        2,
+        1,
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        2,
+        2
+      ],
+      "turn": 1,
+      "plies": 1,
+      "solution": {
+        "from": 19,
+        "to": 15
+      },
+      "history": [
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 0,
+          "to": 4
+        }
+      ],
+      "key": "1112110002220101211222112"
+    },
+    {
+      "id": "holdout-1-19",
+      "board": [
+        2,
+        2,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "turn": 1,
+      "plies": 1,
+      "solution": {
+        "from": 2,
+        "to": 22
+      },
+      "history": [
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 4
+        }
+      ],
+      "key": "1121111102200001000022022"
+    },
+    {
+      "id": "holdout-3-3",
+      "board": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "turn": 1,
+      "plies": 3,
+      "solution": {
+        "from": 15,
+        "to": 19
+      },
+      "history": [
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 19
+        }
+      ],
+      "key": "1102110011200121221121202"
+    },
+    {
+      "id": "holdout-1-20",
+      "board": [
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        2,
+        2,
+        0,
+        1,
+        2,
+        1,
+        0,
+        1,
+        2,
+        0,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      "turn": 1,
+      "plies": 1,
+      "solution": {
+        "from": 9,
+        "to": 5
+      },
+      "history": [
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 0
+        }
+      ],
+      "key": "0011210221210121211012112"
+    },
+    {
+      "id": "holdout-3-4",
+      "board": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        0,
+        1,
+        2,
+        2,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "turn": 1,
+      "plies": 3,
+      "solution": {
+        "from": 15,
+        "to": 19
+      },
+      "history": [
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 2,
+          "to": 0
+        }
+      ],
+      "key": "1021211221110212210121112"
+    },
+    {
+      "id": "holdout-3-5",
+      "board": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        0,
+        0,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "turn": 1,
+      "plies": 3,
+      "solution": {
+        "from": 10,
+        "to": 14
+      },
+      "history": [
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 20
+        }
+      ],
+      "key": "1121220121210011100121112"
+    },
+    {
+      "id": "holdout-3-6",
+      "board": [
+        2,
+        2,
+        0,
+        0,
+        1,
+        2,
+        2,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "turn": 1,
+      "plies": 3,
+      "solution": {
+        "from": 10,
+        "to": 14
+      },
+      "history": [
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 24,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 24,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 0
+        }
+      ],
+      "key": "1002211022100002121121221"
+    },
+    {
+      "id": "holdout-3-7",
+      "board": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        2,
+        1,
+        2,
+        2,
+        0,
+        1,
+        2
+      ],
+      "turn": 1,
+      "plies": 3,
+      "solution": {
+        "from": 10,
+        "to": 14
+      },
+      "history": [
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 24,
+          "to": 20
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 23,
+          "to": 20
+        }
+      ],
+      "key": "1101211022211001212122112"
+    },
+    {
+      "id": "holdout-3-8",
+      "board": [
+        2,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "turn": 1,
+      "plies": 3,
+      "solution": {
+        "from": 9,
+        "to": 24
+      },
+      "history": [
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 21
+        }
+      ],
+      "key": "1110212001120112101022212"
+    },
+    {
+      "id": "holdout-3-9",
+      "board": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        2,
+        1,
+        2,
+        0,
+        1,
+        1,
+        0,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        0,
+        1,
+        1
+      ],
+      "turn": 1,
+      "plies": 3,
+      "solution": {
+        "from": 1,
+        "to": 21
+      },
+      "history": [
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 5,
+          "to": 9
+        }
+      ],
+      "key": "1101221221201102120111212"
+    },
+    {
+      "id": "holdout-3-10",
+      "board": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        0,
+        2,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "turn": 1,
+      "plies": 3,
+      "solution": {
+        "from": 14,
+        "to": 4
+      },
+      "history": [
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 24,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 24,
+          "to": 20
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 3,
+          "to": 0
+        }
+      ],
+      "key": "1101211001220211210122012"
+    },
+    {
+      "id": "holdout-3-11",
+      "board": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        0,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        2,
+        1,
+        0,
+        1,
+        0,
+        2,
+        2
+      ],
+      "turn": 1,
+      "plies": 3,
+      "solution": {
+        "from": 20,
+        "to": 24
+      },
+      "history": [
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 19,
+          "to": 4
+        }
+      ],
+      "key": "0102210021100012102111212"
+    },
+    {
+      "id": "holdout-3-12",
+      "board": [
+        2,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "turn": 1,
+      "plies": 3,
+      "solution": {
+        "from": 14,
+        "to": 24
+      },
+      "history": [
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 4,
+          "to": 0
+        }
+      ],
+      "key": "1011210000000001202121211"
+    },
+    {
+      "id": "holdout-3-13",
+      "board": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        0,
+        1,
+        2,
+        1,
+        2,
+        0,
+        1,
+        1,
+        0,
+        2,
+        1,
+        1
+      ],
+      "turn": 1,
+      "plies": 3,
+      "solution": {
+        "from": 5,
+        "to": 9
+      },
+      "history": [
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 24,
+          "to": 20
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 10,
+          "to": 0
+        }
+      ],
+      "key": "1021121201222011111222212"
+    },
+    {
+      "id": "holdout-3-14",
+      "board": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        2
+      ],
+      "turn": 1,
+      "plies": 3,
+      "solution": {
+        "from": 21,
+        "to": 1
+      },
+      "history": [
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 24,
+          "to": 20
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 15
+        }
+      ],
+      "key": "1000212001100112011022021"
+    },
+    {
+      "id": "holdout-3-15",
+      "board": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        1,
+        0,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "turn": 1,
+      "plies": 3,
+      "solution": {
+        "from": 19,
+        "to": 15
+      },
+      "history": [
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 2,
+          "to": 0
+        }
+      ],
+      "key": "1001210021111122120211212"
+    },
+    {
+      "id": "holdout-3-16",
+      "board": [
+        1,
+        1,
+        1,
+        0,
+        2,
+        1,
+        0,
+        2,
+        0,
+        1,
+        2,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "turn": 1,
+      "plies": 3,
+      "solution": {
+        "from": 3,
+        "to": 0
+      },
+      "history": [
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 24,
+          "to": 4
+        }
+      ],
+      "key": "1110210201200110011222211"
+    },
+    {
+      "id": "holdout-3-17",
+      "board": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "turn": 1,
+      "plies": 3,
+      "solution": {
+        "from": 9,
+        "to": 5
+      },
+      "history": [
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 2,
+          "to": 22
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 3,
+          "to": 23
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 24,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 24
+        }
+      ],
+      "key": "1112221121120012200121112"
+    },
+    {
+      "id": "holdout-3-18",
+      "board": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        2,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "turn": 1,
+      "plies": 3,
+      "solution": {
+        "from": 14,
+        "to": 4
+      },
+      "history": [
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 22,
+          "to": 20
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 2
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 24
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 4
+        }
+      ],
+      "key": "0120211001202012000111012"
+    },
+    {
+      "id": "holdout-3-19",
+      "board": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "turn": 1,
+      "plies": 3,
+      "solution": {
+        "from": 14,
+        "to": 10
+      },
+      "history": [
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 21
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 10,
+          "to": 0
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 24,
+          "to": 4
+        },
+        {
+          "from": 9,
+          "to": 5
+        },
+        {
+          "from": 14,
+          "to": 4
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 15,
+          "to": 19
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 0,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 3,
+          "to": 0
+        }
+      ],
+      "key": "1112220111001110100221221"
+    },
+    {
+      "id": "holdout-3-20",
+      "board": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "turn": 1,
+      "plies": 3,
+      "solution": {
+        "from": 5,
+        "to": 9
+      },
+      "history": [
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 0,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 20,
+          "to": 0
+        },
+        {
+          "from": 15,
+          "to": 20
+        },
+        {
+          "from": 9,
+          "to": 4
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 10,
+          "to": 14
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 3,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 5,
+          "to": 20
+        },
+        {
+          "from": 2,
+          "to": 4
+        },
+        {
+          "from": 20,
+          "to": 24
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 24,
+          "to": 20
+        },
+        {
+          "from": 15,
+          "to": 0
+        },
+        {
+          "from": 19,
+          "to": 4
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 4,
+          "to": 24
+        },
+        {
+          "from": 23,
+          "to": 3
+        },
+        {
+          "from": 14,
+          "to": 24
+        },
+        {
+          "from": 3,
+          "to": 0
+        },
+        {
+          "from": 22,
+          "to": 24
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 5,
+          "to": 0
+        },
+        {
+          "from": 9,
+          "to": 24
+        },
+        {
+          "from": 1,
+          "to": 4
+        },
+        {
+          "from": 21,
+          "to": 24
+        },
+        {
+          "from": 21,
+          "to": 1
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 4,
+          "to": 0
+        },
+        {
+          "from": 14,
+          "to": 10
+        },
+        {
+          "from": 5,
+          "to": 9
+        },
+        {
+          "from": 10,
+          "to": 20
+        },
+        {
+          "from": 23,
+          "to": 20
+        },
+        {
+          "from": 19,
+          "to": 15
+        },
+        {
+          "from": 23,
+          "to": 24
+        },
+        {
+          "from": 14,
+          "to": 10
+        }
+      ],
+      "key": "1102121002111021022211221"
+    }
+  ]
+}

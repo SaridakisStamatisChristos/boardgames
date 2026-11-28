@@ -1,0 +1,56 @@
+[
+  {
+    "suite": "browser_test.py",
+    "exit": 0,
+    "status": "PASS",
+    "output": "Chromium: local turns, AI, undo, hint, reset, symbol switch, mobile width and error checks passed.\n"
+  },
+  {
+    "suite": "browser_adversarial_test.py",
+    "exit": 0,
+    "status": "PASS",
+    "output": "Adversarial Chromium: keyboard, hint, real worker lifecycle, stale completion after undo/reset/difficulty switch, construction/runtime fallback passed.\n"
+  },
+  {
+    "suite": "browser_puzzle_test.py",
+    "exit": 0,
+    "status": "PASS",
+    "output": "Puzzle Chromium: 32 challenges solved, failed, undone and reset; 12 advanced, all original; serialized progress re-open (storage stub), duplicate completion, tier filtering, next unsolved and blocked storage passed.\n"
+  },
+  {
+    "suite": "browser_studio_test.py",
+    "exit": 0,
+    "status": "PASS",
+    "output": "Chromium studio: editor, import/export, ranked PV, board exploration/back, custom proof, stale worker, cancellation, fallback, game preservation, mobile width passed.\n"
+  },
+  {
+    "suite": "browser_visual_test.py",
+    "exit": 0,
+    "status": "PASS",
+    "output": "Visual Chromium: hover/focus preview, exact push overlay, input lock, undo/reset, speed/resize, AI sequencing, puzzle defense interruption, workspace switch, reduced motion, sound activation and disabled previews passed.\n"
+  },
+  {
+    "suite": "browser_tournament_test.py",
+    "exit": 0,
+    "status": "PASS",
+    "output": "Tournament browser suite: match, export, tactics, malformed inputs, cancellation, tab isolation, blocked worker, mobile passed\n"
+  },
+  {
+    "suite": "browser_repair_test.py",
+    "exit": 0,
+    "status": "PASS",
+    "output": "Repair cases: invalid AI/studio results, null message and silent-worker watchdog recovery, tournament message rejection and 50 resource-lifecycle cycles passed.\n"
+  },
+  {
+    "suite": "browser_release_test.py",
+    "exit": 0,
+    "status": "PASS",
+    "output": "750 injected cancellations across game, studio and tournament: no outstanding resources or duplicate releases; 10 real AI jobs completed after stress.\n"
+  },
+  {
+    "suite": "browser_pass2_test.py",
+    "exit": 0,
+    "status": "PASS",
+    "output": "Pass 2: malformed result, corrupted replay, malformed progress, valid report, truncated and misordered PV recovery passed.\n"
+  }
+]

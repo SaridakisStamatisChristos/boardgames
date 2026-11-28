@@ -1,0 +1,9 @@
+=== browser_test.py ===
+Chromium: local turns, AI, undo, hint, reset, symbol switch, mobile width and error checks passed.
+EXIT=0
+=== browser_adversarial_test.py ===
+Adversarial Chromium: keyboard, hint, real worker lifecycle, stale completion after undo/reset/difficulty switch, construction/runtime fallback passed.
+EXIT=0
+=== browser_puzzle_test.py ===
+Puzzle Chromium: 32 challenges solved, failed, undone and reset; 12 advanced, all original; serialized progress re-open (storage stub), duplicate completion, tier filtering, next unsolved and blocked storage passed.
+EXIT=0

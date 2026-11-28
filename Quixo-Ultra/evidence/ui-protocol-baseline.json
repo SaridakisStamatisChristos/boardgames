@@ -1,0 +1,42 @@
+[
+  {
+    "name": "game legal turn and undo",
+    "status": "PASS"
+  },
+  {
+    "name": "game stale response after reset",
+    "status": "PASS"
+  },
+  {
+    "name": "game invalid worker score and budget fallback",
+    "status": "PASS"
+  },
+  {
+    "name": "studio duplicate root and stale result",
+    "status": "PASS"
+  },
+  {
+    "name": "studio false multiple and shorter proof metadata",
+    "status": "FAIL",
+    "error": "Error: invalid proof metadata accepted: multiple"
+  },
+  {
+    "name": "tournament wrong progress pair order",
+    "status": "FAIL",
+    "error": "Error: wrong pair order accepted"
+  },
+  {
+    "name": "tournament silent worker watchdog",
+    "status": "FAIL",
+    "error": "Error: silent worker not recovered"
+  },
+  {
+    "name": "tournament valid report and forged timing",
+    "status": "FAIL",
+    "error": "Error: non-time overrun accepted"
+  },
+  {
+    "name": "tournament stale message after cancellation",
+    "status": "PASS"
+  }
+]

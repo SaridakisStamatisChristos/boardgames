@@ -1,0 +1,50 @@
+[
+  {
+    "name": "game legal turn and undo",
+    "status": "PASS"
+  },
+  {
+    "name": "game stale response after reset",
+    "status": "PASS"
+  },
+  {
+    "name": "game invalid worker score and budget fallback",
+    "status": "PASS"
+  },
+  {
+    "name": "studio duplicate root and stale result",
+    "status": "PASS"
+  },
+  {
+    "name": "studio false multiple and shorter proof metadata",
+    "status": "PASS"
+  },
+  {
+    "name": "studio valid proof and export",
+    "status": "PASS"
+  },
+  {
+    "name": "tournament wrong progress pair order",
+    "status": "PASS"
+  },
+  {
+    "name": "tournament silent worker watchdog",
+    "status": "PASS"
+  },
+  {
+    "name": "tournament valid report and forged timing",
+    "status": "PASS"
+  },
+  {
+    "name": "tournament progress refresh and cancellation timer",
+    "status": "PASS"
+  },
+  {
+    "name": "tournament tactics rejects excessive nodes",
+    "status": "PASS"
+  },
+  {
+    "name": "tournament stale message after cancellation",
+    "status": "PASS"
+  }
+]

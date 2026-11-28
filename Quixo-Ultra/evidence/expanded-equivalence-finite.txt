@@ -1,0 +1,1 @@
+{"masks":33554432,"mutantsCheckedPerMask":2,"maskComparisons":67108864,"geometryMoves":44,"transformedCodes":352,"catalogEntries":132}

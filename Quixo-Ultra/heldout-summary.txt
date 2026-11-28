@@ -1,0 +1,37 @@
+{
+  "games": 252,
+  "positions": 2083,
+  "unknown": 0,
+  "counts": {
+    "1": 20,
+    "3": 20
+  },
+  "lanes": {
+    "bitboard": {
+      "correct": 40,
+      "byTier": {
+        "1": {
+          "correct": 20,
+          "total": 20
+        },
+        "3": {
+          "correct": 20,
+          "total": 20
+        }
+      }
+    },
+    "advanced": {
+      "correct": 40,
+      "byTier": {
+        "1": {
+          "correct": 20,
+          "total": 20
+        },
+        "3": {
+          "correct": 20,
+          "total": 20
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+/* Frozen behavior regression contracts. A characterization oracle does not prove correctness. */
+const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process');
+const baseline=JSON.parse(fs.readFileSync(path.join(__dirname,'evidence/expanded-baseline.json'),'utf8'));
+for(const [file,expected] of Object.entries(baseline)){if(process.env.QUIXO_TARGET_MODULE&&process.env.QUIXO_TARGET_MODULE!==file)continue;test(`${file}: frozen expanded behavior contracts`,()=>{const r=cp.spawnSync(process.execPath,[path.join(__dirname,'expanded-probe.js'),file],{encoding:'utf8',timeout:20000,maxBuffer:8*1024*1024});a.ifError(r.error);a.equal(r.status,0,r.stderr);const v=JSON.parse(r.stdout);a.equal(v.status,'observed',v.error);a.equal(v.count,expected.count);a.equal(v.hash,expected.hash);});}

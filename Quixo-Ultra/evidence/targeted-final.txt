@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: safe edge options, zero-horizon terminal semantics and strict import validation
+ok 1 - safe edge options, zero-horizon terminal semantics and strict import validation
+  ---
+  duration_ms: 7.683486
+  type: 'test'
+  ...
+# Subtest: tournament clock boundaries, per-attempt cap, terminal and completed pair accounting
+ok 2 - tournament clock boundaries, per-attempt cap, terminal and completed pair accounting
+  ---
+  duration_ms: 7.37449
+  type: 'test'
+  ...
+# Subtest: expanded mutation edges: perimeter, exact budget limits, strict codecs and storage
+ok 3 - expanded mutation edges: perimeter, exact budget limits, strict codecs and storage
+  ---
+  duration_ms: 9.241192
+  type: 'test'
+  ...
+# Subtest: advanced cache, ablations and mate score properties on nontrivial search depths
+ok 4 - advanced cache, ablations and mate score properties on nontrivial search depths
+  ---
+  duration_ms: 354.721823
+  type: 'test'
+  ...
+# Subtest: tournament unresolved scoring, seeded bootstrap, tactic labels and time accounting
+ok 5 - tournament unresolved scoring, seeded bootstrap, tactic labels and time accounting
+  ---
+  duration_ms: 4.798108
+  type: 'test'
+  ...
+# Subtest: terminal-priority fallback and mate distance match independent array reference
+ok 6 - terminal-priority fallback and mate distance match independent array reference
+  ---
+  duration_ms: 272.511504
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 732.152567

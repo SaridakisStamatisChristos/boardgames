@@ -15,6 +15,7 @@ Preservation hub for chess books, board-game puzzles, original illustrated PDFs,
 | **Solitaire Chess** | 28,000 capture puzzles, books, cards, solutions, data | [Guide](games/solitaire-chess/README.md) · [Reading shelf](games/solitaire-chess/books/README.md) |
 | **Katamino Pocket** | Original 500/3,000 challenge books, solutions, recovered solver | [Guide](games/katamino/README.md) · [Original PDFs](games/katamino/original-pdfs/) |
 | **Knight Moves** | Official 7×8 solver, rule evidence, puzzle research; legacy 7×7 | [Official research](games/knight-moves/official_7x8/README.md) · [Archive guide](games/knight-moves/README.md) |
+| **Quixo Ultra** | Offline 5x5 game, AI, 132 verified puzzles, analysis and tournament lab | [Game and source](Quixo-Ultra/README.md) |
 
 ## Chess Codex — 40 individual books
 

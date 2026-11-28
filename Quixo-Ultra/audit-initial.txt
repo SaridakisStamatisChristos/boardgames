@@ -1,0 +1,37 @@
+TAP version 13
+# { boards: 4096, edges: 109236, symmetries: 13640 }
+# { cacheComparisons: 240 }
+# { tacticalRootActions: 1772 }
+# Subtest: adversarial property: 4096 ternary positions, complete transitions, symmetry and conservation
+ok 1 - adversarial property: 4096 ternary positions, complete transitions, symmetry and conservation
+  ---
+  duration_ms: 1010.044093
+  type: 'test'
+  ...
+# Subtest: adversarial property: budgets, forced loss and cache replacement on sampled independent positions
+ok 2 - adversarial property: budgets, forced loss and cache replacement on sampled independent positions
+  ---
+  duration_ms: 7027.928856
+  type: 'test'
+  ...
+# Subtest: adversarial property: exact tactical outcomes, both roles, bounded unknown
+ok 3 - adversarial property: exact tactical outcomes, both roles, bounded unknown
+  ---
+  duration_ms: 291.699775
+  type: 'test'
+  ...
+# Subtest: adversarial boundaries: input types, sparse boards, terminal ordering, catalog and frozen geometry
+ok 4 - adversarial boundaries: input types, sparse boards, terminal ordering, catalog and frozen geometry
+  ---
+  duration_ms: 5.926999
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8400.12304

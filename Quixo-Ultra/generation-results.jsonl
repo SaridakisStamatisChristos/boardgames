@@ -1,0 +1,6 @@
+{"games":100,"counts":{"1":60,"3":11,"5":3},"checked":2638,"unknown":0}
+{"games":200,"counts":{"1":60,"3":22,"5":10},"checked":5503,"unknown":0}
+{"games":300,"counts":{"1":60,"3":33,"5":12},"checked":7767,"unknown":0}
+{"games":400,"counts":{"1":60,"3":44,"5":12},"checked":9891,"unknown":0}
+{"games":500,"counts":{"1":60,"3":52,"5":12},"checked":12172,"unknown":0}
+{"games":569,"counts":{"1":60,"3":60,"5":12},"checked":13888,"unknown":0,"seed":20261128,"budget":150000}

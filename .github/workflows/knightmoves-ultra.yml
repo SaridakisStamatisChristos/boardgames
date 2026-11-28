@@ -90,3 +90,18 @@ jobs:
           name: knightmoves-sharded40-summary
           path: ${{ runner.temp }}/knightmoves-sharded40/summary.json
           if-no-files-found: warn
+      - name: History-aware proof-number regressions
+        run: node --test test_proof_number40.js
+      - name: History-aware proof-number campaign
+        run: node campaign_proof_number40.js "$RUNNER_TEMP/knightmoves-pns40"
+      - name: Independent history threshold proof and bounded oracle audit
+        run: python audit_proof_number40.py campaign "$RUNNER_TEMP/knightmoves-pns40/proofs.json"
+      - name: Preserve proof-number evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: knightmoves-pns40-evidence
+          path: |
+            ${{ runner.temp }}/knightmoves-pns40/summary.json
+            ${{ runner.temp }}/knightmoves-pns40/proofs.json
+          if-no-files-found: warn

@@ -161,5 +161,28 @@ class Sharded(unittest.TestCase):
         (folder/'manifest.json').write_text(json.dumps(m))
         with self.assertRaisesRegex(ValueError,'frontier'):
             audit(self.graph,self.root)
+    def test_false_empty_frontier_cannot_terminate(self):
+        build(self.graph,limit=2,depth=0,terminal=True)
+        self.initialize(n=1)
+        m=emit(self.root,0,0)
+        self.assertEqual(m['frontier'],1)
+        self.assertEqual(m['files'][0]['count'],0)
+        m['frontier']=0
+        (bundle(self.root,0,0)/'manifest.json').write_text(json.dumps(m))
+        with self.assertRaisesRegex(ValueError,'frontier disagrees'):
+            status(self.root)
+    def test_frozen_winning_obligations_tampering(self):
+        build(self.graph)
+        self.finish()
+        for s in range(3):
+            with closing(sqlite3.connect(shard_path(self.root,s))) as z:
+                row=z.execute('SELECT id FROM labels WHERE label=1 AND witness IS NOT NULL AND remaining>0 LIMIT 1').fetchone()
+                if row:
+                    with z:
+                        z.execute('UPDATE labels SET remaining=remaining-1 WHERE id=?',row)
+                    with self.assertRaisesRegex(ValueError,'frozen obligations'):
+                        audit(self.graph,self.root)
+                    return
+        self.fail('missing nonterminal win fixture')
 if __name__=='__main__':
     unittest.main()

@@ -95,6 +95,10 @@ def campaign(file):
         need(k not in seen,'duplicate query')
         seen.add(k)
         n,free=audit_race(c)
+        baseline=row['baseline']
+        need(baseline['state']==c['state'] and baseline['history']==c['history'] and baseline['depth']==c['depth'],'baseline query drift')
+        b=audit_strategy(baseline)
+        need(b['result']==row['result'] and b['bounds']==row['bounds'],'gate baseline disagreement')
         counts['sidesChecked']+=n
         counts['terminalFree']+=int(free)
         counts['unknown']+=sum(z['status']=='unknown' for z in c['sides'])
@@ -108,6 +112,7 @@ def campaign(file):
             a=audit_strategy(proof)
             need(a['result']==row['result'] and a['bounds']==row['bounds'],'wrong fallback')
             counts['certified']+=int(a['result']!='unknown')
+    need(len(rows)==62,'campaign cardinality')
     return counts
 
 if __name__=='__main__':

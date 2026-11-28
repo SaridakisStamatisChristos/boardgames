@@ -8,7 +8,7 @@ const queenMoves=[
 ].map(([kind,from,to])=>({kind,from,to}));
 function generator(seed){
  let x=seed>>>0;
- return n=>{x=(Math.imul(x,1664525)+1013904223)>>>0;return x%n;};
+ return n=>{x=(Math.imul(x,1664525)+1013904223)>>>0;return Math.floor(x/4294967296*n);};
 }
 test('mirror automorphism and arbitrary symmetric straight positions',()=>{
  const rng=generator(170401);
@@ -65,7 +65,7 @@ test('rejects invalid symmetry, turn, carrier and attempted illegal move',()=>{
  A.throws(()=>M.round({...s,balls:[2,52]},{kind:'pass',from:2,to:3}),/invariant/);
  A.throws(()=>M.round({...s,turn:1},{kind:'pass',from:52,to:51},0),/invariant/);
  A.throws(()=>M.round({...s,blocks:[[1,2,3,4,5],[49,51,52,53,54]]},{kind:'pass',from:3,to:2}),/invariant/);
- const cross=E.state([[1,2,3,4,42],[13,50,51,52,53]],[42,13],0,'straight');
+ const cross=E.state([[1,2,3,4,42],[7,50,51,52,53]],[42,7],0,'straight');
  A.equal(M.invariant(cross,0),false);
  A.throws(()=>M.reflect(56));
 });

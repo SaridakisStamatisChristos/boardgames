@@ -75,24 +75,17 @@
     function visit(s){
       if(memo.has(s))return memo.get(s);
       if(++visited>budget)throw limit;
-      if(count(s)===1){memo.set(s,{wins:1n,leaves:1n});return memo.get(s);}
-      let wins=0n,leaves=0n;
+      if(count(s)===1){memo.set(s,{wins:1n,leaves:1n,p:1});return memo.get(s);}
+      let wins=0n,leaves=0n,probability=0;
       const options=moves(s,keepKing);
-      for(const m of options){const child=visit(apply(s,...m,keepKing));wins+=child.wins;leaves+=child.leaves;}
-      const out={wins,leaves:options.length?leaves:1n};memo.set(s,out);return out;
+      for(const m of options){const child=visit(apply(s,...m,keepKing));wins+=child.wins;leaves+=child.leaves;probability+=child.p;}
+      const out={wins,leaves:options.length?leaves:1n,p:options.length?probability/options.length:0};memo.set(s,out);return out;
     }
     const options=moves(b,keepKing);
     try{
       const root=visit(b),winning=options.filter(m=>memo.get(apply(b,...m,keepKing)).wins>0n).length;
-      // Exact probability of winning by choosing uniformly among legal moves.
-      const probabilities=new Map();
-      function probability(s){
-        if(probabilities.has(s))return probabilities.get(s);
-        const ms=moves(s,keepKing);
-        const p=count(s)===1?1:ms.length?ms.reduce((a,m)=>a+probability(apply(s,...m,keepKing)),0)/ms.length:0;
-        probabilities.set(s,p);return p;
-      }
-      const chance=probability(b);
+      // Uniform legal-move probability (floating point), computed in the same DAG pass.
+      const chance=root.p;
       return {complete:true,solutions:root.wins.toString(),terminalPaths:root.leaves.toString(),legalFirst:options.length,winningFirst:winning,visited,randomWinProbability:chance,
         difficulty:root.wins===0n?"Unsolvable":chance>=0.5?"Forgiving":chance>=0.1?"Moderate":chance>=0.01?"Demanding":"Severe"};
     }catch(e){if(e!==limit)throw e;return {complete:false,visited:budget,legalFirst:options.length};}

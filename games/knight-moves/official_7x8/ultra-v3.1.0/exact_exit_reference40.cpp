@@ -132,7 +132,8 @@ void query(const std::array<int,5>& b,int c,int w){
 }
 int main(int argc,char**argv){try{
  init();
- if(argc==2&&std::string(argv[1])=="--state"){
+ if(argc==2&&(std::string(argv[1])=="--state"||std::string(argv[1])=="--candidate")){
+  const bool candidate=std::string(argv[1])=="--candidate";
   int x,c,w;unsigned h;
   while(std::cin>>x){
    U W=0,B=0;
@@ -148,12 +149,14 @@ int main(int argc,char**argv){try{
    if(!(std::cin>>w>>c>>h)||w<0||w>=49||c<28||c>=56||!(W&bit(w))||!(B&bit(c))||h>2)throw std::runtime_error("invalid state query");
    if(cache.size()>100000)cache.clear();
    bool v=h==0?barrier(W,B,c):h==1?p1(W,B,c,w):p2(W,B,c,w);
-   std::cout<<"{\"value\":"<<(v?1:0)<<"}\n";
+   std::cout<<"{\"value\":"<<(v?1:0);
+   if(candidate){if(h!=2)throw std::runtime_error("candidate horizon");std::cout<<",\"exit\":"<<(robust(W,B,c,w)?1:0);}
+   std::cout<<"}\n";
   }
   if(!std::cin.eof())throw std::runtime_error("invalid input");
   return 0;
  }
- if(argc!=1)throw std::runtime_error("usage: exact_exit_reference40 [--state]");
+ if(argc!=1)throw std::runtime_error("usage: exact_exit_reference40 [--state|--candidate]");
  std::array<int,5>b;int c,w;
  while(std::cin>>b[0]){
   for(int i=1;i<5;i++)if(!(std::cin>>b[i]))throw std::runtime_error("truncated formation");

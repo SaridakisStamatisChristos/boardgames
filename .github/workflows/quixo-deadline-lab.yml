@@ -1,0 +1,27 @@
+name: Quixo deadline candidate laboratory
+on:
+  pull_request:
+    paths: ['Quixo-Ultra/lab/deadline-frontier.js', 'Quixo-Ultra/lab/deadline-experiment.js', 'Quixo-Ultra/lab/DEADLINE-11.md', '.github/workflows/quixo-deadline-lab.yml']
+  push:
+    branches: [main]
+    paths: ['Quixo-Ultra/lab/deadline-frontier.js', 'Quixo-Ultra/lab/deadline-experiment.js', 'Quixo-Ultra/lab/DEADLINE-11.md', '.github/workflows/quixo-deadline-lab.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deadline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - run: node Quixo-Ultra/lab/deadline-experiment.js dist/quixo-engine-lab-11.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quixo-engine-lab-11
+          path: dist/quixo-engine-lab-11.json
+          if-no-files-found: error

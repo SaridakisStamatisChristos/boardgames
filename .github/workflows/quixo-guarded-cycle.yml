@@ -1,0 +1,27 @@
+name: Quixo guarded cycle laboratory
+on:
+  pull_request:
+    paths: ['Quixo-Ultra/lab/guarded-cycle.js', 'Quixo-Ultra/lab/guarded-experiment.js', 'Quixo-Ultra/lab/GUARDED-06.md', '.github/workflows/quixo-guarded-cycle.yml']
+  push:
+    branches: [main]
+    paths: ['Quixo-Ultra/lab/guarded-cycle.js', 'Quixo-Ultra/lab/guarded-experiment.js', 'Quixo-Ultra/lab/GUARDED-06.md', '.github/workflows/quixo-guarded-cycle.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  guarded:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - run: node Quixo-Ultra/lab/guarded-experiment.js dist/quixo-engine-lab-06.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quixo-engine-lab-06
+          path: dist/quixo-engine-lab-06.json
+          if-no-files-found: error

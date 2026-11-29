@@ -1,7 +1,7 @@
 'use strict';
 // On-demand AND/OR safety-game closure. Unlike a depth-limited tree,
 // a finite closed cyclic policy is a horizon-independent certificate.
-const E=require('./engine'),L=require('./first_nonloss_lab40'),C=require('./barrier_cut40');
+const E=require('./engine'),L=require('./first_nonloss_lab40'),C=require('./barrier_cut40'),N=require('./barrier_lemma40');
 const RULE='straight black-turn carrier-barrier safety game; white goal or reversed rank mirror is safe; no history in graph';
 const EXPANSIONS=4000,STATES=50000;
 const compact=m=>({kind:m.kind,from:m.from,to:m.to});
@@ -14,8 +14,12 @@ function terminal(q){
  if(L.paired(q))return true;
  return null;
 }
-function solve(input,{expansions=EXPANSIONS,states=STATES}={}){
+function solve(input,{expansions=EXPANSIONS,states=STATES,lemmaRounds=0,lemmaVisits=N.LIMIT,lemmaPressure=false}={}){
  integer(expansions,0,EXPANSIONS);integer(states,1,STATES);
+ integer(lemmaRounds,0,N.MAX_ROUNDS);integer(lemmaVisits,1,N.LIMIT);
+ if(typeof lemmaPressure!=='boolean')throw Error('Invalid lemma pressure order');
+ const refuter=lemmaRounds?N.create(terminal,{rounds:lemmaRounds,visits:lemmaVisits,pressureOrder:lemmaPressure}):null;
+ const evidence=new Map();let imported=0,skippedImports=0;
  const start=E.state(input.blocks,input.balls,input.turn,input.geometry);
  if(start.turn!==1||start.geometry!=='straight')throw Error('Expected straight black-turn state');
  const map=new Map(),deaths=[];
@@ -55,8 +59,33 @@ function solve(input,{expansions=EXPANSIONS,states=STATES}={}){
   }
   deaths.length=0;
  }
+ function importLemma(n){
+  if(!refuter)return false;
+  const p=refuter.probe(n.q);
+  if(p.value!==false)return false;
+  let fresh=0,extra=0;
+  for(const a of p.entries){
+   const old=map.get(a.key);
+   if(!old)fresh++;
+   if(!old||old.status==='pending')extra++;
+  }
+  if(map.size+fresh>states||stats.expanded+extra>expansions){skippedImports++;return false;}
+  // Proof entries are in dependency order. Existing dead nodes have
+  // earlier closure ranks; any active nodes are already expanded.
+  for(const a of p.entries){
+   const x=get(a.q);
+   if(x.status==='dead')continue;
+   if(x.status==='pending')stats.expanded++;
+   kill(x,{black:a.black});imported++;
+  }
+  // Record the complete independent lemma forest even for unknown roots.
+  for(const a of p.entries)evidence.set(a.key,{key:a.key,rank:a.rank,black:a.black});
+  if(n.status!=='dead')throw Error('Lemma root not eliminated');
+  return true;
+ }
  function expand(n){
   if(n.status!=='pending')return;
+  if(importLemma(n))return;
   n.status='active';stats.expanded++;
   // Enumerate all BLACK moves unless a losing witness already suffices.
   // Local dead-end detection before registering speculative children.
@@ -108,7 +137,9 @@ function solve(input,{expansions=EXPANSIONS,states=STATES}={}){
   return entries;
  }
  const result=(value,entries,reason)=>({version:1,method:'symbolic-barrier-closure',rule:RULE,state:start,
-  budget:{expansions,states},stats,value,reason,entries});
+  budget:{expansions,states},stats,value,reason,entries,
+  ...(refuter?{lemma:{rounds:lemmaRounds,budget:lemmaVisits,pressureOrder:lemmaPressure,...refuter.stats,imported,skippedImports,
+    entries:[...evidence.values()].sort((a,b)=>a.rank-b.rank)}}:{})});
  const l=terminal(start);if(l!==null)return result(l,[],'implicit');
  try{
   const root=get(start);

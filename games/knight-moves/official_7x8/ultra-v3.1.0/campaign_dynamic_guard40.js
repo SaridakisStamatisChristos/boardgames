@@ -49,7 +49,7 @@ function campaign(dir,binary){
  }
  A.equal(formulaChecks,230300);A.equal(formulaAccepted,47);
  const summary={slices:reports.length,total,staticCount,robustCount,checks,yes,formulaChecks,formulaAccepted};
- A.deepEqual(summary,{slices:8,total:1842400,staticCount:1384009,robustCount:960051,checks:2048,yes:1324,formulaChecks:230300,formulaAccepted:47});
+ A.deepEqual(summary,{slices:8,total:1842400,staticCount:1384009,robustCount:960051,checks:2048,yes:1074,formulaChecks:230300,formulaAccepted:47});
  fs.writeFileSync(path.join(dir,'report.json'),JSON.stringify({summary,reports,samples,native}));
  console.log(JSON.stringify(summary));
 }

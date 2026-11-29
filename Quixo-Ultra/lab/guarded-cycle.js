@@ -70,7 +70,7 @@ function bestMove(board,p,{depth=5,budget=45000,tableSize=32768,policy='shallow'
    // Preserve the previous best/static ordering within an equal visit bucket.
    const priorScore=score,priorDepth=complete;
    ordered.sort((a,b)=>penalty(mode,a.visits,priorScore,priorDepth)-penalty(mode,b.visits,priorScore,priorDepth));
-   let best=-INF,pick=ordered[0];for(const c of ordered){const v=c.w?(c.w===p?M:-M):-search(c.x,c.o,other(p),d-1,-INF,-best,1);if(v>best){best=v;pick=c;}}chosen=pick;score=best;complete=d;passes.push({depth:d,priorDepth,priorScore,score:best,move:{from:pick.m.from,to:pick.m.to},visits:pick.visits,penalty:penalty(mode,pick.visits,priorScore,priorDepth)});ordered=[pick,...ordered.filter(c=>c!==pick)];}catch(e){if(e!==STOP)throw e;break;}}
+   let best=-INF,pick=ordered[0];for(const c of ordered){const v=c.w?(c.w===p?M:-M):-search(c.x,c.o,other(p),d-1,-INF,-best,1);if(v>best){best=v;pick=c;}}chosen=pick;score=best;complete=d;passes.push({depth:d,priorDepth,priorScore:priorScore===0?0:priorScore,score:best===0?0:best,move:{from:pick.m.from,to:pick.m.to},visits:pick.visits,penalty:penalty(mode,pick.visits,priorScore,priorDepth)});ordered=[pick,...ordered.filter(c=>c!==pick)];}catch(e){if(e!==STOP)throw e;break;}}
  return result();
 }
 const api=Object.freeze({bestMove,stateKey,penalty,MODES});if(typeof module==='object'&&module.exports)module.exports=api;else root.QuixoGuardedExperimental=api;

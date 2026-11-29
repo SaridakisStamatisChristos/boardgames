@@ -32,12 +32,14 @@ function create(terminal,{visits=LIMIT,rounds=2,lemmas=MAX_LEMMAS}={}){
     if(v===null){u=true;break;}
    }
    if(!found&&!u){
+    if(dead.has(k))return false;
     if(dead.size===lemmas){stats.cutoffs++;return null;}
     dead.set(k,{q,key:k,rank:dead.size,black:compact(b)});stats.proved++;return false;
    }
    if(!found)unknown=true;
    if(unknown&&(stats.visits===visits||dead.size===lemmas))return null;
   }
+  if(dead.has(k))return false;
   if(unknown)return null;
   positive.add(hk);return true;
  }

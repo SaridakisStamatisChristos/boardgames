@@ -14,10 +14,11 @@ function terminal(q){
  if(L.paired(q))return true;
  return null;
 }
-function solve(input,{expansions=EXPANSIONS,states=STATES,lemmaRounds=0,lemmaVisits=N.LIMIT}={}){
+function solve(input,{expansions=EXPANSIONS,states=STATES,lemmaRounds=0,lemmaVisits=N.LIMIT,lemmaPressure=false}={}){
  integer(expansions,0,EXPANSIONS);integer(states,1,STATES);
  integer(lemmaRounds,0,N.MAX_ROUNDS);integer(lemmaVisits,1,N.LIMIT);
- const refuter=lemmaRounds?N.create(terminal,{rounds:lemmaRounds,visits:lemmaVisits}):null;
+ if(typeof lemmaPressure!=='boolean')throw Error('Invalid lemma pressure order');
+ const refuter=lemmaRounds?N.create(terminal,{rounds:lemmaRounds,visits:lemmaVisits,pressureOrder:lemmaPressure}):null;
  const evidence=new Map();let imported=0,skippedImports=0;
  const start=E.state(input.blocks,input.balls,input.turn,input.geometry);
  if(start.turn!==1||start.geometry!=='straight')throw Error('Expected straight black-turn state');
@@ -137,7 +138,7 @@ function solve(input,{expansions=EXPANSIONS,states=STATES,lemmaRounds=0,lemmaVis
  }
  const result=(value,entries,reason)=>({version:1,method:'symbolic-barrier-closure',rule:RULE,state:start,
   budget:{expansions,states},stats,value,reason,entries,
-  ...(refuter?{lemma:{rounds:lemmaRounds,budget:lemmaVisits,...refuter.stats,imported,skippedImports,
+  ...(refuter?{lemma:{rounds:lemmaRounds,budget:lemmaVisits,pressureOrder:lemmaPressure,...refuter.stats,imported,skippedImports,
     entries:[...evidence.values()].sort((a,b)=>a.rank-b.rank)}}:{})});
  const l=terminal(start);if(l!==null)return result(l,[],'implicit');
  try{

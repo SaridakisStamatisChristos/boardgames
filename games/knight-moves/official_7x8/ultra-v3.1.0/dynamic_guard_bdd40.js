@@ -111,6 +111,51 @@ function buildInternal(B,c,w,{nodes=LIMIT,ops=OPS}={},anticipatory=false){
   for(const m of T.threats(b,c))safe=D.and(safe,D.atom(m.to));
   return safe;
  };
+ // Exact scoring exit in the current occupancy. Root necessary targets
+ // may be assumed true because every use is under initial eligibility.
+ const exactExit=anticipatory==='exact-exit';
+ const mustWhite=exactExit?new Set([w,...T.threats(B,c).map(m=>m.to)]):new Set();
+ const goalMemo=new Map();
+ const score=(b,c)=>{
+  const key=b.join(',')+':'+c;
+  if(goalMemo.has(key))return goalMemo.get(key);
+  if(mustWhite.size>5||b.some(x=>mustWhite.has(x))){goalMemo.set(key,0);return 0;}
+  const free=Array.from({length:56},(_,i)=>i).filter(x=>!B.includes(x)&&!b.includes(x)&&!mustWhite.has(x));
+  let out=0;
+  if(mustWhite.size>=4){
+   // Under the root necessary cube, at most one occupied variable is
+   // free. Exact cofactor calculation, not the former goal-rank proxy.
+   const candidates=mustWhite.size===5?[null]:free;
+   for(const x of candidates){
+    const W=[...mustWhite,...(x===null?[]:[x])];
+    const q=E.state([W,b],[w,c],0,'straight');
+    if(E.routes(q,0).some(p=>E.goal(0,p.at(-1))))out=D.or(out,x===null?1:D.atom(x));
+   }
+  }else{
+   // Any scoring route has a simple path of at most four edges
+   // through five White blocks. A bounded walk implies a simple path.
+   const squares=[...mustWhite,...free].sort((a,b)=>a-b);
+   const adjacent=new Map();
+   for(const x of squares)adjacent.set(x,squares.filter(y=>{
+    const p=line(x,y);return p!==null&&!p.some(z=>b.includes(z));
+   }));
+   const atom=x=>mustWhite.has(x)?1:D.atom(x);
+   const memo=new Map();
+   function goal(v,h){
+    if(v>=49)return 1;
+    if(h===0)return 0;
+    const k=v+':'+h;if(memo.has(k))return memo.get(k);
+    let z=0;
+    for(const y of adjacent.get(v)){
+     z=D.or(z,D.and(atom(y),goal(y,h-1)));
+     if(z===1)break;
+    }
+    memo.set(k,z);return z;
+   }
+   out=goal(w,4);
+  }
+  goalMemo.set(key,out);return out;
+ };
  const response=(b,c)=>{
   if(c<28||b.includes(w))return 0;
   const base=barrier(b,c);if(!base)return 0;
@@ -125,7 +170,7 @@ function buildInternal(B,c,w,{nodes=LIMIT,ops=OPS}={},anticipatory=false){
   let passTarget=safe;
   if(anticipatory){
    let goal=0;for(let x=49;x<56;x++)if(!b.includes(x))goal=D.or(goal,D.atom(x));
-   passTarget=D.or(safe,D.and(base,goal));
+   passTarget=D.or(safe,D.and(base,exactExit?score(b,c):goal));
   }
   let out=simplify(D.and(passTarget,pass));
   for(let x=0;x<56&&out!==1;x++)if(x!==w&&!b.includes(x)&&!fixed.has(x)){
@@ -156,10 +201,10 @@ function buildInternal(B,c,w,{nodes=LIMIT,ops=OPS}={},anticipatory=false){
    if(!Array.isArray(W)||W.length!==5||new Set(W).size!==5||!W.includes(w)||W.some(x=>!Number.isInteger(x)||x<0||x>=56||B.includes(x)))throw Error('Invalid White occupancy');
    return new Set(W);
   };
-  return {value:true,staticCount:D.count(initial,fixed,4),...(anticipatory?{necessaryCount:D.count(eligible,fixed,4),upperCount:D.count(robust,fixed,4)}:{robustCount:D.count(robust,fixed,4)}),
+  return {value:true,staticCount:D.count(initial,fixed,4),...(anticipatory?{necessaryCount:D.count(eligible,fixed,4),[exactExit?'exitCount':'upperCount']:D.count(robust,fixed,4)}:{robustCount:D.count(robust,fixed,4)}),
    total:choose(50,4),nodes:D.v.length-2,operations:D.calls,obligations,
    evaluate:W=>D.eval(robust,occupancy(W)),initial:W=>D.eval(initial,occupancy(W))};
- }catch(e){if(e!==STOP)throw e;return {value:null,staticCount:initial===null?null:D.count(initial,fixed,4),...(anticipatory?{necessaryCount:eligible===null?null:D.count(eligible,fixed,4),upperCount:null}:{robustCount:null}),total:choose(50,4),nodes:D.v.length-2,operations:D.calls,obligations};}
+ }catch(e){if(e!==STOP)throw e;return {value:null,staticCount:initial===null?null:D.count(initial,fixed,4),...(anticipatory?{necessaryCount:eligible===null?null:D.count(eligible,fixed,4),[exactExit?'exitCount':'upperCount']:null}:{robustCount:null}),total:choose(50,4),nodes:D.v.length-2,operations:D.calls,obligations};}
 }
 function reference(q){
  if(q.turn!==1||q.geometry!=='straight'||E.winner(q)!==null||q.balls[1]<28)return false;
@@ -173,4 +218,7 @@ function reference(q){
 }
 function build(B,c,w,options){return buildInternal(B,c,w,options,false);}
 function buildAnticipatory(B,c,w,options){return buildInternal(B,c,w,options,true);}
-module.exports={build,buildAnticipatory,reference,LIMIT,OPS};
+// Exact preimage of the NECESSARY target region S, not exact P2.
+// Unlike the relaxed API, a scoring escape must really reach a goal.
+function buildExactExit(B,c,w,options){return buildInternal(B,c,w,options,'exact-exit');}
+module.exports={build,buildAnticipatory,buildExactExit,reference,LIMIT,OPS};

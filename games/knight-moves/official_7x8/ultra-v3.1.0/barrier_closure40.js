@@ -18,7 +18,7 @@ function solve(input,{expansions=EXPANSIONS,states=STATES}={}){
  integer(expansions,0,EXPANSIONS);integer(states,1,STATES);
  const start=E.state(input.blocks,input.balls,input.turn,input.geometry);
  if(start.turn!==1||start.geometry!=='straight')throw Error('Expected straight black-turn state');
- const map=new Map(),queue=[],deaths=[];
+ const map=new Map(),deaths=[];
  const stats={expanded:0,registered:0,invalidated:0,selected:0,switches:0,skippedDead:0,
               symbolicGroups:0,knightTargets:0,classifications:0,legalReplies:0,safeReplies:0};
  const STOP=Symbol('state budget');
@@ -26,7 +26,7 @@ function solve(input,{expansions=EXPANSIONS,states=STATES}={}){
   const k=E.key(q);if(map.has(k))return map.get(k);
   if(map.size===states)throw STOP;
   const n={q,k,status:'pending',groups:[],parents:new Set()};
-  map.set(k,n);stats.registered++;queue.push(n);return n;
+  map.set(k,n);stats.registered++;return n;
  }
  function kill(n,g){
   if(n.status==='dead')return;
@@ -58,7 +58,7 @@ function solve(input,{expansions=EXPANSIONS,states=STATES}={}){
  function expand(n){
   if(n.status!=='pending')return;
   n.status='active';stats.expanded++;
-  // Enumerate all BLACK moves, even when a losing witness is found early.
+  // Enumerate all BLACK moves unless a losing witness already suffices.
   // Local dead-end detection before registering speculative children.
   for(const b of E.legal(n.q)){
    const z=E.fastApply(n.q,b),options=C.classifyUnchecked(z,stats);
@@ -112,7 +112,7 @@ function solve(input,{expansions=EXPANSIONS,states=STATES}={}){
  const l=terminal(start);if(l!==null)return result(l,[],'implicit');
  try{
   const root=get(start);
-  // Explore only contexts selected by the current policy. Queue order
+  // Explore only contexts selected by the current policy. Traversal order
   // is deterministic; stale pending nodes are skipped by fresh reachability.
   while(true){
    drain();

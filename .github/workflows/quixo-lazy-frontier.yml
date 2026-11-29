@@ -1,0 +1,27 @@
+name: Quixo lazy symbolic frontier laboratory
+on:
+  pull_request:
+    paths: ['Quixo-Ultra/lab/lazy-frontier.js', 'Quixo-Ultra/lab/lazy-frontier-experiment.js', 'Quixo-Ultra/lab/LAZY-FRONTIER-10.md', '.github/workflows/quixo-lazy-frontier.yml']
+  push:
+    branches: [main]
+    paths: ['Quixo-Ultra/lab/lazy-frontier.js', 'Quixo-Ultra/lab/lazy-frontier-experiment.js', 'Quixo-Ultra/lab/LAZY-FRONTIER-10.md', '.github/workflows/quixo-lazy-frontier.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lazy-frontier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - run: node Quixo-Ultra/lab/lazy-frontier-experiment.js dist/quixo-engine-lab-10.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quixo-engine-lab-10
+          path: dist/quixo-engine-lab-10.json
+          if-no-files-found: error

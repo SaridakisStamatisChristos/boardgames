@@ -7,6 +7,8 @@
 #include <stdexcept>
 #include <algorithm>
 #include <unordered_map>
+#include <vector>
+#include <string>
 using U=std::uint64_t;
 constexpr U BOARD=(U(1)<<56)-1,HOME=BOARD^((U(1)<<28)-1);
 U knight[56]{},adjacent[56]{},interior[56][56]{};
@@ -119,16 +121,40 @@ void query(const std::array<int,5>& b,int c,int w){
  if(c<28||c>=56||!(B&bit(c))||w<0||w>=49||(B&bit(w)))throw std::runtime_error("invalid carrier");
  std::array<int,50> free{};int n=0;for(int x=0;x<56;x++)if(!(B&bit(x))&&x!=w)free[n++]=x;
  if(n!=50)throw std::runtime_error("invalid domain");
- cache.clear();U total=0,safe=0,necessary=0,upper=0,two=0; constexpr U REFINE=10000;
+ cache.clear();U total=0,safe=0,necessary=0,upper=0,two=0; constexpr U REFINE=10000;std::vector<U> candidates;
  for(int i=0;i<47;i++)for(int j=i+1;j<48;j++)for(int k=j+1;k<49;k++)for(int l=k+1;l<50;l++){
   U W=bit(w)|bit(free[i])|bit(free[j])|bit(free[k])|bit(free[l]);
-  ++total;if(!barrier(W,B,c))continue;++safe;if(!eligible(W,B,c))continue;++necessary;if(robust(W,B,c,w)){++upper;if(upper<=REFINE&&p2(W,B,c,w))++two;}
+  ++total;if(!barrier(W,B,c))continue;++safe;if(!eligible(W,B,c))continue;++necessary;if(robust(W,B,c,w)){++upper;if(upper<=REFINE)candidates.push_back(W);}
  }
- if(total!=230300||upper>necessary||necessary>safe)throw std::runtime_error("count invariant");
+ if(upper<=REFINE)for(U W:candidates)if(p2(W,B,c,w))++two;
+ if(total!=230300||upper>necessary||necessary>safe||two>upper)throw std::runtime_error("count invariant");
  std::cout<<"{\"total\":"<<total<<",\"staticCount\":"<<safe<<",\"necessaryCount\":"<<necessary<<",\"exitCount\":"<<upper<<",\"twoCount\":";if(upper<=REFINE)std::cout<<two;else std::cout<<"null";std::cout<<"}\n";
 }
-int main(){try{
- init();std::array<int,5>b;int c,w;
+int main(int argc,char**argv){try{
+ init();
+ if(argc==2&&std::string(argv[1])=="--state"){
+  int x,c,w;unsigned h;
+  while(std::cin>>x){
+   U W=0,B=0;
+   for(int i=0;i<5;i++){
+    if(i&&!(std::cin>>x))throw std::runtime_error("truncated White");
+    if(x<0||x>=56||(W&bit(x)))throw std::runtime_error("invalid White");
+    W|=bit(x);
+   }
+   for(int i=0;i<5;i++){
+    if(!(std::cin>>x)||x<0||x>=56||((B|W)&bit(x)))throw std::runtime_error("invalid Black");
+    B|=bit(x);
+   }
+   if(!(std::cin>>w>>c>>h)||w<0||w>=49||c<28||c>=56||!(W&bit(w))||!(B&bit(c))||h>2)throw std::runtime_error("invalid state query");
+   if(cache.size()>100000)cache.clear();
+   bool v=h==0?barrier(W,B,c):h==1?p1(W,B,c,w):p2(W,B,c,w);
+   std::cout<<"{\"value\":"<<(v?1:0)<<"}\n";
+  }
+  if(!std::cin.eof())throw std::runtime_error("invalid input");
+  return 0;
+ }
+ if(argc!=1)throw std::runtime_error("usage: exact_exit_reference40 [--state]");
+ std::array<int,5>b;int c,w;
  while(std::cin>>b[0]){
   for(int i=1;i<5;i++)if(!(std::cin>>b[i]))throw std::runtime_error("truncated formation");
   if(!(std::cin>>c>>w))throw std::runtime_error("truncated carriers");

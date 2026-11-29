@@ -137,9 +137,13 @@ function build(B,c,w,{nodes=LIMIT,ops=OPS}={}){
    const legal=simplify(D.not(D.atom(y)));
    robust=D.and(robust,D.or(D.not(legal),response(next,c)));obligations++;
   }
+  const occupancy=W=>{
+   if(!Array.isArray(W)||W.length!==5||new Set(W).size!==5||!W.includes(w)||W.some(x=>!Number.isInteger(x)||x<0||x>=56||B.includes(x)))throw Error('Invalid White occupancy');
+   return new Set(W);
+  };
   return {value:true,staticCount:D.count(initial,fixed,4),robustCount:D.count(robust,fixed,4),
    total:choose(50,4),nodes:D.v.length-2,operations:D.calls,obligations,
-   evaluate:W=>D.eval(robust,new Set(W)),initial:W=>D.eval(initial,new Set(W))};
+   evaluate:W=>D.eval(robust,occupancy(W)),initial:W=>D.eval(initial,occupancy(W))};
  }catch(e){if(e!==STOP)throw e;return {value:null,staticCount:initial===null?null:D.count(initial,fixed,4),robustCount:null,total:choose(50,4),nodes:D.v.length-2,operations:D.calls,obligations};}
 }
 function reference(q){

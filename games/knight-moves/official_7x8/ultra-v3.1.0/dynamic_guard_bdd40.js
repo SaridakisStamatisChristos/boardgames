@@ -107,14 +107,15 @@ function buildInternal(B,c,w,{nodes=LIMIT,ops=OPS}={},anticipatory=false){
   return adj[b.indexOf(c)][b.indexOf(t)];
  };
  const guarded=(b,c,safe)=>{
-  if(!anticipatory||!safe)return safe;
+  if(!anticipatory||anticipatory==='compatible'||!safe)return safe;
   for(const m of T.threats(b,c))safe=D.and(safe,D.atom(m.to));
   return safe;
  };
  // Exact scoring exit in the current occupancy. Root necessary targets
  // may be assumed true because every use is under initial eligibility.
+ const compatible=anticipatory==='compatible';
  const exactExit=anticipatory==='exact-exit';
- const mustWhite=exactExit?new Set([w,...T.threats(B,c).map(m=>m.to)]):new Set();
+ const mustWhite=exactExit?new Set([w,...T.threats(B,c).map(m=>m.to)]):new Set([w]);
  const goalMemo=new Map();
  const score=(b,c)=>{
   const key=b.join(',')+':'+c;
@@ -158,7 +159,7 @@ function buildInternal(B,c,w,{nodes=LIMIT,ops=OPS}={},anticipatory=false){
  };
  const response=(b,c)=>{
   if(c<28||b.includes(w))return 0;
-  const base=barrier(b,c);if(!base)return 0;
+  const base=barrier(b,c);if(!base&&!compatible)return 0;
   const safe=guarded(b,c,base);
   let pass=0;
   for(let y=0;y<56;y++)if(!b.includes(y)&&y!==w){
@@ -168,7 +169,8 @@ function buildInternal(B,c,w,{nodes=LIMIT,ops=OPS}={},anticipatory=false){
   // implies both a legal pass and an occupied White goal square.
   // We intentionally do not require that the pass reaches that square.
   let passTarget=safe;
-  if(anticipatory){
+  if(compatible){passTarget=D.or(safe,score(b,c));}
+  else if(anticipatory){
    let goal=0;for(let x=49;x<56;x++)if(!b.includes(x))goal=D.or(goal,D.atom(x));
    passTarget=D.or(safe,D.and(base,exactExit?score(b,c):goal));
   }
@@ -184,27 +186,53 @@ function buildInternal(B,c,w,{nodes=LIMIT,ops=OPS}={},anticipatory=false){
   return out;
  };
  let initial=null,eligible=null,robust=null,obligations=0;
+ const families=[];
+ const occupancy=W=>{
+  if(!Array.isArray(W)||W.length!==5||new Set(W).size!==5||!W.includes(w)||W.some(x=>!Number.isInteger(x)||x<0||x>=56||B.includes(x)))throw Error('Invalid White occupancy');
+  return new Set(W);
+ };
+ function obligation(move,legal,responseFormula){
+  const condition=D.or(D.not(legal),responseFormula),next=D.and(robust,condition);
+  if(compatible){
+   const before=D.count(robust,fixed,4),after=D.count(next,fixed,4);
+   families.push({move,condition,refuted:before-after});
+  }
+  robust=next;obligations++;
+ }
+ function familyResult(complete){
+  const baseCount=initial===null?null:D.count(initial,fixed,4);
+  const remaining=robust===null?null:D.count(robust,fixed,4);
+  return {value:complete?true:null,total:choose(50,4),staticCount:baseCount,
+   robustCount:complete?remaining:null,prefixCount:remaining,
+   refutedCount:remaining===null?null:baseCount-remaining,
+   nodes:D.v.length-2,operations:D.calls,obligations,
+   families:families.map(({move,refuted})=>({move,refuted})),
+   classify:W=>{
+    const occ=occupancy(W);
+    if(initial===null)return {value:null,black:null};
+    if(!D.eval(initial,occ))return {value:false,black:null};
+    for(const f of families)if(!D.eval(f.condition,occ))return {value:false,black:{...f.move}};
+    return {value:complete?true:null,black:null};
+   }};
+ }
  try{
   const base=barrier(B,c);
   initial=simplify(base);eligible=simplify(guarded(B,c,base));robust=eligible;
   for(const t of B)if(t!==c&&t>=28&&robust!==0){
    const legal=simplify(reachable(B,c,t));
    if(legal===0)continue;
-   robust=D.and(robust,D.or(D.not(legal),response(B,t)));obligations++;
+   obligation({kind:'pass',from:c,to:t},legal,response(B,t));
   }
   for(const x of B)if(x!==c)for(const y of KN[x])if(y!==w&&!B.includes(y)&&robust!==0){
    const next=B.map(z=>z===x?y:z).sort((a,b)=>a-b);
    const legal=simplify(D.not(D.atom(y)));
-   robust=D.and(robust,D.or(D.not(legal),response(next,c)));obligations++;
+   obligation({kind:'block',from:x,to:y},legal,response(next,c));
   }
-  const occupancy=W=>{
-   if(!Array.isArray(W)||W.length!==5||new Set(W).size!==5||!W.includes(w)||W.some(x=>!Number.isInteger(x)||x<0||x>=56||B.includes(x)))throw Error('Invalid White occupancy');
-   return new Set(W);
-  };
+  if(compatible)return familyResult(true);
   return {value:true,staticCount:D.count(initial,fixed,4),...(anticipatory?{necessaryCount:D.count(eligible,fixed,4),[exactExit?'exitCount':'upperCount']:D.count(robust,fixed,4)}:{robustCount:D.count(robust,fixed,4)}),
    total:choose(50,4),nodes:D.v.length-2,operations:D.calls,obligations,
    evaluate:W=>D.eval(robust,occupancy(W)),initial:W=>D.eval(initial,occupancy(W))};
- }catch(e){if(e!==STOP)throw e;return {value:null,staticCount:initial===null?null:D.count(initial,fixed,4),...(anticipatory?{necessaryCount:eligible===null?null:D.count(eligible,fixed,4),[exactExit?'exitCount':'upperCount']:null}:{robustCount:null}),total:choose(50,4),nodes:D.v.length-2,operations:D.calls,obligations};}
+ }catch(e){if(e!==STOP)throw e;if(compatible)return familyResult(false);return {value:null,staticCount:initial===null?null:D.count(initial,fixed,4),...(anticipatory?{necessaryCount:eligible===null?null:D.count(eligible,fixed,4),[exactExit?'exitCount':'upperCount']:null}:{robustCount:null}),total:choose(50,4),nodes:D.v.length-2,operations:D.calls,obligations};}
 }
 function reference(q){
  if(q.turn!==1||q.geometry!=='straight'||E.winner(q)!==null||q.balls[1]<28)return false;
@@ -221,4 +249,6 @@ function buildAnticipatory(B,c,w,options){return buildInternal(B,c,w,options,tru
 // Exact preimage of the NECESSARY target region S, not exact P2.
 // Unlike the relaxed API, a scoring escape must really reach a goal.
 function buildExactExit(B,c,w,options){return buildInternal(B,c,w,options,'exact-exit');}
-module.exports={build,buildAnticipatory,buildExactExit,reference,LIMIT,OPS};
+// Exact compatible P1 on completed slices; sound negative prefix at cutoff.
+function buildCompatible(B,c,w,options){return buildInternal(B,c,w,options,'compatible');}
+module.exports={buildCompatible,build,buildAnticipatory,buildExactExit,reference,LIMIT,OPS};

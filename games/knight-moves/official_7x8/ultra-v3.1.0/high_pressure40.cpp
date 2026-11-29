@@ -1,10 +1,45 @@
 // Exact bounded restricted barrier preservation in four-threat formation families.
-// Reuse merged complete formation census, without modifying its public program.
-#define main anticipatory_census_original_main
-#include "anticipatory_census40.cpp"
-#undef main
+// Enumerate independently of the merged formation census, using the
+// already proved adjacent-component criterion for static guardability.
+#include <array>
+#include <bit>
+#include <cstdint>
+#include <iostream>
+#include <stdexcept>
+#include <string>
 #include <unordered_map>
-constexpr unsigned ROUNDS=5,VISITS=250000;
+#include <algorithm>
+using U=std::uint64_t;
+using A=std::array<int,5>;
+constexpr U BOARD=(U(1)<<56)-1,LOW=(U(1)<<28)-1,HOME=BOARD^LOW;
+constexpr unsigned ROUNDS=5,VISITS=250000,DEEP_VISITS=10000;
+U kn[56]{},adj[56]{};
+U bit(int x){return U(1)<<x;}
+int pop(U& m){int x=std::countr_zero(m);m&=m-1;return x;}
+void init(){
+ for(int a=0;a<56;a++)for(int b=0;b<56;b++){
+  int dx=std::abs(a%7-b%7),dy=std::abs(a/7-b/7);
+  if(dx*dy==2)kn[a]|=bit(b);
+  if(dx+dy==1)adj[a]|=bit(b);
+ }
+}
+U bad(U B){
+ U seen=B&LOW,pending=seen;
+ while(pending){U fresh=adj[pop(pending)]&B&~seen;seen|=fresh;pending|=fresh;}
+ return seen&HOME;
+}
+template<class T> void print(const T& a){std::cout<<'[';bool first=true;for(auto x:a){if(!first)std::cout<<',';first=false;std::cout<<x;}std::cout<<']';}
+std::array<U,56> mandatoryAll(U B){
+ std::array<U,56> out{};U sources=B;
+ while(sources){
+  int x=pop(sources);U targets=kn[x]&~B;
+  while(targets){
+   int y=pop(targets);U crossings=bad((B^bit(x))|bit(y))&B&~bit(x);
+   while(crossings)out[pop(crossings)]|=bit(y);
+  }
+ }
+ return out;
+}
 constexpr U GOAL=BOARD^((U(1)<<49)-1);
 U lineInterior[56][56]{};
 bool aligned[56][56]{};
@@ -40,7 +75,7 @@ struct Hash{std::size_t operator()(const Key& k)const{
  U h=k.W*0x9e3779b97f4a7c15ULL;h^=k.B*0xbf58476d1ce4e5b9ULL;h^=U(k.ctx)*0x94d049bb133111ebULL;return h^(h>>31);
 }};
 struct Solver{
- unsigned visits=0,hits=0;
+ unsigned visits=0,hits=0,limit=VISITS;
  std::unordered_map<Key,bool,Hash> memo;
  std::unordered_map<U,U> masks;
  U mask(U B,int c){
@@ -49,7 +84,7 @@ struct Solver{
   return masks.emplace(k,required(B,c)).first->second;
  }
  int visit(const Q& q,unsigned h){
-  if(visits==VISITS)return -1;
+  if(visits==limit)return -1;
   ++visits;
   if(!barrier(q))return 0;
   if(q.w>=49||h==0)return 1;
@@ -70,7 +105,7 @@ struct Solver{
      int t=pop(targets);Q y=z;y.W=(z.W^bit(x))|bit(t);int v=visit(y,h-1);
      if(v==1)return 1;
      if(v<0)u=true;
-     if(visits==VISITS)return -1;
+     if(visits==limit)return -1;
     }
    }
    return u?-1:0;
@@ -84,7 +119,7 @@ struct Solver{
     int t=pop(targets);Q z=q;z.B=(q.B^bit(x))|bit(t);int v=reply(z);
     if(v==0){memo.emplace(k,false);return 0;}
     if(v<0)unknown=true;
-    if(visits==VISITS)return -1;
+    if(visits==limit)return -1;
    }
   }
   if(unknown)return -1;
@@ -121,10 +156,12 @@ int main(int argc,char**argv){try{
  U formations=0,carriers=0,groups=0,layouts=0,staticLayouts=0,contexts=0;
  std::array<U,6> yes{},no{},unknown{},visits{};A a{};
  for(a[0]=0;a[0]<52;a[0]++)for(a[1]=a[0]+1;a[1]<53;a[1]++)for(a[2]=a[1]+1;a[2]<54;a[2]++)for(a[3]=a[2]+1;a[3]<55;a[3]++)for(a[4]=a[3]+1;a[4]<56;a[4]++){
-  auto r=analyze(a);formations++;U B=0;for(int x:a)B|=bit(x);
-  for(int i=0;i<5;i++)if(a[i]>=28){
-   carriers++;if(!r.staticCount[i]||std::popcount(r.mandatory[i])!=4)continue;
-   int c=a[i];U mandatory=r.mandatory[i];groups++;
+  formations++;U B=0;for(int x:a)B|=bit(x);
+  carriers+=std::popcount(B&HOME);U good=B&HOME&~bad(B);if(!good)continue;
+  const auto targets=mandatoryAll(B);
+  while(good){
+   int c=pop(good);U mandatory=targets[c];if(std::popcount(mandatory)!=4)continue;
+   groups++;
    U free=BOARD&~(B|mandatory);U gl=0,gs=0,gc=0;
    std::array<U,6> gy{},gn{},gu{};
    while(free){
@@ -135,7 +172,7 @@ int main(int argc,char**argv){try{
      q.w=pop(wc);contexts++;gc++;yes[0]++;gy[0]++;
      Solver solver;unsigned h=1;int v=1;
      for(;h<=ROUNDS;h++){
-      solver.visits=0;solver.hits=0;v=solver.visit(q,h);visits[h]+=solver.visits;
+      solver.visits=0;solver.hits=0;solver.limit=h<=2?VISITS:DEEP_VISITS;v=solver.visit(q,h);visits[h]+=solver.visits;
       if(v==1){yes[h]++;gy[h]++;continue;}
       if(v==0){no[h]++;gn[h]++;}else{unknown[h]++;gu[h]++;}
       break;
@@ -144,13 +181,13 @@ int main(int argc,char**argv){try{
      std::cout<<",\"lastTrue\":"<<(h-1)<<",\"next\":"<<v<<"}\n";
     }
    }
-   if(gs!=r.necessaryCount[i])throw std::runtime_error("necessary layout count mismatch");
+   if(gs!=47||gl!=47)throw std::runtime_error("four-threat layout count mismatch");
    std::cout<<"{\"B\":";squares(B);std::cout<<",\"carrier\":"<<c<<",\"mandatory\":";squares(mandatory);
    std::cout<<",\"layouts\":"<<gl<<",\"staticLayouts\":"<<gs<<",\"contexts\":"<<gc<<",\"yes\":";print(gy);
    std::cout<<",\"no\":";print(gn);std::cout<<",\"unknown\":";print(gu);std::cout<<"}\n";
   }
  }
- if(formations!=3819816||carriers!=9549540||groups!=44)throw std::runtime_error("formation census mismatch");
+ if(formations!=3819816||carriers!=9549540||groups!=44||layouts!=2068||staticLayouts!=2068||contexts!=10032||yes[1]!=10032||yes[2]!=8432||no[2]!=1600||unknown[1]||unknown[2])throw std::runtime_error("formation census mismatch");
  std::cout<<"{\"formations\":"<<formations<<",\"homeCarriers\":"<<carriers<<",\"groups\":"<<groups<<",\"layouts\":"<<layouts<<",\"staticLayouts\":"<<staticLayouts<<",\"contexts\":"<<contexts<<",\"yes\":";print(yes);std::cout<<",\"firstFalse\":";print(no);std::cout<<",\"firstUnknown\":";print(unknown);std::cout<<",\"visits\":";print(visits);std::cout<<"}\n";
  }catch(const std::exception&e){std::cerr<<e.what()<<'\n';return 2;}
  return 0;

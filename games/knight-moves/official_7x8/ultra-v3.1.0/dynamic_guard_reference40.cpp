@@ -1,0 +1,78 @@
+// Independent explicit occupancy oracle for fixed-formation symbolic queries.
+// No BDD, cut formula, substitution or symbolic count is used.
+#include <array>
+#include <bit>
+#include <cstdint>
+#include <iostream>
+#include <stdexcept>
+#include <algorithm>
+using U=std::uint64_t;
+constexpr U BOARD=(U(1)<<56)-1,HOME=BOARD^((U(1)<<28)-1);
+U knight[56]{},interior[56][56]{};
+bool aligned[56][56]{};
+U bit(int x){return U(1)<<x;}
+int pop(U& m){int x=std::countr_zero(m);m&=m-1;return x;}
+void init(){
+ for(int a=0;a<56;a++)for(int b=0;b<56;b++){
+  int dx=std::abs(a%7-b%7),dy=std::abs(a/7-b/7);
+  if(dx*dy==2)knight[a]|=bit(b);
+  if(a==b||(dx&&dy))continue;
+  aligned[a][b]=true;int step=dx?1:7;
+  for(int x=std::min(a,b)+step;x<std::max(a,b);x+=step)interior[a][b]|=bit(x);
+ }
+}
+U reachable(U own,U opp,int c){
+ U seen=bit(c),pending=seen;
+ while(pending){
+  int a=pop(pending);U rest=own&~seen;
+  while(rest){int b=pop(rest);if(aligned[a][b]&&!(interior[a][b]&opp)){seen|=bit(b);pending|=bit(b);}}
+ }
+ return seen;
+}
+bool barrier(U W,U B,int c){return c>=28&&!(reachable(B,W,c)&~HOME);}
+bool reply(U W,U B,int c,int w){
+ // Passes do not change the occupancy, and any legal pass starts with
+ // a direct legal segment. A White goal outside the barrier is excluded.
+ if(barrier(W,B,c)&&(reachable(W,B,w)&~bit(w)))return true;
+ U sources=W&~bit(w),empty=BOARD&~(W|B);
+ while(sources){
+  int x=pop(sources);U targets=knight[x]&empty;
+  while(targets){int y=pop(targets);if(barrier((W^bit(x))|bit(y),B,c))return true;}
+ }
+ return false;
+}
+bool robust(U W,U B,int c,int w){
+ U reach=reachable(B,W,c);
+ if(reach&~HOME)return false;
+ U pass=reach&~bit(c);
+ while(pass){int t=pop(pass);if(!reply(W,B,t,w))return false;}
+ U sources=B&~bit(c),empty=BOARD&~(W|B);
+ while(sources){
+  int x=pop(sources);U targets=knight[x]&empty;
+  while(targets){int y=pop(targets);if(!reply(W,(B^bit(x))|bit(y),c,w))return false;}
+ }
+ return true;
+}
+void query(const std::array<int,5>& b,int c,int w){
+ U B=0;for(int x:b){if(x<0||x>=56||(B&bit(x)))throw std::runtime_error("invalid formation");B|=bit(x);}
+ if(c<28||c>=56||!(B&bit(c))||w<0||w>=49||(B&bit(w)))throw std::runtime_error("invalid carrier");
+ std::array<int,50> free{};int n=0;for(int x=0;x<56;x++)if(!(B&bit(x))&&x!=w)free[n++]=x;
+ if(n!=50)throw std::runtime_error("invalid domain");
+ U total=0,safe=0,dynamic=0;
+ for(int i=0;i<47;i++)for(int j=i+1;j<48;j++)for(int k=j+1;k<49;k++)for(int l=k+1;l<50;l++){
+  U W=bit(w)|bit(free[i])|bit(free[j])|bit(free[k])|bit(free[l]);
+  ++total;if(!barrier(W,B,c))continue;++safe;if(robust(W,B,c,w))++dynamic;
+ }
+ if(total!=230300||dynamic>safe)throw std::runtime_error("count invariant");
+ std::cout<<"{\"total\":"<<total<<",\"staticCount\":"<<safe<<",\"robustCount\":"<<dynamic<<"}\n";
+}
+int main(){try{
+ init();std::array<int,5>b;int c,w;
+ while(std::cin>>b[0]){
+  for(int i=1;i<5;i++)if(!(std::cin>>b[i]))throw std::runtime_error("truncated formation");
+  if(!(std::cin>>c>>w))throw std::runtime_error("truncated carriers");
+  query(b,c,w);
+ }
+ if(!std::cin.eof())throw std::runtime_error("invalid input");
+ }catch(const std::exception&e){std::cerr<<e.what()<<'\n';return 2;}
+}

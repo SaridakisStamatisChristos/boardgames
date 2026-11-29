@@ -4,8 +4,8 @@
 const E=require('./engine'),C=require('./barrier_cut40');
 const LIMIT=250000,MAX_ROUNDS=4,MAX_LEMMAS=4000;
 const compact=m=>({kind:m.kind,from:m.from,to:m.to});
-function create(terminal,{visits=LIMIT,rounds=2,lemmas=MAX_LEMMAS}={}){
- if(typeof terminal!=='function'||!Number.isInteger(visits)||visits<1||visits>LIMIT||
+function create(terminal,{visits=LIMIT,rounds=2,lemmas=MAX_LEMMAS,pressureOrder=false}={}){
+ if(typeof terminal!=='function'||typeof pressureOrder!=='boolean'||!Number.isInteger(visits)||visits<1||visits>LIMIT||
  !Number.isInteger(rounds)||rounds<1||rounds>MAX_ROUNDS||!Number.isInteger(lemmas)||lemmas<1||lemmas>MAX_LEMMAS)throw Error('Invalid lemma budget');
  const dead=new Map(),positive=new Set();
  const stats={visits:0,probes:0,hits:0,proved:0,cutoffs:0};
@@ -20,11 +20,16 @@ function create(terminal,{visits=LIMIT,rounds=2,lemmas=MAX_LEMMAS}={}){
   const hk=h+'|'+k;
   if(positive.has(hk)){stats.hits++;return true;}
   let unknown=false;
-  for(const b of E.legal(q)){
-   const z=E.fastApply(q,b);
-   // Exact classification: includes all White scoring escapes,
-   // even when the carrier barrier would be abandoned.
-   const options=C.classifyUnchecked(z);
+  function* groups(){
+   for(const b of E.legal(q)){
+    const z=E.fastApply(q,b),options=C.classifyUnchecked(z);
+    yield {b,z,options};
+    if(!options.length)return;
+   }
+  }
+  // Sorting changes only obligation order, not the quantified predicate.
+  const ordered=pressureOrder?[...groups()].sort((a,b)=>a.options.length-b.options.length):groups();
+  for(const {b,z,options} of ordered){
    let found=false,u=false;
    for(const a of options){
     const y=E.fastApply(z,a),v=visit(y,h-1);

@@ -3,7 +3,7 @@
 // with fixed Black formation/carrier and fixed White carrier.
 // A pass is permitted as waiting only if the resulting barrier holds.
 // White goals outside the barrier are deliberately not counted.
-const E=require('./engine');
+const E=require('./engine'),T=require('./anticipatory_threat40');
 const LIMIT=300000, OPS=5000000, STOP=Symbol('BDD budget');
 const row=x=>Math.floor(x/7),col=x=>x%7;
 const KN=Array.from({length:56},(_,x)=>Array.from({length:56},(_,y)=>y).filter(y=>Math.abs(row(x)-row(y))*Math.abs(col(x)-col(y))===2));
@@ -71,7 +71,7 @@ class BDD{
   };return visit(a,0,k);
  }
 }
-function build(B,c,w,{nodes=LIMIT,ops=OPS}={}){
+function buildInternal(B,c,w,{nodes=LIMIT,ops=OPS}={},anticipatory=false){
  if(!Array.isArray(B)||B.length!==5||new Set(B).size!==5||B.some(x=>!Number.isInteger(x)||x<0||x>=56)||!B.includes(c)||c<28||!Number.isInteger(w)||w<0||w>=49||B.includes(w))throw Error('Invalid fixed formation');
  if(!Number.isInteger(nodes)||nodes<1||nodes>LIMIT||!Number.isInteger(ops)||ops<1||ops>OPS)throw Error('Invalid BDD budget');
  B=B.slice().sort((a,b)=>a-b);
@@ -106,14 +106,28 @@ function build(B,c,w,{nodes=LIMIT,ops=OPS}={}){
   for(let k=0;k<5;k++)for(let i=0;i<5;i++)for(let j=0;j<5;j++)adj[i][j]=D.or(adj[i][j],D.and(adj[i][k],adj[k][j]));
   return adj[b.indexOf(c)][b.indexOf(t)];
  };
+ const guarded=(b,c,safe)=>{
+  if(!anticipatory||!safe)return safe;
+  for(const m of T.threats(b,c))safe=D.and(safe,D.atom(m.to));
+  return safe;
+ };
  const response=(b,c)=>{
   if(c<28||b.includes(w))return 0;
-  const safe=barrier(b,c);if(!safe)return 0;
+  const base=barrier(b,c);if(!base)return 0;
+  const safe=guarded(b,c,base);
   let pass=0;
   for(let y=0;y<56;y++)if(!b.includes(y)&&y!==w){
    const p=line(w,y);if(p!==null&&!p.some(x=>b.includes(x)))pass=D.or(pass,D.atom(y));
   }
-  let out=simplify(D.and(safe,pass));
+  // Necessary relaxation for a terminal White goal: actual scoring
+  // implies both a legal pass and an occupied White goal square.
+  // We intentionally do not require that the pass reaches that square.
+  let passTarget=safe;
+  if(anticipatory){
+   let goal=0;for(let x=49;x<56;x++)if(!b.includes(x))goal=D.or(goal,D.atom(x));
+   passTarget=D.or(safe,D.and(base,goal));
+  }
+  let out=simplify(D.and(passTarget,pass));
   for(let x=0;x<56&&out!==1;x++)if(x!==w&&!b.includes(x)&&!fixed.has(x)){
    for(const y of KN[x])if(y!==w&&!b.includes(y)){
     let after=D.restrict(D.restrict(safe,x,false),y,true);
@@ -124,9 +138,10 @@ function build(B,c,w,{nodes=LIMIT,ops=OPS}={}){
   }
   return out;
  };
- let initial=null,robust=null,obligations=0;
+ let initial=null,eligible=null,robust=null,obligations=0;
  try{
-  initial=simplify(barrier(B,c));robust=initial;
+  const base=barrier(B,c);
+  initial=simplify(base);eligible=simplify(guarded(B,c,base));robust=eligible;
   for(const t of B)if(t!==c&&t>=28&&robust!==0){
    const legal=simplify(reachable(B,c,t));
    if(legal===0)continue;
@@ -141,10 +156,10 @@ function build(B,c,w,{nodes=LIMIT,ops=OPS}={}){
    if(!Array.isArray(W)||W.length!==5||new Set(W).size!==5||!W.includes(w)||W.some(x=>!Number.isInteger(x)||x<0||x>=56||B.includes(x)))throw Error('Invalid White occupancy');
    return new Set(W);
   };
-  return {value:true,staticCount:D.count(initial,fixed,4),robustCount:D.count(robust,fixed,4),
+  return {value:true,staticCount:D.count(initial,fixed,4),...(anticipatory?{necessaryCount:D.count(eligible,fixed,4),upperCount:D.count(robust,fixed,4)}:{robustCount:D.count(robust,fixed,4)}),
    total:choose(50,4),nodes:D.v.length-2,operations:D.calls,obligations,
    evaluate:W=>D.eval(robust,occupancy(W)),initial:W=>D.eval(initial,occupancy(W))};
- }catch(e){if(e!==STOP)throw e;return {value:null,staticCount:initial===null?null:D.count(initial,fixed,4),robustCount:null,total:choose(50,4),nodes:D.v.length-2,operations:D.calls,obligations};}
+ }catch(e){if(e!==STOP)throw e;return {value:null,staticCount:initial===null?null:D.count(initial,fixed,4),...(anticipatory?{necessaryCount:eligible===null?null:D.count(eligible,fixed,4),upperCount:null}:{robustCount:null}),total:choose(50,4),nodes:D.v.length-2,operations:D.calls,obligations};}
 }
 function reference(q){
  if(q.turn!==1||q.geometry!=='straight'||E.winner(q)!==null||q.balls[1]<28)return false;
@@ -156,4 +171,6 @@ function reference(q){
  }
  return true;
 }
-module.exports={build,reference,LIMIT,OPS};
+function build(B,c,w,options){return buildInternal(B,c,w,options,false);}
+function buildAnticipatory(B,c,w,options){return buildInternal(B,c,w,options,true);}
+module.exports={build,buildAnticipatory,reference,LIMIT,OPS};

@@ -13,6 +13,9 @@ test('partial symbolic prefix retains sound negatives, never calls surviving lay
  A.deepEqual(p.classify([3,16,22,23,24]),{value:null,black:null});
  const W=[1,2,3,4,5],r=p.classify(W);
  A.equal(r.value,false);A.ok(r.black);
+ const record=p.families.find(f=>f.move.kind===r.black.kind&&f.move.from===r.black.from&&f.move.to===r.black.to);
+ record.move.to=0;
+ A.deepEqual(p.classify(W),r);
  const q=E.state([W,B],[3,30],1,'straight'),z=E.apply(q,r.black);
  A.ok(E.legal(z).every(a=>{const y=E.apply(z,a);return E.winner(y)!==0&&!L.region(y,'barrier');}));
 });

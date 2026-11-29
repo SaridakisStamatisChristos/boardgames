@@ -1,0 +1,27 @@
+name: Quixo cycle escape laboratory
+on:
+  pull_request:
+    paths: ['Quixo-Ultra/lab/cycle.js', 'Quixo-Ultra/lab/cycle-experiment.js', 'Quixo-Ultra/lab/CYCLE-04.md', '.github/workflows/quixo-cycle-lab.yml']
+  push:
+    branches: [main]
+    paths: ['Quixo-Ultra/lab/cycle.js', 'Quixo-Ultra/lab/cycle-experiment.js', 'Quixo-Ultra/lab/CYCLE-04.md', '.github/workflows/quixo-cycle-lab.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cycle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - run: node Quixo-Ultra/lab/cycle-experiment.js dist/quixo-engine-lab-04.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quixo-engine-lab-04
+          path: dist/quixo-engine-lab-04.json
+          if-no-files-found: error

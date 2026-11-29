@@ -45,7 +45,9 @@ jobs:
         run: |
           g++ -std=c++20 -O1 -g -Wall -Wextra -Wpedantic -Werror -fsanitize=address,undefined -fno-sanitize-recover=all -fno-omit-frame-pointer -no-pie formation_census40.cpp -o "$RUNNER_TEMP/formation-san"
           printf '1 14 24 28 31\n21 28 40 41 50\n28 29 30 31 32\n' | "$RUNNER_TEMP/formation-san" --query
-          if printf '0 1 2 3 3\n' | "$RUNNER_TEMP/formation-san" --query; then exit 1; fi
+          rc=0
+          printf '0 1 2 3 3\n' | "$RUNNER_TEMP/formation-san" --query || rc=$?
+          test "$rc" -eq 2
       - name: Preserve census evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

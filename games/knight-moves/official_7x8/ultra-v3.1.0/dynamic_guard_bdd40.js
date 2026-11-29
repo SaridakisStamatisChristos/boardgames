@@ -1,0 +1,159 @@
+'use strict';
+// Exact one-round restricted guard preservation for ALL White occupancies
+// with fixed Black formation/carrier and fixed White carrier.
+// A pass is permitted as waiting only if the resulting barrier holds.
+// White goals outside the barrier are deliberately not counted.
+const E=require('./engine');
+const LIMIT=300000, OPS=5000000, STOP=Symbol('BDD budget');
+const row=x=>Math.floor(x/7),col=x=>x%7;
+const KN=Array.from({length:56},(_,x)=>Array.from({length:56},(_,y)=>y).filter(y=>Math.abs(row(x)-row(y))*Math.abs(col(x)-col(y))===2));
+function line(a,b){
+ if(a===b||row(a)!==row(b)&&col(a)!==col(b))return null;
+ const s=row(a)===row(b)?1:7,out=[];
+ for(let x=Math.min(a,b)+s;x<Math.max(a,b);x+=s)out.push(x);
+ return out;
+}
+function choose(n,k){if(k<0||k>n)return 0;let v=1;for(let i=1;i<=k;i++)v=v*(n-i+1)/i;return v;}
+class BDD{
+ constructor(limit=LIMIT,ops=OPS){
+  this.limit=limit;this.ops=ops;this.calls=0;
+  this.v=[56,56];this.lo=[0,1];this.hi=[0,1];this.unique=new Map();this.memo=new Map();this.rmemo=new Map();this.nmemo=new Map([[0,1],[1,0]]);
+ }
+ tick(){if(this.calls>=this.ops)throw STOP;this.calls++;}
+ mk(v,l,h){
+  if(l===h)return l;
+  const k=v+':'+l+':'+h;
+  if(this.unique.has(k))return this.unique.get(k);
+  if(this.v.length-2>=this.limit)throw STOP;
+  const i=this.v.length;this.unique.set(k,i);this.v.push(v);this.lo.push(l);this.hi.push(h);return i;
+ }
+ atom(v){return this.mk(v,0,1);}
+ not(a){
+  if(this.nmemo.has(a))return this.nmemo.get(a);
+  this.tick();const z=this.mk(this.v[a],this.not(this.lo[a]),this.not(this.hi[a]));this.nmemo.set(a,z);this.nmemo.set(z,a);return z;
+ }
+ op(and,a,b){
+  this.tick();if(a===b)return a;
+  if(a>b)[a,b]=[b,a];
+  if(a===0)return and?0:b;
+  if(a===1)return and?b:1;
+  const k=(and?'a':'o')+a+':'+b;
+  if(this.memo.has(k))return this.memo.get(k);
+  const v=Math.min(this.v[a],this.v[b]);
+  const l=this.op(and,this.v[a]===v?this.lo[a]:a,this.v[b]===v?this.lo[b]:b);
+  const h=this.op(and,this.v[a]===v?this.hi[a]:a,this.v[b]===v?this.hi[b]:b);
+  const z=this.mk(v,l,h);this.memo.set(k,z);return z;
+ }
+ and(a,b){return this.op(true,a,b);}
+ or(a,b){return this.op(false,a,b);}
+ restrict(a,x,value){
+  this.tick();if(this.v[a]>x)return a;
+  if(this.v[a]===x)return value?this.hi[a]:this.lo[a];
+  const k=a+':'+x+':'+Number(value);
+  if(this.rmemo.has(k))return this.rmemo.get(k);
+  const z=this.mk(this.v[a],this.restrict(this.lo[a],x,value),this.restrict(this.hi[a],x,value));this.rmemo.set(k,z);return z;
+ }
+ eval(a,W){while(a>1)a=W.has(this.v[a])?this.hi[a]:this.lo[a];return !!a;}
+ count(a,fixed,k){
+  const prefix=[0];for(let x=0;x<56;x++)prefix.push(prefix.at(-1)+Number(!fixed.has(x)));
+  const memo=new Map();
+  const visit=(a,x,k)=>{
+   if(k<0||k>prefix[56]-prefix[x]||a===0)return 0;
+   if(a===1)return choose(prefix[56]-prefix[x],k);
+   const id=a+':'+x+':'+k;if(memo.has(id))return memo.get(id);
+   const v=this.v[a],skip=prefix[v]-prefix[x];let n=0;
+   for(let j=0;j<=Math.min(k,skip);j++){
+    const c=choose(skip,j);
+    if(fixed.has(v))n+=c*visit(fixed.get(v)?this.hi[a]:this.lo[a],v+1,k-j);
+    else n+=c*(visit(this.lo[a],v+1,k-j)+visit(this.hi[a],v+1,k-j-1));
+   }
+   memo.set(id,n);return n;
+  };return visit(a,0,k);
+ }
+}
+function build(B,c,w,{nodes=LIMIT,ops=OPS}={}){
+ if(!Array.isArray(B)||B.length!==5||new Set(B).size!==5||B.some(x=>!Number.isInteger(x)||x<0||x>=56)||!B.includes(c)||c<28||!Number.isInteger(w)||w<0||w>=49||B.includes(w))throw Error('Invalid fixed formation');
+ if(!Number.isInteger(nodes)||nodes<1||nodes>LIMIT||!Number.isInteger(ops)||ops<1||ops>OPS)throw Error('Invalid BDD budget');
+ B=B.slice().sort((a,b)=>a-b);
+ const D=new BDD(nodes,ops),fixed=new Map(B.map(x=>[x,false]));fixed.set(w,true);
+ const simplify=a=>{for(const [x,v] of fixed)a=D.restrict(a,x,v);return a;};
+ const barrier=(b,c)=>{
+  if(c<28)return 0;
+  const edges=[];
+  for(let i=0;i<5;i++)for(let j=i+1;j<5;j++){
+   const p=line(b[i],b[j]);if(p===null)continue;
+   let blocked=0;for(const x of p)if(!b.includes(x))blocked=D.or(blocked,D.atom(x));
+   edges.push([i,j,blocked]);
+  }
+  const home=b.reduce((s,x,i)=>s|(x>=28?1<<i:0),0),root=1<<b.indexOf(c);
+  let result=0;
+  // Some set of home-half vertices containing c has all outgoing
+  // edges blocked iff c cannot reach the opposite half.
+  for(let s=1;s<32;s++)if((s&root)&&!(s&~home)){
+   let cut=1;for(const [i,j,blocked] of edges)if(Boolean(s&(1<<i))!==Boolean(s&(1<<j)))cut=D.and(cut,blocked);
+   result=D.or(result,cut);
+  }
+  return result;
+ };
+ const reachable=(b,c,t)=>{
+  if(c===t)return 1;
+  const adj=Array.from({length:5},(_,i)=>Array.from({length:5},(_,j)=>Number(i===j)));
+  for(let i=0;i<5;i++)for(let j=i+1;j<5;j++){
+   const p=line(b[i],b[j]);if(p===null)continue;
+   let open=1;for(const x of p)if(!b.includes(x))open=D.and(open,D.not(D.atom(x)));
+   adj[i][j]=adj[j][i]=open;
+  }
+  for(let k=0;k<5;k++)for(let i=0;i<5;i++)for(let j=0;j<5;j++)adj[i][j]=D.or(adj[i][j],D.and(adj[i][k],adj[k][j]));
+  return adj[b.indexOf(c)][b.indexOf(t)];
+ };
+ const response=(b,c)=>{
+  if(c<28||b.includes(w))return 0;
+  const safe=barrier(b,c);if(!safe)return 0;
+  let pass=0;
+  for(let y=0;y<56;y++)if(!b.includes(y)&&y!==w){
+   const p=line(w,y);if(p!==null&&!p.some(x=>b.includes(x)))pass=D.or(pass,D.atom(y));
+  }
+  let out=simplify(D.and(safe,pass));
+  for(let x=0;x<56&&out!==1;x++)if(x!==w&&!b.includes(x)&&!fixed.has(x)){
+   for(const y of KN[x])if(y!==w&&!b.includes(y)){
+    let after=D.restrict(D.restrict(safe,x,false),y,true);
+    after=simplify(D.and(D.and(D.atom(x),D.not(D.atom(y))),after));
+    out=D.or(out,after);
+    if(out===1)break;
+   }
+  }
+  return out;
+ };
+ let initial=null,robust=null,obligations=0;
+ try{
+  initial=simplify(barrier(B,c));robust=initial;
+  for(const t of B)if(t!==c&&t>=28&&robust!==0){
+   const legal=simplify(reachable(B,c,t));
+   if(legal===0)continue;
+   robust=D.and(robust,D.or(D.not(legal),response(B,t)));obligations++;
+  }
+  for(const x of B)if(x!==c)for(const y of KN[x])if(y!==w&&!B.includes(y)&&robust!==0){
+   const next=B.map(z=>z===x?y:z).sort((a,b)=>a-b);
+   const legal=simplify(D.not(D.atom(y)));
+   robust=D.and(robust,D.or(D.not(legal),response(next,c)));obligations++;
+  }
+  const occupancy=W=>{
+   if(!Array.isArray(W)||W.length!==5||new Set(W).size!==5||!W.includes(w)||W.some(x=>!Number.isInteger(x)||x<0||x>=56||B.includes(x)))throw Error('Invalid White occupancy');
+   return new Set(W);
+  };
+  return {value:true,staticCount:D.count(initial,fixed,4),robustCount:D.count(robust,fixed,4),
+   total:choose(50,4),nodes:D.v.length-2,operations:D.calls,obligations,
+   evaluate:W=>D.eval(robust,occupancy(W)),initial:W=>D.eval(initial,occupancy(W))};
+ }catch(e){if(e!==STOP)throw e;return {value:null,staticCount:initial===null?null:D.count(initial,fixed,4),robustCount:null,total:choose(50,4),nodes:D.v.length-2,operations:D.calls,obligations};}
+}
+function reference(q){
+ if(q.turn!==1||q.geometry!=='straight'||E.winner(q)!==null||q.balls[1]<28)return false;
+ const safe=s=>s.balls[1]>=28&&!E.routes(s,1).some(p=>p.at(-1)<28);
+ if(!safe(q))return false;
+ for(const b of E.legal(q)){
+  const z=E.fastApply(q,b);
+  if(!E.legal(z).some(a=>safe(E.fastApply(z,a))))return false;
+ }
+ return true;
+}
+module.exports={build,reference,LIMIT,OPS};

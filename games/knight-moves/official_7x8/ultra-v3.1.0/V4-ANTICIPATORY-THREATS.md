@@ -77,7 +77,7 @@ a second exhaustive global census.
 
 Let B0(q) be the barrier, S(q)=B0(q) AND T(B,c) subset W. P1(q) is the
 previous exact one-round restricted predicate. P2(q) requires a first
-round that leaves the barrier and either scores White or reaches a
+round that preserves the barrier and either scores White or reaches a
 nonterminal P1 state. All terminal goals obey the barrier requirement.
 P2 implies P1 implies S.
 

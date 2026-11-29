@@ -206,7 +206,7 @@ function buildInternal(B,c,w,{nodes=LIMIT,ops=OPS}={},anticipatory=false){
    robustCount:complete?remaining:null,prefixCount:remaining,
    refutedCount:remaining===null?null:baseCount-remaining,
    nodes:D.v.length-2,operations:D.calls,obligations,
-   families:families.map(({move,refuted})=>({move,refuted})),
+   families:families.map(({move,refuted})=>({move:{...move},refuted})),
    classify:W=>{
     const occ=occupancy(W);
     if(initial===null)return {value:null,black:null};
@@ -221,12 +221,14 @@ function buildInternal(B,c,w,{nodes=LIMIT,ops=OPS}={},anticipatory=false){
   for(const t of B)if(t!==c&&t>=28&&robust!==0){
    const legal=simplify(reachable(B,c,t));
    if(legal===0)continue;
-   obligation({kind:'pass',from:c,to:t},legal,response(B,t));
+   if(compatible)obligation({kind:'pass',from:c,to:t},legal,response(B,t));
+   else{robust=D.and(robust,D.or(D.not(legal),response(B,t)));obligations++;}
   }
   for(const x of B)if(x!==c)for(const y of KN[x])if(y!==w&&!B.includes(y)&&robust!==0){
    const next=B.map(z=>z===x?y:z).sort((a,b)=>a-b);
    const legal=simplify(D.not(D.atom(y)));
-   obligation({kind:'block',from:x,to:y},legal,response(next,c));
+   if(compatible)obligation({kind:'block',from:x,to:y},legal,response(next,c));
+   else{robust=D.and(robust,D.or(D.not(legal),response(next,c)));obligations++;}
   }
   if(compatible)return familyResult(true);
   return {value:true,staticCount:D.count(initial,fixed,4),...(anticipatory?{necessaryCount:D.count(eligible,fixed,4),[exactExit?'exitCount':'upperCount']:D.count(robust,fixed,4)}:{robustCount:D.count(robust,fixed,4)}),

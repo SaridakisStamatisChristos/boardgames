@@ -1,0 +1,53 @@
+name: KnightMoves Ultra — symbolic compatible refutation families
+on:
+  pull_request:
+    paths:
+      - 'games/knight-moves/official_7x8/ultra-v3.1.0/**'
+      - '.github/workflows/knightmoves-refutation-family.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: games/knight-moves/official_7x8/ultra-v3.1.0
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Native oracle and compatible symbolic regression tests
+        run: |
+          g++ -std=c++20 -O3 -Wall -Wextra -Wpedantic -Werror refutation_family_reference40.cpp -o "$RUNNER_TEMP/refutation-reference"
+          node --test test_refutation_family40.js
+      - name: Symbolic partitions and complete native census
+        run: |
+          set -o pipefail
+          mkdir -p "$RUNNER_TEMP/refutation-family-evidence"
+          node --max-old-space-size=4096 campaign_refutation_family40.js "$RUNNER_TEMP/refutation-family-evidence" "$RUNNER_TEMP/refutation-reference" | tee "$RUNNER_TEMP/refutation-family-evidence/search.log"
+      - name: Independent rule replay and adversarial report audit
+        run: |
+          set -o pipefail
+          python audit_refutation_family40.py "$RUNNER_TEMP/refutation-family-evidence/families.json" | tee "$RUNNER_TEMP/refutation-family-evidence/audit.log"
+      - name: Sanitized native oracle and invalid prefix control
+        run: |
+          set -o pipefail
+          g++ -std=c++20 -O1 -g -Wall -Wextra -Wpedantic -Werror -fsanitize=address,undefined -fno-sanitize-recover=all -fno-omit-frame-pointer -no-pie refutation_family_reference40.cpp -o "$RUNNER_TEMP/refutation-san"
+          printf '21 28 40 41 50 28 3 0\n' | "$RUNNER_TEMP/refutation-san"
+          rc=0
+          printf '28 29 30 31 32 30 3 1 1 30 16\n' | "$RUNNER_TEMP/refutation-san" || rc=$?
+          test "$rc" -eq 2
+      - name: Preserve symbolic family evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: knightmoves-compatible-refutation-families
+          path: ${{ runner.temp }}/refutation-family-evidence/
+          if-no-files-found: warn
+          retention-days: 30

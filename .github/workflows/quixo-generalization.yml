@@ -1,0 +1,49 @@
+name: Quixo generalization laboratory
+on:
+  pull_request:
+    paths: ['Quixo-Ultra/lab/generalization-experiment.js', 'Quixo-Ultra/lab/GENERALIZATION-12.md', '.github/workflows/quixo-generalization.yml']
+  push:
+    branches: [main]
+    paths: ['Quixo-Ultra/lab/generalization-experiment.js', 'Quixo-Ultra/lab/GENERALIZATION-12.md', '.github/workflows/quixo-generalization.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - run: node Quixo-Ultra/lab/generalization-experiment.js verify dist/verify.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quixo-lab-12-verify
+          path: dist/verify.json
+          if-no-files-found: error
+  matches:
+    needs: verify
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        time: [5, 20, 60]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - run: node Quixo-Ultra/lab/generalization-experiment.js ${{ matrix.time }} dist/generalization.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quixo-lab-12-${{ matrix.os }}-${{ matrix.time }}
+          path: dist/generalization.json
+          if-no-files-found: error
